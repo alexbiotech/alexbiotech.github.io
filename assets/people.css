@@ -94,3 +94,6 @@
 }
 
 .person-name-main { display: inline-block; max-width: 100%; text-wrap: balance; vertical-align: top; }
+
+.people-intro { max-width: 52rem; margin: 20px 0 0; color: var(--body-ink); font-size: 16px; line-height: 1.8; }
+.people-reviewed { max-width: 52rem; margin: 8px 0 0; color: var(--secondary-ink); font-size: 12px; line-height: 1.8; }
