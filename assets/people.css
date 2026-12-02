@@ -28,6 +28,8 @@
 .people-reset:disabled { visibility: hidden; }
 .people-results { display: flex; align-items: center; gap: 8px 24px; color: var(--secondary-ink); font-size: 13px; }
 .people-list { margin-top: 4px; }
+.people-group-heading { margin: 28px 0 0; padding: 14px 0; border-bottom: 1px solid var(--people-rule); color: var(--accent); font-size: 17px; font-weight: 600; line-height: 1.5; }
+.people-group-heading:first-child { margin-top: 12px; }
 .person { border-bottom: 1px solid var(--people-rule); scroll-margin-top: 24px; }
 .person:first-child { border-top: 1px solid var(--people-rule); }
 .person summary { position: relative; display: grid; grid-template-columns: minmax(16.5rem, .7fr) minmax(0, 1.4fr) 20px; gap: 24px; align-items: start; padding-block: 19px; cursor: pointer; list-style: none; }
@@ -94,6 +96,3 @@
 }
 
 .person-name-main { display: inline-block; max-width: 100%; text-wrap: balance; vertical-align: top; }
-
-.people-intro { max-width: 52rem; margin: 20px 0 0; color: var(--body-ink); font-size: 16px; line-height: 1.8; }
-.people-reviewed { max-width: 52rem; margin: 8px 0 0; color: var(--secondary-ink); font-size: 12px; line-height: 1.8; }

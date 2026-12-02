@@ -4,6 +4,10 @@
   if (!page) return;
   const list = page.querySelector('.people-list');
   const people = Array.from(list.querySelectorAll('.person'));
+  const headings = Array.from(list.querySelectorAll('[data-category-heading]'));
+  const headingByCategory = new Map(headings.map(heading => [heading.dataset.categoryHeading, heading]));
+  const fields = headings.map(heading => heading.dataset.categoryHeading);
+  const ranks = new Map(people.map(person => [person, JSON.parse(person.dataset.influenceRanks)]));
   const form = page.querySelector('.people-toolbar');
   const search = page.querySelector('#people-search');
   const sort = form.elements.namedItem('people-sort');
@@ -41,18 +45,38 @@
 
   function applyFilter(writeUrl = true) {
     const words = normalize(search.value).split(/\s+/).filter(Boolean);
+    const influenceOrder = (a, b) => {
+      const fieldA = category === 'all' ? a.dataset.primaryCategory : category;
+      const fieldB = category === 'all' ? b.dataset.primaryCategory : category;
+      return fields.indexOf(fieldA) - fields.indexOf(fieldB)
+        || (ranks.get(a)[fieldA] ?? Infinity) - (ranks.get(b)[fieldB] ?? Infinity)
+        || Number(a.dataset.order) - Number(b.dataset.order);
+    };
     const ordered = [...people].sort((a, b) => sort.value === 'recent'
-      ? b.dataset.latest.localeCompare(a.dataset.latest) || Number(a.dataset.order) - Number(b.dataset.order)
-      : Number(a.dataset.order) - Number(b.dataset.order));
+      ? b.dataset.latest.localeCompare(a.dataset.latest) || influenceOrder(a, b)
+      : influenceOrder(a, b));
+    const fragment = document.createDocumentFragment();
+    headings.forEach(heading => { heading.hidden = true; fragment.append(heading); });
+    const shownGroups = new Set();
     let count = 0;
     ordered.forEach(person => {
       const visible = (category === 'all' || person.dataset.categories.split(' ').includes(category))
         && (!recent.checked || (person.dataset.latest >= firstDate && person.dataset.latest <= lastDate))
         && words.every(word => searchable.get(person).includes(word));
       person.hidden = !visible;
-      if (visible) count += 1;
-      list.append(person);
+      if (visible) {
+        count += 1;
+        const field = category === 'all' ? person.dataset.primaryCategory : category;
+        if (sort.value === 'default' && !shownGroups.has(field)) {
+          const heading = headingByCategory.get(field);
+          heading.hidden = false;
+          fragment.append(heading);
+          shownGroups.add(field);
+        }
+      }
+      fragment.append(person);
     });
+    list.append(fragment);
     buttons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.categoryFilter === category)));
     result.textContent = count === people.length ? (chinese ? `${count} 人` : `${count} people`) : (chinese ? `${count} / ${people.length} 人` : `${count} of ${people.length} people`);
     empty.hidden = count > 0;
