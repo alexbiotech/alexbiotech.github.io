@@ -1,0 +1,63 @@
+{
+  "snapshot": "2026-12-02",
+  "curatedRecords": 421,
+  "unit": "therapy or identifiable research approach × stated indication scope",
+  "areas": {
+    "cardiovascular": 25,
+    "dermatology": 10,
+    "hematology": 33,
+    "hepatic": 8,
+    "immune": 80,
+    "metabolic": 34,
+    "musculoskeletal": 10,
+    "neurology": 64,
+    "oncology": 105,
+    "ophthalmology": 33,
+    "otology": 6,
+    "other": 1,
+    "renal": 4,
+    "respiratory": 8
+  },
+  "stages": {
+    "clinical": 264,
+    "approved": 77,
+    "preclinical": 45,
+    "historical": 19,
+    "unknown": 5,
+    "discontinued": 11
+  },
+  "modalities": {
+    "tissue-engineering": 28,
+    "cell-replacement": 37,
+    "in-vivo-gene": 99,
+    "gene-editing": 27,
+    "other-cell": 18,
+    "hsc-gene": 24,
+    "msc": 33,
+    "car-t": 96,
+    "treg": 14,
+    "til": 4,
+    "oncolytic": 14,
+    "tcr-t": 10,
+    "dendritic": 8,
+    "hsc-transplant": 2,
+    "nk": 7
+  },
+  "sourceKinds": {
+    "registry": 260,
+    "paper": 144,
+    "official": 26,
+    "regulator": 150,
+    "sponsor": 13
+  },
+  "diseaseLabels": 337,
+  "trialIdsLinked": 300,
+  "featured": 86,
+  "scopeNotes": [
+    "Selected preclinical research; no universal preclinical registry exists.",
+    "Curated source-bound stage is not necessarily a globally current maximum development phase.",
+    "Product-jurisdiction regulator records are distinct from commercial availability.",
+    "ClinicalTrials.gov keyword-screened trial index is separate from curated therapy records."
+  ],
+  "issues": []
+}

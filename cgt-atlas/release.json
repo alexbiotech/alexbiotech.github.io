@@ -1,0 +1,13 @@
+{
+  "snapshot": "2026-12-02",
+  "curatedRecords": 421,
+  "clinicalRegistryStudies": 7975,
+  "systematicRegistryStudies": 7784,
+  "linkedSupplementStudies": 191,
+  "regulatorSourceRecords": 139,
+  "curatedSourceURLs": 571,
+  "curatedAreas": 14,
+  "curatedModalities": 15,
+  "curatedGeographies": 36,
+  "unitNote": "The three data layers use different units and must not be added as a product count."
+}

@@ -1,0 +1,16 @@
+{
+  "snapshot": "2026-12-02",
+  "records": 139,
+  "regions": {
+    "US": 55,
+    "EU": 36,
+    "JP": 30,
+    "CN": 13,
+    "BR": 3,
+    "KR": 1,
+    "CA": 1
+  },
+  "unit": "product-jurisdiction source records; not unique active marketed products",
+  "baseCatalogRecords": 121,
+  "selectedRegionalAdditions": 18
+}

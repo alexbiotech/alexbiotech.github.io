@@ -1,0 +1,54 @@
+{
+  "trials.json": {
+    "bytes": 7060242,
+    "sha256": "94dd02ebc60a793b2c04e0b4e804310ca254ba05b4e1a57ee05ddb6d84d2dc5c"
+  },
+  "style.css": {
+    "bytes": 30827,
+    "sha256": "5ab753c747200c62abf2bff8ebd839da1e0b75a5115f6b7857dd8645c0ce0675"
+  },
+  "app.js": {
+    "bytes": 48463,
+    "sha256": "e057fd02390ccc5ad5639553da0e61fe6a45604ab276702bf74a8168ef95a934"
+  },
+  "README.md": {
+    "bytes": 2272,
+    "sha256": "2dfa504da56805a26eda02911d1a02eeab62825c7f138f37fe2190385ee3614b"
+  },
+  "coverage.json": {
+    "bytes": 1515,
+    "sha256": "5c8c15d4c5766750a64fe3ebba307d1da00bd5f4db377e89c4a98e381121cd2b"
+  },
+  "therapies.json": {
+    "bytes": 1140097,
+    "sha256": "14ce0373fe42bcda3669206d9353c3290edef7776f3d1d026e48b3ccd28e3610"
+  },
+  "approved-catalog.json": {
+    "bytes": 108563,
+    "sha256": "524d7181291e9edb4b239be0588ca2762db23e1b38c8765a4184a1a75eb0e3b6"
+  },
+  "regulatory-coverage.json": {
+    "bytes": 312,
+    "sha256": "e33cd49011500b9de6bf336d9469aece5e1fdd5acf11ed6ff860181dd300dba9"
+  },
+  "registry-coverage.json": {
+    "bytes": 315698,
+    "sha256": "ab87ff48cfcdd45bb2d5a21bc1b1d4386690e57659591c53a44d184d3fe21328"
+  },
+  "trials-supplemental.json": {
+    "bytes": 219151,
+    "sha256": "1ce79fb45b68325196e7f9f9aed6ca9d64a7694562027f96baee5a5e7404af5f"
+  },
+  "release.json": {
+    "bytes": 400,
+    "sha256": "f38d7997127d7535cc846f3e2b17ffd93172e0f6c403b8bfb037c9f369df928e"
+  },
+  "index.html": {
+    "bytes": 19114,
+    "sha256": "bfe0a17de7b623821fe4c7ef9e7c375ef5d3cf5203841dd8547f45991c3e6b76"
+  },
+  "sources.json": {
+    "bytes": 188855,
+    "sha256": "16e32338b7d4d739772af91dc1c4bfc967d5284332685f70c405e981f688d528"
+  }
+}
