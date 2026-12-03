@@ -25,3 +25,5 @@
 /* Keep category names intact as the corpus gains new domains. */
 .mechanism{scroll-margin-top:94px}.mechanism-tabs button{white-space:nowrap}
 @media(max-width:560px){.mechanism{scroll-margin-top:120px}.mechanism-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px}.mechanism-tabs button{padding-inline:8px}}
+
+.proposal-basis{font-size:14px;color:var(--muted);margin:8px 0 16px;line-height:1.6}

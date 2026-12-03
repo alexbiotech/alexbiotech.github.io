@@ -1,8 +1,8 @@
 {
   "snapshotDate": "2026-12-03",
   "baselineRecords": 352,
-  "currentRecords": 487,
-  "addedRecords": 135,
+  "currentRecords": 495,
+  "addedRecords": 143,
   "existingPublicationUpgrades": 2,
   "countingNote": "单位是研究与资源；包含论文、数据、发布、观点和评测。同一研究的型号与发表版本不自动另计。",
   "scope": "按明确来源清单查漏，核对原始论文、模型卡及发表状态；不是全球穷尽性检索。",
@@ -55,7 +55,7 @@
     },
     {
       "name": "蛋白/基因组",
-      "added": 29,
+      "added": 33,
       "recordIds": [
         "protein-proteingym",
         "protein-esm3",
@@ -85,11 +85,15 @@
         "gen-deepsomatic",
         "gen-princeton-methylation",
         "gen-seal",
-        "gen-dnaberts"
+        "gen-dnaberts",
+        "protein-foldseek",
+        "protein-foldmason",
+        "protein-phase-grammar-2026",
+        "protein-tcr-esm"
       ],
       "evidence": {
         "conference": 6,
-        "journal": 17,
+        "journal": 21,
         "preprint": 6
       },
       "note": "原始来源比对；综述和目录仅用于发现线索。"
@@ -136,7 +140,7 @@
     },
     {
       "name": "生物成像/药物",
-      "added": 46,
+      "added": 50,
       "recordIds": [
         "imaging-cellsam",
         "imaging-cell-dino",
@@ -183,13 +187,17 @@
         "drug-plinder",
         "drug-interformer",
         "drug-surfdock",
-        "drug-drugclip-science"
+        "drug-drugclip-science",
+        "imaging-unet",
+        "imaging-hipt",
+        "imaging-sish",
+        "imaging-madeleine"
       ],
       "evidence": {
-        "journal": 30,
+        "journal": 31,
         "preprint": 8,
         "resource": 1,
-        "conference": 7
+        "conference": 10
       },
       "note": "原始来源比对；综述和目录仅用于发现线索。"
     }
@@ -1800,6 +1808,100 @@
       "sourceURLs": [
         "https://doi.org/10.1126/science.ads9530",
         "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1126%2Fscience.ads9530&format=json&resultType=core&pageSize=5"
+      ]
+    },
+    {
+      "id": "protein-foldseek",
+      "title": "Fast and accurate protein structure search with Foldseek.",
+      "category": "protein",
+      "evidence": "journal",
+      "recordKind": "software",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41587-023-01773-0",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41587-023-01773-0&format=json&resultType=core"
+      ]
+    },
+    {
+      "id": "protein-foldmason",
+      "title": "Multiple protein structure alignment at scale with FoldMason.",
+      "category": "protein",
+      "evidence": "journal",
+      "recordKind": "software",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1126/science.ads6733",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1126%2Fscience.ads6733&format=json&resultType=core"
+      ]
+    },
+    {
+      "id": "protein-phase-grammar-2026",
+      "title": "A compact generative language model learns the compositional grammar of phase-separating proteins.",
+      "category": "protein",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1039/d6sc03816f",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1039%2Fd6sc03816f&format=json&resultType=core"
+      ]
+    },
+    {
+      "id": "protein-tcr-esm",
+      "title": "TCR-ESM: Employing protein language embeddings to predict TCR-peptide-MHC binding.",
+      "category": "protein",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1016/j.csbj.2023.11.037",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1016%2Fj.csbj.2023.11.037&format=json&resultType=core"
+      ]
+    },
+    {
+      "id": "imaging-unet",
+      "title": "U-Net: Convolutional Networks for Biomedical Image Segmentation",
+      "category": "imaging",
+      "evidence": "conference",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1007/978-3-319-24574-4_28",
+        "https://lmb.informatik.uni-freiburg.de/people/ronneber/u-net/"
+      ]
+    },
+    {
+      "id": "imaging-hipt",
+      "title": "Scaling Vision Transformers to Gigapixel Images via Hierarchical Self-Supervised Learning",
+      "category": "imaging",
+      "evidence": "conference",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://openaccess.thecvf.com/content/CVPR2022/html/Chen_Scaling_Vision_Transformers_to_Gigapixel_Images_via_Hierarchical_Self-Supervised_Learning_CVPR_2022_paper.html"
+      ]
+    },
+    {
+      "id": "imaging-sish",
+      "title": "Fast and scalable search of whole-slide images via self-supervised deep learning",
+      "category": "imaging",
+      "evidence": "journal",
+      "recordKind": "software",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41551-022-00929-8",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41551-022-00929-8&format=json&resultType=core&pageSize=5"
+      ]
+    },
+    {
+      "id": "imaging-madeleine",
+      "title": "Multistain Pretraining for Slide Representation Learning in Pathology",
+      "category": "imaging",
+      "evidence": "conference",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/04788.pdf"
       ]
     }
   ],

@@ -13,6 +13,7 @@ const sequence=(x,y)=>Array.from({length:8},(_,i)=>rect(x+i*22,y,16,30,i%3===0?a
 const cells=(x,y,outline=false)=>[[0,5,22,15],[55,3,16,25],[27,51,28,17],[87,51,18,23],[124,4,25,20],[145,58,20,16]].map(([a,b,rx,ry])=>`<ellipse cx="${x+a}" cy="${y+b}" rx="${rx}" ry="${ry}" fill="${outline?'none':light}" stroke="${outline?accent:ink}" stroke-width="${outline?4:1.5}"/>`).join('');
 const arrow=(x)=>path(`M ${x} 90 h 48 m -10 -7 10 7 -10 7`,'#9aafb8',2);
 const labels={
+"semantic-segmentation":["待分析图像","卷积编码、解码与跨层联系","像素类别掩膜"],
 "audio-text":["医学口述音频", "语音识别表示", "待核对的转写文字"],
 "event-sequence":["按时间组织的医疗记录", "事件序列表示", "后续事件的概率预测"],
 "research-workflow":["研究问题与资料", "研究任务中的模型工作流", "待复核的结果或假设"],
@@ -55,6 +56,7 @@ function draw(kind){
  case 'graph-features':return graph(42,80)+grid(385,35,5,5,18)+[0,1,2,3].map(i=>rect(682,40+i*30,140-i*25,17,i===2?accent:light)).join('');
  case 'graph-message':return graph(42,80)+graph(355,80)+[[355,80],[415,45],[480,68]].map(([x,y])=>path(`M ${x} ${y+16} Q 430 139 420 118`,accent,2)).join('')+grid(699,39,5,5,18);
  case 'attention-pool':return grid(45,37,6,5,19)+[0,1,2,3].map(i=>line(358,35+i*34,489,90,i===2?accent:'#b5c9d2',i===2?6:2)).join('')+circle(489,90,14,accent)+grid(706,47,4,4,20);
+ case 'semantic-segmentation':return cells(68,61)+grid(345,37,3,4,16)+grid(413,58,2,2,18)+grid(474,37,3,4,16)+path('M 371 31 Q 431 0 504 31',accent,2)+cells(695,61,true);
  case 'segmentation':return cells(68,61)+Array.from({length:12},(_,i)=>path(`M ${364+(i%4)*42} ${44+Math.floor(i/4)*37} l 17 6 -6 -8 m 6 8 -9 3`,i%3?ink:accent,2)).join('')+cells(695,61,true);
  case 'image-restoration':return cells(68,61)+[0,1,2,3].map(i=>rect(360+i*40,55,29,70,[light,'#a4c0cc','#6d95a6',ink][i])).join('')+cells(695,61,true);
  case 'image-keypoints':return path('M 45 110 Q 75 50 140 67 Q 170 70 195 95 l -22 10 -12 37 M 80 107 l -15 35')+rect(378,39,130,100)+path('M 680 110 715 80 767 85 812 108 M 715 80 705 136 M 767 85 785 136')+[[680,110],[715,80],[767,85],[812,108],[705,136],[785,136]].map(([x,y])=>circle(x,y,6,accent)).join('');

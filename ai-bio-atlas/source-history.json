@@ -4706,6 +4706,1862 @@
       "decision": "metadata-version-resource-only",
       "reason": "官方 README 明确 2025-01-14 发布；原论文、DOI、科学说明和引用数不变。",
       "editedAt": "2026-12-03"
+    },
+    {
+      "id": "protein-alphamissense",
+      "changeType": "scientific-editorial-delta",
+      "changedFields": [
+        "summary",
+        "input",
+        "output",
+        "tasks",
+        "cons"
+      ],
+      "previousValues": {
+        "summary": "结合结构与进化信号，对人类蛋白错义变异产生大规模功能损伤倾向预测。",
+        "input": "蛋白序列与候选错义变异",
+        "output": "变异效应分数及分类",
+        "tasks": [
+          "变异效应"
+        ],
+        "cons": [
+          "预测不等于临床诊断",
+          "评估提醒：需结合家系与实验等独立证据"
+        ]
+      },
+      "reason": "原论文摘要及图1区分计算致病性、功能测定与模型输入；不引入数值或变体设计内容。",
+      "sourceURLs": [
+        "https://www.science.org/doi/10.1126/science.adg7492"
+      ],
+      "editedAt": "2026-12-03"
+    },
+    {
+      "id": "protein-bioemu",
+      "changeType": "scientific-editorial-delta",
+      "changedFields": [
+        "pros",
+        "tasks"
+      ],
+      "previousValues": {
+        "pros": [
+          "加速系综获取",
+          "面向结构动态而非单一构象"
+        ],
+        "tasks": [
+          "构象动力学"
+        ]
+      },
+      "reason": "Discussion明确该版不建模时间动力学，原任务标签过宽。",
+      "sourceURLs": [
+        "https://www.microsoft.com/en-us/research/wp-content/uploads/2024/12/accepted_paper.pdf#page=14"
+      ],
+      "editedAt": "2026-12-03"
+    },
+    {
+      "id": "sc-scfoundation",
+      "changeType": "scientific-editorial-delta",
+      "changedFields": [
+        "output",
+        "cons"
+      ],
+      "previousValues": {
+        "output": "细胞表示、表达恢复、下游预测",
+        "cons": [
+          "评估提醒：预训练分布限制跨物种或疾病泛化",
+          "评估提醒：表示提升需在无数据泄漏条件下验证"
+        ]
+      },
+      "reason": "摘要区分表达增强与多种下游分析；说明估计表达不是新增测序观测，评估提醒不是指控原文泄漏。",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41592-024-02305-7"
+      ],
+      "editedAt": "2026-12-03"
+    },
+    {
+      "id": "protein-openfold",
+      "changeType": "metadata-only",
+      "changedFields": [
+        "institutions"
+      ],
+      "previousValues": {
+        "institutions": [
+          "Harvard University",
+          "Microsoft Research",
+          "University of Illinois",
+          "Columbia University",
+          "New York University"
+        ]
+      },
+      "reason": "原文署名17和18是University of Illinois at Urbana-Champaign与Microsoft；该列表仍是部分单位。",
+      "sourceURLs": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11645889/"
+      ],
+      "editedAt": "2026-12-03"
+    },
+    {
+      "id": "gen-extra-1",
+      "changeType": "metadata-only",
+      "changedFields": [
+        "doi",
+        "institutions"
+      ],
+      "previousValues": {
+        "doi": "",
+        "institutions": [
+          "Stanford University",
+          "Harvard University",
+          "Mila",
+          "Université de Montréal"
+        ]
+      },
+      "reason": "会议页明确DOI，原始PDF首页署名3为SynTensor；保留原会议记录和ID。",
+      "sourceURLs": [
+        "https://proceedings.neurips.cc/paper_files/paper/2023/hash/86ab6927ee4ae9bde4247793c46797c7-Abstract-Conference.html",
+        "https://proceedings.neurips.cc/paper_files/paper/2023/file/86ab6927ee4ae9bde4247793c46797c7-Paper-Conference.pdf"
+      ],
+      "editedAt": "2026-12-03"
+    },
+    {
+      "id": "protein-ml-assisted-evolution2019",
+      "changeType": "metadata-only",
+      "changedFields": [
+        "affiliationProvenance"
+      ],
+      "previousValues": {
+        "affiliationProvenance": {
+          "basis": "发表时作者单位；现有 canonical Caltech 对应原文 California Institute of Technology",
+          "originalAffiliations": [
+            "Division of Biology and Bioengineering, California Institute of Technology, Pasadena, CA 91125.",
+            "Division of Chemistry and Chemical Engineering, California Institute of Technology, Pasadena, CA 91125.",
+            "Division of Chemistry and Chemical Engineering, California Institute of Technology, Pasadena, CA 91125;"
+          ],
+          "sourceUrl": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1073%2Fpnas.1901979116&format=json&resultType=core&pageSize=5"
+        }
+      },
+      "reason": "原文仅a/b两项单位；按标点去重，原EPMC字符串保留历史。",
+      "sourceURLs": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6500146/"
+      ],
+      "editedAt": "2026-12-03"
+    },
+    {
+      "id": "protein-proteinbert",
+      "changeType": "editorial-explanation-delta",
+      "changedFields": [
+        "profiles.protein-proteinbert.representation"
+      ],
+      "previousValues": {
+        "representation": "同时维护局部与全局表示，用局部卷积和全局注意力交换信息；不能统一解释成逐位置自注意力。"
+      },
+      "reason": "架构原文明确局部卷积与两条跨路信息通道，修正把卷积误说为跨路交换。",
+      "sourceURLs": [
+        "https://academic.oup.com/bioinformatics/article/38/8/2102/6502274"
+      ],
+      "editedAt": "2026-12-03"
+    },
+    {
+      "id": "imaging-uni",
+      "changeType": "scientific-editorial-delta",
+      "changedFields": [
+        "summary",
+        "output"
+      ],
+      "reason": "clarify-encoder-versus-downstream-model",
+      "sourceURLs": [
+        "https://github.com/mahmoodlab/UNI",
+        "https://doi.org/10.1038/s41591-024-02857-3"
+      ],
+      "editedAt": "2026-12-03"
+    },
+    {
+      "id": "imaging-gigapath",
+      "changeType": "scientific-editorial-delta",
+      "changedFields": [
+        "cons"
+      ],
+      "reason": "state-network-scope-without-denying-external-evaluation",
+      "sourceURLs": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11153137/"
+      ],
+      "editedAt": "2026-12-03"
+    },
+    {
+      "id": "protein-foldseek",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41587-023-01773-0&format=json&resultType=core",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41587-023-01773-0",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41587-023-01773-0&format=json&resultType=core"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "software",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "0b6a4be11d5bdf8124bd4fbe3f0c4c3652d06ed3941a21f81f641a4e5aa204bb"
+    },
+    {
+      "id": "protein-foldmason",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1126%2Fscience.ads6733&format=json&resultType=core",
+      "sourceURLs": [
+        "https://doi.org/10.1126/science.ads6733",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1126%2Fscience.ads6733&format=json&resultType=core"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "software",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "0b6a4be11d5bdf8124bd4fbe3f0c4c3652d06ed3941a21f81f641a4e5aa204bb"
+    },
+    {
+      "id": "protein-phase-grammar-2026",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1039%2Fd6sc03816f&format=json&resultType=core",
+      "sourceURLs": [
+        "https://doi.org/10.1039/d6sc03816f",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1039%2Fd6sc03816f&format=json&resultType=core"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "0b6a4be11d5bdf8124bd4fbe3f0c4c3652d06ed3941a21f81f641a4e5aa204bb"
+    },
+    {
+      "id": "protein-tcr-esm",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1016%2Fj.csbj.2023.11.037&format=json&resultType=core",
+      "sourceURLs": [
+        "https://doi.org/10.1016/j.csbj.2023.11.037",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1016%2Fj.csbj.2023.11.037&format=json&resultType=core"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "0b6a4be11d5bdf8124bd4fbe3f0c4c3652d06ed3941a21f81f641a4e5aa204bb"
+    },
+    {
+      "id": "imaging-unet",
+      "changeType": "new_record",
+      "currentSourceURL": "https://lmb.informatik.uni-freiburg.de/people/ronneber/u-net/",
+      "sourceURLs": [
+        "https://doi.org/10.1007/978-3-319-24574-4_28",
+        "https://lmb.informatik.uni-freiburg.de/people/ronneber/u-net/"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "0b6a4be11d5bdf8124bd4fbe3f0c4c3652d06ed3941a21f81f641a4e5aa204bb"
+    },
+    {
+      "id": "imaging-hipt",
+      "changeType": "new_record",
+      "currentSourceURL": "https://openaccess.thecvf.com/content/CVPR2022/html/Chen_Scaling_Vision_Transformers_to_Gigapixel_Images_via_Hierarchical_Self-Supervised_Learning_CVPR_2022_paper.html",
+      "sourceURLs": [
+        "https://openaccess.thecvf.com/content/CVPR2022/html/Chen_Scaling_Vision_Transformers_to_Gigapixel_Images_via_Hierarchical_Self-Supervised_Learning_CVPR_2022_paper.html"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "0b6a4be11d5bdf8124bd4fbe3f0c4c3652d06ed3941a21f81f641a4e5aa204bb"
+    },
+    {
+      "id": "imaging-sish",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41551-022-00929-8&format=json&resultType=core&pageSize=5",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41551-022-00929-8",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41551-022-00929-8&format=json&resultType=core&pageSize=5"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "software",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "0b6a4be11d5bdf8124bd4fbe3f0c4c3652d06ed3941a21f81f641a4e5aa204bb"
+    },
+    {
+      "id": "imaging-madeleine",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/04788.pdf",
+      "sourceURLs": [
+        "https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/04788.pdf"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "0b6a4be11d5bdf8124bd4fbe3f0c4c3652d06ed3941a21f81f641a4e5aa204bb"
+    },
+    {
+      "id": "gen-alphagenome2",
+      "changeType": "scientific-editorial-delta",
+      "changedFields": [
+        "input",
+        "publicationDate",
+        "versionHistory"
+      ],
+      "previousValues": {
+        "input": "长DNA序列及目标组织/细胞状态",
+        "publicationDate": null,
+        "versionHistory": null
+      },
+      "reason": "作者稿Results明确序列、物种和条件；bioRxiv元数据第1版日期为11月17日，区别于发布公告。",
+      "sourceURLs": [
+        "https://api.biorxiv.org/details/biorxiv/10.64898/2026.11.11.765857",
+        "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/alphagenome-2.pdf"
+      ],
+      "editedAt": "2026-12-03"
+    },
+    {
+      "changeType": "affiliation-metadata",
+      "id": "drug-4528125b45",
+      "previous": {
+        "countries": [
+          "US",
+          "CA"
+        ]
+      },
+      "changes": {
+        "countries": [
+          "US",
+          "CA",
+          "UK"
+        ]
+      },
+      "sourceURLs": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5833007/",
+        "https://doi.org/10.1021/acscentsci.7b00572"
+      ],
+      "sourceSHA256": "77ba999bb1c28e215e8134d46a6ae65398dcd49f383fc052d9b38fde7602a915",
+      "sourcePositions": [
+        "Primary article main author affiliation list; present-address notes separate"
+      ],
+      "supportLevel": "primary_main_affiliations",
+      "editedAt": "2026-12-03",
+      "notes": [
+        "按原文主 Authors and Affiliations / PMC author-information 编号单位；不使用参考文献、资金鸣谢或当前任职网页。",
+        "地域表示发表研究的参与单位，不代表国籍、模型独立开发地或验证人群。"
+      ]
+    },
+    {
+      "changeType": "affiliation-metadata",
+      "id": "drug-e090e6203e",
+      "previous": {
+        "countries": [
+          "NL"
+        ],
+        "institutions": [
+          "Leiden University"
+        ]
+      },
+      "changes": {
+        "countries": [
+          "NL",
+          "CZ"
+        ],
+        "institutions": [
+          "Leiden University",
+          "University of Chemistry and Technology Prague"
+        ]
+      },
+      "sourceURLs": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10306259/",
+        "https://doi.org/10.1021/acs.jcim.3c00434"
+      ],
+      "sourceSHA256": "62e631a669e1d9e679d05042fbd6e12d02ef00d68c255d2c2a8a028307137598",
+      "sourcePositions": [
+        "Primary article main author affiliation list; present-address notes separate"
+      ],
+      "supportLevel": "primary_main_affiliations",
+      "editedAt": "2026-12-03",
+      "notes": [
+        "按原文主 Authors and Affiliations / PMC author-information 编号单位；不使用参考文献、资金鸣谢或当前任职网页。",
+        "地域表示发表研究的参与单位，不代表国籍、模型独立开发地或验证人群。"
+      ]
+    },
+    {
+      "changeType": "affiliation-metadata",
+      "id": "drug-3ac634d3bb",
+      "previous": {
+        "countries": [],
+        "institutions": [
+          "University of Cambridge"
+        ]
+      },
+      "changes": {
+        "countries": [
+          "BR",
+          "UK"
+        ],
+        "institutions": [
+          "University of Cambridge",
+          "Fundação Oswaldo Cruz"
+        ]
+      },
+      "sourceURLs": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4434528/",
+        "https://doi.org/10.1021/acs.jmedchem.5b00104"
+      ],
+      "sourceSHA256": "964db988b4ea8f2942acfd27db23993d580a382a4f008b635558bd63a8c38118",
+      "sourcePositions": [
+        "Primary article main author affiliation list; present-address notes separate"
+      ],
+      "supportLevel": "primary_main_affiliations",
+      "editedAt": "2026-12-03",
+      "notes": [
+        "按原文主 Authors and Affiliations / PMC author-information 编号单位；不使用参考文献、资金鸣谢或当前任职网页。",
+        "地域表示发表研究的参与单位，不代表国籍、模型独立开发地或验证人群。"
+      ]
+    },
+    {
+      "changeType": "affiliation-metadata",
+      "id": "drug-14b3b52a47",
+      "previous": {
+        "countries": [
+          "US",
+          "CN",
+          "CA",
+          "RU",
+          "SE"
+        ],
+        "institutions": [
+          "Harvard University",
+          "University of Toronto",
+          "AstraZeneca",
+          "Insilico Medicine"
+        ]
+      },
+      "changes": {
+        "countries": [
+          "US",
+          "CN",
+          "CA",
+          "RU",
+          "SE",
+          "EE"
+        ],
+        "institutions": [
+          "Harvard University",
+          "University of Toronto",
+          "AstraZeneca",
+          "Insilico Medicine",
+          "Neuromation"
+        ]
+      },
+      "sourceURLs": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7775580/",
+        "https://doi.org/10.3389/fphar.2020.565644"
+      ],
+      "sourceSHA256": "fd073a2bb4d4d96bf8f5f8e6438c16dc1be66283655a9e668b05c29e74161e46",
+      "sourcePositions": [
+        "Primary article main author affiliation list; present-address notes separate"
+      ],
+      "supportLevel": "primary_main_affiliations",
+      "editedAt": "2026-12-03",
+      "notes": [
+        "按原文主 Authors and Affiliations / PMC author-information 编号单位；不使用参考文献、资金鸣谢或当前任职网页。",
+        "地域表示发表研究的参与单位，不代表国籍、模型独立开发地或验证人群。"
+      ]
+    },
+    {
+      "changeType": "affiliation-metadata",
+      "id": "gen-plantrna-fm",
+      "previous": {
+        "countries": [
+          "CN"
+        ],
+        "institutions": [
+          "Chinese Academy of Sciences"
+        ]
+      },
+      "changes": {
+        "countries": [
+          "CN",
+          "UK"
+        ],
+        "institutions": [
+          "Chinese Academy of Sciences",
+          "Northeast Normal University",
+          "John Innes Centre",
+          "University of Exeter",
+          "Alan Turing Institute"
+        ]
+      },
+      "sourceURLs": [
+        "https://www.nature.com/articles/s42256-024-00946-z",
+        "https://doi.org/10.1038/s42256-024-00946-z"
+      ],
+      "sourceSHA256": "482c81e84f4349e3112cf4db37a4f370acaa17464bcf5f94315be451e3ab8fea",
+      "sourcePositions": [
+        "Primary article main author affiliation list; present-address notes separate"
+      ],
+      "supportLevel": "primary_main_affiliations",
+      "editedAt": "2026-12-03",
+      "notes": [
+        "按原文主 Authors and Affiliations / PMC author-information 编号单位；不使用参考文献、资金鸣谢或当前任职网页。",
+        "地域表示发表研究的参与单位，不代表国籍、模型独立开发地或验证人群。"
+      ]
+    },
+    {
+      "changeType": "affiliation-metadata",
+      "id": "gen-revel",
+      "previous": {
+        "countries": [
+          "US",
+          "AU",
+          "DE",
+          "FR",
+          "CA",
+          "SE",
+          "FI"
+        ],
+        "institutions": [
+          "Stanford University",
+          "Northwestern University",
+          "University of Michigan",
+          "Johns Hopkins University",
+          "Memorial Sloan Kettering Cancer Center",
+          "University of Melbourne"
+        ]
+      },
+      "changes": {
+        "countries": [
+          "US",
+          "AU",
+          "DE",
+          "FR",
+          "CA",
+          "SE",
+          "FI",
+          "UK"
+        ],
+        "institutions": [
+          "Stanford University",
+          "Northwestern University",
+          "University of Michigan",
+          "Johns Hopkins University",
+          "Memorial Sloan Kettering Cancer Center",
+          "University of Melbourne",
+          "Institute of Cancer Research, London"
+        ]
+      },
+      "sourceURLs": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5065685/",
+        "https://doi.org/10.1016/j.ajhg.2016.08.016"
+      ],
+      "sourceSHA256": "2f036392e7b5343dc8456e941768d4de3eb672fe64ebbfd637dba7cc90490abf",
+      "sourcePositions": [
+        "Primary article main author affiliation list; present-address notes separate"
+      ],
+      "supportLevel": "primary_main_affiliations",
+      "editedAt": "2026-12-03",
+      "notes": [
+        "按原文主 Authors and Affiliations / PMC author-information 编号单位；不使用参考文献、资金鸣谢或当前任职网页。",
+        "地域表示发表研究的参与单位，不代表国籍、模型独立开发地或验证人群。"
+      ]
+    },
+    {
+      "changeType": "affiliation-metadata",
+      "id": "protein-primateai-3d",
+      "previous": {
+        "countries": [
+          "US",
+          "UK",
+          "CN",
+          "DE",
+          "DK",
+          "SE",
+          "ES",
+          "CA",
+          "SG",
+          "BR"
+        ],
+        "institutions": [
+          "Harvard University",
+          "Chinese Academy of Sciences",
+          "University of Copenhagen",
+          "Illumina",
+          "Universitat Pompeu Fabra",
+          "University of Edinburgh",
+          "Broad Institute",
+          "New York University",
+          "Yale University"
+        ]
+      },
+      "changes": {
+        "countries": [
+          "US",
+          "UK",
+          "CN",
+          "DE",
+          "DK",
+          "SE",
+          "ES",
+          "CA",
+          "SG",
+          "BR",
+          "IN",
+          "VN",
+          "AR",
+          "BE",
+          "AT",
+          "PE",
+          "MG",
+          "TZ",
+          "ET"
+        ],
+        "institutions": [
+          "Harvard University",
+          "Chinese Academy of Sciences",
+          "University of Copenhagen",
+          "Illumina",
+          "Universitat Pompeu Fabra",
+          "University of Edinburgh",
+          "Broad Institute",
+          "New York University",
+          "Yale University",
+          "Academy of Scientific and Innovative Research",
+          "CSIR-Centre for Cellular and Molecular Biology",
+          "Vietnam National University, Hanoi",
+          "Universidad Nacional de Formosa",
+          "Fundación ECO",
+          "Université libre de Bruxelles",
+          "University of Vienna",
+          "ComFauna",
+          "University of Mahajanga",
+          "Tanzania National Parks",
+          "Tanzania Wildlife Research Institute",
+          "The Carter Center Ethiopia",
+          "Mamirauá Institute for Sustainable Development",
+          "Universidade Federal do Amazonas",
+          "A*STAR",
+          "Duke-NUS Medical School"
+        ]
+      },
+      "sourceURLs": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10713091/",
+        "https://doi.org/10.1126/science.abn8197"
+      ],
+      "sourceSHA256": "a3a92e41047ca2e58080e335438aa36248db9a9d5810d88006bee4a42352a4f3",
+      "sourcePositions": [
+        "Primary article main author affiliation list; present-address notes separate"
+      ],
+      "supportLevel": "primary_main_affiliations",
+      "editedAt": "2026-12-03",
+      "notes": [
+        "按原文主 Authors and Affiliations / PMC author-information 编号单位；不使用参考文献、资金鸣谢或当前任职网页。",
+        "地域表示发表研究的参与单位，不代表国籍、模型独立开发地或验证人群。",
+        "合作包含比较基因组学、样本与保护生物学；不将每个参与国都表述为模型主导研发地。"
+      ]
+    },
+    {
+      "changeType": "affiliation-metadata",
+      "id": "protein-deepfri",
+      "previous": {
+        "countries": [
+          "US"
+        ],
+        "institutions": [
+          "Harvard University",
+          "Broad Institute",
+          "New York University"
+        ]
+      },
+      "changes": {
+        "countries": [
+          "US",
+          "NZ",
+          "PL"
+        ],
+        "institutions": [
+          "Harvard University",
+          "Broad Institute",
+          "New York University",
+          "University of Auckland",
+          "Jagiellonian University"
+        ]
+      },
+      "sourceURLs": [
+        "https://www.nature.com/articles/s41467-021-23303-9",
+        "https://doi.org/10.1038/s41467-021-23303-9"
+      ],
+      "sourceSHA256": "af489152135f82e12904c0b57cf702d0831688ae6da92dcd892de64f8328d1b3",
+      "sourcePositions": [
+        "Primary article main author affiliation list; present-address notes separate"
+      ],
+      "supportLevel": "primary_main_affiliations",
+      "editedAt": "2026-12-03",
+      "notes": [
+        "按原文主 Authors and Affiliations / PMC author-information 编号单位；不使用参考文献、资金鸣谢或当前任职网页。",
+        "地域表示发表研究的参与单位，不代表国籍、模型独立开发地或验证人群。"
+      ]
+    },
+    {
+      "changeType": "affiliation-metadata",
+      "id": "protein-netsurfp-3-0",
+      "previous": {
+        "countries": [
+          "DK"
+        ],
+        "institutions": [
+          "Technical University of Denmark",
+          "University of Copenhagen"
+        ]
+      },
+      "changes": {
+        "countries": [
+          "DK",
+          "MY"
+        ],
+        "institutions": [
+          "Technical University of Denmark",
+          "University of Copenhagen",
+          "AIMST University"
+        ]
+      },
+      "sourceURLs": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9252760/",
+        "https://doi.org/10.1093/nar/gkac439"
+      ],
+      "sourceSHA256": "277ec8929dc76d475a46c9252d45c8b5ce896a8c2e0cae6a85ffa144ff76c89f",
+      "sourcePositions": [
+        "Primary article main author affiliation list; present-address notes separate"
+      ],
+      "supportLevel": "primary_main_affiliations",
+      "editedAt": "2026-12-03",
+      "notes": [
+        "按原文主 Authors and Affiliations / PMC author-information 编号单位；不使用参考文献、资金鸣谢或当前任职网页。",
+        "地域表示发表研究的参与单位，不代表国籍、模型独立开发地或验证人群。"
+      ]
+    },
+    {
+      "changeType": "affiliation-metadata",
+      "id": "protein-deeploc-2-0",
+      "previous": {
+        "countries": [
+          "US",
+          "DK"
+        ],
+        "institutions": [
+          "Stanford University",
+          "Technical University of Denmark",
+          "University of Copenhagen"
+        ]
+      },
+      "changes": {
+        "countries": [
+          "US",
+          "DK",
+          "IN"
+        ],
+        "institutions": [
+          "Stanford University",
+          "Technical University of Denmark",
+          "University of Copenhagen",
+          "Indian Institute of Technology Madras"
+        ]
+      },
+      "sourceURLs": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9252801/",
+        "https://doi.org/10.1093/nar/gkac278"
+      ],
+      "sourceSHA256": "c91c73aacefad108ad29f2282dd6f21a13a3a31092656dac2f2836c2284dc163",
+      "sourcePositions": [
+        "Primary article main author affiliation list; present-address notes separate"
+      ],
+      "supportLevel": "primary_main_affiliations",
+      "editedAt": "2026-12-03",
+      "notes": [
+        "按原文主 Authors and Affiliations / PMC author-information 编号单位；不使用参考文献、资金鸣谢或当前任职网页。",
+        "地域表示发表研究的参与单位，不代表国籍、模型独立开发地或验证人群。"
+      ]
+    },
+    {
+      "changeType": "affiliation-metadata",
+      "id": "imaging-cellprofiler3",
+      "previous": {
+        "countries": [
+          "US"
+        ],
+        "institutions": [
+          "Broad Institute",
+          "Allen Institute"
+        ]
+      },
+      "changes": {
+        "countries": [
+          "US",
+          "RU"
+        ],
+        "institutions": [
+          "Broad Institute",
+          "Allen Institute",
+          "Skolkovo Institute of Science and Technology",
+          "Moscow Institute of Physics and Technology"
+        ]
+      },
+      "sourceURLs": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6029841/",
+        "https://doi.org/10.1371/journal.pbio.2005970"
+      ],
+      "sourceSHA256": "f9436ae96b764a9fe3b175c1a202589623a994fedce150414bcff59c29c895bf",
+      "sourcePositions": [
+        "Primary article main author affiliation list; present-address notes separate"
+      ],
+      "supportLevel": "primary_main_affiliations",
+      "editedAt": "2026-12-03",
+      "notes": [
+        "按原文主 Authors and Affiliations / PMC author-information 编号单位；不使用参考文献、资金鸣谢或当前任职网页。",
+        "地域表示发表研究的参与单位，不代表国籍、模型独立开发地或验证人群。"
+      ]
+    },
+    {
+      "changeType": "affiliation-metadata",
+      "id": "imaging-virchow",
+      "previous": {
+        "countries": [
+          "AU"
+        ],
+        "institutions": [
+          "Memorial Sloan Kettering Cancer Center",
+          "Microsoft Research",
+          "Paige"
+        ]
+      },
+      "changes": {
+        "countries": [
+          "AU",
+          "US"
+        ],
+        "institutions": [
+          "Memorial Sloan Kettering Cancer Center",
+          "Microsoft Research",
+          "Paige",
+          "NSW Health Pathology",
+          "University of Rochester"
+        ]
+      },
+      "sourceURLs": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11485232/",
+        "https://doi.org/10.1038/s41591-024-03141-0"
+      ],
+      "sourceSHA256": "be2d596e161a765613119ec011e1d3d80565a180198e2875ce191e07482dab71",
+      "sourcePositions": [
+        "Primary article main author affiliation list; present-address notes separate"
+      ],
+      "supportLevel": "primary_main_affiliations",
+      "editedAt": "2026-12-03",
+      "notes": [
+        "按原文主 Authors and Affiliations / PMC author-information 编号单位；不使用参考文献、资金鸣谢或当前任职网页。",
+        "地域表示发表研究的参与单位，不代表国籍、模型独立开发地或验证人群。"
+      ]
+    },
+    {
+      "changeType": "affiliation-metadata",
+      "id": "imaging-titan",
+      "previous": {
+        "countries": [
+          "US",
+          "DE",
+          "JP",
+          "AU"
+        ],
+        "institutions": [
+          "Harvard University",
+          "MIT",
+          "Broad Institute",
+          "Technical University of Munich",
+          "Helmholtz"
+        ]
+      },
+      "changes": {
+        "countries": [
+          "US",
+          "DE",
+          "JP",
+          "AU",
+          "KR"
+        ],
+        "institutions": [
+          "Harvard University",
+          "MIT",
+          "Broad Institute",
+          "Technical University of Munich",
+          "Helmholtz",
+          "Pusan National University",
+          "University of Tokyo",
+          "Kanagawa Cancer Center",
+          "National Cancer Center Japan",
+          "University of Sydney"
+        ]
+      },
+      "sourceURLs": [
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12618242/fullTextXML",
+        "https://doi.org/10.1038/s41591-025-03982-3"
+      ],
+      "sourceSHA256": "4de4865f293664be0fc661257257ade9cde56b07579ace9a0c4b7f3aabe8f29e",
+      "sourcePositions": [
+        "Primary article main author affiliation list; present-address notes separate"
+      ],
+      "supportLevel": "primary_main_affiliations",
+      "editedAt": "2026-12-03",
+      "notes": [
+        "按原文主 Authors and Affiliations / PMC author-information 编号单位；不使用参考文献、资金鸣谢或当前任职网页。",
+        "地域表示发表研究的参与单位，不代表国籍、模型独立开发地或验证人群。"
+      ]
+    },
+    {
+      "changeType": "affiliation-metadata",
+      "id": "imaging-coudray",
+      "previous": {
+        "countries": [
+          "US"
+        ],
+        "institutions": [
+          "New York University"
+        ]
+      },
+      "changes": {
+        "countries": [
+          "US",
+          "GR"
+        ],
+        "institutions": [
+          "New York University",
+          "National Technical University of Athens"
+        ]
+      },
+      "sourceURLs": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9847512/",
+        "https://doi.org/10.1038/s41591-018-0177-5"
+      ],
+      "sourceSHA256": "21377980034346d18071e6aea199440c99c5fccabc1561908cd7537704afcaee",
+      "sourcePositions": [
+        "Primary article main author affiliation list; present-address notes separate"
+      ],
+      "supportLevel": "primary_main_affiliations",
+      "editedAt": "2026-12-03",
+      "notes": [
+        "按原文主 Authors and Affiliations / PMC author-information 编号单位；不使用参考文献、资金鸣谢或当前任职网页。",
+        "地域表示发表研究的参与单位，不代表国籍、模型独立开发地或验证人群。"
+      ]
+    },
+    {
+      "changeType": "affiliation-metadata",
+      "id": "imaging-deepethogram",
+      "previous": {
+        "countries": [
+          "US"
+        ],
+        "institutions": [
+          "Harvard University"
+        ]
+      },
+      "changes": {
+        "countries": [
+          "US",
+          "PT"
+        ],
+        "institutions": [
+          "Harvard University",
+          "Champalimaud Center for the Unknown"
+        ]
+      },
+      "sourceURLs": [
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8455138/fullTextXML",
+        "https://doi.org/10.7554/elife.63377"
+      ],
+      "sourceSHA256": "a04032715a50201cae19f00a9e00dab3d782fea5b2a718617e0d162863ce1984",
+      "sourcePositions": [
+        "Primary article main author affiliation list; present-address notes separate"
+      ],
+      "supportLevel": "primary_main_affiliations",
+      "editedAt": "2026-12-03",
+      "notes": [
+        "按原文主 Authors and Affiliations / PMC author-information 编号单位；不使用参考文献、资金鸣谢或当前任职网页。",
+        "地域表示发表研究的参与单位，不代表国籍、模型独立开发地或验证人群。"
+      ]
+    },
+    {
+      "changeType": "affiliation-metadata",
+      "id": "imaging-csbdeep",
+      "previous": {
+        "countries": [
+          "US",
+          "UK",
+          "DE",
+          "FR",
+          "IT",
+          "IL",
+          "FI"
+        ],
+        "institutions": [
+          "Max Planck Society"
+        ]
+      },
+      "changes": {
+        "countries": [
+          "US",
+          "UK",
+          "DE",
+          "FR",
+          "IT",
+          "IL",
+          "FI",
+          "PT"
+        ],
+        "institutions": [
+          "Max Planck Society",
+          "Instituto Gulbenkian de Ciência",
+          "University College London",
+          "Francis Crick Institute",
+          "University of Turku",
+          "Åbo Akademi University",
+          "Goethe University Frankfurt",
+          "Imperial College London",
+          "Technion – Israel Institute of Technology",
+          "Newcastle University",
+          "Chan Zuckerberg Biohub",
+          "Aix-Marseille University",
+          "CNRS",
+          "Human Technopole"
+        ]
+      },
+      "sourceURLs": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8050272/",
+        "https://doi.org/10.1038/s41467-021-22518-0"
+      ],
+      "sourceSHA256": "d937a19b87deee06c2a630b7ade3fc6073b21f91464bf94222470845a7a1499b",
+      "sourcePositions": [
+        "Primary article main author affiliation list; present-address notes separate"
+      ],
+      "supportLevel": "primary_main_affiliations",
+      "editedAt": "2026-12-03",
+      "notes": [
+        "按原文主 Authors and Affiliations / PMC author-information 编号单位；不使用参考文献、资金鸣谢或当前任职网页。",
+        "地域表示发表研究的参与单位，不代表国籍、模型独立开发地或验证人群。"
+      ]
+    },
+    {
+      "changeType": "affiliation-metadata",
+      "id": "drug-e1d5de936f",
+      "previous": {
+        "countries": [
+          "US",
+          "UK"
+        ],
+        "institutions": [
+          "University of Oxford",
+          "University of Pittsburgh"
+        ]
+      },
+      "changes": {
+        "countries": [
+          "US",
+          "UK",
+          "IN"
+        ],
+        "institutions": [
+          "University of Oxford",
+          "University of Pittsburgh",
+          "International Institute of Information Technology Hyderabad"
+        ]
+      },
+      "sourceURLs": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8191141/",
+        "https://doi.org/10.1186/s13321-021-00522-2"
+      ],
+      "sourceSHA256": "473572f1c58acc51f8de3e6400acad5d17717520ab7b8fad1efead77cdc0dca2",
+      "sourcePositions": [
+        "Primary article main author affiliation list; present-address notes separate"
+      ],
+      "supportLevel": "primary_main_affiliations",
+      "editedAt": "2026-12-03",
+      "notes": [
+        "按原文主 Authors and Affiliations / PMC author-information 编号单位；不使用参考文献、资金鸣谢或当前任职网页。",
+        "地域表示发表研究的参与单位，不代表国籍、模型独立开发地或验证人群。"
+      ]
+    },
+    {
+      "changeType": "affiliation-metadata",
+      "id": "drug-63b31b879b",
+      "previous": {
+        "countries": [
+          "CA"
+        ],
+        "institutions": [
+          "University of Alberta"
+        ]
+      },
+      "changes": {
+        "countries": [
+          "CA",
+          "EE"
+        ],
+        "institutions": [
+          "University of Alberta",
+          "University of Tartu"
+        ]
+      },
+      "sourceURLs": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10767804/",
+        "https://doi.org/10.1093/nar/gkad976"
+      ],
+      "sourceSHA256": "055da506c9da3a99c7f5530eec293c40671bc2183e4d092bc6b8c89a5b9cb764",
+      "sourcePositions": [
+        "Primary article main author affiliation list; present-address notes separate"
+      ],
+      "supportLevel": "primary_main_affiliations",
+      "editedAt": "2026-12-03",
+      "notes": [
+        "按原文主 Authors and Affiliations / PMC author-information 编号单位；不使用参考文献、资金鸣谢或当前任职网页。",
+        "地域表示发表研究的参与单位，不代表国籍、模型独立开发地或验证人群。"
+      ]
+    },
+    {
+      "changeType": "affiliation-metadata",
+      "id": "drug-08c07526c1",
+      "previous": {
+        "countries": [
+          "US"
+        ],
+        "institutions": [
+          "University of New Mexico"
+        ]
+      },
+      "changes": {
+        "countries": [
+          "US",
+          "RO"
+        ],
+        "institutions": [
+          "University of New Mexico",
+          "Coriolan Drăgulescu Institute of Chemistry"
+        ]
+      },
+      "sourceURLs": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9825566/",
+        "https://doi.org/10.1093/nar/gkac1085"
+      ],
+      "sourceSHA256": "9a5789efd156606fb5aec97bde7d6521a587086b73173fe2e6b8bed46370cb07",
+      "sourcePositions": [
+        "Primary article main author affiliation list; present-address notes separate"
+      ],
+      "supportLevel": "primary_main_affiliations",
+      "editedAt": "2026-12-03",
+      "notes": [
+        "按原文主 Authors and Affiliations / PMC author-information 编号单位；不使用参考文献、资金鸣谢或当前任职网页。",
+        "地域表示发表研究的参与单位，不代表国籍、模型独立开发地或验证人群。"
+      ]
+    },
+    {
+      "changeType": "affiliation-metadata",
+      "id": "protein-rfdiffusion",
+      "previous": {
+        "countries": [
+          "US",
+          "UK",
+          "FR"
+        ],
+        "institutions": [
+          "University of Washington",
+          "MIT",
+          "Harvard University",
+          "University of Cambridge",
+          "CNRS"
+        ]
+      },
+      "changes": {
+        "countries": [
+          "US",
+          "UK",
+          "FR",
+          "KR"
+        ],
+        "institutions": [
+          "University of Washington",
+          "MIT",
+          "Harvard University",
+          "University of Cambridge",
+          "CNRS",
+          "Seoul National University",
+          "Columbia University"
+        ]
+      },
+      "sourceURLs": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10468394/",
+        "https://doi.org/10.1038/s41586-023-06415-8"
+      ],
+      "sourceSHA256": "4cdbd404d3fbf205f8854ba2bf44686bafb5b09113521042662ea15a28373bb8",
+      "sourcePositions": [
+        "Primary article main author affiliation list; present-address notes separate"
+      ],
+      "supportLevel": "primary_main_affiliations",
+      "editedAt": "2026-12-03",
+      "notes": [
+        "按原文主 Authors and Affiliations / PMC author-information 编号单位；不使用参考文献、资金鸣谢或当前任职网页。",
+        "地域表示发表研究的参与单位，不代表国籍、模型独立开发地或验证人群。"
+      ]
+    },
+    {
+      "changeType": "affiliation-metadata",
+      "id": "protein-instanovop",
+      "previous": {
+        "countries": [
+          "DK",
+          "UK",
+          "BE"
+        ],
+        "institutions": [
+          "Technical University of Denmark",
+          "InstaDeep",
+          "VIB",
+          "Ghent University",
+          "Vrije Universiteit Brussel",
+          "University of Manchester"
+        ]
+      },
+      "changes": {
+        "countries": [
+          "DK",
+          "UK",
+          "BE",
+          "NL"
+        ],
+        "institutions": [
+          "Technical University of Denmark",
+          "InstaDeep",
+          "VIB",
+          "Ghent University",
+          "Vrije Universiteit Brussel",
+          "University of Manchester",
+          "Delft University of Technology",
+          "Kavli Institute of Nanoscience Delft"
+        ]
+      },
+      "sourceURLs": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13526794/",
+        "https://doi.org/10.1038/s41467-026-75138-x"
+      ],
+      "sourceSHA256": "b305e8a48bb514a8bb6657aa4cf6dbfd8cc0d5533e079728422a00e83ce6ba9a",
+      "sourcePositions": [
+        "Primary article main author affiliation list; present-address notes separate"
+      ],
+      "supportLevel": "primary_main_affiliations",
+      "editedAt": "2026-12-03",
+      "notes": [
+        "按原文主 Authors and Affiliations / PMC author-information 编号单位；不使用参考文献、资金鸣谢或当前任职网页。",
+        "地域表示发表研究的参与单位，不代表国籍、模型独立开发地或验证人群。"
+      ]
+    },
+    {
+      "changeType": "affiliation-metadata",
+      "id": "protein-alphafold-2",
+      "previous": {
+        "institutions": [
+          "Google DeepMind"
+        ]
+      },
+      "changes": {
+        "institutions": [
+          "Google DeepMind",
+          "Seoul National University"
+        ]
+      },
+      "sourceURLs": [
+        "https://www.nature.com/articles/s41586-021-03819-2",
+        "https://doi.org/10.1038/s41586-021-03819-2"
+      ],
+      "sourceSHA256": "b956a92f84054a6b4338c64fcb84990a762ed8cd5bcd038209a55eaaabe6a962",
+      "sourcePositions": [
+        "Primary article main author affiliation list; present-address notes separate"
+      ],
+      "supportLevel": "primary_main_affiliations",
+      "editedAt": "2026-12-03",
+      "notes": [
+        "按原文主 Authors and Affiliations / PMC author-information 编号单位；不使用参考文献、资金鸣谢或当前任职网页。",
+        "地域表示发表研究的参与单位，不代表国籍、模型独立开发地或验证人群。"
+      ]
+    },
+    {
+      "changeType": "affiliation-metadata",
+      "id": "protein-alphafold-db-2024",
+      "previous": {
+        "institutions": [
+          "Google DeepMind",
+          "EMBL-EBI",
+          "EMBL"
+        ]
+      },
+      "changes": {
+        "institutions": [
+          "Google DeepMind",
+          "EMBL-EBI",
+          "EMBL",
+          "Seoul National University"
+        ]
+      },
+      "sourceURLs": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10767828/",
+        "https://doi.org/10.1093/nar/gkad1011"
+      ],
+      "sourceSHA256": "175a68b634835960b274521d2eef0e3f8d4f7d663d0d83834e11e3cdf93a41fe",
+      "sourcePositions": [
+        "Primary article main author affiliation list; present-address notes separate"
+      ],
+      "supportLevel": "primary_main_affiliations",
+      "editedAt": "2026-12-03",
+      "notes": [
+        "按原文主 Authors and Affiliations / PMC author-information 编号单位；不使用参考文献、资金鸣谢或当前任职网页。",
+        "地域表示发表研究的参与单位，不代表国籍、模型独立开发地或验证人群。"
+      ]
+    },
+    {
+      "changeType": "affiliation-metadata",
+      "id": "protein-colabfold",
+      "previous": {
+        "institutions": [
+          "Harvard University",
+          "Max Planck Society"
+        ]
+      },
+      "changes": {
+        "institutions": [
+          "Harvard University",
+          "Max Planck Society",
+          "Seoul National University",
+          "University of Tokyo",
+          "Michigan State University"
+        ]
+      },
+      "sourceURLs": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9184281/",
+        "https://doi.org/10.1038/s41592-022-01488-1"
+      ],
+      "sourceSHA256": "4fd6a088f1170f26446849f40e636a5ee6981a3e979d99686456db1716462c03",
+      "sourcePositions": [
+        "Primary article main author affiliation list; present-address notes separate"
+      ],
+      "supportLevel": "primary_main_affiliations",
+      "editedAt": "2026-12-03",
+      "notes": [
+        "按原文主 Authors and Affiliations / PMC author-information 编号单位；不使用参考文献、资金鸣谢或当前任职网页。",
+        "地域表示发表研究的参与单位，不代表国籍、模型独立开发地或验证人群。"
+      ]
+    },
+    {
+      "changeType": "affiliation-metadata",
+      "id": "imaging-mesmer",
+      "previous": {
+        "institutions": [
+          "Stanford University",
+          "Princeton University",
+          "Caltech",
+          "Memorial Sloan Kettering Cancer Center"
+        ]
+      },
+      "changes": {
+        "institutions": [
+          "Stanford University",
+          "Caltech",
+          "Weizmann Institute of Science",
+          "Brown University",
+          "Memorial Sloan Kettering Cancer Center"
+        ]
+      },
+      "sourceURLs": [
+        "https://www.nature.com/articles/s41587-021-01094-0",
+        "https://doi.org/10.1038/s41587-021-01094-0"
+      ],
+      "sourceSHA256": "e88c16ed8db5c6fe65d8ac1defe2ff89928b9120238af5c81d8fb7c2f288be7e",
+      "sourcePositions": [
+        "Primary article main author affiliation list; present-address notes separate"
+      ],
+      "supportLevel": "primary_main_affiliations",
+      "editedAt": "2026-12-03",
+      "notes": [
+        "按原文主 Authors and Affiliations / PMC author-information 编号单位；不使用参考文献、资金鸣谢或当前任职网页。",
+        "地域表示发表研究的参与单位，不代表国籍、模型独立开发地或验证人群。",
+        "原文 Princeton 与 WashU 均仅是 Present address；从主机构字段移除 Princeton，不增补 WashU。现地址原文另存 author_notes，未抹去作者履历。"
+      ]
+    },
+    {
+      "changeType": "affiliation-metadata",
+      "id": "gen-ribonanza",
+      "previous": {
+        "countries": [
+          "US"
+        ],
+        "institutions": [
+          "Stanford University"
+        ]
+      },
+      "changes": {
+        "countries": [
+          "US",
+          "RU",
+          "JP",
+          "KR"
+        ],
+        "institutions": [
+          "Stanford University",
+          "Texas A&M University",
+          "Lomonosov Moscow State University",
+          "Inha University",
+          "University of Virginia",
+          "NVIDIA",
+          "Eterna Massive Open Laboratory"
+        ]
+      },
+      "sourceURLs": [
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10925082/fullTextXML",
+        "https://doi.org/10.1101/2024.02.24.581671"
+      ],
+      "sourceSHA256": "b519a0ae1aa634300797485822e046973c720a0a5dd6c77ee220828b49855bb7",
+      "sourcePositions": [
+        "Primary article main author affiliation list; present-address notes separate"
+      ],
+      "supportLevel": "primary_main_affiliations",
+      "editedAt": "2026-12-03",
+      "notes": [
+        "按原文主 Authors and Affiliations / PMC author-information 编号单位；不使用参考文献、资金鸣谢或当前任职网页。",
+        "地域表示发表研究的参与单位，不代表国籍、模型独立开发地或验证人群。"
+      ]
+    },
+    {
+      "changeType": "affiliation-metadata",
+      "id": "drug-d06a7d015f",
+      "previous": {
+        "institutions": [
+          "Carnegie Mellon University",
+          "University of Oxford",
+          "University of Pittsburgh",
+          "ETH Zürich"
+        ],
+        "countries": [
+          "US",
+          "UK",
+          "CH"
+        ]
+      },
+      "changes": {
+        "institutions": [
+          "Carnegie Mellon University",
+          "University of Oxford",
+          "University of Pittsburgh"
+        ],
+        "countries": [
+          "US",
+          "UK"
+        ]
+      },
+      "sourceURLs": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11874439/",
+        "https://doi.org/10.1186/s13321-025-00973-x"
+      ],
+      "sourceSHA256": "563c1665cefc18510dbfef8e0d72036898aa83466c5d42d7e62678387be31648",
+      "sourcePositions": [
+        "Primary main affiliations and separately labelled Present Address notes"
+      ],
+      "supportLevel": "primary_main_affiliations",
+      "editedAt": "2026-12-03",
+      "notes": [
+        "原值有作者现地址混入或组织层级过度归并；按原文主单位修订，原值和现地址证据完整保留。"
+      ]
+    },
+    {
+      "changeType": "affiliation-metadata",
+      "id": "sc-velovi",
+      "previous": {
+        "institutions": [
+          "University of California, Berkeley",
+          "Columbia University",
+          "Technical University of Munich",
+          "Chan Zuckerberg Biohub",
+          "Wellcome Sanger Institute",
+          "Helmholtz Munich"
+        ]
+      },
+      "changes": {
+        "institutions": [
+          "University of California, Berkeley",
+          "Technical University of Munich",
+          "Chan Zuckerberg Biohub",
+          "Wellcome Sanger Institute",
+          "Helmholtz Munich"
+        ]
+      },
+      "sourceURLs": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10776389/",
+        "https://doi.org/10.1038/s41592-023-01994-w"
+      ],
+      "sourceSHA256": "97bd2caf6515ab11add7c892fd3a1511babe9e136e9179b5d8029ea7ff714f6e",
+      "sourcePositions": [
+        "Primary main affiliations and separately labelled Present Address notes"
+      ],
+      "supportLevel": "primary_main_affiliations",
+      "editedAt": "2026-12-03",
+      "notes": [
+        "原值有作者现地址混入或组织层级过度归并；按原文主单位修订，原值和现地址证据完整保留。"
+      ]
+    },
+    {
+      "changeType": "affiliation-metadata",
+      "id": "sc-tangram",
+      "previous": {
+        "institutions": [
+          "Harvard University",
+          "MIT",
+          "Hebrew University of Jerusalem",
+          "Broad Institute",
+          "Genentech",
+          "University of Florence",
+          "Northeastern University"
+        ],
+        "countries": [
+          "US",
+          "IL",
+          "IT"
+        ]
+      },
+      "changes": {
+        "institutions": [
+          "Harvard University",
+          "MIT",
+          "Broad Institute",
+          "University of Florence",
+          "Northeastern University"
+        ],
+        "countries": [
+          "US",
+          "IT"
+        ]
+      },
+      "sourceURLs": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8566243/",
+        "https://doi.org/10.1038/s41592-021-01264-7"
+      ],
+      "sourceSHA256": "4ee04c73a745092d671ffa90d708ba85e9716df8d1781ba43c414ae3c8cfd4f6",
+      "sourcePositions": [
+        "Primary main affiliations and separately labelled Present Address notes"
+      ],
+      "supportLevel": "primary_main_affiliations",
+      "editedAt": "2026-12-03",
+      "notes": [
+        "原值有作者现地址混入或组织层级过度归并；按原文主单位修订，原值和现地址证据完整保留。"
+      ]
+    },
+    {
+      "changeType": "affiliation-metadata",
+      "id": "imaging-deepemhancer",
+      "previous": {
+        "institutions": [
+          "University of Oxford"
+        ],
+        "countries": [
+          "UK",
+          "CA",
+          "ES"
+        ]
+      },
+      "changes": {
+        "institutions": [
+          "Spanish National Research Council (CSIC)",
+          "McGill University",
+          "Complutense University of Madrid"
+        ],
+        "countries": [
+          "CA",
+          "ES"
+        ]
+      },
+      "sourceURLs": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8282847/",
+        "https://doi.org/10.1038/s42003-021-02399-1"
+      ],
+      "sourceSHA256": "29eddae8b8ab6aea450e6a59f57eb51790fb0cc61a63f416f34adff952f805da",
+      "sourcePositions": [
+        "Primary main affiliations and separately labelled Present Address notes"
+      ],
+      "supportLevel": "primary_main_affiliations",
+      "editedAt": "2026-12-03",
+      "notes": [
+        "原值有作者现地址混入或组织层级过度归并；按原文主单位修订，原值和现地址证据完整保留。"
+      ]
+    },
+    {
+      "changeType": "affiliation-metadata",
+      "id": "protein-mutpred2",
+      "previous": {
+        "institutions": [
+          "University of Washington",
+          "Carnegie Mellon University",
+          "Indiana University",
+          "Shanghai Jiao Tong University"
+        ],
+        "countries": [
+          "US",
+          "UK",
+          "CN"
+        ]
+      },
+      "changes": {
+        "institutions": [
+          "University of Washington",
+          "Indiana University",
+          "University of California, San Diego",
+          "Cardiff University",
+          "Northeastern University"
+        ],
+        "countries": [
+          "US",
+          "UK"
+        ]
+      },
+      "sourceURLs": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7680112/",
+        "https://doi.org/10.1038/s41467-020-19669-x"
+      ],
+      "sourceSHA256": "c40f3abd0e37b4a4e6bae0efbd7c94b22e68ac143a7529bf4b701dbcaaf7286c",
+      "sourcePositions": [
+        "Primary main affiliations and separately labelled Present Address notes"
+      ],
+      "supportLevel": "primary_main_affiliations",
+      "editedAt": "2026-12-03",
+      "notes": [
+        "原值有作者现地址混入或组织层级过度归并；按原文主单位修订，原值和现地址证据完整保留。"
+      ]
+    },
+    {
+      "changeType": "affiliation-metadata",
+      "id": "protein-deeprank",
+      "previous": {
+        "institutions": [
+          "Utrecht University",
+          "Radboud University"
+        ]
+      },
+      "changes": {
+        "institutions": [
+          "Netherlands eScience Center",
+          "Utrecht University",
+          "Radboud University Medical Center"
+        ]
+      },
+      "sourceURLs": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8642403/",
+        "https://doi.org/10.1038/s41467-021-27396-0"
+      ],
+      "sourceSHA256": "446aba25d80d607ffd6a9a412468d0e7a1f58704b55bf53e69361916969a3ea8",
+      "sourcePositions": [
+        "Primary main affiliations and separately labelled Present Address notes"
+      ],
+      "supportLevel": "primary_main_affiliations",
+      "editedAt": "2026-12-03",
+      "notes": [
+        "原文为 Radboudumc，采用医疗中心的准确名称，不将其与 Radboud University 自动合并；同时补 Netherlands eScience Center。"
+      ]
+    },
+    {
+      "changeType": "affiliation-metadata",
+      "id": "imaging-cellprofiler4",
+      "previous": {
+        "institutions": [
+          "Harvard University",
+          "Broad Institute",
+          "Allen Institute"
+        ]
+      },
+      "changes": {
+        "institutions": [
+          "Broad Institute",
+          "Allen Institute"
+        ]
+      },
+      "sourceURLs": [
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8431850/fullTextXML",
+        "https://doi.org/10.1186/s12859-021-04344-9"
+      ],
+      "sourceSHA256": "bf43903354eb930825e7ce87854196e0e0e87dcf334b513528dae78ff533f599",
+      "sourcePositions": [
+        "Primary main affiliations and separately labelled Present Address notes"
+      ],
+      "supportLevel": "primary_main_affiliations",
+      "editedAt": "2026-12-03",
+      "notes": [
+        "主单位仅 Broad Institute 与 Allen Institute for Cell Science；Broad 名称含 Harvard/MIT 不能自动增列两校为独立作者单位。"
+      ]
+    },
+    {
+      "changeType": "affiliation-metadata",
+      "id": "sc-cpa",
+      "previous": {
+        "institutions": [
+          "University of California, Berkeley",
+          "University of Washington",
+          "Columbia University",
+          "Technical University of Munich",
+          "Wellcome Sanger Institute",
+          "Helmholtz Munich",
+          "Allen Institute",
+          "Meta AI"
+        ]
+      },
+      "changes": {
+        "institutions": [
+          "University of California, Berkeley",
+          "University of Washington",
+          "Columbia University",
+          "Technical University of Munich",
+          "Wellcome Sanger Institute",
+          "Helmholtz Munich",
+          "Allen Discovery Center for Cell Lineage Tracing",
+          "Meta AI"
+        ]
+      },
+      "sourceURLs": [
+        "https://doi.org/10.15252/msb.202211517",
+        "https://www.caltech.edu/about/news/allen-discovery-center-cell-lineage-tracing-78923",
+        "https://alleninstitute.org/wp-content/uploads/2023/01/2017_07_pressrelease_adc_uw_shendure-1.pdf"
+      ],
+      "sourceSHA256": "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d",
+      "sourcePositions": [
+        "Exact DOI indexed author affiliations; official announcement identifies a center at UW Medicine"
+      ],
+      "supportLevel": "indexed_exact_name_plus_official_organization",
+      "editedAt": "2026-12-03",
+      "notes": [
+        "仅纠正机构实体名称；不把获 Allen 资助的合作中心等同于 Allen Institute。其余字段不变；未声称已排除全文所有现地址。"
+      ]
+    },
+    {
+      "changeType": "affiliation-metadata",
+      "id": "sc-monocle-3",
+      "previous": {
+        "institutions": [
+          "University of Washington",
+          "Allen Institute"
+        ]
+      },
+      "changes": {
+        "institutions": [
+          "University of Washington",
+          "Allen Discovery Center for Cell Lineage Tracing"
+        ]
+      },
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41586-019-0969-x",
+        "https://www.caltech.edu/about/news/allen-discovery-center-cell-lineage-tracing-78923",
+        "https://alleninstitute.org/wp-content/uploads/2023/01/2017_07_pressrelease_adc_uw_shendure-1.pdf"
+      ],
+      "sourceSHA256": "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d",
+      "sourcePositions": [
+        "Exact DOI indexed author affiliations; official announcement identifies a center at UW Medicine"
+      ],
+      "supportLevel": "indexed_exact_name_plus_official_organization",
+      "editedAt": "2026-12-03",
+      "notes": [
+        "仅纠正机构实体名称；不把获 Allen 资助的合作中心等同于 Allen Institute。其余字段不变；未声称已排除全文所有现地址。"
+      ]
+    },
+    {
+      "changeType": "affiliation-metadata",
+      "id": "gen-extra-2",
+      "previous": {
+        "institutions": [
+          "Northwestern University"
+        ]
+      },
+      "changes": {
+        "institutions": [
+          "Northwestern University",
+          "Stony Brook University"
+        ]
+      },
+      "sourceURLs": [
+        "https://proceedings.iclr.cc/paper_files/paper/2024/file/b633e7052970b8f5aa1a69164d99e9e8-Paper-Conference.pdf"
+      ],
+      "sourceSHA256": "ea7c7685ba9ee313ce4090651342d7971d3d3c27a024aaa1c35af9a9f571b5f6",
+      "sourcePositions": [
+        "Published conference PDF first-page author affiliation block/footer"
+      ],
+      "supportLevel": "primary_published_conference",
+      "editedAt": "2026-12-03",
+      "notes": [
+        "补原论文明确列出的合作者单位，不依据当前作者主页。"
+      ]
+    },
+    {
+      "changeType": "affiliation-metadata",
+      "id": "protein-esm-1v",
+      "previous": {
+        "institutions": [
+          "Meta AI"
+        ],
+        "countries": []
+      },
+      "changes": {
+        "institutions": [
+          "Meta AI",
+          "New York University",
+          "University of California, Berkeley"
+        ],
+        "countries": [
+          "US"
+        ]
+      },
+      "sourceURLs": [
+        "https://proceedings.neurips.cc/paper_files/paper/2021/file/f51338d736f95dd42427296047067694-Paper.pdf"
+      ],
+      "sourceSHA256": "266c825881e302504cce8136beec5391d91a23e5b91ee6b46b6f5dfeec64d136",
+      "sourcePositions": [
+        "Published conference PDF first-page author affiliation block/footer"
+      ],
+      "supportLevel": "primary_published_conference",
+      "editedAt": "2026-12-03",
+      "notes": [
+        "Meta AI 是网站用于搜索的机构品牌规范名；ESM-1v 原文历史名称为 Facebook AI Research。"
+      ]
+    },
+    {
+      "id": "gen-evo-1",
+      "changeType": "scientific-editorial-delta",
+      "changedFields": [
+        "output"
+      ],
+      "previousValues": {
+        "output": "序列表征/概率与研究性功能评估"
+      },
+      "reason": "原论文公开摘要支持预测与生成两类输出；仅高层描述，不提供序列、构建或操作信息。",
+      "sourceURLs": [
+        "https://www.science.org/doi/10.1126/science.ado9336"
+      ],
+      "editedAt": "2026-12-03"
+    },
+    {
+      "changeType": "affiliation-metadata",
+      "id": "gen-extra-3",
+      "previous": {
+        "institutions": [],
+        "countries": []
+      },
+      "changes": {
+        "institutions": [
+          "TU Dresden"
+        ],
+        "countries": [
+          "DE"
+        ]
+      },
+      "sourceURLs": [
+        "https://tu-dresden.de/tu-dresden/newsportal/news/den-code-des-lebens-knacken-neues-ki-modell-entschluesselt-die-versteckte-sprache-der-dna?set_language=en",
+        "https://doi.org/10.1038/s42256-024-00872-0"
+      ],
+      "sourceSHA256": "b75ba0222772f165af6fb62f770dc1a45ee30373bb3a4264ecf460db4bdc2bff",
+      "sourcePositions": [
+        "2024-08-02 TU Dresden institutional announcement: opening paragraph explicitly identifies the GROVER development team at BIOTEC, Dresden University of Technology; original paper title/DOI in publication reference."
+      ],
+      "supportLevel": "contemporaneous_official_research_institution",
+      "editedAt": "2026-12-03",
+      "notes": [
+        "只补官方同期新闻明确的开发单位；不将2026人物资料或出版门户的当前任职反推为2024作者单位，也不声称穷尽论文所有参与机构。",
+        "RNAErnie 的当前 CityUHK 人员关联不能代替2024论文原作者单位；该项仍保留待核，未据此补CityU。"
+      ]
     }
   ]
 }

@@ -60,7 +60,7 @@
     "sourceUrl": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
     "evidence": "preprint",
     "summary": "以细胞状态作为条件输入，连接单细胞图谱与调控变异预测。",
-    "input": "长DNA序列及目标组织/细胞状态",
+    "input": "DNA序列、物种标识与目标组织、细胞类型或状态条件；适用时可由基因表达构造条件",
     "output": "细胞状态特异调控轨迹与变异效应",
     "pros": [
       "显式区分细胞状态",
@@ -82,7 +82,16 @@
     "verification": "metadata+abstract",
     "verifiedAt": "2026-12-02",
     "citationSource": "Europe PMC",
-    "citationSnapshotDate": "2026-12-02"
+    "citationSnapshotDate": "2026-12-02",
+    "publicationDate": "2026-11-17",
+    "versionHistory": [
+      {
+        "date": "2026-11-11",
+        "title": "发布方公告",
+        "url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
+        "note": "公告日期与bioRxiv第1版2026-11-17不同；本条仍为预印本。"
+      }
+    ]
   },
   {
     "shortTitle": "AlphaGenome Atlas",
@@ -431,8 +440,8 @@
     "input": "单链蛋白的氨基酸序列",
     "output": "近似平衡构象样本集合",
     "pros": [
-      "加速系综获取",
-      "面向结构动态而非单一构象"
+      "加速平衡系综获取",
+      "覆盖构象多样性，不局限于单一构象"
     ],
     "cons": [
       "评估提醒：近似系综受训练分布影响",
@@ -444,7 +453,7 @@
       "Ensemble modeling"
     ],
     "tasks": [
-      "构象动力学"
+      "平衡构象系综采样"
     ],
     "citations": 278,
     "featured": true,
@@ -525,7 +534,7 @@
     ],
     "cons": [
       "评估提醒：全切片处理有算力和内存要求；实际存储成本需按部署配置评估。",
-      "评估提醒：预训练医院分布可能限制外部泛化"
+      "评估提醒：预训练来自 Providence 同一医疗网络的 28 个中心；已有 TCGA 外部任务评测，跨网络泛化仍需按目标场景验证。"
     ],
     "methods": [
       "DINOv2",
@@ -751,14 +760,14 @@
     "evidence": "journal",
     "summary": "利用大规模单细胞转录组训练表达基础模型，设计编码解码结构支持多种下游分析。",
     "input": "单细胞基因表达与测序深度信息",
-    "output": "细胞表示、表达恢复、下游预测",
+    "output": "细胞或基因表示、模型估计的表达值，以及下游分析模型的任务预测",
     "pros": [
       "使用大规模表达数据预训练",
       "可复用表示支持多类任务"
     ],
     "cons": [
-      "评估提醒：预训练分布限制跨物种或疾病泛化",
-      "评估提醒：表示提升需在无数据泄漏条件下验证"
+      "评估提醒：跨物种或新疾病的适用性需单独验证",
+      "评估提醒：应检查供体、数据集及预训练与测试间的重叠"
     ],
     "methods": [
       "Transformer",
@@ -793,8 +802,8 @@
     "category": "protein",
     "institutions": [
       "Harvard University",
-      "Microsoft Research",
-      "University of Illinois",
+      "Microsoft",
+      "University of Illinois at Urbana-Champaign",
       "Columbia University",
       "New York University"
     ],
@@ -891,7 +900,7 @@
     "evidence": "journal",
     "summary": "将基因组视为长序列学习对象的基础模型，研究统一表示如何连接不同生物尺度。模型属于兼具预测与生成能力的语言模型。",
     "input": "基因组序列（研究数据）",
-    "output": "序列表征/概率与研究性功能评估",
+    "output": "序列表示、研究性预测评分与生成候选；模型分数不代表功能成功的概率",
     "pros": [
       "统一研究序列规律与功能关联",
       "提供区别于任务专用模型的通用表示路线"
@@ -934,9 +943,9 @@
     "url": "https://doi.org/10.1038/s41591-024-02857-3",
     "sourceUrl": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41591-024-02857-3&format=json&resultType=core&pageSize=3",
     "evidence": "journal",
-    "summary": "通过大规模病理图像自监督学习，建立可迁移到多种组织分类与病例预测任务的通用特征编码器。",
+    "summary": "在大规模病理图像上自监督预训练通用编码器，提取可供组织分类、切片级预测等下游研究任务使用的特征。",
     "input": "组织病理图像块",
-    "output": "病理特征向量及下游任务预测",
+    "output": "组织病理图像块的特征向量；切片分类等预测需要下游聚合或任务模型。",
     "pros": [
       "同一编码器可服务多种病理任务",
       "减少每个任务从零训练的需求"
@@ -1049,23 +1058,23 @@
     "url": "https://doi.org/10.1126/science.adg7492",
     "sourceUrl": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1126%2Fscience.adg7492&format=json&resultType=core&pageSize=3",
     "evidence": "journal",
-    "summary": "结合结构与进化信号，对人类蛋白错义变异产生大规模功能损伤倾向预测。",
-    "input": "蛋白序列与候选错义变异",
-    "output": "变异效应分数及分类",
+    "summary": "结合结构环境与进化保守性，对人类错义变异进行蛋白组规模的计算致病性预测。",
+    "input": "参考蛋白序列及多序列比对、待评估的单氨基酸替换",
+    "output": "计算致病性分数，以及研究阈值下的模型分类；不是临床判定",
     "pros": [
       "实现蛋白组规模覆盖",
       "整合结构环境与进化信息"
     ],
     "cons": [
-      "预测不等于临床诊断",
-      "评估提醒：需结合家系与实验等独立证据"
+      "计算预测不等于临床变异分类或患者诊断",
+      "评估提醒：应按适用规范结合其他独立证据解释，不能仅凭模型分数决策"
     ],
     "methods": [
       "Deep learning",
       "Structure-aware prediction"
     ],
     "tasks": [
-      "变异效应"
+      "计算变异致病性预测"
     ],
     "citations": 2078,
     "featured": true,
@@ -1169,7 +1178,8 @@
       "Stanford University",
       "Harvard University",
       "Mila",
-      "Université de Montréal"
+      "Université de Montréal",
+      "SynTensor"
     ],
     "countries": [
       "US",
@@ -1190,7 +1200,7 @@
       "Hyena",
       "Long convolution"
     ],
-    "doi": "",
+    "doi": "10.52202/075280-1872",
     "id": "gen-extra-1",
     "category": "genomics",
     "sourceUrl": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/86ab6927ee4ae9bde4247793c46797c7-Abstract-Conference.html",
@@ -1596,8 +1606,9 @@
     "category": "imaging",
     "institutions": [
       "Stanford University",
-      "Princeton University",
       "Caltech",
+      "Weizmann Institute of Science",
+      "Brown University",
       "Memorial Sloan Kettering Cancer Center"
     ],
     "countries": [
@@ -1905,7 +1916,8 @@
     "year": 2021,
     "category": "protein",
     "institutions": [
-      "Google DeepMind"
+      "Google DeepMind",
+      "Seoul National University"
     ],
     "countries": [
       "UK",
@@ -2068,10 +2080,14 @@
     "institutions": [
       "Harvard University",
       "Broad Institute",
-      "New York University"
+      "New York University",
+      "University of Auckland",
+      "Jagiellonian University"
     ],
     "countries": [
-      "US"
+      "US",
+      "NZ",
+      "PL"
     ],
     "venue": "Nature communications",
     "doi": "10.1038/s41467-021-23303-9",
@@ -2787,13 +2803,19 @@
       "MIT",
       "Broad Institute",
       "Technical University of Munich",
-      "Helmholtz"
+      "Helmholtz",
+      "Pusan National University",
+      "University of Tokyo",
+      "Kanagawa Cancer Center",
+      "National Cancer Center Japan",
+      "University of Sydney"
     ],
     "countries": [
       "US",
       "DE",
       "JP",
-      "AU"
+      "AU",
+      "KR"
     ],
     "venue": "Nature medicine",
     "doi": "10.1038/s41591-025-03982-3",
@@ -3235,13 +3257,11 @@
     "institutions": [
       "Carnegie Mellon University",
       "University of Oxford",
-      "University of Pittsburgh",
-      "ETH Zürich"
+      "University of Pittsburgh"
     ],
     "countries": [
       "US",
-      "UK",
-      "CH"
+      "UK"
     ],
     "venue": "Journal of cheminformatics",
     "doi": "10.1186/s13321-025-00973-x",
@@ -3526,10 +3546,13 @@
     "institutions": [
       "Memorial Sloan Kettering Cancer Center",
       "Microsoft Research",
-      "Paige"
+      "Paige",
+      "NSW Health Pathology",
+      "University of Rochester"
     ],
     "countries": [
-      "AU"
+      "AU",
+      "US"
     ],
     "venue": "Nature medicine",
     "doi": "10.1038/s41591-024-03141-0",
@@ -3661,7 +3684,8 @@
     "institutions": [
       "Google DeepMind",
       "EMBL-EBI",
-      "EMBL"
+      "EMBL",
+      "Seoul National University"
     ],
     "countries": [
       "UK",
@@ -3704,10 +3728,15 @@
     "year": 2024,
     "category": "genomics",
     "institutions": [
-      "Chinese Academy of Sciences"
+      "Chinese Academy of Sciences",
+      "Northeast Normal University",
+      "John Innes Centre",
+      "University of Exeter",
+      "Alan Turing Institute"
     ],
     "countries": [
-      "CN"
+      "CN",
+      "UK"
     ],
     "venue": "Nature machine intelligence",
     "doi": "10.1038/s42256-024-00946-z",
@@ -4174,8 +4203,12 @@
     "venue": "Nature Machine Intelligence",
     "evidence": "journal",
     "url": "https://www.nature.com/articles/s42256-024-00872-0",
-    "institutions": [],
-    "countries": [],
+    "institutions": [
+      "TU Dresden"
+    ],
+    "countries": [
+      "DE"
+    ],
     "summary": "从人类基因组学习数据驱动的DNA词汇与上下文表示。",
     "input": "人类DNA序列",
     "output": "DNA嵌入及功能分类",
@@ -4211,7 +4244,8 @@
     "evidence": "conference",
     "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/b633e7052970b8f5aa1a69164d99e9e8-Abstract-Conference.html",
     "institutions": [
-      "Northwestern University"
+      "Northwestern University",
+      "Stony Brook University"
     ],
     "countries": [
       "US"
@@ -4250,10 +4284,12 @@
     "year": 2024,
     "category": "drug",
     "institutions": [
-      "University of Alberta"
+      "University of Alberta",
+      "University of Tartu"
     ],
     "countries": [
-      "CA"
+      "CA",
+      "EE"
     ],
     "venue": "Nucleic acids research",
     "doi": "10.1093/nar/gkad976",
@@ -4633,10 +4669,19 @@
     "year": 2024,
     "category": "genomics",
     "institutions": [
-      "Stanford University"
+      "Stanford University",
+      "Texas A&M University",
+      "Lomonosov Moscow State University",
+      "Inha University",
+      "University of Virginia",
+      "NVIDIA",
+      "Eterna Massive Open Laboratory"
     ],
     "countries": [
-      "US"
+      "US",
+      "RU",
+      "JP",
+      "KR"
     ],
     "venue": "bioRxiv",
     "doi": "10.1101/2024.02.24.581671",
@@ -5197,7 +5242,6 @@
     "category": "singlecell",
     "institutions": [
       "University of California, Berkeley",
-      "Columbia University",
       "Technical University of Munich",
       "Chan Zuckerberg Biohub",
       "Wellcome Sanger Institute",
@@ -5261,10 +5305,12 @@
     "year": 2023,
     "category": "drug",
     "institutions": [
-      "University of New Mexico"
+      "University of New Mexico",
+      "Coriolan Drăgulescu Institute of Chemistry"
     ],
     "countries": [
-      "US"
+      "US",
+      "RO"
     ],
     "venue": "Nucleic acids research",
     "doi": "10.1093/nar/gkac1085",
@@ -5302,10 +5348,12 @@
     "year": 2023,
     "category": "drug",
     "institutions": [
-      "Leiden University"
+      "Leiden University",
+      "University of Chemistry and Technology Prague"
     ],
     "countries": [
-      "NL"
+      "NL",
+      "CZ"
     ],
     "venue": "Journal of chemical information and modeling",
     "doi": "10.1021/acs.jcim.3c00434",
@@ -5703,7 +5751,7 @@
       "Technical University of Munich",
       "Wellcome Sanger Institute",
       "Helmholtz Munich",
-      "Allen Institute",
+      "Allen Discovery Center for Cell Lineage Tracing",
       "Meta AI"
     ],
     "countries": [
@@ -5879,7 +5927,23 @@
       "University of Edinburgh",
       "Broad Institute",
       "New York University",
-      "Yale University"
+      "Yale University",
+      "Academy of Scientific and Innovative Research",
+      "CSIR-Centre for Cellular and Molecular Biology",
+      "Vietnam National University, Hanoi",
+      "Universidad Nacional de Formosa",
+      "Fundación ECO",
+      "Université libre de Bruxelles",
+      "University of Vienna",
+      "ComFauna",
+      "University of Mahajanga",
+      "Tanzania National Parks",
+      "Tanzania Wildlife Research Institute",
+      "The Carter Center Ethiopia",
+      "Mamirauá Institute for Sustainable Development",
+      "Universidade Federal do Amazonas",
+      "A*STAR",
+      "Duke-NUS Medical School"
     ],
     "countries": [
       "US",
@@ -5891,7 +5955,16 @@
       "ES",
       "CA",
       "SG",
-      "BR"
+      "BR",
+      "IN",
+      "VN",
+      "AR",
+      "BE",
+      "AT",
+      "PE",
+      "MG",
+      "TZ",
+      "ET"
     ],
     "venue": "Science (New York, N.Y.)",
     "doi": "10.1126/science.abn8197",
@@ -6384,7 +6457,10 @@
     "category": "protein",
     "institutions": [
       "Harvard University",
-      "Max Planck Society"
+      "Max Planck Society",
+      "Seoul National University",
+      "University of Tokyo",
+      "Michigan State University"
     ],
     "countries": [
       "US",
@@ -6717,11 +6793,13 @@
     "institutions": [
       "Stanford University",
       "Technical University of Denmark",
-      "University of Copenhagen"
+      "University of Copenhagen",
+      "Indian Institute of Technology Madras"
     ],
     "countries": [
       "US",
-      "DK"
+      "DK",
+      "IN"
     ],
     "venue": "Nucleic acids research",
     "doi": "10.1093/nar/gkac278",
@@ -7081,10 +7159,12 @@
     "category": "protein",
     "institutions": [
       "Technical University of Denmark",
-      "University of Copenhagen"
+      "University of Copenhagen",
+      "AIMST University"
     ],
     "countries": [
-      "DK"
+      "DK",
+      "MY"
     ],
     "venue": "Nucleic acids research",
     "doi": "10.1093/nar/gkac439",
@@ -8300,7 +8380,6 @@
     "year": 2021,
     "category": "imaging",
     "institutions": [
-      "Harvard University",
       "Broad Institute",
       "Allen Institute"
     ],
@@ -8474,15 +8553,12 @@
     "institutions": [
       "Harvard University",
       "MIT",
-      "Hebrew University of Jerusalem",
       "Broad Institute",
-      "Genentech",
       "University of Florence",
       "Northeastern University"
     ],
     "countries": [
       "US",
-      "IL",
       "IT"
     ],
     "venue": "Nature methods",
@@ -8625,10 +8701,11 @@
     "year": 2021,
     "category": "imaging",
     "institutions": [
-      "University of Oxford"
+      "Spanish National Research Council (CSIC)",
+      "McGill University",
+      "Complutense University of Madrid"
     ],
     "countries": [
-      "UK",
       "CA",
       "ES"
     ],
@@ -8669,10 +8746,12 @@
     "year": 2021,
     "category": "imaging",
     "institutions": [
-      "Harvard University"
+      "Harvard University",
+      "Champalimaud Center for the Unknown"
     ],
     "countries": [
-      "US"
+      "US",
+      "PT"
     ],
     "venue": "eLife",
     "doi": "10.7554/elife.63377",
@@ -8798,8 +8877,9 @@
     "year": 2021,
     "category": "protein",
     "institutions": [
+      "Netherlands eScience Center",
       "Utrecht University",
-      "Radboud University"
+      "Radboud University Medical Center"
     ],
     "countries": [
       "NL"
@@ -8879,7 +8959,20 @@
     "year": 2021,
     "category": "imaging",
     "institutions": [
-      "Max Planck Society"
+      "Max Planck Society",
+      "Instituto Gulbenkian de Ciência",
+      "University College London",
+      "Francis Crick Institute",
+      "University of Turku",
+      "Åbo Akademi University",
+      "Goethe University Frankfurt",
+      "Imperial College London",
+      "Technion – Israel Institute of Technology",
+      "Newcastle University",
+      "Chan Zuckerberg Biohub",
+      "Aix-Marseille University",
+      "CNRS",
+      "Human Technopole"
     ],
     "countries": [
       "US",
@@ -8888,7 +8981,8 @@
       "FR",
       "IT",
       "IL",
-      "FI"
+      "FI",
+      "PT"
     ],
     "venue": "Nature communications",
     "doi": "10.1038/s41467-021-22518-0",
@@ -9120,11 +9214,13 @@
     "category": "drug",
     "institutions": [
       "University of Oxford",
-      "University of Pittsburgh"
+      "University of Pittsburgh",
+      "International Institute of Information Technology Hyderabad"
     ],
     "countries": [
       "US",
-      "UK"
+      "UK",
+      "IN"
     ],
     "venue": "Journal of cheminformatics",
     "doi": "10.1186/s13321-021-00522-2",
@@ -9343,9 +9439,13 @@
     "year": 2021,
     "category": "protein",
     "institutions": [
-      "Meta AI"
+      "Meta AI",
+      "New York University",
+      "University of California, Berkeley"
     ],
-    "countries": [],
+    "countries": [
+      "US"
+    ],
     "venue": "NeurIPS 2021",
     "doi": "10.1101/2021.07.09.450648",
     "url": "https://proceedings.neurips.cc/paper/2021/hash/f51338d736f95dd42427296047067694-Abstract.html",
@@ -10578,14 +10678,14 @@
     "category": "protein",
     "institutions": [
       "University of Washington",
-      "Carnegie Mellon University",
       "Indiana University",
-      "Shanghai Jiao Tong University"
+      "University of California, San Diego",
+      "Cardiff University",
+      "Northeastern University"
     ],
     "countries": [
       "US",
-      "UK",
-      "CN"
+      "UK"
     ],
     "venue": "Nature communications",
     "doi": "10.1038/s41467-020-19669-x",
@@ -10712,14 +10812,16 @@
       "Harvard University",
       "University of Toronto",
       "AstraZeneca",
-      "Insilico Medicine"
+      "Insilico Medicine",
+      "Neuromation"
     ],
     "countries": [
       "US",
       "CN",
       "CA",
       "RU",
-      "SE"
+      "SE",
+      "EE"
     ],
     "venue": "Frontiers in pharmacology",
     "doi": "10.3389/fphar.2020.565644",
@@ -13303,7 +13405,7 @@
     "category": "singlecell",
     "institutions": [
       "University of Washington",
-      "Allen Institute"
+      "Allen Discovery Center for Cell Lineage Tracing"
     ],
     "countries": [
       "US",
@@ -13742,7 +13844,8 @@
     ],
     "countries": [
       "US",
-      "CA"
+      "CA",
+      "UK"
     ],
     "venue": "ACS central science",
     "doi": "10.1021/acscentsci.7b00572",
@@ -13781,10 +13884,13 @@
     "category": "imaging",
     "institutions": [
       "Broad Institute",
-      "Allen Institute"
+      "Allen Institute",
+      "Skolkovo Institute of Science and Technology",
+      "Moscow Institute of Physics and Technology"
     ],
     "countries": [
-      "US"
+      "US",
+      "RU"
     ],
     "venue": "PLoS biology",
     "doi": "10.1371/journal.pbio.2005970",
@@ -13823,10 +13929,12 @@
     "year": 2018,
     "category": "imaging",
     "institutions": [
-      "New York University"
+      "New York University",
+      "National Technical University of Athens"
     ],
     "countries": [
-      "US"
+      "US",
+      "GR"
     ],
     "venue": "Nature medicine",
     "doi": "10.1038/s41591-018-0177-5",
@@ -15498,7 +15606,8 @@
       "University of Michigan",
       "Johns Hopkins University",
       "Memorial Sloan Kettering Cancer Center",
-      "University of Melbourne"
+      "University of Melbourne",
+      "Institute of Cancer Research, London"
     ],
     "countries": [
       "US",
@@ -15507,7 +15616,8 @@
       "FR",
       "CA",
       "SE",
-      "FI"
+      "FI",
+      "UK"
     ],
     "venue": "American journal of human genetics",
     "doi": "10.1016/j.ajhg.2016.08.016",
@@ -15709,9 +15819,13 @@
     "year": 2015,
     "category": "drug",
     "institutions": [
-      "University of Cambridge"
+      "University of Cambridge",
+      "Fundação Oswaldo Cruz"
     ],
-    "countries": [],
+    "countries": [
+      "BR",
+      "UK"
+    ],
     "venue": "Journal of medicinal chemistry",
     "doi": "10.1021/acs.jmedchem.5b00104",
     "url": "https://doi.org/10.1021/acs.jmedchem.5b00104",
@@ -16039,8 +16153,7 @@
       "basis": "发表时作者单位；现有 canonical Caltech 对应原文 California Institute of Technology",
       "originalAffiliations": [
         "Division of Biology and Bioengineering, California Institute of Technology, Pasadena, CA 91125.",
-        "Division of Chemistry and Chemical Engineering, California Institute of Technology, Pasadena, CA 91125.",
-        "Division of Chemistry and Chemical Engineering, California Institute of Technology, Pasadena, CA 91125;"
+        "Division of Chemistry and Chemical Engineering, California Institute of Technology, Pasadena, CA 91125."
       ],
       "sourceUrl": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1073%2Fpnas.1901979116&format=json&resultType=core&pageSize=5"
     }
@@ -18423,12 +18536,15 @@
       "MIT",
       "Harvard University",
       "University of Cambridge",
-      "CNRS"
+      "CNRS",
+      "Seoul National University",
+      "Columbia University"
     ],
     "countries": [
       "US",
       "UK",
-      "FR"
+      "FR",
+      "KR"
     ],
     "venue": "Nature",
     "doi": "10.1038/s41586-023-06415-8",
@@ -18471,12 +18587,15 @@
       "VIB",
       "Ghent University",
       "Vrije Universiteit Brussel",
-      "University of Manchester"
+      "University of Manchester",
+      "Delft University of Technology",
+      "Kavli Institute of Nanoscience Delft"
     ],
     "countries": [
       "DK",
       "UK",
-      "BE"
+      "BE",
+      "NL"
     ],
     "venue": "Nature communications",
     "doi": "10.1038/s41467-026-75138-x",
@@ -22898,5 +23017,427 @@
     "citationSnapshotDate": "2026-12-03",
     "coverageNote": "本条记录 2026 Science 研究；GenomeScreenDB 是同一研究的资源输出，不另加一篇。2023 同名 NeurIPS 方法是前序工作，未作为另一新增条目。",
     "publicationDate": "2026-01-08"
+  },
+  {
+    "id": "protein-foldseek",
+    "shortTitle": "Foldseek",
+    "year": 2023,
+    "venue": "Nature Biotechnology",
+    "institutions": [
+      "Max Planck Institute for Multidisciplinary Sciences",
+      "Seoul National University",
+      "Campus Institute Data Science Göttingen"
+    ],
+    "countries": [
+      "DE",
+      "KR"
+    ],
+    "summary": "把蛋白质三维局部关系表示成可检索的结构字母，让大型结构库中的相似性搜索更可行。研究比较了检索速度与灵敏度，任务是查找和对齐已有结构。",
+    "input": "查询蛋白的三维结构与结构数据库",
+    "output": "结构相似候选、对齐关系与匹配评分",
+    "pros": [
+      "结构表征连接机器学习与大规模检索",
+      "可辅助发现序列相似性较弱的结构关联"
+    ],
+    "cons": [
+      "评估提醒：输入结构误差会传入检索结果",
+      "结构相似性不能单独证明功能相同或共同祖先"
+    ],
+    "methods": [
+      "Learned structural alphabet",
+      "Structural alignment"
+    ],
+    "tasks": [
+      "结构检索",
+      "结构比较"
+    ],
+    "featured": true,
+    "title": "Fast and accurate protein structure search with Foldseek.",
+    "category": "protein",
+    "doi": "10.1038/s41587-023-01773-0",
+    "url": "https://doi.org/10.1038/s41587-023-01773-0",
+    "sourceUrl": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41587-023-01773-0&format=json&resultType=core",
+    "evidence": "journal",
+    "citations": null,
+    "verification": "metadata+abstract",
+    "verifiedAt": "2026-12-03",
+    "recordKind": "software"
+  },
+  {
+    "id": "protein-foldmason",
+    "shortTitle": "FoldMason",
+    "year": 2026,
+    "venue": "Science",
+    "institutions": [
+      "Seoul National University",
+      "Korea Basic Science Institute"
+    ],
+    "countries": [
+      "KR"
+    ],
+    "summary": "利用 Foldseek 和 TM-align 建立多蛋白结构对齐，回应预测结构库增长后的比较分析需求。它提供对齐置信度和可视化，属于结构分析工具，不是新的蛋白折叠基础模型。",
+    "input": "一组实验或预测得到的蛋白质三维结构",
+    "output": "多结构对齐、位置对应关系及对齐置信度",
+    "pros": [
+      "把两两结构匹配扩展到多结构比较",
+      "提供对齐质量提示，便于检查局部不一致"
+    ],
+    "cons": [
+      "评估提醒：对齐置信度不代表结构本身经过实验证实",
+      "评估提醒：共同折叠不保证相同功能，进化推断仍需其他证据"
+    ],
+    "methods": [
+      "Progressive structural alignment",
+      "Foldseek",
+      "TM-align"
+    ],
+    "tasks": [
+      "结构比较",
+      "研究工具"
+    ],
+    "featured": false,
+    "title": "Multiple protein structure alignment at scale with FoldMason.",
+    "category": "protein",
+    "doi": "10.1126/science.ads6733",
+    "url": "https://doi.org/10.1126/science.ads6733",
+    "sourceUrl": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1126%2Fscience.ads6733&format=json&resultType=core",
+    "evidence": "journal",
+    "citations": null,
+    "verification": "metadata+abstract",
+    "verifiedAt": "2026-12-03",
+    "recordKind": "software"
+  },
+  {
+    "id": "protein-phase-grammar-2026",
+    "shortTitle": "相分离蛋白的紧凑语言模型",
+    "year": 2026,
+    "venue": "Chemical Science",
+    "institutions": [
+      "Tata Institute of Fundamental Research Hyderabad",
+      "Washington University in St. Louis"
+    ],
+    "countries": [
+      "IN",
+      "US"
+    ],
+    "summary": "研究小型专用语言模型能否学到与无序蛋白凝聚相关的组成规律。论文结合统计检验、模拟和少量体外凝聚样读出；这些证据尚不能概括为细胞内功能成立。",
+    "input": "整理后的相分离相关蛋白信息与组成统计",
+    "output": "候选的组成模式、凝聚相关统计特征及有限验证证据",
+    "pros": [
+      "直接研究通用蛋白模型可能较少覆盖的无序蛋白特征",
+      "同时报告计算分析与有限实验读出，便于分辨证据层次"
+    ],
+    "cons": [
+      "实验评估只覆盖经过选择的少量案例",
+      "凝聚样信号不等于已证明生理机制或细胞内功能"
+    ],
+    "methods": [
+      "Task-specific language model",
+      "Statistical analysis"
+    ],
+    "tasks": [
+      "蛋白表征",
+      "凝聚体研究"
+    ],
+    "featured": false,
+    "title": "A compact generative language model learns the compositional grammar of phase-separating proteins.",
+    "category": "protein",
+    "doi": "10.1039/d6sc03816f",
+    "url": "https://doi.org/10.1039/d6sc03816f",
+    "sourceUrl": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1039%2Fd6sc03816f&format=json&resultType=core",
+    "evidence": "journal",
+    "citations": null,
+    "verification": "metadata+abstract",
+    "verifiedAt": "2026-12-03"
+  },
+  {
+    "id": "protein-tcr-esm",
+    "shortTitle": "TCR-ESM",
+    "year": 2023,
+    "venue": "Computational and Structural Biotechnology Journal",
+    "institutions": [
+      "University of Arizona",
+      "Indian Institute of Technology Delhi",
+      "Indraprastha Institute of Information Technology Delhi"
+    ],
+    "countries": [
+      "US",
+      "IN"
+    ],
+    "summary": "将蛋白语言模型表征用于预测 T 细胞受体与肽–MHC 的结合关系，并比较受体链信息和 MHC 背景的作用。论文报告外部数据集评估，预测分数本身不代表细胞杀伤或治疗反应。",
+    "input": "受体、肽与 MHC 的已有分子信息",
+    "output": "受体–肽–MHC 结合兼容性评分",
+    "pros": [
+      "联合考虑受体两条链与 MHC 背景",
+      "包含外部数据集比较，便于讨论泛化而非只看训练拟合"
+    ],
+    "cons": [
+      "评估提醒：负例构建和相似样本划分会影响性能解读",
+      "结合预测不能直接推断免疫细胞功能或临床获益"
+    ],
+    "methods": [
+      "ESM embeddings",
+      "Supervised learning"
+    ],
+    "tasks": [
+      "分子相互作用预测",
+      "免疫信息学"
+    ],
+    "featured": false,
+    "title": "TCR-ESM: Employing protein language embeddings to predict TCR-peptide-MHC binding.",
+    "category": "protein",
+    "doi": "10.1016/j.csbj.2023.11.037",
+    "url": "https://doi.org/10.1016/j.csbj.2023.11.037",
+    "sourceUrl": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1016%2Fj.csbj.2023.11.037&format=json&resultType=core",
+    "evidence": "journal",
+    "citations": null,
+    "verification": "metadata+abstract",
+    "verifiedAt": "2026-12-03"
+  },
+  {
+    "id": "imaging-unet",
+    "title": "U-Net: Convolutional Networks for Biomedical Image Segmentation",
+    "shortTitle": "U-Net",
+    "year": 2015,
+    "category": "imaging",
+    "institutions": [
+      "University of Freiburg"
+    ],
+    "countries": [
+      "DE"
+    ],
+    "venue": "MICCAI 2015",
+    "doi": "10.1007/978-3-319-24574-4_28",
+    "url": "https://doi.org/10.1007/978-3-319-24574-4_28",
+    "sourceUrl": "https://lmb.informatik.uni-freiburg.de/people/ronneber/u-net/",
+    "evidence": "conference",
+    "summary": "通过编码与解码路径及跨层连接，把显微图像中的上下文和定位信息结合用于分割，是生物图像分割的重要基础方法。",
+    "input": "显微或生物医学图像及任务标注",
+    "output": "像素级分割掩膜",
+    "pros": [
+      "把多尺度上下文与精细定位结合",
+      "在标注有限的生物图像任务中具有代表性"
+    ],
+    "cons": [
+      "原始方法需针对任务训练并核验",
+      "评估提醒：分割边界不是生物学功能或诊断证据"
+    ],
+    "methods": [
+      "Encoder-decoder",
+      "Skip connections",
+      "Convolutional neural network"
+    ],
+    "tasks": [
+      "图像分割"
+    ],
+    "citations": null,
+    "featured": true,
+    "verification": "primary",
+    "verifiedAt": "2026-12-03",
+    "aliases": [
+      "U-Net",
+      "UNet"
+    ],
+    "coverageAddedAt": "2026-12-03",
+    "versionHistory": [
+      {
+        "url": "https://arxiv.org/abs/1505.04597",
+        "status": "earlier preprint"
+      },
+      {
+        "doi": "10.1007/978-3-319-24574-4_28",
+        "status": "MICCAI 2015 conference paper"
+      }
+    ]
+  },
+  {
+    "id": "imaging-hipt",
+    "title": "Scaling Vision Transformers to Gigapixel Images via Hierarchical Self-Supervised Learning",
+    "shortTitle": "HIPT",
+    "year": 2022,
+    "category": "imaging",
+    "institutions": [
+      "Harvard University",
+      "Brigham and Women’s Hospital",
+      "Broad Institute",
+      "Bill & Melinda Gates Foundation",
+      "University of Toronto"
+    ],
+    "countries": [
+      "US",
+      "CA"
+    ],
+    "venue": "CVPR 2022",
+    "doi": "",
+    "url": "https://openaccess.thecvf.com/content/CVPR2022/html/Chen_Scaling_Vision_Transformers_to_Gigapixel_Images_via_Hierarchical_Self-Supervised_Learning_CVPR_2022_paper.html",
+    "sourceUrl": "https://openaccess.thecvf.com/content/CVPR2022/html/Chen_Scaling_Vision_Transformers_to_Gigapixel_Images_via_Hierarchical_Self-Supervised_Learning_CVPR_2022_paper.html",
+    "evidence": "conference",
+    "summary": "利用病理切片的层级空间结构组织自监督视觉表示，将局部细胞形态汇聚到组织及全切片尺度。",
+    "input": "千兆像素病理全切片图像",
+    "output": "分层图像表示与切片级任务预测",
+    "pros": [
+      "能在多个尺度保留病理上下文",
+      "将自监督学习扩展到超大切片表示"
+    ],
+    "cons": [
+      "评估提醒：切片切分与组织域变化影响迁移",
+      "回顾性分型和生存预测不等于临床效益"
+    ],
+    "methods": [
+      "Hierarchical vision transformer",
+      "Self-supervised learning"
+    ],
+    "tasks": [
+      "全切片表征"
+    ],
+    "citations": null,
+    "featured": false,
+    "verification": "primary",
+    "verifiedAt": "2026-12-03",
+    "aliases": [
+      "HIPT"
+    ],
+    "coverageAddedAt": "2026-12-03",
+    "affiliationProvenance": {
+      "originalInstitutions": [
+        "Harvard Medical School",
+        "Brigham and Women’s Hospital",
+        "Broad Institute",
+        "Bill & Melinda Gates Foundation",
+        "University of Toronto"
+      ],
+      "basis": "主作者单位归并至本站机构名称；原文用名保留在此",
+      "sourceUrl": "https://openaccess.thecvf.com/content/CVPR2022/html/Chen_Scaling_Vision_Transformers_to_Gigapixel_Images_via_Hierarchical_Self-Supervised_Learning_CVPR_2022_paper.html"
+    }
+  },
+  {
+    "id": "imaging-sish",
+    "title": "Fast and scalable search of whole-slide images via self-supervised deep learning",
+    "shortTitle": "SISH",
+    "year": 2022,
+    "category": "imaging",
+    "institutions": [
+      "Harvard University",
+      "Brigham and Women’s Hospital",
+      "Massachusetts General Hospital",
+      "Broad Institute",
+      "MIT",
+      "Dana-Farber Cancer Institute"
+    ],
+    "countries": [
+      "US"
+    ],
+    "venue": "Nature biomedical engineering",
+    "doi": "10.1038/s41551-022-00929-8",
+    "url": "https://doi.org/10.1038/s41551-022-00929-8",
+    "sourceUrl": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41551-022-00929-8&format=json&resultType=core&pageSize=5",
+    "evidence": "journal",
+    "summary": "将病理全切片编码为可检索表示，通过索引与排序检索相似组织学图像，评价跨疾病和图像块查询。",
+    "input": "病理查询图像与全切片档案库",
+    "output": "形态相似病例及排序",
+    "pros": [
+      "降低大规模图像档案检索成本",
+      "支持切片及局部图像查询"
+    ],
+    "cons": [
+      "检索相似形态不能直接确定相同诊断或治疗反应",
+      "评估提醒：速度、存储及检索质量需在目标档案上共同评估"
+    ],
+    "methods": [
+      "Self-supervised learning",
+      "Image retrieval",
+      "Tree indexing"
+    ],
+    "tasks": [
+      "病理检索"
+    ],
+    "citations": 83,
+    "featured": false,
+    "verification": "metadata+abstract",
+    "verifiedAt": "2026-12-03",
+    "aliases": [
+      "SISH"
+    ],
+    "coverageAddedAt": "2026-12-03",
+    "firstPublicationDate": "2022-10-10",
+    "citationSource": "Europe PMC",
+    "citationSnapshotDate": "2026-12-03",
+    "affiliationProvenance": {
+      "originalInstitutions": [
+        "Harvard Medical School",
+        "Brigham and Women’s Hospital",
+        "Massachusetts General Hospital",
+        "Broad Institute",
+        "Massachusetts Institute of Technology",
+        "Dana-Farber Cancer Institute"
+      ],
+      "basis": "主作者单位归并至本站机构名称；原文用名保留在此",
+      "sourceUrl": "https://doi.org/10.1038/s41551-022-00929-8"
+    },
+    "publicationDate": "2022-10-10",
+    "recordKind": "software"
+  },
+  {
+    "id": "imaging-madeleine",
+    "title": "Multistain Pretraining for Slide Representation Learning in Pathology",
+    "shortTitle": "MADELEINE",
+    "year": 2024,
+    "category": "imaging",
+    "institutions": [
+      "Harvard University",
+      "Mass General Brigham"
+    ],
+    "countries": [
+      "US"
+    ],
+    "venue": "ECCV 2024",
+    "doi": "",
+    "url": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/04788.pdf",
+    "sourceUrl": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/04788.pdf",
+    "evidence": "conference",
+    "summary": "以同一组织的多种染色作为互补视图预训练切片表示，评价形态、分子分类及预后相关迁移任务。",
+    "input": "多种染色的组织切片；下游使用病理图像",
+    "output": "跨染色对齐的切片表示与任务预测",
+    "pros": [
+      "用不同染色提供丰富的互补监督信号",
+      "在多中心任务中比较少样本和微调表现"
+    ],
+    "cons": [
+      "评估提醒：配对染色来源与组织类型限制训练覆盖",
+      "图像推断分子状态仍不能替代验证过的检测"
+    ],
+    "methods": [
+      "Multistain pretraining",
+      "Cross-modal alignment"
+    ],
+    "tasks": [
+      "病理多模态"
+    ],
+    "citations": null,
+    "featured": false,
+    "verification": "primary",
+    "verifiedAt": "2026-12-03",
+    "aliases": [
+      "MADELEINE"
+    ],
+    "coverageAddedAt": "2026-12-03",
+    "versionHistory": [
+      {
+        "url": "https://arxiv.org/abs/2408.02859",
+        "status": "preprint version"
+      },
+      {
+        "url": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/04788.pdf",
+        "status": "official ECCV 2024 paper"
+      }
+    ],
+    "affiliationProvenance": {
+      "originalInstitutions": [
+        "Harvard Medical School",
+        "Mass General Brigham"
+      ],
+      "basis": "主作者单位归并至本站机构名称；原文用名保留在此",
+      "sourceUrl": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/04788.pdf"
+    }
   }
 ]

@@ -49,7 +49,11 @@ window.ATLAS_EXPLANATIONS = {
     "clinical-research": "区分考试、回顾性数据、模拟问诊与真实临床前瞻研究。按患者和中心检查划分，分别核对错误、偏差和工作流效益；本网站不提供诊疗建议。",
     "clinical-time": "核对时间截断、随访、删失和竞争风险，并按独立患者、中心及时间段检验校准；预后预测不等于治疗效果，也不直接决定个体诊疗。",
     "speech-transcription": "分别检查否定、数字、医学专名等转写错误，并按录音条件和人群验证；总体错误率不证明文书可直接采用。",
-    "research-agent": "固定问题、信息和工具权限，核对记录、引用和复现；运行成功、答案正确、科学解释和实验证据分别评价。"
+    "research-agent": "固定问题、信息和工具权限，核对记录、引用和复现；运行成功、答案正确、科学解释和实验证据分别评价。",
+    "structural-search": "分别检查检索召回、错误匹配、对齐质量与计算成本。测试结构与参考库的重叠、预测结构的误差，以及结构相似能否支持具体功能判断，应分开核对。",
+    "structural-alignment": "用有参考对应关系的数据检验多结构对齐，并检查局部错配与输入结构误差。对齐置信度不证明结构已实测，也不单独确定进化关系。",
+    "image-retrieval": "分别评价检索质量、速度、存储与来源偏差；按患者或样本来源分离查询和参考档案。相似形态不等于相同诊断或治疗反应。",
+    "semantic-segmentation": "按独立标本或采集批次评价像素分类与边界误差，核对前景、背景和困难样本。若把语义掩膜进一步用于区分单个对象，还需单独检验实例识别；分割边界不等于诊断。"
   },
   "profiles": {
     "protein-alphafold-2": {
@@ -135,7 +139,7 @@ window.ATLAS_EXPLANATIONS = {
     },
     "protein-proteinbert": {
       "kind": "model",
-      "representation": "同时维护局部与全局表示，用局部卷积和全局注意力交换信息；不能统一解释成逐位置自注意力。",
+      "representation": "局部表示经卷积处理；全局注意力将局部信息汇入全局表示，广播式全连接层再将全局信息传回各个位置。",
       "validation": "protein-representation",
       "sources": [
         "https://doi.org/10.1093/bioinformatics/btac020"
@@ -1780,6 +1784,98 @@ window.ATLAS_EXPLANATIONS = {
         "failure": "若目标条件缺失或测试与训练高度重叠，则不能支持原定外推评测。",
         "gap": "数据来源、版本、授权、样本独立性、条件覆盖及测量质量。"
       }
+    },
+    "protein-foldseek": {
+      "kind": "software",
+      "representation": "将蛋白质局部三维关系编码为结构字母，用于结构数据库检索和对齐；检索分数本身不证明功能关系。",
+      "validation": "structural-search",
+      "sources": [
+        "https://doi.org/10.1038/s41587-023-01773-0",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41587-023-01773-0&format=json&resultType=core"
+      ],
+      "brainstormTemplate": {
+        "question": "结构检索与对齐的质量与效率能否在独立资料库中同时保持？",
+        "comparator": "使用相同输入、参考库和任务定义比较已有方法，分别报告质量与资源消耗。",
+        "metric": "检索任务检查召回和错误匹配，对齐任务检查位置对应质量；速度与存储单独报告。",
+        "failure": "若收益来自查询与参考库重叠，或提速以错误匹配增加为代价，则不支持稳健迁移。",
+        "gap": "参考标准、资料库重叠、输入误差和任务适用范围；相似性不单独证明生物功能。"
+      }
+    },
+    "protein-foldmason": {
+      "kind": "software",
+      "representation": "借助结构匹配与渐进式对齐组织多条蛋白质结构的位置对应；对齐质量与输入结构的正确性分别判断。",
+      "validation": "structural-alignment",
+      "sources": [
+        "https://doi.org/10.1126/science.ads6733",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1126%2Fscience.ads6733&format=json&resultType=core"
+      ],
+      "brainstormTemplate": {
+        "question": "结构检索与对齐的质量与效率能否在独立资料库中同时保持？",
+        "comparator": "使用相同输入、参考库和任务定义比较已有方法，分别报告质量与资源消耗。",
+        "metric": "检索任务检查召回和错误匹配，对齐任务检查位置对应质量；速度与存储单独报告。",
+        "failure": "若收益来自查询与参考库重叠，或提速以错误匹配增加为代价，则不支持稳健迁移。",
+        "gap": "参考标准、资料库重叠、输入误差和任务适用范围；相似性不单独证明生物功能。"
+      }
+    },
+    "protein-phase-grammar-2026": {
+      "kind": "model",
+      "representation": "专用语言模型学习相分离相关蛋白的组成规律；计算统计、模拟与少量体外读出是不同层次的证据。",
+      "validation": "protein-representation",
+      "sources": [
+        "https://doi.org/10.1039/d6sc03816f",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1039%2Fd6sc03816f&format=json&resultType=core"
+      ]
+    },
+    "protein-tcr-esm": {
+      "kind": "model",
+      "representation": "将已有受体、肽与MHC信息表示为蛋白语言模型特征，用监督学习评估结合兼容性；这与免疫细胞功能并非同一输出。",
+      "validation": "protein-representation",
+      "sources": [
+        "https://doi.org/10.1016/j.csbj.2023.11.037",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1016%2Fj.csbj.2023.11.037&format=json&resultType=core"
+      ]
+    },
+    "imaging-unet": {
+      "kind": "model",
+      "representation": "卷积编码路径提取上下文，解码路径恢复空间定位，跨层连接保留较细的图像信息；输出是像素类别掩膜。",
+      "validation": "semantic-segmentation",
+      "sources": [
+        "https://doi.org/10.1007/978-3-319-24574-4_28",
+        "https://lmb.informatik.uni-freiburg.de/people/ronneber/u-net/"
+      ],
+      "diagram": "semantic-segmentation"
+    },
+    "imaging-hipt": {
+      "kind": "model",
+      "representation": "分层视觉表示组织局部图块、较大组织区域与全切片上下文；图像表征和下游任务模型分别评价。",
+      "validation": "pathology",
+      "sources": [
+        "https://openaccess.thecvf.com/content/CVPR2022/html/Chen_Scaling_Vision_Transformers_to_Gigapixel_Images_via_Hierarchical_Self-Supervised_Learning_CVPR_2022_paper.html"
+      ]
+    },
+    "imaging-sish": {
+      "kind": "software",
+      "representation": "将图像编码为可检索表示，再通过索引和排序查找相似图像；相似病例不能直接视为相同诊断。",
+      "validation": "image-retrieval",
+      "sources": [
+        "https://doi.org/10.1038/s41551-022-00929-8",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41551-022-00929-8&format=json&resultType=core&pageSize=5"
+      ],
+      "brainstormTemplate": {
+        "question": "图像检索的质量与效率能否在独立资料库中同时保持？",
+        "comparator": "使用相同输入、参考库和任务定义比较已有方法，分别报告质量与资源消耗。",
+        "metric": "检索任务检查召回和错误匹配，对齐任务检查位置对应质量；速度与存储单独报告。",
+        "failure": "若收益来自查询与参考库重叠，或提速以错误匹配增加为代价，则不支持稳健迁移。",
+        "gap": "参考标准、资料库重叠、输入误差和任务适用范围；相似性不单独证明生物功能。"
+      }
+    },
+    "imaging-madeleine": {
+      "kind": "model",
+      "representation": "多种染色提供互补图像视图，通过表示对齐形成可迁移的切片表示；下游图像推断仍需任务特定验证。",
+      "validation": "pathology",
+      "sources": [
+        "https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/04788.pdf"
+      ]
     }
   },
   "brainstormByRecordKind": {
@@ -1796,6 +1892,34 @@ window.ATLAS_EXPLANATIONS = {
       "metric": "分别记录处理效率、资源消耗、结果一致性及模型适用性；历史费用与当前运行条件分开。",
       "failure": "若效率收益依赖特定集群条件，或输出一致性不能保持，则不能支持普遍的部署收益。",
       "gap": "目标图像与既有模型的适配性、数据移动开销、软件版本和任务条件。"
+    },
+    "resource": {
+      "question": "这项资料的来源、覆盖和版本能否支持目标研究问题？",
+      "comparator": "对照明确范围的原始来源或同类资料，检查重复条目、缺项与版本差异。",
+      "metric": "分别记录来源可追溯性、覆盖范围、标签或字段一致性；不把收录量等同于研究质量。",
+      "failure": "若关键记录无法追溯、样本重叠未说明或版本混用，就不能支持预期的比较或用途。",
+      "gap": "资料发现与逐项核验的区别、纳入排除标准、许可与版本，以及未覆盖的对象。"
+    },
+    "dataset": {
+      "question": "这项资料的来源、覆盖和版本能否支持目标研究问题？",
+      "comparator": "对照明确范围的原始来源或同类资料，检查重复条目、缺项与版本差异。",
+      "metric": "分别记录来源可追溯性、覆盖范围、标签或字段一致性；不把收录量等同于研究质量。",
+      "failure": "若关键记录无法追溯、样本重叠未说明或版本混用，就不能支持预期的比较或用途。",
+      "gap": "资料发现与逐项核验的区别、纳入排除标准、许可与版本，以及未覆盖的对象。"
+    },
+    "benchmark": {
+      "question": "这一基准的结论在明确任务、数据划分和参考标准下是否可复现？",
+      "comparator": "在相同输入信息与划分下比较所列方法，保留简单基线；各子任务分别解释。",
+      "metric": "逐项核对任务指标、样本分母、重叠与校准，再检查方法排序对评价设定是否敏感。",
+      "failure": "若名次依赖数据泄漏、混合不同任务分数或不合理对照，则不能支持更广泛的方法优劣结论。",
+      "gap": "基准版本、模型训练资料、各子任务覆盖、标签依据，以及论文比较与本站研究问题的区别。"
+    },
+    "perspective": {
+      "question": "这篇综述中的哪些判断仍需要回到原始研究核对，哪些结论可能已受后续证据改变？",
+      "comparator": "按实际任务、数据来源和发表时间并列原始研究；分别标出综述判断、原文结果和更正记录。",
+      "metric": "记录可追溯的证据覆盖与可比性，不把跨论文的不同指标汇总成性能排名。",
+      "failure": "若原始证据只支持特定任务或数据，则不能维持更宽的概括；缺少可比原文时，应把结论保留为待证问题。",
+      "gap": "综述的文献范围、引用原文版本、后续更正，以及后来研究是否改变适用边界。"
     }
   }
 };
