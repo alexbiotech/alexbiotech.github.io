@@ -16,6 +16,7 @@ import re
 from datetime import date
 from pathlib import Path
 from urllib.parse import urlsplit
+from audit_extensions import normalise_extensions, render_extensions
 
 MODEL = 'gpt-6.2-sol-healthcare'
 EFFORT = 'max'
@@ -281,6 +282,22 @@ def normalise(raw):
                     failedChecks=strings(check.get('failedChecks', []), 'browser.failedChecks'),
                     evidenceURLs=url_list(check.get('evidenceURLs', []), 'browser.evidenceURLs'))
         result['browserChecks'].append(item)
+    result.update(normalise_extensions(raw, public_text, integer))
+    # Public version booleans must be backed by the same ID/hash-matched receipts
+    # used by the primary coverage rows; do not trust aggregate assertions alone.
+    proof = {}
+    for row in result['coverage']:
+        for u in row['derivedUnitEvidence']:
+            proof[(u['unitId'], u['unitSha256'])] = u
+    for v in result['versionCoverage'].get('links', []):
+        u = proof.get((v['unitId'], v['inputSHA256']), {})
+        for field, evidence in [('reviewReceived','reviewReceived'),('editorBoundReceived','editorConfirmedUnitBinding'),('sourceTraceChecked','sourceProvenanceChecked')]:
+            if v[field] and not u.get(evidence):
+                raise ValueError('Version receipt flag has no matching public coverage proof: '+v['unitId'])
+    p = result.get('reviewProgress', {})
+    for field, flag in [('received_units','reviewReceived'),('editor_bound_units','editorConfirmedUnitBinding'),('source_trace_checked_units','sourceProvenanceChecked')]:
+        if field in p and p[field] != sum(bool(u.get(flag)) for u in proof.values()):
+            raise ValueError('Aggregate count does not match deduplicated receipt proofs: '+field)
     return result
 
 
@@ -311,7 +328,8 @@ def render_coverage(rows):
         out.append(f'''<tr><th scope="row" data-label="网站">{link(row['url'], row['site'])}<span>{E(row['scope'])}</span></th>
 <td data-label="资料规模">{scale}</td><td class="count" data-label="收到模型复核稿">{received}{manual_note}{pending_note}</td><td class="count" data-label="来源追溯检查">{completion}{gap_note}</td>
 <td data-label="复核单位">{E(row['unit'])}</td><td data-label="说明">{E(row['note'])}</td></tr>''')
-    return '<div class="table-wrap"><table><caption>各网站资料与复核单位分别计数</caption><thead><tr><th scope="col">网站与范围</th><th scope="col">资料规模</th><th scope="col">收到模型复核稿</th><th scope="col">来源追溯检查</th><th scope="col">复核单位</th><th scope="col">说明</th></tr></thead><tbody>' + ''.join(out) + '</tbody></table></div>'
+    table = '<div class="table-wrap"><table><caption>各网站资料与复核单位分别计数</caption><thead><tr><th scope="col">网站与范围</th><th scope="col">资料规模</th><th scope="col">收到模型复核稿</th><th scope="col">来源追溯检查</th><th scope="col">复核单位</th><th scope="col">说明</th></tr></thead><tbody>' + ''.join(out) + '</tbody></table></div>'
+    return f'<details class="coverage-details"><summary>查看 {len(rows)} 个明确资料范围的分母与回执</summary>'+table+'</details>' if len(rows)>16 else table
 
 
 def render_decisions(decisions, unresolved=False):
@@ -359,11 +377,13 @@ def render(report):
         'AS_OF': E(report['asOf']), 'REVISION': E(report['revision'] or '版本待汇总'),
         'SUMMARY': E(report['summary'] or '这里记录资料实际被复核到什么程度、编辑据此改了什么，以及哪些问题仍未解决。'),
         'DRAFT': pending, 'COVERAGE': render_coverage(report['coverage']),
+        'EXTENDED_COVERAGE': render_extensions(report, E, number),
         'DECISIONS': render_decisions(report['decisions']),
         'UNRESOLVED': render_decisions(report['decisions'], True),
         'SKILLS': render_skills(report['skills']), 'CHECKS': render_checks(report['browserChecks']),
         'LIMITATIONS': ''.join('<li>' + E(v) + '</li>' for v in report['limitations']),
         'REPORT_HASH': digest(report), 'MODEL': MODEL, 'EFFORT': EFFORT,
+        'STYLE_VERSION': hashlib.sha256((TEMPLATES / 'style.css').read_bytes()).hexdigest()[:12],
     }
     for key, value in values.items():
         template = template.replace('{{' + key + '}}', value)

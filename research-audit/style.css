@@ -13,3 +13,7 @@ thead th:nth-child(1){width:19%}thead th:nth-child(2){width:12%}thead th:nth-chi
 @media(max-width:680px){td{grid-template-columns:120px minmax(0,1fr)}}
 
 .count small{display:block;font-size:12px;line-height:1.65;color:var(--muted);font-weight:400;white-space:normal;margin-top:6px}@media(max-width:680px){td.count{display:block;padding-left:130px;position:relative}td.count:before{position:absolute;left:0;width:120px}.count small{font-size:12px}}
+
+.progress-numbers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;padding:20px 0}.progress-numbers div{border-top:1px solid var(--line,#d8d8d8);padding-top:14px}.progress-numbers dt{font-size:15px}.progress-numbers dd{margin:8px 0 0;font-size:32px;font-weight:600}.trace-gap-list{padding-left:0;list-style:none;max-width:900px}.trace-gap-list li{display:flex;justify-content:space-between;gap:24px;padding:14px 0;border-bottom:1px solid #ddd}.trace-gap-list strong{white-space:nowrap;font-size:16px}@media(max-width:640px){.progress-numbers{grid-template-columns:1fr;gap:12px}.progress-numbers div{display:flex;justify-content:space-between;align-items:baseline;gap:16px}.progress-numbers dd{font-size:25px;margin:0}.trace-gap-list li{display:block}.trace-gap-list strong{display:block;margin-top:6px}}
+
+.coverage-details{border-top:1px solid #d8d8d8;border-bottom:1px solid #d8d8d8;padding:4px 0;margin:20px 0}.coverage-details>summary{padding:14px 0;font-size:16px;font-weight:600;cursor:pointer}.coverage-details[open]>summary{margin-bottom:12px}

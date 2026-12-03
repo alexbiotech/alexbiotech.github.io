@@ -23,3 +23,9 @@ Coverage rows may supply actual adjudicated reviewUnits. Received drafts require
 ### Explicit editor binding
 
 An exact editorConfirmedUnitBinding record can separately associate a completed response whose echoed hash is incorrect. It requires matching response/unit/expected hash and an explicit manual binding reason. Such units are listed as editorBoundReceived, never silently added to the normally ID/hash-matched received count. Original returned hashes remain visible in derived proof metadata. Source-checked counts may include these explicitly bound units.
+
+## Scoped versions and registry fields
+
+Optional `versionCoverage`, `registryCoverage`, `sourceTraceGaps` and `reviewProgress` contain public summaries. Version receipt flags must match the same exact unit ID and input hash proved by a coverage row. Aggregate received, editor-bound and source-checked counts must equal deduplicated receipt proofs; a mismatch stops the build. Historical entity merges retain old input relationships without adding distinct products. Local paths, raw response bodies, response IDs, usage and billing details are not emitted.
+
+`audit_extensions.py` keeps a strict public allow-list. Registry batch input counts, rows with an explicit field result, and rows with at least one source-traced field are separate measures. No one of them certifies the full trial record. The detailed scope tables are expandable on narrow screens.
