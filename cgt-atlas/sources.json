@@ -4830,6 +4830,83 @@
     "note": "公开页面列出日本停销通知；全文当前需登录，未据搜索摘要指定完成停销日或法律撤销日。"
   },
   {
+    "title": "TGA LUXTURNA: ARTG登记事件日期",
+    "url": "https://www.tga.gov.au/resources/auspmd/luxturna",
+    "kind": "regulator",
+    "date": "2020-08-05",
+    "note": "支持该次监管事件的日期、人群和状态；不是当前完整标签或实际供应的证明。"
+  },
+  {
+    "title": "TGA ZOLGENSMA: 原ARTG登记事件日期",
+    "url": "https://www.tga.gov.au/resources/auspmd/zolgensma",
+    "kind": "regulator",
+    "date": "2021-03-04",
+    "note": "支持该次监管事件的日期、人群和状态；不是当前完整标签或实际供应的证明。"
+  },
+  {
+    "title": "TGA CARVYKTI: ARTG登记事件日期",
+    "url": "https://www.tga.gov.au/resources/prescription-medicines-registrations/carvykti-janssen-cilag-pty-ltd",
+    "kind": "regulator",
+    "date": "2023-06-05",
+    "note": "支持该次监管事件的日期、人群和状态；不是当前完整标签或实际供应的证明。"
+  },
+  {
+    "title": "TGA HEMGENIX: 临时ARTG登记日期",
+    "url": "https://www.tga.gov.au/resources/prescription-medicines-registrations/hemgenix-csl-behring-australia-pty-ltd",
+    "kind": "regulator",
+    "date": "2024-03-19",
+    "note": "支持该次监管事件的日期、人群和状态；不是当前完整标签或实际供应的证明。"
+  },
+  {
+    "title": "TGA KYMRIAH: ARTG登记事件日期",
+    "url": "https://www.tga.gov.au/resources/prescription-medicines-registrations/kymriah-novartis-pharmaceuticals-australia-pty-ltd",
+    "kind": "regulator",
+    "date": "2018-12-19",
+    "note": "支持该次监管事件的日期、人群和状态；不是当前完整标签或实际供应的证明。"
+  },
+  {
+    "title": "TGA TECARTUS: ARTG登记事件日期",
+    "url": "https://www.tga.gov.au/resources/prescription-medicines-registrations/tecartus-gilead-sciences-pty-ltd",
+    "kind": "regulator",
+    "date": "2021-07-21",
+    "note": "支持该次监管事件的日期、人群和状态；不是当前完整标签或实际供应的证明。"
+  },
+  {
+    "title": "TGA TECARTUS: 适应证扩展登记日期",
+    "url": "https://www.tga.gov.au/resources/prescription-medicines-registrations/tecartus-gilead-sciences-pty-ltd-0",
+    "kind": "regulator",
+    "date": "2022-09-30",
+    "note": "支持该次监管事件的日期、人群和状态；不是当前完整标签或实际供应的证明。"
+  },
+  {
+    "title": "TGA YESCARTA: ARTG登记事件日期",
+    "url": "https://www.tga.gov.au/resources/prescription-medicines-registrations/yescarta-gilead-sciences-pty-ltd",
+    "kind": "regulator",
+    "date": "2020-02-11",
+    "note": "支持该次监管事件的日期、人群和状态；不是当前完整标签或实际供应的证明。"
+  },
+  {
+    "title": "TGA YESCARTA: 后续登记事件日期",
+    "url": "https://www.tga.gov.au/resources/prescription-medicines-registrations/yescarta-gilead-sciences-pty-ltd-0",
+    "kind": "regulator",
+    "date": "2022-12-12",
+    "note": "支持该次监管事件的日期、人群和状态；不是当前完整标签或实际供应的证明。"
+  },
+  {
+    "title": "TGA ZOLGENSMA: 适应证扩展登记日期",
+    "url": "https://www.tga.gov.au/resources/prescription-medicines-registrations/zolgensma-novartis-pharmaceuticals-australia-pty-ltd-0",
+    "kind": "regulator",
+    "date": "2026-04-01",
+    "note": "支持该次监管事件的日期、人群和状态；不是当前完整标签或实际供应的证明。"
+  },
+  {
+    "title": "TGA IMLYGIC: ARTG登记事件日期",
+    "url": "https://www.tga.gov.au/sites/default/files/auspar-talimogene-laherparepvec-160531.pdf",
+    "kind": "regulator",
+    "date": "2015-12-21",
+    "note": "支持该次监管事件的日期、人群和状态；不是当前完整标签或实际供应的证明。"
+  },
+  {
     "title": "国家药监局附条件批准艾米迈托赛注射液上市",
     "url": "https://yjj.beijing.gov.cn/yjj/zwgk20/mtjj16/543499910/index.html",
     "kind": "regulator",

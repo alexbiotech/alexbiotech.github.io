@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-03",
+  "scope": "Version-reference metadata only; original inputs and API receipts are unchanged. This correction does not increment review counts.",
+  "previousPublicSnapshot": "https://alexbiotech.github.io/research-audit/history/2026-12-03T020723Z.json",
+  "hashDefinition": "SHA-256 of UTF-8 canonical JSON for the content field: sorted keys, compact separators, non-ASCII retained.",
+  "corrections": [
+    {
+      "unitId": "aibio-delta-20261203:sc-vcc2026",
+      "parentUnitId": "aibio:sc-vcc2026",
+      "previousReferenceHash": "0baa6e1ec40b128e0a7fbbac528e88b95f190660b4896f1b4f4cdbdb9dfbac25",
+      "contentSHA256": "6384e9e96e19de6f3c530d30f67935f7d311c3c818263ad3987156fbc57c7fbf",
+      "sourceQueueSHA256": "2d8e66d92b60f981d6d53669636190522469c55e22696cef5bc267ff972382a7",
+      "reason": "旧引用采用了 provenance 中的哈希或不同序列化口径；已改为不可变父输入 content 字段的规范 JSON 哈希。"
+    },
+    {
+      "unitId": "aibio-delta-20261203:protein-bioemu",
+      "parentUnitId": "aibio:protein-bioemu",
+      "previousReferenceHash": "de41885d450ab38d5f482f28939fec0ae59b45bd7ed0d8e8b7d5127f1adcfc47",
+      "contentSHA256": "121379cdafc8de05327f52425107ed3cbfe750fad3fac546ad4847212ac512d9",
+      "sourceQueueSHA256": "2d8e66d92b60f981d6d53669636190522469c55e22696cef5bc267ff972382a7",
+      "reason": "旧引用采用了 provenance 中的哈希或不同序列化口径；已改为不可变父输入 content 字段的规范 JSON 哈希。"
+    },
+    {
+      "unitId": "aibio-delta-20261203:imaging-gigapath",
+      "parentUnitId": "aibio:imaging-gigapath",
+      "previousReferenceHash": "185f5818c9b5d91ccd27cf050f7daf6c42e6e5c49a1f214fadc4dc55dab15c3e",
+      "contentSHA256": "e04b99e298fccd1ffc1d2d2524002c1814ce340a71a82d4a9ab47ca7c8c1277e",
+      "sourceQueueSHA256": "2d8e66d92b60f981d6d53669636190522469c55e22696cef5bc267ff972382a7",
+      "reason": "旧引用采用了 provenance 中的哈希或不同序列化口径；已改为不可变父输入 content 字段的规范 JSON 哈希。"
+    },
+    {
+      "unitId": "aibio-round2:scvi-likelihood",
+      "parentUnitId": "aibio:sc-scvi",
+      "previousReferenceHash": "e08480c06bdce686c05ed9f4aa91112243fc6661a755419d6440f8272d0e2b24",
+      "contentSHA256": "95beed71e7e3d17aa956e1851d0521877138838b74e4cfa5d515daabd9674c06",
+      "sourceQueueSHA256": "d3147f732c5e96700a38b486b003b0ddc71328f4178dc29dc40aad7fdd17078f",
+      "reason": "旧引用采用了 provenance 中的哈希或不同序列化口径；已改为不可变父输入 content 字段的规范 JSON 哈希。"
+    },
+    {
+      "unitId": "aibio-retry-20261203:sc-scfoundation",
+      "parentUnitId": "aibio:sc-scfoundation",
+      "previousReferenceHash": "7aa8cfa292478c6436d92e731185a1430c59882c7eda3aba7f3315f02cda0248",
+      "contentSHA256": "0fc8670e0c1bd163442e4fb8e636050f8ed56dccd1bd89370758519266a3a178",
+      "sourceQueueSHA256": "2d8e66d92b60f981d6d53669636190522469c55e22696cef5bc267ff972382a7",
+      "reason": "旧引用采用了 provenance 中的哈希或不同序列化口径；已改为不可变父输入 content 字段的规范 JSON 哈希。"
+    },
+    {
+      "unitId": "aibio-retry-20261203:protein-openfold",
+      "parentUnitId": "aibio:protein-openfold",
+      "previousReferenceHash": "287765392ffbe1a624fab6238ef7020886ee6cddd15e92441bb4baf7c11f570e",
+      "contentSHA256": "66ebf2805026fc551ecebf13a39564485022961fd545d8913d578d5079ebf32f",
+      "sourceQueueSHA256": "2d8e66d92b60f981d6d53669636190522469c55e22696cef5bc267ff972382a7",
+      "reason": "旧引用采用了 provenance 中的哈希或不同序列化口径；已改为不可变父输入 content 字段的规范 JSON 哈希。"
+    },
+    {
+      "unitId": "aibio-retry-20261203:drug-posebusters",
+      "parentUnitId": "aibio:drug-posebusters",
+      "previousReferenceHash": "99cbc1c9a08594809b813c671c79346dbdeea311c794f36a09fe93025f7d43f0",
+      "contentSHA256": "5011364c1a29e3624a3ce70465801e3e94488619743fa1a0d796fcbc4b33ca27",
+      "sourceQueueSHA256": "2d8e66d92b60f981d6d53669636190522469c55e22696cef5bc267ff972382a7",
+      "reason": "旧引用采用了 provenance 中的哈希或不同序列化口径；已改为不可变父输入 content 字段的规范 JSON 哈希。"
+    },
+    {
+      "unitId": "aibio-retry-20261203:gen-evo-1",
+      "parentUnitId": "aibio:gen-evo-1",
+      "previousReferenceHash": "6d9af59cca4e865799bac2c75614bc96682aea8eefae35359f86f45adc81b00f",
+      "contentSHA256": "bd6eb15500d5f7eb5f3a008163eaef707dee7a74a2fa32f509b76a4d5d4dd1e2",
+      "sourceQueueSHA256": "2d8e66d92b60f981d6d53669636190522469c55e22696cef5bc267ff972382a7",
+      "reason": "旧引用采用了 provenance 中的哈希或不同序列化口径；已改为不可变父输入 content 字段的规范 JSON 哈希。"
+    },
+    {
+      "unitId": "aibio-retry-20261203:imaging-uni",
+      "parentUnitId": "aibio:imaging-uni",
+      "previousReferenceHash": "8890eca55464ae69149363d4e2a786456744680ef3dfc63e4f6bc54c625f5c8a",
+      "contentSHA256": "fd9b1b939db5bb6fe974b0f813871f8e2e7d0bcc29c11e18b1796dbc9326fed2",
+      "sourceQueueSHA256": "2d8e66d92b60f981d6d53669636190522469c55e22696cef5bc267ff972382a7",
+      "reason": "旧引用采用了 provenance 中的哈希或不同序列化口径；已改为不可变父输入 content 字段的规范 JSON 哈希。"
+    },
+    {
+      "unitId": "aibio-retry-20261203:sc-scgpt",
+      "parentUnitId": "aibio:sc-scgpt",
+      "previousReferenceHash": "1be3a1dc7d9091908e2994577daf17fa02c342f66fd943af9635feb9e6bf05b8",
+      "contentSHA256": "77ba0b485bab6fbddfed33f4eacec5d5bc0c2d354d3e76ba1921a27fab3cf7b5",
+      "sourceQueueSHA256": "2d8e66d92b60f981d6d53669636190522469c55e22696cef5bc267ff972382a7",
+      "reason": "旧引用采用了 provenance 中的哈希或不同序列化口径；已改为不可变父输入 content 字段的规范 JSON 哈希。"
+    },
+    {
+      "unitId": "aibio-retry-20261203:protein-alphamissense",
+      "parentUnitId": "aibio:protein-alphamissense",
+      "previousReferenceHash": "25bc4c72575fc4778ae654ffb3ab770c18bf54fcb68de67641e61042c8e63928",
+      "contentSHA256": "420e1fdf2ba4f6456acdbe0dc27125e9f6786f4e2b024a04cf38403f71e709c9",
+      "sourceQueueSHA256": "2d8e66d92b60f981d6d53669636190522469c55e22696cef5bc267ff972382a7",
+      "reason": "旧引用采用了 provenance 中的哈希或不同序列化口径；已改为不可变父输入 content 字段的规范 JSON 哈希。"
+    },
+    {
+      "unitId": "aibio-retry-20261203:drug-diffdock",
+      "parentUnitId": "aibio:drug-diffdock",
+      "previousReferenceHash": "8a63d16997382b48d06b42379e6fb84beede4fb251e1bd3cf822d36155b94a1b",
+      "contentSHA256": "072400ac015056417902b5209fd1bf27114aa3dc89e76aa7da55f81346be386c",
+      "sourceQueueSHA256": "2d8e66d92b60f981d6d53669636190522469c55e22696cef5bc267ff972382a7",
+      "reason": "旧引用采用了 provenance 中的哈希或不同序列化口径；已改为不可变父输入 content 字段的规范 JSON 哈希。"
+    },
+    {
+      "unitId": "aibio-retry-20261203:protein-esmfold",
+      "parentUnitId": "aibio:protein-esmfold",
+      "previousReferenceHash": "c12c624bb313d350cd347937afdb1c5242f96655e6f8ece2b68f00ea9a463dd8",
+      "contentSHA256": "f8da792bf7bda82c16ea19b738ba55b33f2fe1a04f9ae3598f1c6d7811abc173",
+      "sourceQueueSHA256": "2d8e66d92b60f981d6d53669636190522469c55e22696cef5bc267ff972382a7",
+      "reason": "旧引用采用了 provenance 中的哈希或不同序列化口径；已改为不可变父输入 content 字段的规范 JSON 哈希。"
+    },
+    {
+      "unitId": "aibio-retry-20261203:gen-extra-1",
+      "parentUnitId": "aibio:gen-extra-1",
+      "previousReferenceHash": "791a1c575a3c52cf302b96154044e29af65b1b8fad407f7fc6aaac26d53cd6a0",
+      "contentSHA256": "58a3869bcde9b2cb3f95c79dd89024d56927f2a253f7515ecb3b46d207d4b3ce",
+      "sourceQueueSHA256": "2d8e66d92b60f981d6d53669636190522469c55e22696cef5bc267ff972382a7",
+      "reason": "旧引用采用了 provenance 中的哈希或不同序列化口径；已改为不可变父输入 content 字段的规范 JSON 哈希。"
+    },
+    {
+      "unitId": "aibio-expansion-update:sc-stlearn",
+      "parentUnitId": "aibio:sc-stlearn",
+      "previousReferenceHash": "770b46b5629535bfc54302a05af78f5897ce7187f083ea529f4d940a9934462a",
+      "contentSHA256": "08e93622858663b5ab33b69a7533080047f39bd9a0160cfbd33ebc6bcff93e74",
+      "sourceQueueSHA256": "d3147f732c5e96700a38b486b003b0ddc71328f4178dc29dc40aad7fdd17078f",
+      "reason": "旧引用采用了 provenance 中的哈希或不同序列化口径；已改为不可变父输入 content 字段的规范 JSON 哈希。"
+    },
+    {
+      "unitId": "aibio-expansion-update:protein-flip",
+      "parentUnitId": "aibio:protein-flip",
+      "previousReferenceHash": "ce1e75c02a99cf9b36f928e3074341dc5a6d761673c80395f287744a11606f24",
+      "contentSHA256": "122bd31eb6d8683362c2a276b32d5e8b1acf27ed2e55870fffb918cb74765412",
+      "sourceQueueSHA256": "d3147f732c5e96700a38b486b003b0ddc71328f4178dc29dc40aad7fdd17078f",
+      "reason": "旧引用采用了 provenance 中的哈希或不同序列化口径；已改为不可变父输入 content 字段的规范 JSON 哈希。"
+    }
+  ]
+}

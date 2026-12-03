@@ -1088,6 +1088,7 @@
       "CSL Behring LLC"
     ],
     "countries": [
+      "AU",
       "US"
     ],
     "target": "凝血因子IX表达",
@@ -1128,6 +1129,16 @@
         "date": "2023-02-20",
         "indication": "欧盟：成年严重或中重度血友病B，无FIX抑制物史。",
         "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/hemgenix"
+      },
+      {
+        "region": "AU",
+        "agency": "TGA",
+        "status": "conditional",
+        "date": "2024-03-19",
+        "dateLabel": "临时ARTG登记日期",
+        "dateNote": "决定日2024-03-15。该次临时登记基于短期数据，持续批准需长期获益确认；本来源不单独证明2026年的延期或实际供应状态。",
+        "indication": "2024年临时登记：无凝血因子IX抑制物病史的成人B型血友病，正接受因子IX预防治疗，或现有/既往有危及生命出血，或有反复严重自发出血。",
+        "url": "https://www.tga.gov.au/resources/prescription-medicines-registrations/hemgenix-csl-behring-australia-pty-ltd"
       }
     ],
     "trialIds": [
@@ -1161,11 +1172,20 @@
         "kind": "paper",
         "date": "2025-12-07",
         "note": "54人自身对照及第7至60月全出血年化率。"
+      },
+      {
+        "title": "TGA HEMGENIX: 临时ARTG登记日期",
+        "url": "https://www.tga.gov.au/resources/prescription-medicines-registrations/hemgenix-csl-behring-australia-pty-ltd",
+        "kind": "regulator",
+        "date": "2024-03-19",
+        "note": "支持该次监管事件的日期、人群和状态；不是当前完整标签或实际供应的证明。"
       }
     ],
     "featured": true,
     "verification": "primary-source",
-    "updatedAt": "2026-12-02"
+    "updatedAt": "2026-12-03",
+    "sourceCheckedAt": "2026-12-03",
+    "evidenceAsOf": "2026-12-02"
   },
   {
     "id": "systemic-lyfgenia",
@@ -4826,6 +4846,7 @@
       "Novartis Gene Therapies, Inc."
     ],
     "countries": [
+      "AU",
       "EU",
       "JP",
       "US"
@@ -4880,6 +4901,26 @@
         "dateNote": "日期为日本首次许可；适应证取本次读取的日本标签，可能包含后续扩展，不表示所有范围在首次日同时获批。",
         "indication": "日本静脉产品：2岁以下，SMN1双等位缺失或变异的SMA，且抗AAV9抗体阴性；晚期疾病的获益和风险需单独判断。不能与2岁以上鞘内产品合并。",
         "url": "https://www.pmda.go.jp/PmdaSearch/saiseiDetail/GeneralList/4900404X1020"
+      },
+      {
+        "region": "AU",
+        "agency": "TGA",
+        "status": "approved",
+        "date": "2021-03-04",
+        "dateLabel": "原ARTG登记事件日期",
+        "dateNote": "TGA决定日为2021-02-24；原年龄条件不沿用到下列2026年扩展事件。",
+        "indication": "2021年原登记：不足9月龄、有症状或症状前的儿科SMA，具有SMN1双等位基因变异及1至3份SMN2拷贝。",
+        "url": "https://www.tga.gov.au/resources/auspmd/zolgensma"
+      },
+      {
+        "region": "AU",
+        "agency": "TGA",
+        "status": "approved",
+        "date": "2026-04-01",
+        "dateLabel": "适应证扩展登记日期",
+        "dateNote": "决定日2026-03-25，登记日4月1日；本事件是静脉用Zolgensma，不与鞘内ITVISMA合并。",
+        "indication": "2026年扩展：儿科5q型脊髓性肌萎缩症，具有SMN1双等位基因变异及不超过3份SMN2拷贝；具体适用条件以该事件所指产品说明书为准。",
+        "url": "https://www.tga.gov.au/resources/prescription-medicines-registrations/zolgensma-novartis-pharmaceuticals-australia-pty-ltd-0"
       }
     ],
     "trialIds": [],
@@ -4918,6 +4959,20 @@
         "kind": "regulator",
         "date": "",
         "note": "区分初始批准和适应证变更；本条仅采用对应产品、对应事件的日期。"
+      },
+      {
+        "title": "TGA ZOLGENSMA: 原ARTG登记事件日期",
+        "url": "https://www.tga.gov.au/resources/auspmd/zolgensma",
+        "kind": "regulator",
+        "date": "2021-03-04",
+        "note": "支持该次监管事件的日期、人群和状态；不是当前完整标签或实际供应的证明。"
+      },
+      {
+        "title": "TGA ZOLGENSMA: 适应证扩展登记日期",
+        "url": "https://www.tga.gov.au/resources/prescription-medicines-registrations/zolgensma-novartis-pharmaceuticals-australia-pty-ltd-0",
+        "kind": "regulator",
+        "date": "2026-04-01",
+        "note": "支持该次监管事件的日期、人群和状态；不是当前完整标签或实际供应的证明。"
       }
     ],
     "featured": true,
@@ -5172,6 +5227,7 @@
       "Janssen Biotech"
     ],
     "countries": [
+      "AU",
       "BR",
       "CN",
       "EU",
@@ -5244,6 +5300,16 @@
         "dateNote": "日期为日本首次许可；适应证取本次读取的日本标签，可能包含后续扩展，不表示所有范围在首次日同时获批。",
         "indication": "日本现行标签：复发/难治多发性骨髓瘤，既往无BCMA CAR-T；至少一线前治包含免疫调节药及蛋白酶体抑制剂，且对来那度胺难治。2026-07-17为适应证变更事件，首次许可仍为2022-09-26。",
         "url": "https://www.pmda.go.jp/PmdaSearch/saiseiDetail/GeneralList/4900X0000171"
+      },
+      {
+        "region": "AU",
+        "agency": "TGA",
+        "status": "approved",
+        "date": "2023-06-05",
+        "dateLabel": "ARTG登记事件日期",
+        "dateNote": "这里记录所引2023年事件的人群，未用其他国家后续线次扩展代替澳大利亚标签。",
+        "indication": "2023年登记：成人复发或难治多发性骨髓瘤，既往至少三线治疗，包含蛋白酶体抑制剂、免疫调节药及抗CD38抗体。",
+        "url": "https://www.tga.gov.au/resources/prescription-medicines-registrations/carvykti-janssen-cilag-pty-ltd"
       }
     ],
     "trialIds": [],
@@ -5303,6 +5369,13 @@
         "kind": "regulator",
         "date": "",
         "note": "区分初始批准和适应证变更；本条仅采用对应产品、对应事件的日期。"
+      },
+      {
+        "title": "TGA CARVYKTI: ARTG登记事件日期",
+        "url": "https://www.tga.gov.au/resources/prescription-medicines-registrations/carvykti-janssen-cilag-pty-ltd",
+        "kind": "regulator",
+        "date": "2023-06-05",
+        "note": "支持该次监管事件的日期、人群和状态；不是当前完整标签或实际供应的证明。"
       }
     ],
     "featured": true,
@@ -5546,6 +5619,7 @@
       "Novartis Pharmaceuticals"
     ],
     "countries": [
+      "AU",
       "BR",
       "EU",
       "JP",
@@ -5618,6 +5692,16 @@
         "dateNote": "日期为日本首次许可；适应证取本次读取的日本标签，可能包含后续扩展，不表示所有范围在首次日同时获批。",
         "indication": "日本标签：≤25岁复发/难治CD19阳性B-ALL，须满足既往化疗或异体移植限定；复发/难治DLBCL，须满足既往化疗及不适合自体移植或移植后复发限定；复发/难治滤泡性淋巴瘤，须满足既往全身治疗限定。三项均要求无既往CD19 CAR-T治疗。完整线次条件见日本标签，不套用美国或欧盟措辞。",
         "url": "https://www.pmda.go.jp/PmdaSearch/saiseiDetail/GeneralList/4900402X1020"
+      },
+      {
+        "region": "AU",
+        "agency": "TGA",
+        "status": "approved",
+        "date": "2018-12-19",
+        "dateLabel": "ARTG登记事件日期",
+        "dateNote": "TGA决定日为2018-12-13；登记日为12月19日。本事件页的人群不能自动代表此后全部标签扩展。",
+        "indication": "2018年该登记涵盖：≤25岁的儿童及青年B细胞前体ALL，难治、移植后复发或第二次及以后复发；成人至少两线全身治疗后的复发或难治DLBCL。不适用于原发中枢神经系统淋巴瘤。",
+        "url": "https://www.tga.gov.au/resources/prescription-medicines-registrations/kymriah-novartis-pharmaceuticals-australia-pty-ltd"
       }
     ],
     "trialIds": [],
@@ -5677,6 +5761,13 @@
         "kind": "regulator",
         "date": "",
         "note": "区分初始批准和适应证变更；本条仅采用对应产品、对应事件的日期。"
+      },
+      {
+        "title": "TGA KYMRIAH: ARTG登记事件日期",
+        "url": "https://www.tga.gov.au/resources/prescription-medicines-registrations/kymriah-novartis-pharmaceuticals-australia-pty-ltd",
+        "kind": "regulator",
+        "date": "2018-12-19",
+        "note": "支持该次监管事件的日期、人群和状态；不是当前完整标签或实际供应的证明。"
       }
     ],
     "featured": true,
@@ -6513,6 +6604,7 @@
       "Spark Therapeutics, Inc."
     ],
     "countries": [
+      "AU",
       "EU",
       "JP",
       "US"
@@ -6564,6 +6656,16 @@
         "dateNote": "日期为日本首次许可；适应证取本次读取的日本标签，可能包含后续扩展，不表示所有范围在首次日同时获批。",
         "indication": "日本标签：RPE65双等位基因变异导致的遗传性视网膜营养不良，并确认保留足够存活的视网膜细胞。",
         "url": "https://www.pmda.go.jp/PmdaSearch/saiseiDetail/GeneralList/4900410X1025"
+      },
+      {
+        "region": "AU",
+        "agency": "TGA",
+        "status": "approved",
+        "date": "2020-08-05",
+        "dateLabel": "ARTG登记事件日期",
+        "dateNote": "TGA决定日为2020-08-04，登记日为8月5日；两者不混称同一天。",
+        "indication": "致病性RPE65双等位基因变异所致遗传性视网膜营养不良，并有由治疗医师判断的足量存活视网膜细胞；变异需由NATA或ILAC认可实验室确认。",
+        "url": "https://www.tga.gov.au/resources/auspmd/luxturna"
       }
     ],
     "trialIds": [],
@@ -6595,6 +6697,13 @@
         "kind": "regulator",
         "date": "",
         "note": "区分初始批准和适应证变更；本条仅采用对应产品、对应事件的日期。"
+      },
+      {
+        "title": "TGA LUXTURNA: ARTG登记事件日期",
+        "url": "https://www.tga.gov.au/resources/auspmd/luxturna",
+        "kind": "regulator",
+        "date": "2020-08-05",
+        "note": "支持该次监管事件的日期、人群和状态；不是当前完整标签或实际供应的证明。"
       }
     ],
     "featured": true,
@@ -23415,6 +23524,7 @@
       "BioVex / Amgen"
     ],
     "countries": [
+      "AU",
       "US"
     ],
     "target": "肿瘤局部破坏与免疫激活",
@@ -23457,6 +23567,16 @@
         "dateNote": "适应证为当前EPAR范围，可能包含首次许可后的扩展；该日期不表示每项适应证同日获批。",
         "indication": "成人不可切除、区域或远处转移黑色素瘤（IIIB、IIIC、IVM1a期），且无骨、脑、肺或其他内脏病变。",
         "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/imlygic"
+      },
+      {
+        "region": "AU",
+        "agency": "TGA",
+        "status": "approved",
+        "date": "2015-12-21",
+        "dateLabel": "ARTG登记事件日期",
+        "dateNote": "TGA批准决定日2015-12-18，ARTG列入日12月21日；记录该历史许可事件，不推断当前供应。",
+        "indication": "2015年登记：作为单药，用于初次手术后仍有不可切除皮肤、皮下或淋巴结病灶的黑色素瘤。",
+        "url": "https://www.tga.gov.au/sites/default/files/auspar-talimogene-laherparepvec-160531.pdf"
       }
     ],
     "trialIds": [],
@@ -23481,6 +23601,13 @@
         "kind": "regulator",
         "date": "",
         "note": "直接核对产品现行适应证与所列地域事件；首次许可日期和后续扩展不混用。"
+      },
+      {
+        "title": "TGA IMLYGIC: ARTG登记事件日期",
+        "url": "https://www.tga.gov.au/sites/default/files/auspar-talimogene-laherparepvec-160531.pdf",
+        "kind": "regulator",
+        "date": "2015-12-21",
+        "note": "支持该次监管事件的日期、人群和状态；不是当前完整标签或实际供应的证明。"
       }
     ],
     "featured": false,
@@ -24774,6 +24901,7 @@
       "Kite Pharma"
     ],
     "countries": [
+      "AU",
       "US"
     ],
     "target": "CD19",
@@ -24817,6 +24945,26 @@
         "dateNote": "适应证为当前EPAR范围，可能包含首次许可后的扩展；该日期不表示每项适应证同日获批。",
         "indication": "成人复发或难治套细胞淋巴瘤，至少两线系统治疗且含BTK抑制剂；26岁及以上复发或难治B细胞前体ALL。",
         "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tecartus"
+      },
+      {
+        "region": "AU",
+        "agency": "TGA",
+        "status": "approved",
+        "date": "2021-07-21",
+        "dateLabel": "ARTG登记事件日期",
+        "dateNote": "此事件对应套细胞淋巴瘤；2022年B-ALL扩展另外列出。",
+        "indication": "2021年登记：复发或难治套细胞淋巴瘤，既往至少两线治疗，包含BTK抑制剂；不适合或不能耐受BTK抑制剂者除外。",
+        "url": "https://www.tga.gov.au/resources/prescription-medicines-registrations/tecartus-gilead-sciences-pty-ltd"
+      },
+      {
+        "region": "AU",
+        "agency": "TGA",
+        "status": "approved",
+        "date": "2022-09-30",
+        "dateLabel": "适应证扩展登记日期",
+        "dateNote": "不将B-ALL扩展日期当作产品首次许可，也不套用套细胞淋巴瘤的治疗线次条件。",
+        "indication": "2022年扩展登记：≥18岁成人复发或难治B细胞急性淋巴细胞白血病。",
+        "url": "https://www.tga.gov.au/resources/prescription-medicines-registrations/tecartus-gilead-sciences-pty-ltd-0"
       }
     ],
     "trialIds": [],
@@ -24834,6 +24982,20 @@
         "kind": "regulator",
         "date": "",
         "note": "直接核对产品现行适应证与所列地域事件；首次许可日期和后续扩展不混用。"
+      },
+      {
+        "title": "TGA TECARTUS: ARTG登记事件日期",
+        "url": "https://www.tga.gov.au/resources/prescription-medicines-registrations/tecartus-gilead-sciences-pty-ltd",
+        "kind": "regulator",
+        "date": "2021-07-21",
+        "note": "支持该次监管事件的日期、人群和状态；不是当前完整标签或实际供应的证明。"
+      },
+      {
+        "title": "TGA TECARTUS: 适应证扩展登记日期",
+        "url": "https://www.tga.gov.au/resources/prescription-medicines-registrations/tecartus-gilead-sciences-pty-ltd-0",
+        "kind": "regulator",
+        "date": "2022-09-30",
+        "note": "支持该次监管事件的日期、人群和状态；不是当前完整标签或实际供应的证明。"
       }
     ],
     "featured": false,
@@ -25323,6 +25485,7 @@
       "复星凯瑞（上海）生物科技有限公司"
     ],
     "countries": [
+      "AU",
       "BR",
       "CN",
       "EU",
@@ -25402,6 +25565,26 @@
         "dateNote": "日期为日本首次许可；适应证取本次读取的日本标签，可能包含后续扩展，不表示所有范围在首次日同时获批。",
         "indication": "日本现行标签：复发/难治大B细胞淋巴瘤，包括DLBCL、原发纵隔大B细胞淋巴瘤、转化型滤泡性淋巴瘤及高级别B细胞淋巴瘤；既往未接受CD19 CAR-T。组织学及前治史结合日本标签所列研究核对。",
         "url": "https://www.pmda.go.jp/PmdaSearch/saiseiDetail/GeneralList/4900405X1024"
+      },
+      {
+        "region": "AU",
+        "agency": "TGA",
+        "status": "approved",
+        "date": "2020-02-11",
+        "dateLabel": "ARTG登记事件日期",
+        "dateNote": "记录2020年该项许可范围；另列2022年的后续登记事件。",
+        "indication": "2020年登记：至少两线全身治疗后的复发或难治大B细胞淋巴瘤，包括DLBCL非特指型、PMBCL、高级别B细胞淋巴瘤及由滤泡淋巴瘤转化的DLBCL；不适用于原发中枢神经系统淋巴瘤。",
+        "url": "https://www.tga.gov.au/resources/prescription-medicines-registrations/yescarta-gilead-sciences-pty-ltd"
+      },
+      {
+        "region": "AU",
+        "agency": "TGA",
+        "status": "approved",
+        "date": "2022-12-12",
+        "dateLabel": "后续登记事件日期",
+        "dateNote": "这是后续事件，不是产品首次获批日期；本页的大B细胞淋巴瘤表述与2020年范围分别保留。",
+        "indication": "2022年后续登记页列复发或难治大B细胞淋巴瘤，以及至少两线全身治疗后的复发或难治滤泡淋巴瘤；不适用于原发中枢神经系统淋巴瘤。",
+        "url": "https://www.tga.gov.au/resources/prescription-medicines-registrations/yescarta-gilead-sciences-pty-ltd-0"
       }
     ],
     "trialIds": [],
@@ -25461,6 +25644,20 @@
         "kind": "regulator",
         "date": "",
         "note": "区分初始批准和适应证变更；本条仅采用对应产品、对应事件的日期。"
+      },
+      {
+        "title": "TGA YESCARTA: ARTG登记事件日期",
+        "url": "https://www.tga.gov.au/resources/prescription-medicines-registrations/yescarta-gilead-sciences-pty-ltd",
+        "kind": "regulator",
+        "date": "2020-02-11",
+        "note": "支持该次监管事件的日期、人群和状态；不是当前完整标签或实际供应的证明。"
+      },
+      {
+        "title": "TGA YESCARTA: 后续登记事件日期",
+        "url": "https://www.tga.gov.au/resources/prescription-medicines-registrations/yescarta-gilead-sciences-pty-ltd-0",
+        "kind": "regulator",
+        "date": "2022-12-12",
+        "note": "支持该次监管事件的日期、人群和状态；不是当前完整标签或实际供应的证明。"
       }
     ],
     "featured": false,

@@ -2077,22 +2077,46 @@
   },
   {
     "id": "curated-reg-29795a666ba1",
-    "name": "Hearticellgram-AMI",
-    "manufacturer": "Pharmicell",
+    "name": "Hearticellgram-AMI（하티셀그램-에이엠아이）",
+    "manufacturer": "파미셀㈜",
     "url": "https://www.mfds.go.kr/eng/brd/m_30/view.do?itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=70957",
-    "agency": "MFDS",
+    "agency": "MFDS / KIDS",
     "region": "KR",
     "listingStatus": "historical",
-    "listedAsOf": "2026-12-02",
-    "sourceUrl": "https://www.mfds.go.kr/eng/brd/m_30/view.do?itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=70957",
-    "sourceScope": "Selected regional sources cited by therapy cards; not a comprehensive national catalog",
-    "statusNote": "历史记录；按来源所列适应证记录，未独立核验供应。此地区为精选补录，并非完整国家目录。",
+    "listedAsOf": "2026-12-03",
+    "sourceUrl": "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf",
+    "sourceScope": "MFDS/KIDS 2024 Adv Bio Focus domestic table, as of 2024-12-31, printed pages 31–32; retrieved 2026-12-03",
+    "statusNote": "官方表资料截至 2024-12-31；本次于 2026-12-03 查阅，不代表 2026 年全部产品或现行许可清单。表内日期不替代更早的首次批准史；2025–2026 变更和当前供应尚未核对。 既有 2011 年首次批准史保留，不以表中 2021-08-26 日期覆盖。",
     "approvalDate": "",
     "indication": "2011年7月批准用于急性心肌梗死后心功能改善；未据本页核验2026年全部变更。",
     "curatedRecordIds": [
       "systemic-hearticellgram"
     ],
-    "additionalIndications": []
+    "additionalIndications": [],
+    "officialName": "하티셀그램-에이엠아이",
+    "sourceRetrievedAt": "2026-12-03",
+    "sourceEvidence": [
+      {
+        "url": "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf",
+        "physicalPdfPage": 17,
+        "printedPages": [
+          32,
+          33
+        ]
+      }
+    ],
+    "catalogAuditCandidateId": "kr-hearticellgram-ami",
+    "sourceAsOf": "2024-12-31",
+    "sourceTableDate": "2021-08-26",
+    "sourceTableDateMeaning": "Date printed in the 2024 framework table; not independently confirmed as first-ever approval",
+    "listingStatusLabel": "2024 年底官方表历史收录",
+    "identityReviewStatus": "matched-existing-therapy",
+    "additionalSources": [
+      {
+        "url": "https://www.mfds.go.kr/eng/brd/m_30/view.do?itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=70957",
+        "scope": "existing historical first-approval source"
+      }
+    ]
   },
   {
     "id": "curated-reg-26d7f5e0c752",
@@ -2116,21 +2140,61 @@
   {
     "id": "curated-reg-828400562bcb",
     "name": "Prochymal：加拿大儿科急性GvHD",
-    "manufacturer": "Mesoblast International Sàrl",
+    "manufacturer": "MESOBLAST INTERNATIONAL SARL",
     "url": "https://health-products.canada.ca/dpd-bdpp/info?code=87195&lang=eng",
     "agency": "Health Canada",
     "region": "CA",
     "listingStatus": "conditional",
-    "listedAsOf": "2026-12-02",
+    "listedAsOf": "2026-12-03",
     "sourceUrl": "https://health-products.canada.ca/dpd-bdpp/info?code=87195&lang=eng",
-    "sourceScope": "Selected regional sources cited by therapy cards; not a comprehensive national catalog",
-    "statusNote": "附条件批准；按来源所列适应证记录，未独立核验供应。此地区为精选补录，并非完整国家目录。",
+    "sourceScope": "Bounded Health Canada DPD brand search; 57 terms checked 2026-12-03; not a complete national CGT catalog",
+    "statusNote": "2026-12-03 查询加拿大 DPD：DIN 02386380：Approved，状态日期 2014-05-02。按 DPD 官方定义，有效 DIN，已完成审评并获准在加拿大销售，但尚未登记为已销售。 这里区分获准销售与已登记销售；状态日期不等于首次批准日期，登记状态也不单独证明当前实际供应。当前加拿大完整适应证与首次 NOC 日期尚未另核，未沿用其他国家标签。 既有 2012-05-17 附条件批准史保留；2014-05-02 仅为本次 DPD 所列状态日期，本次没有重新判定批准条件是否解除。",
     "approvalDate": "2012-05-17",
     "indication": "儿科急性GvHD对全身激素和/或其他免疫抑制剂难治；C/D级可累及任何器官，B级须内脏受累（含胃肠道、肝），不含仅皮肤受累。",
     "curatedRecordIds": [
       "immune-prochymal-ca"
     ],
-    "additionalIndications": []
+    "additionalIndications": [],
+    "officialName": "PROCHYMAL",
+    "sourceRetrievedAt": "2026-12-03",
+    "sourceEvidence": [
+      {
+        "url": "https://health-products.canada.ca/api/drug/drugproduct/?brandname=PROCHYMAL&lang=en&type=json",
+        "sha256": "2a8cb222210ad9cf7b8abe98baaf14c57bbfa4579e8bd0958681a14098b5a056",
+        "bytes": 248,
+        "fetchedAt": "2026-12-03",
+        "status": "read"
+      },
+      {
+        "url": "https://health-products.canada.ca/api/drug/status/?id=87195&lang=en&type=json",
+        "sha256": "574f41c638c9dcd0b95b5afe0f33d3ef34123470543c10b98103eb84f9505e22",
+        "bytes": 159,
+        "fetchedAt": "2026-12-03",
+        "status": "read"
+      }
+    ],
+    "catalogAuditCandidateId": "ca-prochymal",
+    "currentStatusSource": "https://health-products.canada.ca/dpd-bdpp/info?code=87195&lang=eng",
+    "registryRecords": [
+      {
+        "drugCode": 87195,
+        "DIN": "02386380",
+        "manufacturer": "MESOBLAST INTERNATIONAL SARL",
+        "status": "Approved",
+        "statusDate": "2014-05-02",
+        "originalMarketDate": null,
+        "productUrl": "https://health-products.canada.ca/dpd-bdpp/info?code=87195&lang=eng"
+      }
+    ],
+    "statusDate": "2014-05-02",
+    "listingStatusLabel": "DPD 已获准销售（未登记销售）；附条件批准史保留",
+    "dpdStatusOriginal": "Approved",
+    "dpdStatusDefinition": {
+      "english": "refers to an active DIN that has been reviewed and authorized for sale in Canada but has not yet been marketed in Canada.",
+      "chinese": "有效 DIN，已完成审评并获准在加拿大销售，但尚未登记为已销售。",
+      "sourceUrl": "https://produits-sante.canada.ca/api/documentation/dpd-documentation-en.html",
+      "checkedAt": "2026-12-03"
+    }
   },
   {
     "id": "curated-reg-631f9cee55d4",
@@ -2319,5 +2383,1851 @@
       "oncology-zevor"
     ],
     "additionalIndications": []
+  },
+  {
+    "id": "regional-ca-1fc3130b8b68",
+    "name": "ABECMA",
+    "officialName": "ABECMA",
+    "manufacturer": "CELGENE INC",
+    "url": "https://health-products.canada.ca/dpd-bdpp/info?code=100557&lang=eng",
+    "agency": "Health Canada",
+    "region": "CA",
+    "listingStatus": "historical",
+    "listedAsOf": "2026-12-03",
+    "sourceRetrievedAt": "2026-12-03",
+    "sourceUrl": "https://health-products.canada.ca/dpd-bdpp/info?code=100557&lang=eng",
+    "sourceScope": "Bounded Health Canada DPD brand search; 57 terms checked 2026-12-03; not a complete national CGT catalog",
+    "statusNote": "2026-12-03 查询加拿大 DPD：DIN 02516233：Cancelled Pre Market，状态日期 2023-11-14。按 DPD 官方定义，DIN 在该产品首次销售之前已取消。 这里区分获准销售与已登记销售；状态日期不等于首次批准日期，登记状态也不单独证明当前实际供应。当前加拿大完整适应证与首次 NOC 日期尚未另核，未沿用其他国家标签。",
+    "approvalDate": "",
+    "indication": "",
+    "curatedRecordIds": [
+      "oncology-abecma"
+    ],
+    "additionalIndications": [],
+    "sourceEvidence": [
+      {
+        "url": "https://health-products.canada.ca/api/drug/drugproduct/?brandname=ABECMA&lang=en&type=json",
+        "sha256": "081c543d11af444d10c80628ce8f52760280fd47dcef6419018afa8522aa7cc9",
+        "bytes": 229,
+        "fetchedAt": "2026-12-03",
+        "status": "read"
+      },
+      {
+        "url": "https://health-products.canada.ca/api/drug/status/?id=100557&lang=en&type=json",
+        "sha256": "0b5cc4c7b33d0fe47a7515bea3b3652a52879441cc7483030f4cf74b1ca9f8ff",
+        "bytes": 172,
+        "fetchedAt": "2026-12-03",
+        "status": "read"
+      }
+    ],
+    "catalogAuditCandidateId": "ca-abecma",
+    "currentStatusSource": "https://health-products.canada.ca/dpd-bdpp/info?code=100557&lang=eng",
+    "registryRecords": [
+      {
+        "drugCode": 100557,
+        "DIN": "02516233",
+        "manufacturer": "CELGENE INC",
+        "status": "Cancelled Pre Market",
+        "statusDate": "2023-11-14",
+        "originalMarketDate": null,
+        "productUrl": "https://health-products.canada.ca/dpd-bdpp/info?code=100557&lang=eng"
+      }
+    ],
+    "statusDate": "2023-11-14",
+    "listingStatusLabel": "DPD 首次销售前取消 DIN（历史）",
+    "dpdStatusOriginal": "Cancelled Pre Market",
+    "dpdStatusDefinition": {
+      "english": "refers to a DIN that is cancelled before it was ever marketed in Canada.",
+      "chinese": "DIN 在该产品首次销售之前已取消。",
+      "sourceUrl": "https://produits-sante.canada.ca/api/documentation/dpd-documentation-en.html",
+      "checkedAt": "2026-12-03"
+    }
+  },
+  {
+    "id": "regional-ca-ed314d8859d6",
+    "name": "ADSTILADRIN",
+    "officialName": "ADSTILADRIN",
+    "manufacturer": "FERRING INC",
+    "url": "https://health-products.canada.ca/dpd-bdpp/info?code=106917&lang=eng",
+    "agency": "Health Canada",
+    "region": "CA",
+    "listingStatus": "approved",
+    "listedAsOf": "2026-12-03",
+    "sourceRetrievedAt": "2026-12-03",
+    "sourceUrl": "https://health-products.canada.ca/dpd-bdpp/info?code=106917&lang=eng",
+    "sourceScope": "Bounded Health Canada DPD brand search; 57 terms checked 2026-12-03; not a complete national CGT catalog",
+    "statusNote": "2026-12-03 查询加拿大 DPD：DIN 02566680：Approved，状态日期 2026-03-16。按 DPD 官方定义，有效 DIN，已完成审评并获准在加拿大销售，但尚未登记为已销售。 这里区分获准销售与已登记销售；状态日期不等于首次批准日期，登记状态也不单独证明当前实际供应。当前加拿大完整适应证与首次 NOC 日期尚未另核，未沿用其他国家标签。",
+    "approvalDate": "",
+    "indication": "",
+    "curatedRecordIds": [
+      "oncology-adstiladrin"
+    ],
+    "additionalIndications": [],
+    "sourceEvidence": [
+      {
+        "url": "https://health-products.canada.ca/api/drug/drugproduct/?brandname=ADSTILADRIN&lang=en&type=json",
+        "sha256": "7d91803b448088d89e7440ec0cbfc9e2e54c79fac80cee45bcfe2211bae536cc",
+        "bytes": 250,
+        "fetchedAt": "2026-12-03",
+        "status": "read"
+      },
+      {
+        "url": "https://health-products.canada.ca/api/drug/status/?id=106917&lang=en&type=json",
+        "sha256": "0efe6c2dc476a75c16ca8476526a704ed6a1c4e4b2796000dddbcb6a8b53b25e",
+        "bytes": 160,
+        "fetchedAt": "2026-12-03",
+        "status": "read"
+      }
+    ],
+    "catalogAuditCandidateId": "ca-adstiladrin",
+    "currentStatusSource": "https://health-products.canada.ca/dpd-bdpp/info?code=106917&lang=eng",
+    "registryRecords": [
+      {
+        "drugCode": 106917,
+        "DIN": "02566680",
+        "manufacturer": "FERRING INC",
+        "status": "Approved",
+        "statusDate": "2026-03-16",
+        "originalMarketDate": null,
+        "productUrl": "https://health-products.canada.ca/dpd-bdpp/info?code=106917&lang=eng"
+      }
+    ],
+    "statusDate": "2026-03-16",
+    "listingStatusLabel": "DPD 已获准销售（未登记销售）",
+    "dpdStatusOriginal": "Approved",
+    "dpdStatusDefinition": {
+      "english": "refers to an active DIN that has been reviewed and authorized for sale in Canada but has not yet been marketed in Canada.",
+      "chinese": "有效 DIN，已完成审评并获准在加拿大销售，但尚未登记为已销售。",
+      "sourceUrl": "https://produits-sante.canada.ca/api/documentation/dpd-documentation-en.html",
+      "checkedAt": "2026-12-03"
+    }
+  },
+  {
+    "id": "regional-ca-ac98674ea496",
+    "name": "AMTAGVI",
+    "officialName": "AMTAGVI",
+    "manufacturer": "IOVANCE BIOTHERAPEUTICS, INC.",
+    "url": "https://health-products.canada.ca/dpd-bdpp/info?code=106331&lang=eng",
+    "agency": "Health Canada",
+    "region": "CA",
+    "listingStatus": "approved",
+    "listedAsOf": "2026-12-03",
+    "sourceRetrievedAt": "2026-12-03",
+    "sourceUrl": "https://health-products.canada.ca/dpd-bdpp/info?code=106331&lang=eng",
+    "sourceScope": "Bounded Health Canada DPD brand search; 57 terms checked 2026-12-03; not a complete national CGT catalog",
+    "statusNote": "2026-12-03 查询加拿大 DPD：DIN 02560232：Approved，状态日期 2025-08-15。按 DPD 官方定义，有效 DIN，已完成审评并获准在加拿大销售，但尚未登记为已销售。 这里区分获准销售与已登记销售；状态日期不等于首次批准日期，登记状态也不单独证明当前实际供应。当前加拿大完整适应证与首次 NOC 日期尚未另核，未沿用其他国家标签。",
+    "approvalDate": "",
+    "indication": "",
+    "curatedRecordIds": [
+      "oncology-amtagvi"
+    ],
+    "additionalIndications": [],
+    "sourceEvidence": [
+      {
+        "url": "https://health-products.canada.ca/api/drug/drugproduct/?brandname=AMTAGVI&lang=en&type=json",
+        "sha256": "99ceaf1d32dc26733bb48d0d102cfa1aa9c0e496c134e7c04526f4e180d51eec",
+        "bytes": 248,
+        "fetchedAt": "2026-12-03",
+        "status": "read"
+      },
+      {
+        "url": "https://health-products.canada.ca/api/drug/status/?id=106331&lang=en&type=json",
+        "sha256": "9ebbd80906710bdedd9fcdcc579352fa7f3486e50ebf4ad68d1a877c826d9722",
+        "bytes": 160,
+        "fetchedAt": "2026-12-03",
+        "status": "read"
+      }
+    ],
+    "catalogAuditCandidateId": "ca-amtagvi",
+    "currentStatusSource": "https://health-products.canada.ca/dpd-bdpp/info?code=106331&lang=eng",
+    "registryRecords": [
+      {
+        "drugCode": 106331,
+        "DIN": "02560232",
+        "manufacturer": "IOVANCE BIOTHERAPEUTICS, INC.",
+        "status": "Approved",
+        "statusDate": "2025-08-15",
+        "originalMarketDate": null,
+        "productUrl": "https://health-products.canada.ca/dpd-bdpp/info?code=106331&lang=eng"
+      }
+    ],
+    "statusDate": "2025-08-15",
+    "listingStatusLabel": "DPD 已获准销售（未登记销售）",
+    "dpdStatusOriginal": "Approved",
+    "dpdStatusDefinition": {
+      "english": "refers to an active DIN that has been reviewed and authorized for sale in Canada but has not yet been marketed in Canada.",
+      "chinese": "有效 DIN，已完成审评并获准在加拿大销售，但尚未登记为已销售。",
+      "sourceUrl": "https://produits-sante.canada.ca/api/documentation/dpd-documentation-en.html",
+      "checkedAt": "2026-12-03"
+    }
+  },
+  {
+    "id": "regional-ca-aa71bd422e40",
+    "name": "BEQVEZ",
+    "officialName": "BEQVEZ",
+    "manufacturer": "PFIZER CANADA ULC",
+    "url": "https://health-products.canada.ca/dpd-bdpp/info?code=103268&lang=eng",
+    "agency": "Health Canada",
+    "region": "CA",
+    "listingStatus": "historical",
+    "listedAsOf": "2026-12-03",
+    "sourceRetrievedAt": "2026-12-03",
+    "sourceUrl": "https://health-products.canada.ca/dpd-bdpp/info?code=103268&lang=eng",
+    "sourceScope": "Bounded Health Canada DPD brand search; 57 terms checked 2026-12-03; not a complete national CGT catalog",
+    "statusNote": "2026-12-03 查询加拿大 DPD：DIN 02544156：Cancelled Pre Market，状态日期 2025-06-10。按 DPD 官方定义，DIN 在该产品首次销售之前已取消。 这里区分获准销售与已登记销售；状态日期不等于首次批准日期，登记状态也不单独证明当前实际供应。当前加拿大完整适应证与首次 NOC 日期尚未另核，未沿用其他国家标签。",
+    "approvalDate": "",
+    "indication": "",
+    "curatedRecordIds": [
+      "systemic-beqvez"
+    ],
+    "additionalIndications": [],
+    "sourceEvidence": [
+      {
+        "url": "https://health-products.canada.ca/api/drug/drugproduct/?brandname=BEQVEZ&lang=en&type=json",
+        "sha256": "8b7c1dee8ebef9cea28eadf2cf78b9e14491a648b4b25834a7d6e2a7b159ea6c",
+        "bytes": 251,
+        "fetchedAt": "2026-12-03",
+        "status": "read"
+      },
+      {
+        "url": "https://health-products.canada.ca/api/drug/status/?id=103268&lang=en&type=json",
+        "sha256": "daf489f84ed5fc568065b646353d7214ba95a00ff5bc4ab2be8c54d20c6db28f",
+        "bytes": 172,
+        "fetchedAt": "2026-12-03",
+        "status": "read"
+      }
+    ],
+    "catalogAuditCandidateId": "ca-beqvez",
+    "currentStatusSource": "https://health-products.canada.ca/dpd-bdpp/info?code=103268&lang=eng",
+    "registryRecords": [
+      {
+        "drugCode": 103268,
+        "DIN": "02544156",
+        "manufacturer": "PFIZER CANADA ULC",
+        "status": "Cancelled Pre Market",
+        "statusDate": "2025-06-10",
+        "originalMarketDate": null,
+        "productUrl": "https://health-products.canada.ca/dpd-bdpp/info?code=103268&lang=eng"
+      }
+    ],
+    "statusDate": "2025-06-10",
+    "listingStatusLabel": "DPD 首次销售前取消 DIN（历史）",
+    "dpdStatusOriginal": "Cancelled Pre Market",
+    "dpdStatusDefinition": {
+      "english": "refers to a DIN that is cancelled before it was ever marketed in Canada.",
+      "chinese": "DIN 在该产品首次销售之前已取消。",
+      "sourceUrl": "https://produits-sante.canada.ca/api/documentation/dpd-documentation-en.html",
+      "checkedAt": "2026-12-03"
+    }
+  },
+  {
+    "id": "regional-ca-d818daa9aca9",
+    "name": "BREYANZI",
+    "officialName": "BREYANZI",
+    "manufacturer": "BRISTOL-MYERS SQUIBB CANADA",
+    "url": "https://health-products.canada.ca/dpd-bdpp/info?code=101618&lang=eng",
+    "agency": "Health Canada",
+    "region": "CA",
+    "listingStatus": "approved",
+    "listedAsOf": "2026-12-03",
+    "sourceRetrievedAt": "2026-12-03",
+    "sourceUrl": "https://health-products.canada.ca/dpd-bdpp/info?code=101618&lang=eng",
+    "sourceScope": "Bounded Health Canada DPD brand search; 57 terms checked 2026-12-03; not a complete national CGT catalog",
+    "statusNote": "2026-12-03 查询加拿大 DPD：DIN 02527138：Marketed，状态日期 2024-11-19。按 DPD 官方定义，有效 DIN，DPD 登记为当前在加拿大销售。 这里区分获准销售与已登记销售；状态日期不等于首次批准日期，登记状态也不单独证明当前实际供应。当前加拿大完整适应证与首次 NOC 日期尚未另核，未沿用其他国家标签。",
+    "approvalDate": "",
+    "indication": "",
+    "curatedRecordIds": [
+      "oncology-breyanzi"
+    ],
+    "additionalIndications": [],
+    "sourceEvidence": [
+      {
+        "url": "https://health-products.canada.ca/api/drug/drugproduct/?brandname=BREYANZI&lang=en&type=json",
+        "sha256": "7ef1a0cf44804634f56cfac78088afa442e4c128d64e1b6355d1b5032c7c458c",
+        "bytes": 338,
+        "fetchedAt": "2026-12-03",
+        "status": "read"
+      },
+      {
+        "url": "https://health-products.canada.ca/api/drug/status/?id=101618&lang=en&type=json",
+        "sha256": "868a86d4f79ad74ca8a3a3b4adfd71f79844b7b03c9d1aa8868a99d770e1d294",
+        "bytes": 168,
+        "fetchedAt": "2026-12-03",
+        "status": "read"
+      }
+    ],
+    "catalogAuditCandidateId": "ca-breyanzi",
+    "currentStatusSource": "https://health-products.canada.ca/dpd-bdpp/info?code=101618&lang=eng",
+    "registryRecords": [
+      {
+        "drugCode": 101618,
+        "DIN": "02527138",
+        "manufacturer": "BRISTOL-MYERS SQUIBB CANADA",
+        "status": "Marketed",
+        "statusDate": "2024-11-19",
+        "originalMarketDate": "2024-11-19",
+        "productUrl": "https://health-products.canada.ca/dpd-bdpp/info?code=101618&lang=eng"
+      }
+    ],
+    "statusDate": "2024-11-19",
+    "listingStatusLabel": "DPD 已登记销售（实际供应另核）",
+    "dpdStatusOriginal": "Marketed",
+    "dpdStatusDefinition": {
+      "english": "refers to an active DIN that is currently being sold in Canada.",
+      "chinese": "有效 DIN，DPD 登记为当前在加拿大销售。",
+      "sourceUrl": "https://produits-sante.canada.ca/api/documentation/dpd-documentation-en.html",
+      "checkedAt": "2026-12-03"
+    }
+  },
+  {
+    "id": "regional-ca-a1eaaa3363e8",
+    "name": "CARVYKTI",
+    "officialName": "CARVYKTI",
+    "manufacturer": "JANSSEN INC",
+    "url": "https://health-products.canada.ca/dpd-bdpp/info?code=102410&lang=eng",
+    "agency": "Health Canada",
+    "region": "CA",
+    "listingStatus": "approved",
+    "listedAsOf": "2026-12-03",
+    "sourceRetrievedAt": "2026-12-03",
+    "sourceUrl": "https://health-products.canada.ca/dpd-bdpp/info?code=102410&lang=eng",
+    "sourceScope": "Bounded Health Canada DPD brand search; 57 terms checked 2026-12-03; not a complete national CGT catalog",
+    "statusNote": "2026-12-03 查询加拿大 DPD：DIN 02535270：Approved，状态日期 2023-02-09。按 DPD 官方定义，有效 DIN，已完成审评并获准在加拿大销售，但尚未登记为已销售。 这里区分获准销售与已登记销售；状态日期不等于首次批准日期，登记状态也不单独证明当前实际供应。当前加拿大完整适应证与首次 NOC 日期尚未另核，未沿用其他国家标签。",
+    "approvalDate": "",
+    "indication": "",
+    "curatedRecordIds": [
+      "oncology-carvykti"
+    ],
+    "additionalIndications": [],
+    "sourceEvidence": [
+      {
+        "url": "https://health-products.canada.ca/api/drug/drugproduct/?brandname=CARVYKTI&lang=en&type=json",
+        "sha256": "4158794db52635c8094d4bd841848aad100ff1143260e0446c5ee439578356af",
+        "bytes": 245,
+        "fetchedAt": "2026-12-03",
+        "status": "read"
+      },
+      {
+        "url": "https://health-products.canada.ca/api/drug/status/?id=102410&lang=en&type=json",
+        "sha256": "112601cce75fa390b19d701c33aae53740e87226656d284a7eaf0dd7414e1470",
+        "bytes": 160,
+        "fetchedAt": "2026-12-03",
+        "status": "read"
+      }
+    ],
+    "catalogAuditCandidateId": "ca-carvykti",
+    "currentStatusSource": "https://health-products.canada.ca/dpd-bdpp/info?code=102410&lang=eng",
+    "registryRecords": [
+      {
+        "drugCode": 102410,
+        "DIN": "02535270",
+        "manufacturer": "JANSSEN INC",
+        "status": "Approved",
+        "statusDate": "2023-02-09",
+        "originalMarketDate": null,
+        "productUrl": "https://health-products.canada.ca/dpd-bdpp/info?code=102410&lang=eng"
+      }
+    ],
+    "statusDate": "2023-02-09",
+    "listingStatusLabel": "DPD 已获准销售（未登记销售）",
+    "dpdStatusOriginal": "Approved",
+    "dpdStatusDefinition": {
+      "english": "refers to an active DIN that has been reviewed and authorized for sale in Canada but has not yet been marketed in Canada.",
+      "chinese": "有效 DIN，已完成审评并获准在加拿大销售，但尚未登记为已销售。",
+      "sourceUrl": "https://produits-sante.canada.ca/api/documentation/dpd-documentation-en.html",
+      "checkedAt": "2026-12-03"
+    }
+  },
+  {
+    "id": "regional-ca-c5fda3cb7cd5",
+    "name": "CASGEVY",
+    "officialName": "CASGEVY",
+    "manufacturer": "VERTEX PHARMACEUTICALS (CANADA) INCORPORATED",
+    "url": "https://health-products.canada.ca/dpd-bdpp/info?code=104074&lang=eng",
+    "agency": "Health Canada",
+    "region": "CA",
+    "listingStatus": "approved",
+    "listedAsOf": "2026-12-03",
+    "sourceRetrievedAt": "2026-12-03",
+    "sourceUrl": "https://health-products.canada.ca/dpd-bdpp/info?code=104074&lang=eng",
+    "sourceScope": "Bounded Health Canada DPD brand search; 57 terms checked 2026-12-03; not a complete national CGT catalog",
+    "statusNote": "2026-12-03 查询加拿大 DPD：DIN 02552043：Approved，状态日期 2024-09-23。按 DPD 官方定义，有效 DIN，已完成审评并获准在加拿大销售，但尚未登记为已销售。 这里区分获准销售与已登记销售；状态日期不等于首次批准日期，登记状态也不单独证明当前实际供应。当前加拿大完整适应证与首次 NOC 日期尚未另核，未沿用其他国家标签。",
+    "approvalDate": "",
+    "indication": "",
+    "curatedRecordIds": [
+      "systemic-casgevy"
+    ],
+    "additionalIndications": [],
+    "sourceEvidence": [
+      {
+        "url": "https://health-products.canada.ca/api/drug/drugproduct/?brandname=CASGEVY&lang=en&type=json",
+        "sha256": "7711a0456a9c35b3816049ac9a9cbf75ec7fcee773b94d241a766ec2788b3a42",
+        "bytes": 263,
+        "fetchedAt": "2026-12-03",
+        "status": "read"
+      },
+      {
+        "url": "https://health-products.canada.ca/api/drug/status/?id=104074&lang=en&type=json",
+        "sha256": "9204b967be9aae5ba98076c5e8c12ddd259de36ed0bae38dd9fa26628b7b7e08",
+        "bytes": 160,
+        "fetchedAt": "2026-12-03",
+        "status": "read"
+      }
+    ],
+    "catalogAuditCandidateId": "ca-casgevy",
+    "currentStatusSource": "https://health-products.canada.ca/dpd-bdpp/info?code=104074&lang=eng",
+    "registryRecords": [
+      {
+        "drugCode": 104074,
+        "DIN": "02552043",
+        "manufacturer": "VERTEX PHARMACEUTICALS (CANADA) INCORPORATED",
+        "status": "Approved",
+        "statusDate": "2024-09-23",
+        "originalMarketDate": null,
+        "productUrl": "https://health-products.canada.ca/dpd-bdpp/info?code=104074&lang=eng"
+      }
+    ],
+    "statusDate": "2024-09-23",
+    "listingStatusLabel": "DPD 已获准销售（未登记销售）",
+    "dpdStatusOriginal": "Approved",
+    "dpdStatusDefinition": {
+      "english": "refers to an active DIN that has been reviewed and authorized for sale in Canada but has not yet been marketed in Canada.",
+      "chinese": "有效 DIN，已完成审评并获准在加拿大销售，但尚未登记为已销售。",
+      "sourceUrl": "https://produits-sante.canada.ca/api/documentation/dpd-documentation-en.html",
+      "checkedAt": "2026-12-03"
+    }
+  },
+  {
+    "id": "regional-ca-2396836fc57d",
+    "name": "HEMGENIX",
+    "officialName": "HEMGENIX",
+    "manufacturer": "CSL BEHRING CANADA INC",
+    "url": "https://health-products.canada.ca/dpd-bdpp/info?code=103109&lang=eng",
+    "agency": "Health Canada",
+    "region": "CA",
+    "listingStatus": "approved",
+    "listedAsOf": "2026-12-03",
+    "sourceRetrievedAt": "2026-12-03",
+    "sourceUrl": "https://health-products.canada.ca/dpd-bdpp/info?code=103109&lang=eng",
+    "sourceScope": "Bounded Health Canada DPD brand search; 57 terms checked 2026-12-03; not a complete national CGT catalog",
+    "statusNote": "2026-12-03 查询加拿大 DPD：DIN 02542560：Marketed，状态日期 2026-05-13。按 DPD 官方定义，有效 DIN，DPD 登记为当前在加拿大销售。 这里区分获准销售与已登记销售；状态日期不等于首次批准日期，登记状态也不单独证明当前实际供应。当前加拿大完整适应证与首次 NOC 日期尚未另核，未沿用其他国家标签。",
+    "approvalDate": "",
+    "indication": "",
+    "curatedRecordIds": [
+      "systemic-hemgenix"
+    ],
+    "additionalIndications": [],
+    "sourceEvidence": [
+      {
+        "url": "https://health-products.canada.ca/api/drug/drugproduct/?brandname=HEMGENIX&lang=en&type=json",
+        "sha256": "674d0ccd9e75733ed436cbc7d05f72fc40be98edd4103f7f0d8fc686a375fb6c",
+        "bytes": 242,
+        "fetchedAt": "2026-12-03",
+        "status": "read"
+      },
+      {
+        "url": "https://health-products.canada.ca/api/drug/status/?id=103109&lang=en&type=json",
+        "sha256": "68a4c053b08eb354237a5e76d4d11ed5f6dd2a6303e114504db7886c4864738d",
+        "bytes": 168,
+        "fetchedAt": "2026-12-03",
+        "status": "read"
+      }
+    ],
+    "catalogAuditCandidateId": "ca-hemgenix",
+    "currentStatusSource": "https://health-products.canada.ca/dpd-bdpp/info?code=103109&lang=eng",
+    "registryRecords": [
+      {
+        "drugCode": 103109,
+        "DIN": "02542560",
+        "manufacturer": "CSL BEHRING CANADA INC",
+        "status": "Marketed",
+        "statusDate": "2026-05-13",
+        "originalMarketDate": "2026-05-13",
+        "productUrl": "https://health-products.canada.ca/dpd-bdpp/info?code=103109&lang=eng"
+      }
+    ],
+    "statusDate": "2026-05-13",
+    "listingStatusLabel": "DPD 已登记销售（实际供应另核）",
+    "dpdStatusOriginal": "Marketed",
+    "dpdStatusDefinition": {
+      "english": "refers to an active DIN that is currently being sold in Canada.",
+      "chinese": "有效 DIN，DPD 登记为当前在加拿大销售。",
+      "sourceUrl": "https://produits-sante.canada.ca/api/documentation/dpd-documentation-en.html",
+      "checkedAt": "2026-12-03"
+    }
+  },
+  {
+    "id": "regional-ca-89d9a9f3cada",
+    "name": "KYMRIAH",
+    "officialName": "KYMRIAH",
+    "manufacturer": "NOVARTIS PHARMACEUTICALS CANADA INC",
+    "url": "https://health-products.canada.ca/dpd-bdpp/info?code=97104&lang=eng",
+    "agency": "Health Canada",
+    "region": "CA",
+    "listingStatus": "approved",
+    "listedAsOf": "2026-12-03",
+    "sourceRetrievedAt": "2026-12-03",
+    "sourceUrl": "https://health-products.canada.ca/dpd-bdpp/info?code=97104&lang=eng",
+    "sourceScope": "Bounded Health Canada DPD brand search; 57 terms checked 2026-12-03; not a complete national CGT catalog",
+    "statusNote": "2026-12-03 查询加拿大 DPD：DIN 02480514：Marketed，状态日期 2019-05-24。按 DPD 官方定义，有效 DIN，DPD 登记为当前在加拿大销售。 这里区分获准销售与已登记销售；状态日期不等于首次批准日期，登记状态也不单独证明当前实际供应。当前加拿大完整适应证与首次 NOC 日期尚未另核，未沿用其他国家标签。",
+    "approvalDate": "",
+    "indication": "",
+    "curatedRecordIds": [
+      "oncology-kymriah"
+    ],
+    "additionalIndications": [],
+    "sourceEvidence": [
+      {
+        "url": "https://health-products.canada.ca/api/drug/drugproduct/?brandname=KYMRIAH&lang=en&type=json",
+        "sha256": "fca6d9c99b96da4f78425668a282b343d12d89b514f4ac59e9e5394bdb34d9cf",
+        "bytes": 253,
+        "fetchedAt": "2026-12-03",
+        "status": "read"
+      },
+      {
+        "url": "https://health-products.canada.ca/api/drug/status/?id=97104&lang=en&type=json",
+        "sha256": "da549e2313bf612adbe7b6c958dc9d8ecac5d9328624bee26645a39b3a4ade70",
+        "bytes": 167,
+        "fetchedAt": "2026-12-03",
+        "status": "read"
+      }
+    ],
+    "catalogAuditCandidateId": "ca-kymriah",
+    "currentStatusSource": "https://health-products.canada.ca/dpd-bdpp/info?code=97104&lang=eng",
+    "registryRecords": [
+      {
+        "drugCode": 97104,
+        "DIN": "02480514",
+        "manufacturer": "NOVARTIS PHARMACEUTICALS CANADA INC",
+        "status": "Marketed",
+        "statusDate": "2019-05-24",
+        "originalMarketDate": "2019-05-24",
+        "productUrl": "https://health-products.canada.ca/dpd-bdpp/info?code=97104&lang=eng"
+      }
+    ],
+    "statusDate": "2019-05-24",
+    "listingStatusLabel": "DPD 已登记销售（实际供应另核）",
+    "dpdStatusOriginal": "Marketed",
+    "dpdStatusDefinition": {
+      "english": "refers to an active DIN that is currently being sold in Canada.",
+      "chinese": "有效 DIN，DPD 登记为当前在加拿大销售。",
+      "sourceUrl": "https://produits-sante.canada.ca/api/documentation/dpd-documentation-en.html",
+      "checkedAt": "2026-12-03"
+    }
+  },
+  {
+    "id": "regional-ca-ef3f655d7871",
+    "name": "LUXTURNA",
+    "officialName": "LUXTURNA",
+    "manufacturer": "NOVARTIS PHARMACEUTICALS CANADA INC",
+    "url": "https://health-products.canada.ca/dpd-bdpp/info?code=99512&lang=eng",
+    "agency": "Health Canada",
+    "region": "CA",
+    "listingStatus": "approved",
+    "listedAsOf": "2026-12-03",
+    "sourceRetrievedAt": "2026-12-03",
+    "sourceUrl": "https://health-products.canada.ca/dpd-bdpp/info?code=99512&lang=eng",
+    "sourceScope": "Bounded Health Canada DPD brand search; 57 terms checked 2026-12-03; not a complete national CGT catalog",
+    "statusNote": "2026-12-03 查询加拿大 DPD：DIN 02505851：Marketed，状态日期 2022-03-14。按 DPD 官方定义，有效 DIN，DPD 登记为当前在加拿大销售。 这里区分获准销售与已登记销售；状态日期不等于首次批准日期，登记状态也不单独证明当前实际供应。当前加拿大完整适应证与首次 NOC 日期尚未另核，未沿用其他国家标签。",
+    "approvalDate": "",
+    "indication": "",
+    "curatedRecordIds": [
+      "neuro-approved-luxturna"
+    ],
+    "additionalIndications": [],
+    "sourceEvidence": [
+      {
+        "url": "https://health-products.canada.ca/api/drug/drugproduct/?brandname=LUXTURNA&lang=en&type=json",
+        "sha256": "c18883cfa2686167256d6eaa0bf518fe20d5960075119999a46d131279a919fd",
+        "bytes": 254,
+        "fetchedAt": "2026-12-03",
+        "status": "read"
+      },
+      {
+        "url": "https://health-products.canada.ca/api/drug/status/?id=99512&lang=en&type=json",
+        "sha256": "2ba86b42a6c69de9405e9dce9094dfb8356f75a3029e1c1670c2735d8a8c2937",
+        "bytes": 167,
+        "fetchedAt": "2026-12-03",
+        "status": "read"
+      }
+    ],
+    "catalogAuditCandidateId": "ca-luxturna",
+    "currentStatusSource": "https://health-products.canada.ca/dpd-bdpp/info?code=99512&lang=eng",
+    "registryRecords": [
+      {
+        "drugCode": 99512,
+        "DIN": "02505851",
+        "manufacturer": "NOVARTIS PHARMACEUTICALS CANADA INC",
+        "status": "Marketed",
+        "statusDate": "2022-03-14",
+        "originalMarketDate": "2022-03-14",
+        "productUrl": "https://health-products.canada.ca/dpd-bdpp/info?code=99512&lang=eng"
+      }
+    ],
+    "statusDate": "2022-03-14",
+    "listingStatusLabel": "DPD 已登记销售（实际供应另核）",
+    "dpdStatusOriginal": "Marketed",
+    "dpdStatusDefinition": {
+      "english": "refers to an active DIN that is currently being sold in Canada.",
+      "chinese": "有效 DIN，DPD 登记为当前在加拿大销售。",
+      "sourceUrl": "https://produits-sante.canada.ca/api/documentation/dpd-documentation-en.html",
+      "checkedAt": "2026-12-03"
+    }
+  },
+  {
+    "id": "regional-ca-49dc46355c4d",
+    "name": "TECARTUS",
+    "officialName": "TECARTUS",
+    "manufacturer": "GILEAD SCIENCES CANADA INC",
+    "url": "https://health-products.canada.ca/dpd-bdpp/info?code=100600&lang=eng",
+    "agency": "Health Canada",
+    "region": "CA",
+    "listingStatus": "approved",
+    "listedAsOf": "2026-12-03",
+    "sourceRetrievedAt": "2026-12-03",
+    "sourceUrl": "https://health-products.canada.ca/dpd-bdpp/info?code=100600&lang=eng",
+    "sourceScope": "Bounded Health Canada DPD brand search; 57 terms checked 2026-12-03; not a complete national CGT catalog",
+    "statusNote": "2026-12-03 查询加拿大 DPD：DIN 02516667：Marketed，状态日期 2021-12-16；DIN 02532719：Marketed，状态日期 2023-12-15。按 DPD 官方定义，有效 DIN，DPD 登记为当前在加拿大销售。 这里区分获准销售与已登记销售；状态日期不等于首次批准日期，登记状态也不单独证明当前实际供应。当前加拿大完整适应证与首次 NOC 日期尚未另核，未沿用其他国家标签。",
+    "approvalDate": "",
+    "indication": "",
+    "curatedRecordIds": [
+      "oncology-tecartus"
+    ],
+    "additionalIndications": [],
+    "sourceEvidence": [
+      {
+        "url": "https://health-products.canada.ca/api/drug/drugproduct/?brandname=TECARTUS&lang=en&type=json",
+        "sha256": "371eb814ab5ca8e86e0cb155e80c116aa94d4328cd2a960f3db4b9393c266a03",
+        "bytes": 491,
+        "fetchedAt": "2026-12-03",
+        "status": "read"
+      },
+      {
+        "url": "https://health-products.canada.ca/api/drug/status/?id=100600&lang=en&type=json",
+        "sha256": "ab744c1092c3785011e43847976d88bc8ffc0be7cf3cd48af843da4d1297ec56",
+        "bytes": 168,
+        "fetchedAt": "2026-12-03",
+        "status": "read"
+      },
+      {
+        "url": "https://health-products.canada.ca/api/drug/status/?id=102173&lang=en&type=json",
+        "sha256": "fe0379bf65c65a5889cd465d0cc20f6114b9cd40e5511431253379a0937dcea4",
+        "bytes": 168,
+        "fetchedAt": "2026-12-03",
+        "status": "read"
+      }
+    ],
+    "catalogAuditCandidateId": "ca-tecartus",
+    "currentStatusSource": "https://health-products.canada.ca/dpd-bdpp/info?code=100600&lang=eng",
+    "registryRecords": [
+      {
+        "drugCode": 100600,
+        "DIN": "02516667",
+        "manufacturer": "GILEAD SCIENCES CANADA INC",
+        "status": "Marketed",
+        "statusDate": "2021-12-16",
+        "originalMarketDate": "2021-12-16",
+        "productUrl": "https://health-products.canada.ca/dpd-bdpp/info?code=100600&lang=eng"
+      },
+      {
+        "drugCode": 102173,
+        "DIN": "02532719",
+        "manufacturer": "GILEAD SCIENCES CANADA INC",
+        "status": "Marketed",
+        "statusDate": "2023-12-15",
+        "originalMarketDate": "2023-12-15",
+        "productUrl": "https://health-products.canada.ca/dpd-bdpp/info?code=102173&lang=eng"
+      }
+    ],
+    "statusDate": "",
+    "listingStatusLabel": "DPD 已登记销售（实际供应另核）",
+    "dpdStatusOriginal": "Marketed",
+    "dpdStatusDefinition": {
+      "english": "refers to an active DIN that is currently being sold in Canada.",
+      "chinese": "有效 DIN，DPD 登记为当前在加拿大销售。",
+      "sourceUrl": "https://produits-sante.canada.ca/api/documentation/dpd-documentation-en.html",
+      "checkedAt": "2026-12-03"
+    }
+  },
+  {
+    "id": "regional-ca-c7e9f358fee7",
+    "name": "YESCARTA",
+    "officialName": "YESCARTA",
+    "manufacturer": "GILEAD SCIENCES CANADA INC",
+    "url": "https://health-products.canada.ca/dpd-bdpp/info?code=97587&lang=eng",
+    "agency": "Health Canada",
+    "region": "CA",
+    "listingStatus": "approved",
+    "listedAsOf": "2026-12-03",
+    "sourceRetrievedAt": "2026-12-03",
+    "sourceUrl": "https://health-products.canada.ca/dpd-bdpp/info?code=97587&lang=eng",
+    "sourceScope": "Bounded Health Canada DPD brand search; 57 terms checked 2026-12-03; not a complete national CGT catalog",
+    "statusNote": "2026-12-03 查询加拿大 DPD：DIN 02485648：Marketed，状态日期 2019-11-27。按 DPD 官方定义，有效 DIN，DPD 登记为当前在加拿大销售。 这里区分获准销售与已登记销售；状态日期不等于首次批准日期，登记状态也不单独证明当前实际供应。当前加拿大完整适应证与首次 NOC 日期尚未另核，未沿用其他国家标签。",
+    "approvalDate": "",
+    "indication": "",
+    "curatedRecordIds": [
+      "oncology-yescarta"
+    ],
+    "additionalIndications": [],
+    "sourceEvidence": [
+      {
+        "url": "https://health-products.canada.ca/api/drug/drugproduct/?brandname=YESCARTA&lang=en&type=json",
+        "sha256": "d44aef66f04f2f1f5336b99fd8adaf6e69cc7ed806a1bf23c5ffb25292d19d9a",
+        "bytes": 245,
+        "fetchedAt": "2026-12-03",
+        "status": "read"
+      },
+      {
+        "url": "https://health-products.canada.ca/api/drug/status/?id=97587&lang=en&type=json",
+        "sha256": "faab8cf0dddd3fa798ca79b87f32038c46d29ab71d0a1f4ec24dcc2099a08858",
+        "bytes": 167,
+        "fetchedAt": "2026-12-03",
+        "status": "read"
+      }
+    ],
+    "catalogAuditCandidateId": "ca-yescarta",
+    "currentStatusSource": "https://health-products.canada.ca/dpd-bdpp/info?code=97587&lang=eng",
+    "registryRecords": [
+      {
+        "drugCode": 97587,
+        "DIN": "02485648",
+        "manufacturer": "GILEAD SCIENCES CANADA INC",
+        "status": "Marketed",
+        "statusDate": "2019-11-27",
+        "originalMarketDate": "2019-11-27",
+        "productUrl": "https://health-products.canada.ca/dpd-bdpp/info?code=97587&lang=eng"
+      }
+    ],
+    "statusDate": "2019-11-27",
+    "listingStatusLabel": "DPD 已登记销售（实际供应另核）",
+    "dpdStatusOriginal": "Marketed",
+    "dpdStatusDefinition": {
+      "english": "refers to an active DIN that is currently being sold in Canada.",
+      "chinese": "有效 DIN，DPD 登记为当前在加拿大销售。",
+      "sourceUrl": "https://produits-sante.canada.ca/api/documentation/dpd-documentation-en.html",
+      "checkedAt": "2026-12-03"
+    }
+  },
+  {
+    "id": "regional-ca-17222a487375",
+    "name": "ZOLGENSMA",
+    "officialName": "ZOLGENSMA",
+    "manufacturer": "NOVARTIS PHARMACEUTICALS CANADA INC",
+    "url": "https://health-products.canada.ca/dpd-bdpp/info?code=99897&lang=eng",
+    "agency": "Health Canada",
+    "region": "CA",
+    "listingStatus": "approved",
+    "listedAsOf": "2026-12-03",
+    "sourceRetrievedAt": "2026-12-03",
+    "sourceUrl": "https://health-products.canada.ca/dpd-bdpp/info?code=99897&lang=eng",
+    "sourceScope": "Bounded Health Canada DPD brand search; 57 terms checked 2026-12-03; not a complete national CGT catalog",
+    "statusNote": "2026-12-03 查询加拿大 DPD：DIN 02509695：Marketed，状态日期 2021-02-04。按 DPD 官方定义，有效 DIN，DPD 登记为当前在加拿大销售。 这里区分获准销售与已登记销售；状态日期不等于首次批准日期，登记状态也不单独证明当前实际供应。当前加拿大完整适应证与首次 NOC 日期尚未另核，未沿用其他国家标签。",
+    "approvalDate": "",
+    "indication": "",
+    "curatedRecordIds": [
+      "neuro-approved-zolgensma"
+    ],
+    "additionalIndications": [],
+    "sourceEvidence": [
+      {
+        "url": "https://health-products.canada.ca/api/drug/drugproduct/?brandname=ZOLGENSMA&lang=en&type=json",
+        "sha256": "8e714dc00d934811d25d312dc1c1bc181cbb0b87924aaaf9cafb1b0ad9bb5936",
+        "bytes": 270,
+        "fetchedAt": "2026-12-03",
+        "status": "read"
+      },
+      {
+        "url": "https://health-products.canada.ca/api/drug/status/?id=99897&lang=en&type=json",
+        "sha256": "452a19dcb96e7f579c68ef975efc9d80ef9cc464bb2533e57d2537ea06e171fc",
+        "bytes": 167,
+        "fetchedAt": "2026-12-03",
+        "status": "read"
+      }
+    ],
+    "catalogAuditCandidateId": "ca-zolgensma",
+    "currentStatusSource": "https://health-products.canada.ca/dpd-bdpp/info?code=99897&lang=eng",
+    "registryRecords": [
+      {
+        "drugCode": 99897,
+        "DIN": "02509695",
+        "manufacturer": "NOVARTIS PHARMACEUTICALS CANADA INC",
+        "status": "Marketed",
+        "statusDate": "2021-02-04",
+        "originalMarketDate": "2021-02-04",
+        "productUrl": "https://health-products.canada.ca/dpd-bdpp/info?code=99897&lang=eng"
+      }
+    ],
+    "statusDate": "2021-02-04",
+    "listingStatusLabel": "DPD 已登记销售（实际供应另核）",
+    "dpdStatusOriginal": "Marketed",
+    "dpdStatusDefinition": {
+      "english": "refers to an active DIN that is currently being sold in Canada.",
+      "chinese": "有效 DIN，DPD 登记为当前在加拿大销售。",
+      "sourceUrl": "https://produits-sante.canada.ca/api/documentation/dpd-documentation-en.html",
+      "checkedAt": "2026-12-03"
+    }
+  },
+  {
+    "id": "regional-kr-58c186544364",
+    "name": "킴리아주",
+    "officialName": "킴리아주",
+    "manufacturer": "한국노바티스㈜",
+    "url": "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf",
+    "agency": "MFDS / KIDS",
+    "region": "KR",
+    "listingStatus": "historical",
+    "listedAsOf": "2026-12-03",
+    "sourceRetrievedAt": "2026-12-03",
+    "sourceUrl": "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf",
+    "sourceScope": "MFDS/KIDS 2024 Adv Bio Focus domestic table, as of 2024-12-31, printed pages 31–32; retrieved 2026-12-03",
+    "statusNote": "官方表资料截至 2024-12-31；本次于 2026-12-03 查阅，不代表 2026 年全部产品或现行许可清单。表内日期不替代更早的首次批准史；2025–2026 变更和当前供应尚未核对。 原表另列 2023-04-03 滤泡淋巴瘤适应证扩展；不是新增产品。",
+    "approvalDate": "",
+    "indication": "急性淋巴细胞白血病、弥漫大 B 细胞淋巴瘤；表另列滤泡淋巴瘤扩展（按 2024 年底表概括，完整人群条件以该来源及现行标签为准）",
+    "curatedRecordIds": [
+      "oncology-kymriah"
+    ],
+    "additionalIndications": [],
+    "sourceEvidence": [
+      {
+        "url": "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf",
+        "physicalPdfPage": 16,
+        "printedPages": [
+          30,
+          31
+        ]
+      }
+    ],
+    "catalogAuditCandidateId": "kr-kymriah",
+    "sourceAsOf": "2024-12-31",
+    "sourceTableDate": "2021-03-05",
+    "sourceTableDateMeaning": "Date printed in the 2024 framework table; not independently confirmed as first-ever approval",
+    "approvalDateText": "2021-03-05（2024 年底官方表所列；不作为首次批准史）",
+    "listingStatusLabel": "2024 年底官方表历史收录",
+    "identityReviewStatus": "matched-existing-therapy",
+    "sourceTableAdditionalEvent": {
+      "date": "2023-04-03",
+      "scope": "表列滤泡淋巴瘤适应证扩展；完整条件需原标签核对。"
+    }
+  },
+  {
+    "id": "regional-kr-21fa3c7a6229",
+    "name": "졸겐스마주",
+    "officialName": "졸겐스마주",
+    "manufacturer": "한국노바티스㈜",
+    "url": "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf",
+    "agency": "MFDS / KIDS",
+    "region": "KR",
+    "listingStatus": "historical",
+    "listedAsOf": "2026-12-03",
+    "sourceRetrievedAt": "2026-12-03",
+    "sourceUrl": "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf",
+    "sourceScope": "MFDS/KIDS 2024 Adv Bio Focus domestic table, as of 2024-12-31, printed pages 31–32; retrieved 2026-12-03",
+    "statusNote": "官方表资料截至 2024-12-31；本次于 2026-12-03 查阅，不代表 2026 年全部产品或现行许可清单。表内日期不替代更早的首次批准史；2025–2026 变更和当前供应尚未核对。",
+    "approvalDate": "",
+    "indication": "脊髓性肌萎缩症（按 2024 年底表概括，完整人群条件以该来源及现行标签为准）",
+    "curatedRecordIds": [
+      "neuro-approved-zolgensma"
+    ],
+    "additionalIndications": [],
+    "sourceEvidence": [
+      {
+        "url": "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf",
+        "physicalPdfPage": 16,
+        "printedPages": [
+          30,
+          31
+        ]
+      }
+    ],
+    "catalogAuditCandidateId": "kr-zolgensma",
+    "sourceAsOf": "2024-12-31",
+    "sourceTableDate": "2021-05-28",
+    "sourceTableDateMeaning": "Date printed in the 2024 framework table; not independently confirmed as first-ever approval",
+    "approvalDateText": "2021-05-28（2024 年底官方表所列；不作为首次批准史）",
+    "listingStatusLabel": "2024 年底官方表历史收录",
+    "identityReviewStatus": "matched-existing-therapy"
+  },
+  {
+    "id": "regional-kr-28c7a7323d1c",
+    "name": "퀸셀",
+    "officialName": "퀸셀",
+    "manufacturer": "㈜안트로젠",
+    "url": "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf",
+    "agency": "MFDS / KIDS",
+    "region": "KR",
+    "listingStatus": "historical",
+    "listedAsOf": "2026-12-03",
+    "sourceRetrievedAt": "2026-12-03",
+    "sourceUrl": "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf",
+    "sourceScope": "MFDS/KIDS 2024 Adv Bio Focus domestic table, as of 2024-12-31, printed pages 31–32; retrieved 2026-12-03",
+    "statusNote": "官方表资料截至 2024-12-31；本次于 2026-12-03 查阅，不代表 2026 年全部产品或现行许可清单。表内日期不替代更早的首次批准史；2025–2026 变更和当前供应尚未核对。 保留韩文官方产品名；英文别名与跨目录疗法身份尚待认定，当前未建立新疗法卡。",
+    "approvalDate": "",
+    "indication": "皮下脂肪缺损（按 2024 年底表概括，完整人群条件以该来源及现行标签为准）",
+    "curatedRecordIds": [],
+    "additionalIndications": [],
+    "sourceEvidence": [
+      {
+        "url": "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf",
+        "physicalPdfPage": 16,
+        "printedPages": [
+          30,
+          31
+        ]
+      }
+    ],
+    "catalogAuditCandidateId": "kr-queen-cell",
+    "sourceAsOf": "2024-12-31",
+    "sourceTableDate": "2021-06-09",
+    "sourceTableDateMeaning": "Date printed in the 2024 framework table; not independently confirmed as first-ever approval",
+    "approvalDateText": "2021-06-09（2024 年底官方表所列；不作为首次批准史）",
+    "listingStatusLabel": "2024 年底官方表历史收录 · 疗法身份待认定",
+    "identityReviewStatus": "official-korean-name-only; global-product-identity-pending"
+  },
+  {
+    "id": "regional-kr-bd75898be9e7",
+    "name": "카티라이프",
+    "officialName": "카티라이프",
+    "manufacturer": "㈜바이오솔루션",
+    "url": "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf",
+    "agency": "MFDS / KIDS",
+    "region": "KR",
+    "listingStatus": "historical",
+    "listedAsOf": "2026-12-03",
+    "sourceRetrievedAt": "2026-12-03",
+    "sourceUrl": "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf",
+    "sourceScope": "MFDS/KIDS 2024 Adv Bio Focus domestic table, as of 2024-12-31, printed pages 31–32; retrieved 2026-12-03",
+    "statusNote": "官方表资料截至 2024-12-31；本次于 2026-12-03 查阅，不代表 2026 年全部产品或现行许可清单。表内日期不替代更早的首次批准史；2025–2026 变更和当前供应尚未核对。 保留韩文官方产品名；英文别名与跨目录疗法身份尚待认定，当前未建立新疗法卡。",
+    "approvalDate": "",
+    "indication": "膝关节软骨缺损（按 2024 年底表概括，完整人群条件以该来源及现行标签为准）",
+    "curatedRecordIds": [],
+    "additionalIndications": [],
+    "sourceEvidence": [
+      {
+        "url": "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf",
+        "physicalPdfPage": 16,
+        "printedPages": [
+          30,
+          31
+        ]
+      }
+    ],
+    "catalogAuditCandidateId": "kr-cartilife",
+    "sourceAsOf": "2024-12-31",
+    "sourceTableDate": "2021-07-22",
+    "sourceTableDateMeaning": "Date printed in the 2024 framework table; not independently confirmed as first-ever approval",
+    "approvalDateText": "2021-07-22（2024 年底官方表所列；不作为首次批准史）",
+    "listingStatusLabel": "2024 年底官方表历史收录 · 疗法身份待认定",
+    "identityReviewStatus": "official-korean-name-only; global-product-identity-pending"
+  },
+  {
+    "id": "regional-kr-3cbc4b524eae",
+    "name": "큐어스킨주",
+    "officialName": "큐어스킨주",
+    "manufacturer": "㈜에스바이오메딕스",
+    "url": "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf",
+    "agency": "MFDS / KIDS",
+    "region": "KR",
+    "listingStatus": "historical",
+    "listedAsOf": "2026-12-03",
+    "sourceRetrievedAt": "2026-12-03",
+    "sourceUrl": "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf",
+    "sourceScope": "MFDS/KIDS 2024 Adv Bio Focus domestic table, as of 2024-12-31, printed pages 31–32; retrieved 2026-12-03",
+    "statusNote": "官方表资料截至 2024-12-31；本次于 2026-12-03 查阅，不代表 2026 年全部产品或现行许可清单。表内日期不替代更早的首次批准史；2025–2026 变更和当前供应尚未核对。 保留韩文官方产品名；英文别名与跨目录疗法身份尚待认定，当前未建立新疗法卡。 原表明确标注 취하；应作为历史撤回记录，具体法律事件类型尚未取得独立文书。",
+    "approvalDate": "",
+    "indication": "凹陷性痤疮瘢痕（按 2024 年底表概括，完整人群条件以该来源及现行标签为准）",
+    "curatedRecordIds": [],
+    "additionalIndications": [],
+    "sourceEvidence": [
+      {
+        "url": "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf",
+        "physicalPdfPage": 16,
+        "printedPages": [
+          30,
+          31
+        ]
+      }
+    ],
+    "catalogAuditCandidateId": "kr-cureskin",
+    "sourceAsOf": "2024-12-31",
+    "sourceTableDate": "2021-07-29",
+    "sourceTableDateMeaning": "Date printed in the 2024 framework table; not independently confirmed as first-ever approval",
+    "approvalDateText": "2021-07-29（2024 年底官方表所列；不作为首次批准史）",
+    "listingStatusLabel": "2024 官方表注明撤回（历史记录） · 疗法身份待认定",
+    "identityReviewStatus": "official-korean-name-only; global-product-identity-pending",
+    "statusDate": "2024-05-09",
+    "historicalStatusAnnotation": {
+      "type": "withdrawal-noted",
+      "date": "2024-05-09",
+      "note": "原表明确标注 취하；应作为历史撤回记录，具体法律事件类型尚未取得独立文书。"
+    }
+  },
+  {
+    "id": "regional-kr-7e08df91cdf6",
+    "name": "알엠에스오스론",
+    "officialName": "알엠에스오스론",
+    "manufacturer": "셀론텍㈜",
+    "url": "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf",
+    "agency": "MFDS / KIDS",
+    "region": "KR",
+    "listingStatus": "historical",
+    "listedAsOf": "2026-12-03",
+    "sourceRetrievedAt": "2026-12-03",
+    "sourceUrl": "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf",
+    "sourceScope": "MFDS/KIDS 2024 Adv Bio Focus domestic table, as of 2024-12-31, printed pages 31–32; retrieved 2026-12-03",
+    "statusNote": "官方表资料截至 2024-12-31；本次于 2026-12-03 查阅，不代表 2026 年全部产品或现行许可清单。表内日期不替代更早的首次批准史；2025–2026 变更和当前供应尚未核对。 保留韩文官方产品名；英文别名与跨目录疗法身份尚待认定，当前未建立新疗法卡。 原表标注 폐업（营业终止）；不能单凭此推定许可撤销。",
+    "approvalDate": "",
+    "indication": "局部骨形成（按 2024 年底表概括，完整人群条件以该来源及现行标签为准）",
+    "curatedRecordIds": [],
+    "additionalIndications": [],
+    "sourceEvidence": [
+      {
+        "url": "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf",
+        "physicalPdfPage": 16,
+        "printedPages": [
+          30,
+          31
+        ]
+      }
+    ],
+    "catalogAuditCandidateId": "kr-rms-ossron",
+    "sourceAsOf": "2024-12-31",
+    "sourceTableDate": "2021-08-06",
+    "sourceTableDateMeaning": "Date printed in the 2024 framework table; not independently confirmed as first-ever approval",
+    "approvalDateText": "2021-08-06（2024 年底官方表所列；不作为首次批准史）",
+    "listingStatusLabel": "2024 官方表注明停业（许可状态另核） · 疗法身份待认定",
+    "identityReviewStatus": "official-korean-name-only; global-product-identity-pending",
+    "statusDate": "2023-12-13",
+    "historicalStatusAnnotation": {
+      "type": "company-closure-noted",
+      "date": "2023-12-13",
+      "note": "原表标注 폐업（营业终止）；不能单凭此推定许可撤销。"
+    }
+  },
+  {
+    "id": "regional-kr-38f1355dd932",
+    "name": "카티스템",
+    "officialName": "카티스템",
+    "manufacturer": "메디포스트㈜",
+    "url": "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf",
+    "agency": "MFDS / KIDS",
+    "region": "KR",
+    "listingStatus": "historical",
+    "listedAsOf": "2026-12-03",
+    "sourceRetrievedAt": "2026-12-03",
+    "sourceUrl": "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf",
+    "sourceScope": "MFDS/KIDS 2024 Adv Bio Focus domestic table, as of 2024-12-31, printed pages 31–32; retrieved 2026-12-03",
+    "statusNote": "官方表资料截至 2024-12-31；本次于 2026-12-03 查阅，不代表 2026 年全部产品或现行许可清单。表内日期不替代更早的首次批准史；2025–2026 变更和当前供应尚未核对。 保留韩文官方产品名；英文别名与跨目录疗法身份尚待认定，当前未建立新疗法卡。",
+    "approvalDate": "",
+    "indication": "骨关节炎相关膝关节软骨缺损（按 2024 年底表概括，完整人群条件以该来源及现行标签为准）",
+    "curatedRecordIds": [],
+    "additionalIndications": [],
+    "sourceEvidence": [
+      {
+        "url": "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf",
+        "physicalPdfPage": 16,
+        "printedPages": [
+          30,
+          31
+        ]
+      }
+    ],
+    "catalogAuditCandidateId": "kr-cartistem",
+    "sourceAsOf": "2024-12-31",
+    "sourceTableDate": "2021-08-19",
+    "sourceTableDateMeaning": "Date printed in the 2024 framework table; not independently confirmed as first-ever approval",
+    "approvalDateText": "2021-08-19（2024 年底官方表所列；不作为首次批准史）",
+    "listingStatusLabel": "2024 年底官方表历史收录 · 疗法身份待认定",
+    "identityReviewStatus": "official-korean-name-only; global-product-identity-pending"
+  },
+  {
+    "id": "regional-kr-3ba06eed5892",
+    "name": "로스미르",
+    "officialName": "로스미르",
+    "manufacturer": "테고사이언스㈜",
+    "url": "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf",
+    "agency": "MFDS / KIDS",
+    "region": "KR",
+    "listingStatus": "historical",
+    "listedAsOf": "2026-12-03",
+    "sourceRetrievedAt": "2026-12-03",
+    "sourceUrl": "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf",
+    "sourceScope": "MFDS/KIDS 2024 Adv Bio Focus domestic table, as of 2024-12-31, printed pages 31–32; retrieved 2026-12-03",
+    "statusNote": "官方表资料截至 2024-12-31；本次于 2026-12-03 查阅，不代表 2026 年全部产品或现行许可清单。表内日期不替代更早的首次批准史；2025–2026 变更和当前供应尚未核对。 保留韩文官方产品名；英文别名与跨目录疗法身份尚待认定，当前未建立新疗法卡。",
+    "approvalDate": "",
+    "indication": "鼻颊沟改善（按 2024 年底表概括，完整人群条件以该来源及现行标签为准）",
+    "curatedRecordIds": [],
+    "additionalIndications": [],
+    "sourceEvidence": [
+      {
+        "url": "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf",
+        "physicalPdfPage": 16,
+        "printedPages": [
+          30,
+          31
+        ]
+      }
+    ],
+    "catalogAuditCandidateId": "kr-rosmir",
+    "sourceAsOf": "2024-12-31",
+    "sourceTableDate": "2021-08-24",
+    "sourceTableDateMeaning": "Date printed in the 2024 framework table; not independently confirmed as first-ever approval",
+    "approvalDateText": "2021-08-24（2024 年底官方表所列；不作为首次批准史）",
+    "listingStatusLabel": "2024 年底官方表历史收录 · 疗法身份待认定",
+    "identityReviewStatus": "official-korean-name-only; global-product-identity-pending"
+  },
+  {
+    "id": "regional-kr-00bc31d921f3",
+    "name": "큐피스템주",
+    "officialName": "큐피스템주",
+    "manufacturer": "㈜안트로젠",
+    "url": "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf",
+    "agency": "MFDS / KIDS",
+    "region": "KR",
+    "listingStatus": "historical",
+    "listedAsOf": "2026-12-03",
+    "sourceRetrievedAt": "2026-12-03",
+    "sourceUrl": "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf",
+    "sourceScope": "MFDS/KIDS 2024 Adv Bio Focus domestic table, as of 2024-12-31, printed pages 31–32; retrieved 2026-12-03",
+    "statusNote": "官方表资料截至 2024-12-31；本次于 2026-12-03 查阅，不代表 2026 年全部产品或现行许可清单。表内日期不替代更早的首次批准史；2025–2026 变更和当前供应尚未核对。 保留韩文官方产品名；英文别名与跨目录疗法身份尚待认定，当前未建立新疗法卡。",
+    "approvalDate": "",
+    "indication": "克罗恩病瘘管（按 2024 年底表概括，完整人群条件以该来源及现行标签为准）",
+    "curatedRecordIds": [],
+    "additionalIndications": [],
+    "sourceEvidence": [
+      {
+        "url": "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf",
+        "physicalPdfPage": 16,
+        "printedPages": [
+          30,
+          31
+        ]
+      }
+    ],
+    "catalogAuditCandidateId": "kr-cupistem",
+    "sourceAsOf": "2024-12-31",
+    "sourceTableDate": "2021-08-24",
+    "sourceTableDateMeaning": "Date printed in the 2024 framework table; not independently confirmed as first-ever approval",
+    "approvalDateText": "2021-08-24（2024 年底官方表所列；不作为首次批准史）",
+    "listingStatusLabel": "2024 年底官方表历史收录 · 疗法身份待认定",
+    "identityReviewStatus": "official-korean-name-only; global-product-identity-pending"
+  },
+  {
+    "id": "regional-kr-d6423c620bb9",
+    "name": "케라힐",
+    "officialName": "케라힐",
+    "manufacturer": "㈜바이오솔루션",
+    "url": "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf",
+    "agency": "MFDS / KIDS",
+    "region": "KR",
+    "listingStatus": "historical",
+    "listedAsOf": "2026-12-03",
+    "sourceRetrievedAt": "2026-12-03",
+    "sourceUrl": "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf",
+    "sourceScope": "MFDS/KIDS 2024 Adv Bio Focus domestic table, as of 2024-12-31, printed pages 31–32; retrieved 2026-12-03",
+    "statusNote": "官方表资料截至 2024-12-31；本次于 2026-12-03 查阅，不代表 2026 年全部产品或现行许可清单。表内日期不替代更早的首次批准史；2025–2026 变更和当前供应尚未核对。 保留韩文官方产品名；英文别名与跨目录疗法身份尚待认定，当前未建立新疗法卡。",
+    "approvalDate": "",
+    "indication": "烧伤创面（按 2024 年底表概括，完整人群条件以该来源及现行标签为准）",
+    "curatedRecordIds": [],
+    "additionalIndications": [],
+    "sourceEvidence": [
+      {
+        "url": "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf",
+        "physicalPdfPage": 17,
+        "printedPages": [
+          32,
+          33
+        ]
+      }
+    ],
+    "catalogAuditCandidateId": "kr-keraheal",
+    "sourceAsOf": "2024-12-31",
+    "sourceTableDate": "2021-08-25",
+    "sourceTableDateMeaning": "Date printed in the 2024 framework table; not independently confirmed as first-ever approval",
+    "approvalDateText": "2021-08-25（2024 年底官方表所列；不作为首次批准史）",
+    "listingStatusLabel": "2024 年底官方表历史收录 · 疗法身份待认定",
+    "identityReviewStatus": "official-korean-name-only; global-product-identity-pending"
+  },
+  {
+    "id": "regional-kr-01eaad679437",
+    "name": "케라힐-알로",
+    "officialName": "케라힐-알로",
+    "manufacturer": "㈜바이오솔루션",
+    "url": "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf",
+    "agency": "MFDS / KIDS",
+    "region": "KR",
+    "listingStatus": "historical",
+    "listedAsOf": "2026-12-03",
+    "sourceRetrievedAt": "2026-12-03",
+    "sourceUrl": "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf",
+    "sourceScope": "MFDS/KIDS 2024 Adv Bio Focus domestic table, as of 2024-12-31, printed pages 31–32; retrieved 2026-12-03",
+    "statusNote": "官方表资料截至 2024-12-31；本次于 2026-12-03 查阅，不代表 2026 年全部产品或现行许可清单。表内日期不替代更早的首次批准史；2025–2026 变更和当前供应尚未核对。 保留韩文官方产品名；英文别名与跨目录疗法身份尚待认定，当前未建立新疗法卡。",
+    "approvalDate": "",
+    "indication": "深二度烧伤创面（按 2024 年底表概括，完整人群条件以该来源及现行标签为准）",
+    "curatedRecordIds": [],
+    "additionalIndications": [],
+    "sourceEvidence": [
+      {
+        "url": "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf",
+        "physicalPdfPage": 17,
+        "printedPages": [
+          32,
+          33
+        ]
+      }
+    ],
+    "catalogAuditCandidateId": "kr-keraheal-allo",
+    "sourceAsOf": "2024-12-31",
+    "sourceTableDate": "2021-08-25",
+    "sourceTableDateMeaning": "Date printed in the 2024 framework table; not independently confirmed as first-ever approval",
+    "approvalDateText": "2021-08-25（2024 年底官方表所列；不作为首次批准史）",
+    "listingStatusLabel": "2024 年底官方表历史收录 · 疗法身份待认定",
+    "identityReviewStatus": "official-korean-name-only; global-product-identity-pending"
+  },
+  {
+    "id": "regional-kr-ebb507d3b66e",
+    "name": "콘드론",
+    "officialName": "콘드론",
+    "manufacturer": "셀론텍㈜",
+    "url": "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf",
+    "agency": "MFDS / KIDS",
+    "region": "KR",
+    "listingStatus": "historical",
+    "listedAsOf": "2026-12-03",
+    "sourceRetrievedAt": "2026-12-03",
+    "sourceUrl": "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf",
+    "sourceScope": "MFDS/KIDS 2024 Adv Bio Focus domestic table, as of 2024-12-31, printed pages 31–32; retrieved 2026-12-03",
+    "statusNote": "官方表资料截至 2024-12-31；本次于 2026-12-03 查阅，不代表 2026 年全部产品或现行许可清单。表内日期不替代更早的首次批准史；2025–2026 变更和当前供应尚未核对。 保留韩文官方产品名；英文别名与跨目录疗法身份尚待认定，当前未建立新疗法卡。 原表标注 폐업（营业终止）；不能单凭此推定许可撤销。",
+    "approvalDate": "",
+    "indication": "膝关节软骨缺损（按 2024 年底表概括，完整人群条件以该来源及现行标签为准）",
+    "curatedRecordIds": [],
+    "additionalIndications": [],
+    "sourceEvidence": [
+      {
+        "url": "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf",
+        "physicalPdfPage": 17,
+        "printedPages": [
+          32,
+          33
+        ]
+      }
+    ],
+    "catalogAuditCandidateId": "kr-chondron",
+    "sourceAsOf": "2024-12-31",
+    "sourceTableDate": "2021-08-26",
+    "sourceTableDateMeaning": "Date printed in the 2024 framework table; not independently confirmed as first-ever approval",
+    "approvalDateText": "2021-08-26（2024 年底官方表所列；不作为首次批准史）",
+    "listingStatusLabel": "2024 官方表注明停业（许可状态另核） · 疗法身份待认定",
+    "identityReviewStatus": "official-korean-name-only; global-product-identity-pending",
+    "statusDate": "2023-12-13",
+    "historicalStatusAnnotation": {
+      "type": "company-closure-noted",
+      "date": "2023-12-13",
+      "note": "原表标注 폐업（营业终止）；不能单凭此推定许可撤销。"
+    }
+  },
+  {
+    "id": "regional-kr-c03f20e4d9fe",
+    "name": "뉴로나타-알주",
+    "officialName": "뉴로나타-알주",
+    "manufacturer": "코아스템켐온㈜",
+    "url": "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf",
+    "agency": "MFDS / KIDS",
+    "region": "KR",
+    "listingStatus": "historical",
+    "listedAsOf": "2026-12-03",
+    "sourceRetrievedAt": "2026-12-03",
+    "sourceUrl": "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf",
+    "sourceScope": "MFDS/KIDS 2024 Adv Bio Focus domestic table, as of 2024-12-31, printed pages 31–32; retrieved 2026-12-03",
+    "statusNote": "官方表资料截至 2024-12-31；本次于 2026-12-03 查阅，不代表 2026 年全部产品或现行许可清单。表内日期不替代更早的首次批准史；2025–2026 变更和当前供应尚未核对。 保留韩文官方产品名；英文别名与跨目录疗法身份尚待认定，当前未建立新疗法卡。",
+    "approvalDate": "",
+    "indication": "肌萎缩侧索硬化症，与利鲁唑合用（按 2024 年底表概括，完整人群条件以该来源及现行标签为准）",
+    "curatedRecordIds": [],
+    "additionalIndications": [],
+    "sourceEvidence": [
+      {
+        "url": "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf",
+        "physicalPdfPage": 17,
+        "printedPages": [
+          32,
+          33
+        ]
+      }
+    ],
+    "catalogAuditCandidateId": "kr-neuronata-r",
+    "sourceAsOf": "2024-12-31",
+    "sourceTableDate": "2021-08-27",
+    "sourceTableDateMeaning": "Date printed in the 2024 framework table; not independently confirmed as first-ever approval",
+    "approvalDateText": "2021-08-27（2024 年底官方表所列；不作为首次批准史）",
+    "listingStatusLabel": "2024 年底官方表历史收录 · 疗法身份待认定",
+    "identityReviewStatus": "official-korean-name-only; global-product-identity-pending"
+  },
+  {
+    "id": "regional-kr-9298655ca438",
+    "name": "이뮨셀엘씨주",
+    "officialName": "이뮨셀엘씨주",
+    "manufacturer": "㈜지씨셀",
+    "url": "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf",
+    "agency": "MFDS / KIDS",
+    "region": "KR",
+    "listingStatus": "historical",
+    "listedAsOf": "2026-12-03",
+    "sourceRetrievedAt": "2026-12-03",
+    "sourceUrl": "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf",
+    "sourceScope": "MFDS/KIDS 2024 Adv Bio Focus domestic table, as of 2024-12-31, printed pages 31–32; retrieved 2026-12-03",
+    "statusNote": "官方表资料截至 2024-12-31；本次于 2026-12-03 查阅，不代表 2026 年全部产品或现行许可清单。表内日期不替代更早的首次批准史；2025–2026 变更和当前供应尚未核对。 保留韩文官方产品名；英文别名与跨目录疗法身份尚待认定，当前未建立新疗法卡。",
+    "approvalDate": "",
+    "indication": "肝细胞癌局部清除后的辅助治疗（按 2024 年底表概括，完整人群条件以该来源及现行标签为准）",
+    "curatedRecordIds": [],
+    "additionalIndications": [],
+    "sourceEvidence": [
+      {
+        "url": "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf",
+        "physicalPdfPage": 17,
+        "printedPages": [
+          32,
+          33
+        ]
+      }
+    ],
+    "catalogAuditCandidateId": "kr-immuncell-lc",
+    "sourceAsOf": "2024-12-31",
+    "sourceTableDate": "2021-08-27",
+    "sourceTableDateMeaning": "Date printed in the 2024 framework table; not independently confirmed as first-ever approval",
+    "approvalDateText": "2021-08-27（2024 年底官方表所列；不作为首次批准史）",
+    "listingStatusLabel": "2024 年底官方表历史收录 · 疗法身份待认定",
+    "identityReviewStatus": "official-korean-name-only; global-product-identity-pending"
+  },
+  {
+    "id": "regional-kr-0689e35fc188",
+    "name": "칼로덤",
+    "officialName": "칼로덤",
+    "manufacturer": "테고사이언스㈜",
+    "url": "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf",
+    "agency": "MFDS / KIDS",
+    "region": "KR",
+    "listingStatus": "historical",
+    "listedAsOf": "2026-12-03",
+    "sourceRetrievedAt": "2026-12-03",
+    "sourceUrl": "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf",
+    "sourceScope": "MFDS/KIDS 2024 Adv Bio Focus domestic table, as of 2024-12-31, printed pages 31–32; retrieved 2026-12-03",
+    "statusNote": "官方表资料截至 2024-12-31；本次于 2026-12-03 查阅，不代表 2026 年全部产品或现行许可清单。表内日期不替代更早的首次批准史；2025–2026 变更和当前供应尚未核对。 保留韩文官方产品名；英文别名与跨目录疗法身份尚待认定，当前未建立新疗法卡。",
+    "approvalDate": "",
+    "indication": "烧伤与符合条件的糖尿病足创面（按 2024 年底表概括，完整人群条件以该来源及现行标签为准）",
+    "curatedRecordIds": [],
+    "additionalIndications": [],
+    "sourceEvidence": [
+      {
+        "url": "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf",
+        "physicalPdfPage": 17,
+        "printedPages": [
+          32,
+          33
+        ]
+      }
+    ],
+    "catalogAuditCandidateId": "kr-kaloderm",
+    "sourceAsOf": "2024-12-31",
+    "sourceTableDate": "2021-08-27",
+    "sourceTableDateMeaning": "Date printed in the 2024 framework table; not independently confirmed as first-ever approval",
+    "approvalDateText": "2021-08-27（2024 年底官方表所列；不作为首次批准史）",
+    "listingStatusLabel": "2024 年底官方表历史收录 · 疗法身份待认定",
+    "identityReviewStatus": "official-korean-name-only; global-product-identity-pending"
+  },
+  {
+    "id": "regional-kr-bdaf74f4bc5e",
+    "name": "홀로덤",
+    "officialName": "홀로덤",
+    "manufacturer": "테고사이언스㈜",
+    "url": "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf",
+    "agency": "MFDS / KIDS",
+    "region": "KR",
+    "listingStatus": "historical",
+    "listedAsOf": "2026-12-03",
+    "sourceRetrievedAt": "2026-12-03",
+    "sourceUrl": "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf",
+    "sourceScope": "MFDS/KIDS 2024 Adv Bio Focus domestic table, as of 2024-12-31, printed pages 31–32; retrieved 2026-12-03",
+    "statusNote": "官方表资料截至 2024-12-31；本次于 2026-12-03 查阅，不代表 2026 年全部产品或现行许可清单。表内日期不替代更早的首次批准史；2025–2026 变更和当前供应尚未核对。 保留韩文官方产品名；英文别名与跨目录疗法身份尚待认定，当前未建立新疗法卡。",
+    "approvalDate": "",
+    "indication": "烧伤创面（按 2024 年底表概括，完整人群条件以该来源及现行标签为准）",
+    "curatedRecordIds": [],
+    "additionalIndications": [],
+    "sourceEvidence": [
+      {
+        "url": "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf",
+        "physicalPdfPage": 17,
+        "printedPages": [
+          32,
+          33
+        ]
+      }
+    ],
+    "catalogAuditCandidateId": "kr-holoderm",
+    "sourceAsOf": "2024-12-31",
+    "sourceTableDate": "2021-08-27",
+    "sourceTableDateMeaning": "Date printed in the 2024 framework table; not independently confirmed as first-ever approval",
+    "approvalDateText": "2021-08-27（2024 年底官方表所列；不作为首次批准史）",
+    "listingStatusLabel": "2024 年底官方表历史收录 · 疗法身份待认定",
+    "identityReviewStatus": "official-korean-name-only; global-product-identity-pending"
+  },
+  {
+    "id": "regional-kr-ff8ee55ed7b7",
+    "name": "럭스터나주",
+    "officialName": "럭스터나주",
+    "manufacturer": "한국노바티스㈜",
+    "url": "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf",
+    "agency": "MFDS / KIDS",
+    "region": "KR",
+    "listingStatus": "historical",
+    "listedAsOf": "2026-12-03",
+    "sourceRetrievedAt": "2026-12-03",
+    "sourceUrl": "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf",
+    "sourceScope": "MFDS/KIDS 2024 Adv Bio Focus domestic table, as of 2024-12-31, printed pages 31–32; retrieved 2026-12-03",
+    "statusNote": "官方表资料截至 2024-12-31；本次于 2026-12-03 查阅，不代表 2026 年全部产品或现行许可清单。表内日期不替代更早的首次批准史；2025–2026 变更和当前供应尚未核对。",
+    "approvalDate": "",
+    "indication": "RPE65 双等位基因相关遗传性视网膜营养不良（按 2024 年底表概括，完整人群条件以该来源及现行标签为准）",
+    "curatedRecordIds": [
+      "neuro-approved-luxturna"
+    ],
+    "additionalIndications": [],
+    "sourceEvidence": [
+      {
+        "url": "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf",
+        "physicalPdfPage": 17,
+        "printedPages": [
+          32,
+          33
+        ]
+      }
+    ],
+    "catalogAuditCandidateId": "kr-luxturna",
+    "sourceAsOf": "2024-12-31",
+    "sourceTableDate": "2021-09-09",
+    "sourceTableDateMeaning": "Date printed in the 2024 framework table; not independently confirmed as first-ever approval",
+    "approvalDateText": "2021-09-09（2024 年底官方表所列；不作为首次批准史）",
+    "listingStatusLabel": "2024 年底官方表历史收录",
+    "identityReviewStatus": "matched-existing-therapy"
+  },
+  {
+    "id": "regional-kr-1ac27aa78f82",
+    "name": "카빅티주",
+    "officialName": "카빅티주",
+    "manufacturer": "한국얀센㈜",
+    "url": "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf",
+    "agency": "MFDS / KIDS",
+    "region": "KR",
+    "listingStatus": "historical",
+    "listedAsOf": "2026-12-03",
+    "sourceRetrievedAt": "2026-12-03",
+    "sourceUrl": "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf",
+    "sourceScope": "MFDS/KIDS 2024 Adv Bio Focus domestic table, as of 2024-12-31, printed pages 31–32; retrieved 2026-12-03",
+    "statusNote": "官方表资料截至 2024-12-31；本次于 2026-12-03 查阅，不代表 2026 年全部产品或现行许可清单。表内日期不替代更早的首次批准史；2025–2026 变更和当前供应尚未核对。",
+    "approvalDate": "",
+    "indication": "复发或难治性多发性骨髓瘤（按 2024 年底表概括，完整人群条件以该来源及现行标签为准）",
+    "curatedRecordIds": [
+      "oncology-carvykti"
+    ],
+    "additionalIndications": [],
+    "sourceEvidence": [
+      {
+        "url": "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf",
+        "physicalPdfPage": 17,
+        "printedPages": [
+          32,
+          33
+        ]
+      }
+    ],
+    "catalogAuditCandidateId": "kr-carvykti",
+    "sourceAsOf": "2024-12-31",
+    "sourceTableDate": "2023-03-16",
+    "sourceTableDateMeaning": "Date printed in the 2024 framework table; not independently confirmed as first-ever approval",
+    "approvalDateText": "2023-03-16（2024 年底官方表所列；不作为首次批准史）",
+    "listingStatusLabel": "2024 年底官方表历史收录",
+    "identityReviewStatus": "matched-existing-therapy"
+  },
+  {
+    "id": "regional-kr-9f49142a75b5",
+    "name": "헴제닉스주",
+    "officialName": "헴제닉스주",
+    "manufacturer": "씨에스엘베링코리아(유)",
+    "url": "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf",
+    "agency": "MFDS / KIDS",
+    "region": "KR",
+    "listingStatus": "historical",
+    "listedAsOf": "2026-12-03",
+    "sourceRetrievedAt": "2026-12-03",
+    "sourceUrl": "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf",
+    "sourceScope": "MFDS/KIDS 2024 Adv Bio Focus domestic table, as of 2024-12-31, printed pages 31–32; retrieved 2026-12-03",
+    "statusNote": "官方表资料截至 2024-12-31；本次于 2026-12-03 查阅，不代表 2026 年全部产品或现行许可清单。表内日期不替代更早的首次批准史；2025–2026 变更和当前供应尚未核对。",
+    "approvalDate": "",
+    "indication": "符合条件的成人血友病 B（按 2024 年底表概括，完整人群条件以该来源及现行标签为准）",
+    "curatedRecordIds": [
+      "systemic-hemgenix"
+    ],
+    "additionalIndications": [],
+    "sourceEvidence": [
+      {
+        "url": "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf",
+        "physicalPdfPage": 17,
+        "printedPages": [
+          32,
+          33
+        ]
+      }
+    ],
+    "catalogAuditCandidateId": "kr-hemgenix",
+    "sourceAsOf": "2024-12-31",
+    "sourceTableDate": "2024-09-13",
+    "sourceTableDateMeaning": "Date printed in the 2024 framework table; not independently confirmed as first-ever approval",
+    "approvalDateText": "2024-09-13（2024 年底官方表所列；不作为首次批准史）",
+    "listingStatusLabel": "2024 年底官方表历史收录",
+    "identityReviewStatus": "matched-existing-therapy"
+  },
+  {
+    "id": "regional-au-abae4086d265",
+    "name": "KYMRIAH",
+    "officialName": "KYMRIAH",
+    "manufacturer": "Novartis Pharmaceuticals Australia Pty Ltd",
+    "url": "https://www.tga.gov.au/resources/prescription-medicines-registrations/kymriah-novartis-pharmaceuticals-australia-pty-ltd",
+    "agency": "TGA",
+    "region": "AU",
+    "listingStatus": "historical",
+    "listedAsOf": "2026-12-03",
+    "sourceRetrievedAt": "2026-12-03",
+    "sourceUrl": "https://www.tga.gov.au/resources/prescription-medicines-registrations/kymriah-novartis-pharmaceuticals-australia-pty-ltd",
+    "sourceScope": "Selected TGA registration, AusPMD and AusPAR historical events; checked 2026-12-03; current ARTG inventory not exhaustively rechecked",
+    "statusNote": "依据指定 TGA 历史登记事件；决定日与登记日分别记录。2026-12-03 查阅，但未据这些历史页面确认全部现行适应证、ARTG 当前状态或商业供应。",
+    "approvalDate": "",
+    "indication": "儿童/青年 B-ALL 与成人 DLBCL 的历史批准人群（此为事件当时范围，非完整现行标签）",
+    "curatedRecordIds": [
+      "oncology-kymriah"
+    ],
+    "additionalIndications": [],
+    "sourceEvidence": [
+      {
+        "url": "https://www.tga.gov.au/resources/prescription-medicines-registrations/kymriah-novartis-pharmaceuticals-australia-pty-ltd",
+        "access": "official-source-text-via-web-search/open; raw HTTP 503 logged separately"
+      }
+    ],
+    "catalogAuditCandidateId": "au-kymriah",
+    "sourceEventAsOf": "2018-12-19",
+    "approvalDateText": "决定 2018-12-13；登记 2018-12-19",
+    "regionalSourceEvents": [
+      {
+        "kind": "biological-registration",
+        "registrationDate": "2018-12-19",
+        "decisionDate": "2018-12-13",
+        "indicationSummaryAsOfEvent": "儿童/青年 B-ALL 与成人 DLBCL 的历史批准人群",
+        "url": "https://www.tga.gov.au/resources/prescription-medicines-registrations/kymriah-novartis-pharmaceuticals-australia-pty-ltd"
+      }
+    ],
+    "listingStatusLabel": "TGA 历史登记（现行状态另核）"
+  },
+  {
+    "id": "regional-au-46600ceb9a3c",
+    "name": "YESCARTA",
+    "officialName": "YESCARTA",
+    "manufacturer": "Gilead Sciences Pty Ltd",
+    "url": "https://www.tga.gov.au/resources/prescription-medicines-registrations/yescarta-gilead-sciences-pty-ltd",
+    "agency": "TGA",
+    "region": "AU",
+    "listingStatus": "historical",
+    "listedAsOf": "2026-12-03",
+    "sourceRetrievedAt": "2026-12-03",
+    "sourceUrl": "https://www.tga.gov.au/resources/prescription-medicines-registrations/yescarta-gilead-sciences-pty-ltd",
+    "sourceScope": "Selected TGA registration, AusPMD and AusPAR historical events; checked 2026-12-03; current ARTG inventory not exhaustively rechecked",
+    "statusNote": "依据指定 TGA 历史登记事件；决定日与登记日分别记录。2026-12-03 查阅，但未据这些历史页面确认全部现行适应证、ARTG 当前状态或商业供应。 后续事件：决定 2022-12-12、登记 2022-12-12；登记页列大 B 细胞淋巴瘤与滤泡淋巴瘤；不冒充首次批准。",
+    "approvalDate": "",
+    "indication": "复发或难治性大 B 细胞淋巴瘤的历史批准人群（此为事件当时范围，非完整现行标签）",
+    "curatedRecordIds": [
+      "oncology-yescarta"
+    ],
+    "additionalIndications": [],
+    "sourceEvidence": [
+      {
+        "url": "https://www.tga.gov.au/resources/prescription-medicines-registrations/yescarta-gilead-sciences-pty-ltd",
+        "access": "official-source-text-via-web-search/open; raw HTTP 503 logged separately"
+      },
+      {
+        "url": "https://www.tga.gov.au/resources/prescription-medicines-registrations/yescarta-gilead-sciences-pty-ltd-0"
+      }
+    ],
+    "catalogAuditCandidateId": "au-yescarta",
+    "sourceEventAsOf": "2020-02-11",
+    "approvalDateText": "决定 2020-02-11；登记 2020-02-11",
+    "regionalSourceEvents": [
+      {
+        "kind": "biological-registration",
+        "registrationDate": "2020-02-11",
+        "decisionDate": "2020-02-11",
+        "indicationSummaryAsOfEvent": "复发或难治性大 B 细胞淋巴瘤的历史批准人群",
+        "url": "https://www.tga.gov.au/resources/prescription-medicines-registrations/yescarta-gilead-sciences-pty-ltd"
+      },
+      {
+        "kind": "subsequent-registration-event",
+        "registrationDate": "2022-12-12",
+        "decisionDate": "2022-12-12",
+        "scope": "登记页列大 B 细胞淋巴瘤与滤泡淋巴瘤；不冒充首次批准。",
+        "url": "https://www.tga.gov.au/resources/prescription-medicines-registrations/yescarta-gilead-sciences-pty-ltd-0"
+      }
+    ],
+    "listingStatusLabel": "TGA 历史登记（现行状态另核）"
+  },
+  {
+    "id": "regional-au-12208fa587cc",
+    "name": "TECARTUS",
+    "officialName": "TECARTUS",
+    "manufacturer": "Gilead Sciences Pty Ltd",
+    "url": "https://www.tga.gov.au/resources/prescription-medicines-registrations/tecartus-gilead-sciences-pty-ltd",
+    "agency": "TGA",
+    "region": "AU",
+    "listingStatus": "historical",
+    "listedAsOf": "2026-12-03",
+    "sourceRetrievedAt": "2026-12-03",
+    "sourceUrl": "https://www.tga.gov.au/resources/prescription-medicines-registrations/tecartus-gilead-sciences-pty-ltd",
+    "sourceScope": "Selected TGA registration, AusPMD and AusPAR historical events; checked 2026-12-03; current ARTG inventory not exhaustively rechecked",
+    "statusNote": "依据指定 TGA 历史登记事件；决定日与登记日分别记录。2026-12-03 查阅，但未据这些历史页面确认全部现行适应证、ARTG 当前状态或商业供应。 后续事件：决定 2022-09-30、登记 2022-09-30；成人复发或难治性 B-ALL 扩展。",
+    "approvalDate": "",
+    "indication": "复发或难治性套细胞淋巴瘤的历史批准人群（此为事件当时范围，非完整现行标签）",
+    "curatedRecordIds": [
+      "oncology-tecartus"
+    ],
+    "additionalIndications": [],
+    "sourceEvidence": [
+      {
+        "url": "https://www.tga.gov.au/resources/prescription-medicines-registrations/tecartus-gilead-sciences-pty-ltd",
+        "access": "official-source-text-via-web-search/open; raw HTTP 503 logged separately"
+      }
+    ],
+    "catalogAuditCandidateId": "au-tecartus",
+    "sourceEventAsOf": "2021-07-21",
+    "approvalDateText": "决定 2021-07-21；登记 2021-07-21",
+    "regionalSourceEvents": [
+      {
+        "kind": "biological-registration",
+        "registrationDate": "2021-07-21",
+        "decisionDate": "2021-07-21",
+        "indicationSummaryAsOfEvent": "复发或难治性套细胞淋巴瘤的历史批准人群",
+        "url": "https://www.tga.gov.au/resources/prescription-medicines-registrations/tecartus-gilead-sciences-pty-ltd"
+      },
+      {
+        "kind": "indication-extension",
+        "registrationDate": "2022-09-30",
+        "decisionDate": "2022-09-30",
+        "scope": "成人复发或难治性 B-ALL 扩展。",
+        "url": "https://www.tga.gov.au/resources/prescription-medicines-registrations/tecartus-gilead-sciences-pty-ltd-0"
+      }
+    ],
+    "listingStatusLabel": "TGA 历史登记（现行状态另核）"
+  },
+  {
+    "id": "regional-au-d7ba555047fd",
+    "name": "CARVYKTI",
+    "officialName": "CARVYKTI",
+    "manufacturer": "Janssen-Cilag Pty Ltd",
+    "url": "https://www.tga.gov.au/resources/prescription-medicines-registrations/carvykti-janssen-cilag-pty-ltd",
+    "agency": "TGA",
+    "region": "AU",
+    "listingStatus": "historical",
+    "listedAsOf": "2026-12-03",
+    "sourceRetrievedAt": "2026-12-03",
+    "sourceUrl": "https://www.tga.gov.au/resources/prescription-medicines-registrations/carvykti-janssen-cilag-pty-ltd",
+    "sourceScope": "Selected TGA registration, AusPMD and AusPAR historical events; checked 2026-12-03; current ARTG inventory not exhaustively rechecked",
+    "statusNote": "依据指定 TGA 历史登记事件；决定日与登记日分别记录。2026-12-03 查阅，但未据这些历史页面确认全部现行适应证、ARTG 当前状态或商业供应。",
+    "approvalDate": "",
+    "indication": "复发或难治性多发性骨髓瘤的历史批准人群（此为事件当时范围，非完整现行标签）",
+    "curatedRecordIds": [
+      "oncology-carvykti"
+    ],
+    "additionalIndications": [],
+    "sourceEvidence": [
+      {
+        "url": "https://www.tga.gov.au/resources/prescription-medicines-registrations/carvykti-janssen-cilag-pty-ltd",
+        "access": "official-source-text-via-web-search/open; raw HTTP 503 logged separately"
+      }
+    ],
+    "catalogAuditCandidateId": "au-carvykti",
+    "sourceEventAsOf": "2023-06-05",
+    "approvalDateText": "决定 2023-06-05；登记 2023-06-05",
+    "regionalSourceEvents": [
+      {
+        "kind": "biological-registration",
+        "registrationDate": "2023-06-05",
+        "decisionDate": "2023-06-05",
+        "indicationSummaryAsOfEvent": "复发或难治性多发性骨髓瘤的历史批准人群",
+        "url": "https://www.tga.gov.au/resources/prescription-medicines-registrations/carvykti-janssen-cilag-pty-ltd"
+      }
+    ],
+    "listingStatusLabel": "TGA 历史登记（现行状态另核）"
+  },
+  {
+    "id": "regional-au-8e4d347ea075",
+    "name": "LUXTURNA",
+    "officialName": "LUXTURNA",
+    "manufacturer": "Novartis Pharmaceuticals Australia Pty Ltd",
+    "url": "https://www.tga.gov.au/resources/auspmd/luxturna",
+    "agency": "TGA",
+    "region": "AU",
+    "listingStatus": "historical",
+    "listedAsOf": "2026-12-03",
+    "sourceRetrievedAt": "2026-12-03",
+    "sourceUrl": "https://www.tga.gov.au/resources/auspmd/luxturna",
+    "sourceScope": "Selected TGA registration, AusPMD and AusPAR historical events; checked 2026-12-03; current ARTG inventory not exhaustively rechecked",
+    "statusNote": "依据指定 TGA 历史登记事件；决定日与登记日分别记录。2026-12-03 查阅，但未据这些历史页面确认全部现行适应证、ARTG 当前状态或商业供应。",
+    "approvalDate": "",
+    "indication": "RPE65 双等位基因相关遗传性视网膜营养不良（此为事件当时范围，非完整现行标签）",
+    "curatedRecordIds": [
+      "neuro-approved-luxturna"
+    ],
+    "additionalIndications": [],
+    "sourceEvidence": [
+      {
+        "url": "https://www.tga.gov.au/resources/auspmd/luxturna",
+        "access": "official-source-text-via-web-search/open; raw HTTP 503 logged separately"
+      }
+    ],
+    "catalogAuditCandidateId": "au-luxturna",
+    "sourceEventAsOf": "2020-08-05",
+    "approvalDateText": "决定 2020-08-04；登记 2020-08-05",
+    "regionalSourceEvents": [
+      {
+        "kind": "new-biological-entity-registration",
+        "registrationDate": "2020-08-05",
+        "decisionDate": "2020-08-04",
+        "indicationSummaryAsOfEvent": "RPE65 双等位基因相关遗传性视网膜营养不良",
+        "url": "https://www.tga.gov.au/resources/auspmd/luxturna"
+      }
+    ],
+    "listingStatusLabel": "TGA 历史登记（现行状态另核）"
+  },
+  {
+    "id": "regional-au-98222406804c",
+    "name": "ZOLGENSMA",
+    "officialName": "ZOLGENSMA",
+    "manufacturer": "Novartis Pharmaceuticals Australia Pty Ltd",
+    "url": "https://www.tga.gov.au/resources/auspmd/zolgensma",
+    "agency": "TGA",
+    "region": "AU",
+    "listingStatus": "historical",
+    "listedAsOf": "2026-12-03",
+    "sourceRetrievedAt": "2026-12-03",
+    "sourceUrl": "https://www.tga.gov.au/resources/auspmd/zolgensma",
+    "sourceScope": "Selected TGA registration, AusPMD and AusPAR historical events; checked 2026-12-03; current ARTG inventory not exhaustively rechecked",
+    "statusNote": "依据指定 TGA 历史登记事件；决定日与登记日分别记录。2026-12-03 查阅，但未据这些历史页面确认全部现行适应证、ARTG 当前状态或商业供应。 后续事件：决定 2026-03-25、登记 2026-04-01；儿科 SMA 人群扩展；应按此事件原文核对 SMN1/SMN2 条件，不沿用早期年龄界限。",
+    "approvalDate": "",
+    "indication": "脊髓性肌萎缩症的历史儿科批准人群（此为事件当时范围，非完整现行标签）",
+    "curatedRecordIds": [
+      "neuro-approved-zolgensma"
+    ],
+    "additionalIndications": [],
+    "sourceEvidence": [
+      {
+        "url": "https://www.tga.gov.au/resources/auspmd/zolgensma",
+        "access": "official-source-text-via-web-search/open; raw HTTP 503 logged separately"
+      },
+      {
+        "url": "https://www.tga.gov.au/resources/prescription-medicines-registrations/zolgensma-novartis-pharmaceuticals-australia-pty-ltd-0"
+      }
+    ],
+    "catalogAuditCandidateId": "au-zolgensma",
+    "sourceEventAsOf": "2021-03-04",
+    "approvalDateText": "决定 2021-02-24；登记 2021-03-04",
+    "regionalSourceEvents": [
+      {
+        "kind": "new-biological-entity-registration",
+        "registrationDate": "2021-03-04",
+        "decisionDate": "2021-02-24",
+        "indicationSummaryAsOfEvent": "脊髓性肌萎缩症的历史儿科批准人群",
+        "url": "https://www.tga.gov.au/resources/auspmd/zolgensma"
+      },
+      {
+        "kind": "indication-extension",
+        "registrationDate": "2026-04-01",
+        "decisionDate": "2026-03-25",
+        "scope": "儿科 SMA 人群扩展；应按此事件原文核对 SMN1/SMN2 条件，不沿用早期年龄界限。",
+        "url": "https://www.tga.gov.au/resources/prescription-medicines-registrations/zolgensma-novartis-pharmaceuticals-australia-pty-ltd-0"
+      }
+    ],
+    "listingStatusLabel": "TGA 历史登记（现行状态另核）"
+  },
+  {
+    "id": "regional-au-73526ff17c44",
+    "name": "HEMGENIX",
+    "officialName": "HEMGENIX",
+    "manufacturer": "CSL Behring Australia Pty Ltd",
+    "url": "https://www.tga.gov.au/resources/prescription-medicines-registrations/hemgenix-csl-behring-australia-pty-ltd",
+    "agency": "TGA",
+    "region": "AU",
+    "listingStatus": "historical",
+    "listedAsOf": "2026-12-03",
+    "sourceRetrievedAt": "2026-12-03",
+    "sourceUrl": "https://www.tga.gov.au/resources/prescription-medicines-registrations/hemgenix-csl-behring-australia-pty-ltd",
+    "sourceScope": "Selected TGA registration, AusPMD and AusPAR historical events; checked 2026-12-03; current ARTG inventory not exhaustively rechecked",
+    "statusNote": "依据指定 TGA 历史登记事件；决定日与登记日分别记录。2026-12-03 查阅，但未据这些历史页面确认全部现行适应证、ARTG 当前状态或商业供应。 2024 年来源明确为 provisional registration，需后续证据；不能写作无条件永久许可。",
+    "approvalDate": "",
+    "indication": "符合条件的成人血友病 B（此为事件当时范围，非完整现行标签）",
+    "curatedRecordIds": [
+      "systemic-hemgenix"
+    ],
+    "additionalIndications": [],
+    "sourceEvidence": [
+      {
+        "url": "https://www.tga.gov.au/resources/prescription-medicines-registrations/hemgenix-csl-behring-australia-pty-ltd",
+        "access": "official-source-text-via-web-search/open; raw HTTP 503 logged separately"
+      }
+    ],
+    "catalogAuditCandidateId": "au-hemgenix",
+    "sourceEventAsOf": "2024-03-19",
+    "approvalDateText": "决定 2024-03-15；登记 2024-03-19（provisional registration）",
+    "regionalSourceEvents": [
+      {
+        "kind": "provisional-registration",
+        "registrationDate": "2024-03-19",
+        "decisionDate": "2024-03-15",
+        "indicationSummaryAsOfEvent": "符合条件的成人血友病 B",
+        "url": "https://www.tga.gov.au/resources/prescription-medicines-registrations/hemgenix-csl-behring-australia-pty-ltd"
+      }
+    ],
+    "listingStatusLabel": "TGA 历史临时登记（provisional）"
+  },
+  {
+    "id": "regional-au-e96d648437b4",
+    "name": "IMLYGIC",
+    "officialName": "IMLYGIC",
+    "manufacturer": "Amgen Australia Pty Ltd",
+    "url": "https://www.tga.gov.au/sites/default/files/auspar-talimogene-laherparepvec-160531.pdf",
+    "agency": "TGA",
+    "region": "AU",
+    "listingStatus": "historical",
+    "listedAsOf": "2026-12-03",
+    "sourceRetrievedAt": "2026-12-03",
+    "sourceUrl": "https://www.tga.gov.au/sites/default/files/auspar-talimogene-laherparepvec-160531.pdf",
+    "sourceScope": "Selected TGA registration, AusPMD and AusPAR historical events; checked 2026-12-03; current ARTG inventory not exhaustively rechecked",
+    "statusNote": "依据指定 TGA 历史登记事件；决定日与登记日分别记录。2026-12-03 查阅，但未据这些历史页面确认全部现行适应证、ARTG 当前状态或商业供应。",
+    "approvalDate": "",
+    "indication": "初次手术后仍有不可切除皮肤、皮下或淋巴结病灶的黑色素瘤历史适应证（此为事件当时范围，非完整现行标签）",
+    "curatedRecordIds": [
+      "oncology-imlygic"
+    ],
+    "additionalIndications": [],
+    "sourceEvidence": [
+      {
+        "url": "https://www.tga.gov.au/sites/default/files/auspar-talimogene-laherparepvec-160531.pdf",
+        "access": "official-source-text-via-web-search/open; raw HTTP 503 logged separately"
+      }
+    ],
+    "catalogAuditCandidateId": "au-imlygic",
+    "sourceEventAsOf": "2015-12-21",
+    "approvalDateText": "决定 2015-12-18；登记 2015-12-21",
+    "regionalSourceEvents": [
+      {
+        "kind": "artg-entry",
+        "registrationDate": "2015-12-21",
+        "decisionDate": "2015-12-18",
+        "indicationSummaryAsOfEvent": "初次手术后仍有不可切除皮肤、皮下或淋巴结病灶的黑色素瘤历史适应证",
+        "url": "https://www.tga.gov.au/sites/default/files/auspar-talimogene-laherparepvec-160531.pdf"
+      }
+    ],
+    "listingStatusLabel": "TGA 历史登记（现行状态另核）"
   }
 ]

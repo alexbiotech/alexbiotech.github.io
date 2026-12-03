@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "auditedAt": "2026-12-03",
   "evidenceAsOf": "2026-12-02",
-  "auditVersion": "second-batch-reconciled-2026-12-03",
+  "auditVersion": "global-catalog-179-reconciled-2026-12-03",
   "curatedRecords": 471,
   "biomedBaseline": {
     "files": [
@@ -24,8 +24,8 @@
     "originalExampleIdentityCount": 461
   },
   "sourceSnapshots": {
-    "cgt-atlas/therapies.json": "59c0499dc5105591589c18157742b51ad58e3e777245c4ef33e45e8b06226a23",
-    "cgt-atlas/approved-catalog.json": "ad2348e2574714545aae65b5c72c3df7b9f73aa02a196f91b3de0084e873cf79"
+    "cgt-atlas/therapies.json": "c9bcba18e6e410b35e55c9bb04e781c9b6230ec0d5ae4d082eb9aed7b9b69b86",
+    "cgt-atlas/approved-catalog.json": "33208f629bc673d22b023a058044b52a93aec1599f3496600409127b5657e1b1"
   },
   "scope": "按已列来源逐行交叉关联；这是有边界的资料集检查，不是全球所有疗法的清单。",
   "countingNotes": [
@@ -1899,8 +1899,6 @@
       ],
       "sourceUrls": [
         "https://www.pmda.go.jp/PmdaSearch/saiseiDetail/GeneralList/4900402X1020",
-        "https://www.pmda.go.jp/PmdaSearch/saiseiDetail/ResultDataSetPDF/300242_4900402X1020_A_02_09",
-        "https://www.pmda.go.jp/files/000283257.pdf",
         "https://www.nihs.go.jp/cbtp/home/en/materials.html"
       ],
       "needsFollowUp": false
@@ -1939,8 +1937,6 @@
       ],
       "sourceUrls": [
         "https://www.pmda.go.jp/PmdaSearch/saiseiDetail/GeneralList/4900404X1020",
-        "https://www.pmda.go.jp/PmdaSearch/saiseiDetail/ResultDataSetPDF/300242_4900404X1020_A_01_11",
-        "https://www.pmda.go.jp/files/000283257.pdf",
         "https://www.nihs.go.jp/cbtp/home/en/materials.html"
       ],
       "needsFollowUp": false
@@ -1960,8 +1956,6 @@
       ],
       "sourceUrls": [
         "https://www.pmda.go.jp/regenerative_medicines/2026/R20260420001/300242000_30800FZX00004_B100_1.pdf",
-        "https://www.pmda.go.jp/files/000283257.pdf",
-        "https://www.novartis.com/jp-ja/news/media-releases/prkk20260403",
         "https://www.nihs.go.jp/cbtp/home/en/materials.html"
       ],
       "needsFollowUp": false
@@ -1981,8 +1975,6 @@
       ],
       "sourceUrls": [
         "https://www.pmda.go.jp/PmdaSearch/saiseiDetail/GeneralList/4900405X1024",
-        "https://www.pmda.go.jp/PmdaSearch/saiseiDetail/ResultDataSetPDF/230867_4900405X1024_A_02_08",
-        "https://www.pmda.go.jp/files/000283257.pdf",
         "https://www.nihs.go.jp/cbtp/home/en/materials.html"
       ],
       "needsFollowUp": false
@@ -2002,8 +1994,6 @@
       ],
       "sourceUrls": [
         "https://www.pmda.go.jp/PmdaSearch/saiseiDetail/GeneralList/4900406X1029",
-        "https://www.pmda.go.jp/PmdaSearch/saiseiDetail/ResultDataSetPDF/670605_4900406X1029_A_02_09",
-        "https://www.pmda.go.jp/files/000283257.pdf",
         "https://www.nihs.go.jp/cbtp/home/en/materials.html"
       ],
       "needsFollowUp": false
@@ -2061,8 +2051,6 @@
       ],
       "sourceUrls": [
         "https://www.pmda.go.jp/PmdaSearch/saiseiDetail/GeneralList/4900408X1028",
-        "https://www.pmda.go.jp/PmdaSearch/saiseiDetail/ResultDataSetPDF/400256_4900408X1028_1_01_03",
-        "https://www.pmda.go.jp/files/000283257.pdf",
         "https://www.nihs.go.jp/cbtp/home/en/materials.html",
         "https://www.takedamed.com/medicine/detail?medicine_id=566"
       ],
@@ -2083,9 +2071,8 @@
       ],
       "sourceUrls": [
         "https://www.pmda.go.jp/PmdaSearch/saiseiDetail/GeneralList/4900409X1022",
-        "https://www.pmda.go.jp/PmdaSearch/saiseiDetail/ResultDataSetPDF/670605_4900409X1022_A_01_09",
-        "https://www.pmda.go.jp/files/000283257.pdf",
-        "https://www.nihs.go.jp/cbtp/home/en/materials.html"
+        "https://www.nihs.go.jp/cbtp/home/en/materials.html",
+        "https://www.pmda.go.jp/files/000283257.pdf"
       ],
       "needsFollowUp": false
     },
@@ -2123,8 +2110,6 @@
       ],
       "sourceUrls": [
         "https://www.pmda.go.jp/PmdaSearch/saiseiDetail/GeneralList/4900X0000171",
-        "https://www.pmda.go.jp/PmdaSearch/saiseiDetail/ResultDataSetPDF/800155_4900X0000171_A_01_10",
-        "https://www.pmda.go.jp/files/000283257.pdf",
         "https://www.nihs.go.jp/cbtp/home/en/materials.html"
       ],
       "needsFollowUp": false
@@ -2182,8 +2167,6 @@
       ],
       "sourceUrls": [
         "https://www.pmda.go.jp/PmdaSearch/saiseiDetail/GeneralList/4900410X1025",
-        "https://www.pmda.go.jp/PmdaSearch/saiseiDetail/ResultDataSetPDF/300242_4900410X1025_A_01_03",
-        "https://www.pmda.go.jp/files/000283257.pdf",
         "https://www.nihs.go.jp/cbtp/home/en/materials.html"
       ],
       "needsFollowUp": false
@@ -2222,8 +2205,6 @@
       ],
       "sourceUrls": [
         "https://www.pmda.go.jp/PmdaSearch/saiseiDetail/GeneralList/4900411X1020",
-        "https://www.pmda.go.jp/PmdaSearch/saiseiDetail/ResultDataSetPDF/450045_4900411X1020_A_01_04",
-        "https://www.pmda.go.jp/files/000283257.pdf",
         "https://www.nihs.go.jp/cbtp/home/en/materials.html"
       ],
       "needsFollowUp": false
@@ -2243,9 +2224,8 @@
       ],
       "sourceUrls": [
         "https://www.pmda.go.jp/PmdaSearch/saiseiDetail/GeneralList/4900700X1026",
-        "https://www.pmda.go.jp/PmdaSearch/saiseiDetail/ResultDataSetPDF/252544_4900700X1026_1_01_02",
-        "https://www.pmda.go.jp/files/000283257.pdf",
-        "https://www.nihs.go.jp/cbtp/home/en/materials.html"
+        "https://www.nihs.go.jp/cbtp/home/en/materials.html",
+        "https://www.pmda.go.jp/files/000283257.pdf"
       ],
       "needsFollowUp": false
     },
@@ -2340,8 +2320,6 @@
       ],
       "sourceUrls": [
         "https://www.pmda.go.jp/PmdaSearch/saiseiDetail/GeneralList/4900702X1025",
-        "https://www.pmda.go.jp/PmdaSearch/saiseiDetail/ResultDataSetPDF/670666_4900702X1025_A_01_01",
-        "https://www.pmda.go.jp/files/000283257.pdf",
         "https://www.nihs.go.jp/cbtp/home/en/materials.html"
       ],
       "needsFollowUp": false
@@ -2476,7 +2454,7 @@
     },
     {
       "id": "curated-reg-29795a666ba1",
-      "name": "Hearticellgram-AMI",
+      "name": "Hearticellgram-AMI（하티셀그램-에이엠아이）",
       "region": "KR",
       "classification": "covered_alias",
       "classificationLabel": "已关联既有记录",
@@ -2484,11 +2462,12 @@
         {
           "record_id": "systemic-hearticellgram",
           "name": "Hearticellgram-AMI",
-          "basis": "normalized_alias"
+          "basis": "official_product_identity_crosswalk"
         }
       ],
       "sourceUrls": [
-        "https://www.mfds.go.kr/eng/brd/m_30/view.do?itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=70957"
+        "https://www.mfds.go.kr/eng/brd/m_30/view.do?itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=70957",
+        "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf"
       ],
       "needsFollowUp": false
     },
@@ -2520,11 +2499,13 @@
         {
           "record_id": "immune-prochymal-ca",
           "name": "Prochymal：加拿大儿科急性GvHD",
-          "basis": "normalized_alias"
+          "basis": "official_product_identity_crosswalk"
         }
       ],
       "sourceUrls": [
-        "https://health-products.canada.ca/dpd-bdpp/info?code=87195&lang=eng"
+        "https://health-products.canada.ca/dpd-bdpp/info?code=87195&lang=eng",
+        "https://health-products.canada.ca/api/drug/drugproduct/?brandname=PROCHYMAL&lang=en&type=json",
+        "https://health-products.canada.ca/api/drug/status/?id=87195&lang=en&type=json"
       ],
       "needsFollowUp": false
     },
@@ -2687,6 +2668,671 @@
       ],
       "sourceUrls": [
         "https://kw.beijing.gov.cn/xwdt/kcyx/xwdtyqqy/202403/t20240304_3821759.html"
+      ],
+      "needsFollowUp": false
+    },
+    {
+      "id": "regional-ca-1fc3130b8b68",
+      "name": "ABECMA",
+      "region": "CA",
+      "classification": "verified_missing_regional_event",
+      "classificationLabel": "地区事件待补齐",
+      "matchedRecords": [
+        {
+          "record_id": "oncology-abecma",
+          "name": "Abecma（ide-cel）",
+          "basis": "official_product_identity_crosswalk"
+        }
+      ],
+      "sourceUrls": [
+        "https://health-products.canada.ca/dpd-bdpp/info?code=100557&lang=eng",
+        "https://health-products.canada.ca/api/drug/drugproduct/?brandname=ABECMA&lang=en&type=json",
+        "https://health-products.canada.ca/api/drug/status/?id=100557&lang=en&type=json"
+      ],
+      "needsFollowUp": true
+    },
+    {
+      "id": "regional-ca-ed314d8859d6",
+      "name": "ADSTILADRIN",
+      "region": "CA",
+      "classification": "verified_missing_regional_event",
+      "classificationLabel": "地区事件待补齐",
+      "matchedRecords": [
+        {
+          "record_id": "oncology-adstiladrin",
+          "name": "Adstiladrin（nadofaragene）",
+          "basis": "official_product_identity_crosswalk"
+        }
+      ],
+      "sourceUrls": [
+        "https://health-products.canada.ca/dpd-bdpp/info?code=106917&lang=eng",
+        "https://health-products.canada.ca/api/drug/drugproduct/?brandname=ADSTILADRIN&lang=en&type=json",
+        "https://health-products.canada.ca/api/drug/status/?id=106917&lang=en&type=json"
+      ],
+      "needsFollowUp": true
+    },
+    {
+      "id": "regional-ca-ac98674ea496",
+      "name": "AMTAGVI",
+      "region": "CA",
+      "classification": "verified_missing_regional_event",
+      "classificationLabel": "地区事件待补齐",
+      "matchedRecords": [
+        {
+          "record_id": "oncology-amtagvi",
+          "name": "Amtagvi（lifileucel）",
+          "basis": "official_product_identity_crosswalk"
+        }
+      ],
+      "sourceUrls": [
+        "https://health-products.canada.ca/dpd-bdpp/info?code=106331&lang=eng",
+        "https://health-products.canada.ca/api/drug/drugproduct/?brandname=AMTAGVI&lang=en&type=json",
+        "https://health-products.canada.ca/api/drug/status/?id=106331&lang=en&type=json"
+      ],
+      "needsFollowUp": true
+    },
+    {
+      "id": "regional-ca-aa71bd422e40",
+      "name": "BEQVEZ",
+      "region": "CA",
+      "classification": "verified_missing_regional_event",
+      "classificationLabel": "地区事件待补齐",
+      "matchedRecords": [
+        {
+          "record_id": "systemic-beqvez",
+          "name": "BEQVEZ／Durveqtix",
+          "basis": "official_product_identity_crosswalk"
+        }
+      ],
+      "sourceUrls": [
+        "https://health-products.canada.ca/dpd-bdpp/info?code=103268&lang=eng",
+        "https://health-products.canada.ca/api/drug/drugproduct/?brandname=BEQVEZ&lang=en&type=json",
+        "https://health-products.canada.ca/api/drug/status/?id=103268&lang=en&type=json"
+      ],
+      "needsFollowUp": true
+    },
+    {
+      "id": "regional-ca-d818daa9aca9",
+      "name": "BREYANZI",
+      "region": "CA",
+      "classification": "verified_missing_regional_event",
+      "classificationLabel": "地区事件待补齐",
+      "matchedRecords": [
+        {
+          "record_id": "oncology-breyanzi",
+          "name": "Breyanzi（liso-cel）",
+          "basis": "official_product_identity_crosswalk"
+        }
+      ],
+      "sourceUrls": [
+        "https://health-products.canada.ca/dpd-bdpp/info?code=101618&lang=eng",
+        "https://health-products.canada.ca/api/drug/drugproduct/?brandname=BREYANZI&lang=en&type=json",
+        "https://health-products.canada.ca/api/drug/status/?id=101618&lang=en&type=json"
+      ],
+      "needsFollowUp": true
+    },
+    {
+      "id": "regional-ca-a1eaaa3363e8",
+      "name": "CARVYKTI",
+      "region": "CA",
+      "classification": "verified_missing_regional_event",
+      "classificationLabel": "地区事件待补齐",
+      "matchedRecords": [
+        {
+          "record_id": "oncology-carvykti",
+          "name": "Carvykti（cilta-cel）",
+          "basis": "official_product_identity_crosswalk"
+        }
+      ],
+      "sourceUrls": [
+        "https://health-products.canada.ca/dpd-bdpp/info?code=102410&lang=eng",
+        "https://health-products.canada.ca/api/drug/drugproduct/?brandname=CARVYKTI&lang=en&type=json",
+        "https://health-products.canada.ca/api/drug/status/?id=102410&lang=en&type=json"
+      ],
+      "needsFollowUp": true
+    },
+    {
+      "id": "regional-ca-c5fda3cb7cd5",
+      "name": "CASGEVY",
+      "region": "CA",
+      "classification": "verified_missing_regional_event",
+      "classificationLabel": "地区事件待补齐",
+      "matchedRecords": [
+        {
+          "record_id": "systemic-casgevy",
+          "name": "CASGEVY（exa-cel）",
+          "basis": "official_product_identity_crosswalk"
+        }
+      ],
+      "sourceUrls": [
+        "https://health-products.canada.ca/dpd-bdpp/info?code=104074&lang=eng",
+        "https://health-products.canada.ca/api/drug/drugproduct/?brandname=CASGEVY&lang=en&type=json",
+        "https://health-products.canada.ca/api/drug/status/?id=104074&lang=en&type=json"
+      ],
+      "needsFollowUp": true
+    },
+    {
+      "id": "regional-ca-2396836fc57d",
+      "name": "HEMGENIX",
+      "region": "CA",
+      "classification": "verified_missing_regional_event",
+      "classificationLabel": "地区事件待补齐",
+      "matchedRecords": [
+        {
+          "record_id": "systemic-hemgenix",
+          "name": "HEMGENIX",
+          "basis": "official_product_identity_crosswalk"
+        }
+      ],
+      "sourceUrls": [
+        "https://health-products.canada.ca/dpd-bdpp/info?code=103109&lang=eng",
+        "https://health-products.canada.ca/api/drug/drugproduct/?brandname=HEMGENIX&lang=en&type=json",
+        "https://health-products.canada.ca/api/drug/status/?id=103109&lang=en&type=json"
+      ],
+      "needsFollowUp": true
+    },
+    {
+      "id": "regional-ca-89d9a9f3cada",
+      "name": "KYMRIAH",
+      "region": "CA",
+      "classification": "verified_missing_regional_event",
+      "classificationLabel": "地区事件待补齐",
+      "matchedRecords": [
+        {
+          "record_id": "oncology-kymriah",
+          "name": "Kymriah（tisa-cel）",
+          "basis": "official_product_identity_crosswalk"
+        }
+      ],
+      "sourceUrls": [
+        "https://health-products.canada.ca/dpd-bdpp/info?code=97104&lang=eng",
+        "https://health-products.canada.ca/api/drug/drugproduct/?brandname=KYMRIAH&lang=en&type=json",
+        "https://health-products.canada.ca/api/drug/status/?id=97104&lang=en&type=json"
+      ],
+      "needsFollowUp": true
+    },
+    {
+      "id": "regional-ca-ef3f655d7871",
+      "name": "LUXTURNA",
+      "region": "CA",
+      "classification": "verified_missing_regional_event",
+      "classificationLabel": "地区事件待补齐",
+      "matchedRecords": [
+        {
+          "record_id": "neuro-approved-luxturna",
+          "name": "LUXTURNA",
+          "basis": "official_product_identity_crosswalk"
+        }
+      ],
+      "sourceUrls": [
+        "https://health-products.canada.ca/dpd-bdpp/info?code=99512&lang=eng",
+        "https://health-products.canada.ca/api/drug/drugproduct/?brandname=LUXTURNA&lang=en&type=json",
+        "https://health-products.canada.ca/api/drug/status/?id=99512&lang=en&type=json"
+      ],
+      "needsFollowUp": true
+    },
+    {
+      "id": "regional-ca-49dc46355c4d",
+      "name": "TECARTUS",
+      "region": "CA",
+      "classification": "verified_missing_regional_event",
+      "classificationLabel": "地区事件待补齐",
+      "matchedRecords": [
+        {
+          "record_id": "oncology-tecartus",
+          "name": "Tecartus（brexu-cel）",
+          "basis": "official_product_identity_crosswalk"
+        }
+      ],
+      "sourceUrls": [
+        "https://health-products.canada.ca/dpd-bdpp/info?code=100600&lang=eng",
+        "https://health-products.canada.ca/api/drug/drugproduct/?brandname=TECARTUS&lang=en&type=json",
+        "https://health-products.canada.ca/api/drug/status/?id=100600&lang=en&type=json",
+        "https://health-products.canada.ca/api/drug/status/?id=102173&lang=en&type=json"
+      ],
+      "needsFollowUp": true
+    },
+    {
+      "id": "regional-ca-c7e9f358fee7",
+      "name": "YESCARTA",
+      "region": "CA",
+      "classification": "verified_missing_regional_event",
+      "classificationLabel": "地区事件待补齐",
+      "matchedRecords": [
+        {
+          "record_id": "oncology-yescarta",
+          "name": "Yescarta（axi-cel）",
+          "basis": "official_product_identity_crosswalk"
+        }
+      ],
+      "sourceUrls": [
+        "https://health-products.canada.ca/dpd-bdpp/info?code=97587&lang=eng",
+        "https://health-products.canada.ca/api/drug/drugproduct/?brandname=YESCARTA&lang=en&type=json",
+        "https://health-products.canada.ca/api/drug/status/?id=97587&lang=en&type=json"
+      ],
+      "needsFollowUp": true
+    },
+    {
+      "id": "regional-ca-17222a487375",
+      "name": "ZOLGENSMA",
+      "region": "CA",
+      "classification": "verified_missing_regional_event",
+      "classificationLabel": "地区事件待补齐",
+      "matchedRecords": [
+        {
+          "record_id": "neuro-approved-zolgensma",
+          "name": "ZOLGENSMA",
+          "basis": "official_product_identity_crosswalk"
+        }
+      ],
+      "sourceUrls": [
+        "https://health-products.canada.ca/dpd-bdpp/info?code=99897&lang=eng",
+        "https://health-products.canada.ca/api/drug/drugproduct/?brandname=ZOLGENSMA&lang=en&type=json",
+        "https://health-products.canada.ca/api/drug/status/?id=99897&lang=en&type=json"
+      ],
+      "needsFollowUp": true
+    },
+    {
+      "id": "regional-kr-58c186544364",
+      "name": "킴리아주",
+      "region": "KR",
+      "classification": "verified_missing_regional_event",
+      "classificationLabel": "地区事件待补齐",
+      "matchedRecords": [
+        {
+          "record_id": "oncology-kymriah",
+          "name": "Kymriah（tisa-cel）",
+          "basis": "official_product_identity_crosswalk"
+        }
+      ],
+      "sourceUrls": [
+        "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf"
+      ],
+      "needsFollowUp": true
+    },
+    {
+      "id": "regional-kr-21fa3c7a6229",
+      "name": "졸겐스마주",
+      "region": "KR",
+      "classification": "verified_missing_regional_event",
+      "classificationLabel": "地区事件待补齐",
+      "matchedRecords": [
+        {
+          "record_id": "neuro-approved-zolgensma",
+          "name": "ZOLGENSMA",
+          "basis": "official_product_identity_crosswalk"
+        }
+      ],
+      "sourceUrls": [
+        "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf"
+      ],
+      "needsFollowUp": true
+    },
+    {
+      "id": "regional-kr-28c7a7323d1c",
+      "name": "퀸셀",
+      "region": "KR",
+      "classification": "insufficient_cross_region_product_identity",
+      "classificationLabel": "跨地区身份仍待确认",
+      "matchedRecords": [],
+      "sourceUrls": [
+        "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf"
+      ],
+      "needsFollowUp": true
+    },
+    {
+      "id": "regional-kr-bd75898be9e7",
+      "name": "카티라이프",
+      "region": "KR",
+      "classification": "insufficient_cross_region_product_identity",
+      "classificationLabel": "跨地区身份仍待确认",
+      "matchedRecords": [],
+      "sourceUrls": [
+        "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf"
+      ],
+      "needsFollowUp": true
+    },
+    {
+      "id": "regional-kr-3cbc4b524eae",
+      "name": "큐어스킨주",
+      "region": "KR",
+      "classification": "insufficient_cross_region_product_identity",
+      "classificationLabel": "跨地区身份仍待确认",
+      "matchedRecords": [],
+      "sourceUrls": [
+        "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf"
+      ],
+      "needsFollowUp": true
+    },
+    {
+      "id": "regional-kr-7e08df91cdf6",
+      "name": "알엠에스오스론",
+      "region": "KR",
+      "classification": "insufficient_cross_region_product_identity",
+      "classificationLabel": "跨地区身份仍待确认",
+      "matchedRecords": [],
+      "sourceUrls": [
+        "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf"
+      ],
+      "needsFollowUp": true
+    },
+    {
+      "id": "regional-kr-38f1355dd932",
+      "name": "카티스템",
+      "region": "KR",
+      "classification": "insufficient_cross_region_product_identity",
+      "classificationLabel": "跨地区身份仍待确认",
+      "matchedRecords": [],
+      "sourceUrls": [
+        "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf"
+      ],
+      "needsFollowUp": true
+    },
+    {
+      "id": "regional-kr-3ba06eed5892",
+      "name": "로스미르",
+      "region": "KR",
+      "classification": "insufficient_cross_region_product_identity",
+      "classificationLabel": "跨地区身份仍待确认",
+      "matchedRecords": [],
+      "sourceUrls": [
+        "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf"
+      ],
+      "needsFollowUp": true
+    },
+    {
+      "id": "regional-kr-00bc31d921f3",
+      "name": "큐피스템주",
+      "region": "KR",
+      "classification": "insufficient_cross_region_product_identity",
+      "classificationLabel": "跨地区身份仍待确认",
+      "matchedRecords": [],
+      "sourceUrls": [
+        "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf"
+      ],
+      "needsFollowUp": true
+    },
+    {
+      "id": "regional-kr-d6423c620bb9",
+      "name": "케라힐",
+      "region": "KR",
+      "classification": "insufficient_cross_region_product_identity",
+      "classificationLabel": "跨地区身份仍待确认",
+      "matchedRecords": [],
+      "sourceUrls": [
+        "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf"
+      ],
+      "needsFollowUp": true
+    },
+    {
+      "id": "regional-kr-01eaad679437",
+      "name": "케라힐-알로",
+      "region": "KR",
+      "classification": "insufficient_cross_region_product_identity",
+      "classificationLabel": "跨地区身份仍待确认",
+      "matchedRecords": [],
+      "sourceUrls": [
+        "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf"
+      ],
+      "needsFollowUp": true
+    },
+    {
+      "id": "regional-kr-ebb507d3b66e",
+      "name": "콘드론",
+      "region": "KR",
+      "classification": "insufficient_cross_region_product_identity",
+      "classificationLabel": "跨地区身份仍待确认",
+      "matchedRecords": [],
+      "sourceUrls": [
+        "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf"
+      ],
+      "needsFollowUp": true
+    },
+    {
+      "id": "regional-kr-c03f20e4d9fe",
+      "name": "뉴로나타-알주",
+      "region": "KR",
+      "classification": "insufficient_cross_region_product_identity",
+      "classificationLabel": "跨地区身份仍待确认",
+      "matchedRecords": [],
+      "sourceUrls": [
+        "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf"
+      ],
+      "needsFollowUp": true
+    },
+    {
+      "id": "regional-kr-9298655ca438",
+      "name": "이뮨셀엘씨주",
+      "region": "KR",
+      "classification": "insufficient_cross_region_product_identity",
+      "classificationLabel": "跨地区身份仍待确认",
+      "matchedRecords": [],
+      "sourceUrls": [
+        "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf"
+      ],
+      "needsFollowUp": true
+    },
+    {
+      "id": "regional-kr-0689e35fc188",
+      "name": "칼로덤",
+      "region": "KR",
+      "classification": "insufficient_cross_region_product_identity",
+      "classificationLabel": "跨地区身份仍待确认",
+      "matchedRecords": [],
+      "sourceUrls": [
+        "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf"
+      ],
+      "needsFollowUp": true
+    },
+    {
+      "id": "regional-kr-bdaf74f4bc5e",
+      "name": "홀로덤",
+      "region": "KR",
+      "classification": "insufficient_cross_region_product_identity",
+      "classificationLabel": "跨地区身份仍待确认",
+      "matchedRecords": [],
+      "sourceUrls": [
+        "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf"
+      ],
+      "needsFollowUp": true
+    },
+    {
+      "id": "regional-kr-ff8ee55ed7b7",
+      "name": "럭스터나주",
+      "region": "KR",
+      "classification": "verified_missing_regional_event",
+      "classificationLabel": "地区事件待补齐",
+      "matchedRecords": [
+        {
+          "record_id": "neuro-approved-luxturna",
+          "name": "LUXTURNA",
+          "basis": "official_product_identity_crosswalk"
+        }
+      ],
+      "sourceUrls": [
+        "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf"
+      ],
+      "needsFollowUp": true
+    },
+    {
+      "id": "regional-kr-1ac27aa78f82",
+      "name": "카빅티주",
+      "region": "KR",
+      "classification": "verified_missing_regional_event",
+      "classificationLabel": "地区事件待补齐",
+      "matchedRecords": [
+        {
+          "record_id": "oncology-carvykti",
+          "name": "Carvykti（cilta-cel）",
+          "basis": "official_product_identity_crosswalk"
+        }
+      ],
+      "sourceUrls": [
+        "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf"
+      ],
+      "needsFollowUp": true
+    },
+    {
+      "id": "regional-kr-9f49142a75b5",
+      "name": "헴제닉스주",
+      "region": "KR",
+      "classification": "verified_missing_regional_event",
+      "classificationLabel": "地区事件待补齐",
+      "matchedRecords": [
+        {
+          "record_id": "systemic-hemgenix",
+          "name": "HEMGENIX",
+          "basis": "official_product_identity_crosswalk"
+        }
+      ],
+      "sourceUrls": [
+        "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf"
+      ],
+      "needsFollowUp": true
+    },
+    {
+      "id": "regional-au-abae4086d265",
+      "name": "KYMRIAH",
+      "region": "AU",
+      "classification": "resolved_regional_event",
+      "classificationLabel": "已补地区事件",
+      "matchedRecords": [
+        {
+          "record_id": "oncology-kymriah",
+          "name": "Kymriah（tisa-cel）",
+          "basis": "official_product_identity_crosswalk"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.tga.gov.au/resources/prescription-medicines-registrations/kymriah-novartis-pharmaceuticals-australia-pty-ltd"
+      ],
+      "needsFollowUp": false
+    },
+    {
+      "id": "regional-au-46600ceb9a3c",
+      "name": "YESCARTA",
+      "region": "AU",
+      "classification": "resolved_regional_event",
+      "classificationLabel": "已补地区事件",
+      "matchedRecords": [
+        {
+          "record_id": "oncology-yescarta",
+          "name": "Yescarta（axi-cel）",
+          "basis": "official_product_identity_crosswalk"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.tga.gov.au/resources/prescription-medicines-registrations/yescarta-gilead-sciences-pty-ltd",
+        "https://www.tga.gov.au/resources/prescription-medicines-registrations/yescarta-gilead-sciences-pty-ltd-0"
+      ],
+      "needsFollowUp": false
+    },
+    {
+      "id": "regional-au-12208fa587cc",
+      "name": "TECARTUS",
+      "region": "AU",
+      "classification": "resolved_regional_event",
+      "classificationLabel": "已补地区事件",
+      "matchedRecords": [
+        {
+          "record_id": "oncology-tecartus",
+          "name": "Tecartus（brexu-cel）",
+          "basis": "official_product_identity_crosswalk"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.tga.gov.au/resources/prescription-medicines-registrations/tecartus-gilead-sciences-pty-ltd"
+      ],
+      "needsFollowUp": false
+    },
+    {
+      "id": "regional-au-d7ba555047fd",
+      "name": "CARVYKTI",
+      "region": "AU",
+      "classification": "resolved_regional_event",
+      "classificationLabel": "已补地区事件",
+      "matchedRecords": [
+        {
+          "record_id": "oncology-carvykti",
+          "name": "Carvykti（cilta-cel）",
+          "basis": "official_product_identity_crosswalk"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.tga.gov.au/resources/prescription-medicines-registrations/carvykti-janssen-cilag-pty-ltd"
+      ],
+      "needsFollowUp": false
+    },
+    {
+      "id": "regional-au-8e4d347ea075",
+      "name": "LUXTURNA",
+      "region": "AU",
+      "classification": "resolved_regional_event",
+      "classificationLabel": "已补地区事件",
+      "matchedRecords": [
+        {
+          "record_id": "neuro-approved-luxturna",
+          "name": "LUXTURNA",
+          "basis": "official_product_identity_crosswalk"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.tga.gov.au/resources/auspmd/luxturna"
+      ],
+      "needsFollowUp": false
+    },
+    {
+      "id": "regional-au-98222406804c",
+      "name": "ZOLGENSMA",
+      "region": "AU",
+      "classification": "resolved_regional_event",
+      "classificationLabel": "已补地区事件",
+      "matchedRecords": [
+        {
+          "record_id": "neuro-approved-zolgensma",
+          "name": "ZOLGENSMA",
+          "basis": "official_product_identity_crosswalk"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.tga.gov.au/resources/auspmd/zolgensma",
+        "https://www.tga.gov.au/resources/prescription-medicines-registrations/zolgensma-novartis-pharmaceuticals-australia-pty-ltd-0"
+      ],
+      "needsFollowUp": false
+    },
+    {
+      "id": "regional-au-73526ff17c44",
+      "name": "HEMGENIX",
+      "region": "AU",
+      "classification": "resolved_regional_event",
+      "classificationLabel": "已补地区事件",
+      "matchedRecords": [
+        {
+          "record_id": "systemic-hemgenix",
+          "name": "HEMGENIX",
+          "basis": "official_product_identity_crosswalk"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.tga.gov.au/resources/prescription-medicines-registrations/hemgenix-csl-behring-australia-pty-ltd"
+      ],
+      "needsFollowUp": false
+    },
+    {
+      "id": "regional-au-e96d648437b4",
+      "name": "IMLYGIC",
+      "region": "AU",
+      "classification": "resolved_regional_event",
+      "classificationLabel": "已补地区事件",
+      "matchedRecords": [
+        {
+          "record_id": "oncology-imlygic",
+          "name": "Imlygic（T-VEC）",
+          "basis": "official_product_identity_crosswalk"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.tga.gov.au/sites/default/files/auspar-talimogene-laherparepvec-160531.pdf"
       ],
       "needsFollowUp": false
     }
@@ -15700,8 +16346,10 @@
     "catalog": {
       "covered_alias": 103,
       "covered_family": 9,
-      "resolved_regional_event": 22,
-      "resolved_added_record": 5
+      "resolved_regional_event": 30,
+      "resolved_added_record": 5,
+      "verified_missing_regional_event": 18,
+      "insufficient_cross_region_product_identity": 14
     },
     "biomedExamples": {
       "covered_alias_or_link": 67,
@@ -15716,5 +16364,5 @@
     },
     "representedStructureCells": 116
   },
-  "crosswalkSha256": "debd04396cd7947e6dc8f7b119b49d14e3600c0e84a25875b6d37f0eee8bbfb1"
+  "crosswalkSha256": "0e866e191ec855bf3d39e5a3c6bd1df994aad9a705ff7cab467a4e81a0d92206"
 }

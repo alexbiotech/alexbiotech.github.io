@@ -29,3 +29,11 @@ An exact editorConfirmedUnitBinding record can separately associate a completed 
 Optional `versionCoverage`, `registryCoverage`, `sourceTraceGaps` and `reviewProgress` contain public summaries. Version receipt flags must match the same exact unit ID and input hash proved by a coverage row. Aggregate received, editor-bound and source-checked counts must equal deduplicated receipt proofs; a mismatch stops the build. Historical entity merges retain old input relationships without adding distinct products. Local paths, raw response bodies, response IDs, usage and billing details are not emitted.
 
 `audit_extensions.py` keeps a strict public allow-list. Registry batch input counts, rows with an explicit field result, and rows with at least one source-traced field are separate measures. No one of them certifies the full trial record. The detailed scope tables are expandable on narrow screens.
+
+## Parent-reference evidence
+
+Version links with baseRefs require parentInputEvidence entries containing unitId, contentSHA256, inputSHA256 and sourceQueueSHA256. Prepare these by parsing the immutable parent queue and hashing canonical JSON of the content field separately from the complete input. The builder rejects missing parents, mismatched content hashes and malformed hashes; historical parents need not be current version rows. The offline evidence generator must verify the actual source files. These references never inherit a parent review status or increase receipt counts. Public historical snapshots and correction logs are preserved separately.
+
+## Response counts versus input versions
+
+API terminal response counts are derived exclusively from reviewProgress.actual_terminal_response_statuses and displayed separately from received input-version counts, with the progress generation timestamp. Their sum must equal actual_response_count. The builder rejects nonterminal statuses and inconsistent totals; batch_states and unit_version_states never feed this display. Response completion alone does not establish ID/hash-matched receipt eligibility.

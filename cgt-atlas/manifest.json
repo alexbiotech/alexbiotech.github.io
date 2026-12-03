@@ -17,19 +17,19 @@
   },
   "coverage.json": {
     "bytes": 1519,
-    "sha256": "1f1aeae11bad0c67f54a9d5d30ae7f0580c717e4b8fdadc126ff564538035532"
+    "sha256": "5b3ea9284104b071d135779cab35b36f1fbb0fc189d29d2300919b7f8e76c433"
   },
   "therapies.json": {
-    "bytes": 1325464,
-    "sha256": "59c0499dc5105591589c18157742b51ad58e3e777245c4ef33e45e8b06226a23"
+    "bytes": 1336373,
+    "sha256": "c9bcba18e6e410b35e55c9bb04e781c9b6230ec0d5ae4d082eb9aed7b9b69b86"
   },
   "approved-catalog.json": {
-    "bytes": 110640,
-    "sha256": "ad2348e2574714545aae65b5c72c3df7b9f73aa02a196f91b3de0084e873cf79"
+    "bytes": 205016,
+    "sha256": "33208f629bc673d22b023a058044b52a93aec1599f3496600409127b5657e1b1"
   },
   "regulatory-coverage.json": {
-    "bytes": 312,
-    "sha256": "e33cd49011500b9de6bf336d9469aece5e1fdd5acf11ed6ff860181dd300dba9"
+    "bytes": 479,
+    "sha256": "eb17c5319e5c19d73e7e79cb40e7e5f8927af3824cb2b192e6fda56e4c1f6a12"
   },
   "registry-coverage.json": {
     "bytes": 330376,
@@ -41,15 +41,15 @@
   },
   "release.json": {
     "bytes": 401,
-    "sha256": "c5602c43383b418d6c79a16ad7d167c35de19ca8c6ff9fb33c6b717fb154647c"
+    "sha256": "d937fe7d649fcfe0e1127dcad9dde2fc029894c9ad509e2f875bd12f9834307a"
   },
   "index.html": {
     "bytes": 20087,
     "sha256": "4f904316e8c71a1e85d366d7bd0730ec754cf882440d247c46efdc29457e6aec"
   },
   "sources.json": {
-    "bytes": 231345,
-    "sha256": "9d46599e6af2828cc4b1f562607e65d377f3b54243a457edc9754e7f7f0d2611"
+    "bytes": 235134,
+    "sha256": "7cf8eaebb32bf0cb2071d8b79b6cd3ee780d96bc00e596963c1dc765f64e3112"
   },
   "mechanisms.js": {
     "bytes": 10455,
@@ -68,12 +68,12 @@
     "sha256": "c1fbdf30cceff7dd7af6f40b05e39b9587b7bb5e8f415c231e33f6c2470db2b2"
   },
   "coverage-audit.json": {
-    "bytes": 622343,
-    "sha256": "00697ace86c2e58fd1fb1ac67638606e13bfa80bc11f91cf750d33cd2638e6fe"
+    "bytes": 643666,
+    "sha256": "d5cbe80774191a6b9ed15ac45a10baf3e5ad2afb708f29a7743249aae7c0a55b"
   },
   "coverage.html": {
-    "bytes": 107951,
-    "sha256": "79d784a7ff40de0ee58705f9b2d294c97ae34effab91e24c1074429b190383d2"
+    "bytes": 131102,
+    "sha256": "346fbe8002c92a5af91f0efc0ce376e632b76a8d42e9661461419988df4d7b20"
   },
   "coverage.css": {
     "bytes": 4444,

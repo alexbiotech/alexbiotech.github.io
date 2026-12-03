@@ -283,6 +283,24 @@ def normalise(raw):
                     evidenceURLs=url_list(check.get('evidenceURLs', []), 'browser.evidenceURLs'))
         result['browserChecks'].append(item)
     result.update(normalise_extensions(raw, public_text, integer))
+    # Parent-reference evidence is prepared from immutable source queues offline.
+    # Require exact content-only hashes; full-input and provenance hashes are
+    # distinct. Historical parents need not themselves be current version rows.
+    version_coverage = result['versionCoverage']
+    parent_proof = set()
+    for parent in version_coverage.get('parentInputEvidence', []):
+        if not parent['unitId'] or any(not re.fullmatch('[0-9a-f]{64}', parent[k])
+                for k in ['contentSHA256', 'inputSHA256', 'sourceQueueSHA256']):
+            raise ValueError('Parent input evidence requires an ID and three SHA-256 hashes')
+        parent_proof.add((parent['unitId'], parent['contentSHA256']))
+    for version in version_coverage.get('links', []):
+        if any(not re.fullmatch('[0-9a-f]{64}', version[k])
+               for k in ['contentSHA256', 'inputSHA256']):
+            raise ValueError('Version input/content hash is invalid: '+version['unitId'])
+        for parent in version.get('baseRefs', []):
+            if (parent['unitId'], parent['contentSHA256']) not in parent_proof:
+                raise ValueError('Parent reference has no matching content-only queue evidence: '
+                                 +version['unitId']+' -> '+parent['unitId'])
     # Public version booleans must be backed by the same ID/hash-matched receipts
     # used by the primary coverage rows; do not trust aggregate assertions alone.
     proof = {}

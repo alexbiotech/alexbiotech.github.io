@@ -1,16 +1,18 @@
 {
   "snapshot": "2026-12-02",
-  "records": 139,
+  "records": 179,
   "regions": {
     "US": 55,
     "EU": 36,
     "JP": 30,
     "CN": 13,
     "BR": 3,
-    "KR": 1,
-    "CA": 1
+    "KR": 20,
+    "CA": 14,
+    "AU": 8
   },
   "unit": "product-jurisdiction source records; not unique active marketed products",
   "baseCatalogRecords": 121,
-  "selectedRegionalAdditions": 18
+  "selectedRegionalAdditions": 58,
+  "scopeNote": "有界官方产品—地区目录；部分为历史或身份待核条目。状态日期、首次许可和商业供应分别理解。"
 }
