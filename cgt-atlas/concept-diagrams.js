@@ -41,7 +41,7 @@ const conceptDiagrams={
         "id": "recognition",
         "label": "TCR",
         "subLabel": "识别连接",
-        "description": "TCR识别特定HLA背景下的抗原片段；需同时核对HLA条件和抗原呈递。"
+        "description": "机制上，TCR识别特定HLA呈递的抗原片段；临床筛选按产品标签核对HLA分型和肿瘤抗原表达，不等于必须直接检测每个肽–HLA复合物。"
       },
       {
         "id": "effector",
@@ -60,12 +60,12 @@ const conceptDiagrams={
       {
         "id": "target",
         "label": "肿瘤细胞",
-        "subLabel": "多种抗原反应",
+        "subLabel": "识别关系示意",
         "description": "示意可能存在的多个识别关系；不代表某产品已经验证了这些抗原对临床获益的贡献。"
       },
       {
         "id": "recognition",
-        "label": "多条识别关系",
+        "label": "识别关系示意",
         "subLabel": "群体异质性",
         "description": "不同肿瘤来源淋巴细胞可以具有不同的抗肿瘤反应；不能把一个细胞群体视作单一靶点产品。"
       },
@@ -123,8 +123,8 @@ const conceptDiagrams={
       },
       {
         "id": "function",
-        "label": "免疫耐受",
-        "subLabel": "功能目标",
+        "label": "免疫耐受目标",
+        "subLabel": "待验证",
         "description": "仍需用GvHD、器官功能或疾病活动等具体终点评价，同时关注必要免疫防御。"
       }
     ],
@@ -133,7 +133,7 @@ const conceptDiagrams={
   "msc": {
     "id": "msc",
     "family": "regulation-msc",
-    "title": "MSC：作用于免疫与组织环境",
+    "title": "MSC：拟议的免疫与组织环境调节",
     "nodes": [
       {
         "id": "input",
@@ -144,7 +144,7 @@ const conceptDiagrams={
       {
         "id": "process",
         "label": "免疫／组织环境",
-        "subLabel": "调节作用",
+        "subLabel": "拟议调节",
         "description": "箭头表示拟议的调节关系；机制及临床效应依具体制品与疾病而异。"
       },
       {
@@ -217,7 +217,7 @@ const conceptDiagrams={
         "id": "input",
         "label": "功能细胞",
         "subLabel": "细胞产品",
-        "description": "用于补充疾病所需功能的细胞类型取决于具体研究。"
+        "description": "用于补充疾病所需功能的细胞类型取决于具体产品或研究。"
       },
       {
         "id": "process",
@@ -237,7 +237,7 @@ const conceptDiagrams={
   "tissue-engineering": {
     "id": "tissue-engineering",
     "family": "tissue",
-    "title": "组织结构与功能的连接",
+    "title": "组织工程：以血管结构替代为例",
     "nodes": [
       {
         "id": "input",
@@ -258,7 +258,7 @@ const conceptDiagrams={
         "description": "结构完整性、血流或器官功能的改善，需要各自的临床证据。"
       }
     ],
-    "limitation": "局部结构示意不规定材料、制备、尺寸或临床操作。"
+    "limitation": "此图以SYMVESS的血管结构替代为例；RETHYMIC以胸腺组织支持免疫重建，不能把两者视为同一流程。"
   },
   "in-vivo-gene": {
     "id": "in-vivo-gene",
@@ -275,13 +275,13 @@ const conceptDiagrams={
         "id": "process",
         "label": "相关基因功能",
         "subLabel": "表达／恢复／调节",
-        "description": "图示相关基因功能在细胞内的作用，不表示所有产品都永久改变遗传信息。"
+        "description": "图示相关基因功能在细胞内的作用，不表示原有染色体已被定点编辑，也不表示所有产品都永久改变遗传信息。"
       },
       {
         "id": "function",
         "label": "相关蛋白或细胞功能",
-        "subLabel": "临床联系待验证",
-        "description": "分子或细胞功能变化，还需与疾病特异临床结局连接。"
+        "subLabel": "临床结局需独立证据",
+        "description": "分子或细胞功能变化与疾病特异临床结局分别评价；部分具体产品已有临床证据，应回到各自研究设计。"
       }
     ],
     "limitation": "图中不显示递送载体、遗传序列或实施步骤。"
@@ -412,7 +412,7 @@ function conceptSvg(spec){
  let drawing='';
  if(spec.family.startsWith('recognition')){
   const isTcr=spec.family==='recognition-tcr',isTil=spec.family==='recognition-til',isNk=spec.family==='recognition-nk';
-  const antigen=isTcr?`<path d="M175 146Q192 175 209 146" class="bio-receptor"/><path d="M183 138L192 132L201 138L192 145Z" class="bio-antigen"/>${label(194,108,'HLA＋片段')}`:isTil?`<circle cx="180" cy="137" r="6" class="bio-antigen"/><rect x="179" y="159" width="12" height="12" class="bio-antigen"/><path d="M176 186l8-9 8 9Z" class="bio-antigen"/>${label(191,108,'多条抗原反应')}`:`<rect x="174" y="146" width="23" height="17" rx="5" class="bio-antigen"/>${label(192,108,isNk?'识别信号':'表面抗原')}`;
+  const antigen=isTcr?`<path d="M175 146Q192 175 209 146" class="bio-receptor"/><path d="M183 138L192 132L201 138L192 145Z" class="bio-antigen"/>${label(194,108,'HLA＋片段')}`:isTil?`<circle cx="180" cy="137" r="6" class="bio-antigen"/><rect x="179" y="159" width="12" height="12" class="bio-antigen"/><path d="M176 186l8-9 8 9Z" class="bio-antigen"/>${label(191,108,'识别关系示意')}`:`<rect x="174" y="146" width="23" height="17" rx="5" class="bio-antigen"/>${label(192,108,isNk?'识别信号':'表面抗原')}`;
   drawing=node('target',cell(105,160,72)+label(105,191,'靶细胞')+antigen);
   const binding=isTil?`<path d="M199 138L278 126M199 165L274 162M199 185L278 198" class="bio-binding"/>`:isNk?`<path d="M204 152L276 135M204 166L276 184" class="bio-binding"/>`:`<path d="M205 153H251" class="bio-binding"/>`;
   const receptor=isTil?`<path d="M303 135l-24-9-10-10m10 10-8 13M300 162h-25l-10-12m10 12-10 12M304 189l-25 9-10-9m10 9-9 12" class="bio-receptor"/>`:`<path d="M303 161H277L256 138M277 161L256 184" class="bio-receptor"/>`;
@@ -423,8 +423,8 @@ function conceptSvg(spec){
   drawing=node('input',cell(82,144,47)+label(82,214,isTreg?'Treg':'MSC'));
   drawing+=node('process',`<ellipse cx="265" cy="147" rx="65" ry="66" class="bio-tissue"/>${cell(245,132,20)}${cell(282,164,20)}<path d="M218 105l8-12 9 13 10-12M286 102l8-10 8 12" class="bio-inflammation"/>${label(263,237,isTreg?'过强免疫反应':'免疫／组织环境')}`);
   drawing+=link('M135 146H194','input process',isTreg?'inhibit':'arrow');
-  drawing+=label(167,122,isTreg?'抑制':'调节','bio-link-label');
-  drawing+=node('function',`<path d="M374 124q25-26 50 0v52q-25 25-50 0Z" class="bio-function"/>${label(399,148,'功能')}${label(399,213,isTreg?'免疫耐受':'疾病相关功能')}`);
+  drawing+=label(167,122,isTreg?'抑制':'拟议调节','bio-link-label');
+  drawing+=node('function',`<path d="M374 124q25-26 50 0v52q-25 25-50 0Z" class="bio-function"/>${label(399,148,'功能')}${label(399,213,isTreg?'耐受目标':'疾病相关功能')}${isTreg?label(399,233,'待验证','bio-secondary'):''}`);
   drawing+=link('M333 150H369','process function','dashed');
  }else if(spec.family.startsWith('hematopoiesis')){
   const gene=spec.family==='hematopoiesis-gene';
@@ -457,7 +457,7 @@ function conceptSvg(spec){
  }else if(spec.family==='local-tumor'){
   drawing=node('input',`<circle cx="72" cy="145" r="44" class="bio-function"/>${label(72,141,'溶瘤')}${label(72,164,'治疗')}`);
   drawing+=node('process',`<path d="M239 92a57 57 0 0 0-32 105m44 1a57 57 0 0 0 24-99" class="bio-fragment"/><path d="M215 127l19 15-9 16m28-17l-5 19 17 9" class="bio-fragment"/>${label(237,236,'局部肿瘤破坏')}`)+link('M122 147H171','input process');
-  drawing+=node('function',cell(374,142,42)+label(374,235,'相关免疫反应'))+link('M297 148H325','process function');
+  drawing+=node('function',cell(374,142,42)+label(374,235,'可能的免疫反应')+label(374,256,'机制假说','bio-secondary'))+link('M297 148H325','process function','dashed');
  }else{
   drawing=node('input',cell(89,88,29)+`<path d="M133 90H190" class="bio-link" marker-end="url(#${arrow})"/>`+cell(229,88,29)+label(162,143,'Ebvallo：特异免疫识别'));
   drawing+=node('process',`<path d="M44 209H276M44 240H276" class="bio-structure"/><path d="M74 210v29m34-29v29m34-29v29m34-29v29m34-29v29m34-29v29" class="bio-protein-line"/>${label(159,281,'ZEVASKYN：皮肤层间连接')}`);
@@ -469,7 +469,7 @@ function biologicalConceptDiagram(g){
  const spec=conceptDiagrams[g.id];if(!spec)return '';
  const examples=g.examples.map(therapy).filter(Boolean),links=spec.sources||[...new Map(examples.flatMap(d=>d.sources).filter(s=>s.kind==='regulator'||s.kind==='paper').sort((a,b)=>Number(/insert|prescribing|说明书|package/i.test(b.title))-Number(/insert|prescribing|说明书|package/i.test(a.title))).map(s=>[s.url,s])).values()].slice(0,3);
  const switches=['car-t','tcr-t'].includes(g.id)?`<div class="recognition-switch" aria-label="比较识别关系"><button data-concept-switch="car-t" aria-pressed="${g.id==='car-t'}">CAR：表面抗原</button><button data-concept-switch="tcr-t" aria-pressed="${g.id==='tcr-t'}">TCR：HLA与片段</button></div>`:'';
- return `<figure class="biological-concept" data-concept-diagram="${g.id}"><figcaption><h3>${esc(spec.title)}</h3><p>选择图中的结构或下方标签，查看它表示的关系。</p></figcaption>${switches}<div class="concept-canvas">${conceptSvg(spec)}</div><div class="concept-node-controls" aria-label="概念图中的结构">${spec.nodes.map(n=>`<button data-concept-node="${n.id}" aria-pressed="false">${esc(n.label)}</button>`).join('')}</div><p class="concept-explanation" aria-live="polite">${esc(spec.nodes[0].description)}</p><ul class="concept-legend">${spec.family.startsWith('recognition')?'<li><span class="legend-binding" aria-hidden="true">─</span>识别接触的连接</li>':''}<li><span class="legend-arrow" aria-hidden="true">⟶</span>机制层面的作用或功能关系</li><li><span class="legend-stop" aria-hidden="true">⊣</span>抑制关系</li><li><span class="legend-dotted" aria-hidden="true">⇢</span>与临床终点的联系仍需证据</li></ul><p class="concept-limit">${esc(spec.limitation)} 图形不按比例，连线不表示已证实的疗效大小。</p><p class="concept-sources">概念依据：${links.map(s=>`<a href="${safeUrl(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.title)}</a>`).join('；')}。具体产品的支持范围见下方实例。</p></figure>`;
+ return `<figure class="biological-concept" data-concept-diagram="${g.id}"><figcaption><h3>${esc(spec.title)}</h3><p>选择图中的结构或下方标签，查看它表示的关系。</p></figcaption>${switches}<div class="concept-canvas">${conceptSvg(spec)}</div><div class="concept-node-controls" aria-label="概念图中的结构">${spec.nodes.map(n=>`<button data-concept-node="${n.id}" aria-pressed="false">${esc(n.label)}</button>`).join('')}</div><p class="concept-explanation" aria-live="polite">${esc(spec.nodes[0].description)}</p><ul class="concept-legend">${spec.family.startsWith('recognition')?'<li><span class="legend-binding" aria-hidden="true">─</span>识别接触的连接</li>':''}<li><span class="legend-arrow" aria-hidden="true">⟶</span>机制层面的作用或功能关系</li><li><span class="legend-stop" aria-hidden="true">⊣</span>抑制关系</li><li><span class="legend-dotted" aria-hidden="true">⇢</span>待验证的机制或临床联系</li></ul><p class="concept-limit">${esc(spec.limitation)} 图形不按比例，连线不表示已证实的疗效大小。</p><p class="concept-sources">概念依据：${links.map(s=>`<a href="${safeUrl(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.title)}</a>`).join('；')}。具体产品的支持范围见下方实例。</p></figure>`;
 }
 function activateConceptNode(el){const figure=el.closest('[data-concept-diagram]');if(!figure)return;const spec=conceptDiagrams[figure.dataset.conceptDiagram],id=el.dataset.conceptNode,n=spec.nodes.find(n=>n.id===id);if(!n)return;figure.querySelectorAll('[data-concept-node]').forEach(v=>{v.classList.toggle('concept-selected',v.dataset.conceptNode===id);v.setAttribute('aria-pressed',String(v.dataset.conceptNode===id));});figure.querySelectorAll('[data-concept-link]').forEach(v=>v.classList.toggle('concept-selected',v.dataset.conceptLink.split(' ').includes(id)));figure.querySelector('.concept-explanation').textContent=n.description;}
 document.addEventListener('click',e=>{const sw=e.target.closest('[data-concept-switch]');if(sw){renderTechnologyGuide(sw.dataset.conceptSwitch);history.replaceState(null,'','#mechanisms?type='+sw.dataset.conceptSwitch);document.querySelector('[data-concept-switch="'+sw.dataset.conceptSwitch+'"]').focus({preventScroll:true});return;}const el=e.target.closest('[data-concept-node]');if(el)activateConceptNode(el);});

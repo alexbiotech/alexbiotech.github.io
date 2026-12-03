@@ -1,39 +1,39 @@
 {
   "trials.json": {
-    "bytes": 6658628,
-    "sha256": "edc504a1b0d5820e6c402523278c0ffc7f1939bc5fe03b5ffd92840bffec97a1"
+    "bytes": 6658776,
+    "sha256": "182d4ebf5b2cedfbb2e1148ae50c06b43b53d60b298553bbc40cad6db2f5fdcb"
   },
   "style.css": {
     "bytes": 50520,
     "sha256": "2093fe9153483bb12fbfda16e4a5f1acfc4af8ff5523ae5da2ce7a446e994e4a"
   },
   "app.js": {
-    "bytes": 59868,
-    "sha256": "63d52ab75a6bf27a0e0143e147686b54520ae846f8fb920f4804b983fcb9d46d"
+    "bytes": 62225,
+    "sha256": "935caafa8908dbc0e73225e08fe109af10e6b6fe9e45505b0cb919d7f3cfe985"
   },
   "README.md": {
     "bytes": 3685,
     "sha256": "f5204a303983070dac508c3e31989645a9155c5fd6b0deba2529240862b54f7d"
   },
   "coverage.json": {
-    "bytes": 1516,
-    "sha256": "94d63d663c340e406cba741bd148ead6a384e0e6204ca1654ab940a950102461"
+    "bytes": 1519,
+    "sha256": "c2ba51bfd554f7ff4c964df9b5c7e4fcbc41c66e1b4fb0c9048ec3d4f716c2aa"
   },
   "therapies.json": {
-    "bytes": 1149200,
-    "sha256": "fdbf776839a6392133965bff92d255c394ecf3f05a9b1a11b4142588c65a0970"
+    "bytes": 1260059,
+    "sha256": "8a6fdf5ad10ee0a187fa744bb7667c6ac903999501511b166bb1a9608a110ea6"
   },
   "approved-catalog.json": {
-    "bytes": 108633,
-    "sha256": "4402506856264603ac25fd014c3225e341df75b44e2db8b5557cd4299de30bce"
+    "bytes": 109071,
+    "sha256": "3330ec218f755daeff1edc941e888ce79ee3a238e4ab2def7f1f7282d4d86116"
   },
   "regulatory-coverage.json": {
     "bytes": 312,
     "sha256": "e33cd49011500b9de6bf336d9469aece5e1fdd5acf11ed6ff860181dd300dba9"
   },
   "registry-coverage.json": {
-    "bytes": 328342,
-    "sha256": "f48d0e94fdbdc15367424b73244920a9ff083b973dfc722a72f95c9845c71eab"
+    "bytes": 330376,
+    "sha256": "1d86b06d87984a762cef990a9a2ff34058ef41bb1d8b29f7a717fef949011f2c"
   },
   "trials-supplemental.json": {
     "bytes": 219151,
@@ -41,30 +41,30 @@
   },
   "release.json": {
     "bytes": 401,
-    "sha256": "05dc7288a261978aa29a48b7d17fa35e26a7276b5be20049d318842d2adbe80f"
+    "sha256": "4fa6e02bca3835a47c5c9240791a263eee91943312ef6c4331368f8de8c5eef1"
   },
   "index.html": {
-    "bytes": 19594,
-    "sha256": "04a2088de37e63548f9ae13b453e374175007c81c037915f833230ec46bf4b2c"
+    "bytes": 19673,
+    "sha256": "890833aa0a79fdb56a5640c4795bc28175e0374edb21b9da52733cb87e59443b"
   },
   "sources.json": {
-    "bytes": 193989,
-    "sha256": "28088c0043051e1b6d9f17723fb6910beeeb5a6eb6a5f9fdd2900b4d672a88b5"
+    "bytes": 213960,
+    "sha256": "68eb0150b66cfc896b2d03993ac17f7d9f0717b9994b4a872f1c8eaaf30ca213"
   },
   "mechanisms.js": {
-    "bytes": 10334,
-    "sha256": "294518d4e86d5351c312a2cc8152834e2ad1d8728b95eb65b9a461d22b326704"
+    "bytes": 10445,
+    "sha256": "8baf39fda00e004d54535abbf22588cfc817d1142c72e6078d208ba4dd514d46"
   },
   "explanation-sources.json": {
-    "bytes": 3220,
-    "sha256": "a19deea434b2f624f0154513cf5fdffa3919ce77b9eb6708087d47855f4b9252"
+    "bytes": 3269,
+    "sha256": "88e41b45a058e4e4e9eb6e1c3cef7bff40b7f4232a5a362909107fb7c8ea96b2"
   },
   "concept-diagrams.js": {
-    "bytes": 27515,
-    "sha256": "785cbffba526582bb942abe4860a329b4d758214beac5e33e2626714a81e7e02"
+    "bytes": 27925,
+    "sha256": "fb09c653b4109792a24177f7330eff17dc803711b92ccb25d041d0fca1e27854"
   },
   "registry-classification.md": {
-    "bytes": 6190,
-    "sha256": "5e40dd5e6d29c7536e1195903142450edc048b8db8e4c4018d3e93a6d3402e34"
+    "bytes": 7528,
+    "sha256": "c1fbdf30cceff7dd7af6f40b05e39b9587b7bb5e8f415c231e33f6c2470db2b2"
   }
 }

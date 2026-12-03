@@ -294,6 +294,13 @@
     "note": "支持具体干预、适应证、登记分期与该试验状态；登记存在不代表疗效已证实"
   },
   {
+    "title": "ClinicalTrials.gov NCT02414165",
+    "url": "https://clinicaltrials.gov/study/NCT02414165",
+    "kind": "registry",
+    "date": "2020-02-07",
+    "note": "支持具体研究身份与登记设计。"
+  },
+  {
     "title": "A Double-Blind, Controlled Phase 2b Study of the Safety and Efficacy of Modified Stem Cells (SB623) in Patients With Chronic Motor Deficit From Ischemic Stroke",
     "url": "https://clinicaltrials.gov/study/NCT02448641",
     "kind": "registry",
@@ -595,6 +602,13 @@
     "note": "核验具体干预、疾病、阶段、研究状态、申办方及计划终点；不证明疗效。"
   },
   {
+    "title": "A Safety, Tolerability and Efficacy Study of Sernova's Cell Pouch™ for Clinical Islet Transplantation",
+    "url": "https://clinicaltrials.gov/study/NCT03513939",
+    "kind": "registry",
+    "date": "2026-02-25",
+    "note": "直接支持特定干预、人群、分期与本试验登记状态；不自动支持疗效。"
+  },
+  {
     "title": "ClinicalTrials.gov: NCT03566043",
     "url": "https://clinicaltrials.gov/study/NCT03566043",
     "kind": "registry",
@@ -726,6 +740,13 @@
     "kind": "registry",
     "date": "2026-03-05",
     "note": "支持具体干预、适应证、登记分期与该试验状态；登记存在不代表疗效已证实"
+  },
+  {
+    "title": "Master Protocol to Assess the Safety and Antitumor Activity of Genetically Engineered NY-ESO-1-Specific (c259) T Cells, Alone or in Combination With Other Agents, in HLA-A2+ Participants With NY-ESO-1 and/or LAGE-1a Positive Solid Tumors (IGNYTE-ESO)",
+    "url": "https://clinicaltrials.gov/study/NCT03967223",
+    "kind": "registry",
+    "date": "2026-08-11",
+    "note": "直接支持特定干预、人群、分期与本试验登记状态；不自动支持疗效。"
   },
   {
     "title": "Autologous huMNC2-CAR44 or huMNC2-CAR22 T Cells for Breast Cancer Targeting Cleaved Form of MUC1 (MUC1*)",
@@ -880,6 +901,13 @@
     "kind": "registry",
     "date": "2026-02-20",
     "note": "支持具体干预、适应证、登记分期与该试验状态；登记存在不代表疗效已证实"
+  },
+  {
+    "title": "A Multicenter, Single Arm, Prospective, Open-Label, Staged Study of the Safety and Efficacy of the AuriNovo Construct for Auricular Reconstruction in Subjects With Unilateral Microtia",
+    "url": "https://clinicaltrials.gov/study/NCT04399239",
+    "kind": "registry",
+    "date": "2024-03-04",
+    "note": "直接支持特定干预、人群、分期与本试验登记状态；不自动支持疗效。"
   },
   {
     "title": "Study of AIC100 CAR T Cells in Relapsed/Refractory Thyroid Cancer",
@@ -1099,6 +1127,13 @@
     "note": "研究干预、人群、阶段及登记状态；不是疗效确认。"
   },
   {
+    "title": "A Phase 2, Open-label, Multicenter Study Evaluating the Safety and Efficacy of Autologous Tumor-infiltrating Lymphocytes (TILs) in Subjects With Advanced Melanoma (DELTA-1)",
+    "url": "https://clinicaltrials.gov/study/NCT05050006",
+    "kind": "registry",
+    "date": "2024-04-16",
+    "note": "直接支持特定干预、人群、分期与本试验登记状态；不自动支持疗效。"
+  },
+  {
     "title": "A Phase 3, Randomized, Double-Blind, Placebo-Controlled Trial Evaluating the Efficacy and Safety of Human Allogeneic Cardiosphere-Derived Cells for the Treatment of Duchenne Muscular Dystrophy",
     "url": "https://clinicaltrials.gov/study/NCT05126758",
     "kind": "registry",
@@ -1267,6 +1302,13 @@
     "note": "研究干预、人群、阶段及登记状态；不是疗效确认。"
   },
   {
+    "title": "Phase 1/2 Open-label Study to Evaluate the Safety, Tolerability, Pharmacokinetics, Pharmacodynamics, and Preliminary Antitumor Activity of OTX-2002 As a Single Agent and in Combination with Standard of Care in Patients with Hepatocellular Carcinoma and Other Solid Tumor Types Known for Association with the MYC Oncogene",
+    "url": "https://clinicaltrials.gov/study/NCT05497453",
+    "kind": "registry",
+    "date": "2025-02-03",
+    "note": "直接支持特定干预、人群、分期与本试验登记状态；不自动支持疗效。"
+  },
+  {
     "title": "ClinicalTrials.gov: NCT05504837",
     "url": "https://clinicaltrials.gov/study/NCT05504837",
     "kind": "registry",
@@ -1286,6 +1328,13 @@
     "kind": "registry",
     "date": "2026-05-07",
     "note": "支持具体干预、适应证、登记分期与该试验状态；登记存在不代表疗效已证实"
+  },
+  {
+    "title": "A Phase 1 Study to Assess the Safety and Efficacy of LYL845 in Adults With Relapsed and/or Refractory Metastatic or Locally Advanced Melanoma and Selected Solid Tumor Malignancies",
+    "url": "https://clinicaltrials.gov/study/NCT05573035",
+    "kind": "registry",
+    "date": "2025-07-01",
+    "note": "直接支持特定干预、人群、分期与本试验登记状态；不自动支持疗效。"
   },
   {
     "title": "ClinicalTrials.gov: NCT05577312",
@@ -1519,6 +1568,13 @@
     "note": "核验产品、适应证、分期、登记状态及研究目标"
   },
   {
+    "title": "A Phase 1/2 Study of KSQ-001EX, Autologous Tumor Infiltrating Lymphocytes Engineered to Inactivate the SOCS1 Gene, in Patients With Select Advanced Solid Tumors",
+    "url": "https://clinicaltrials.gov/study/NCT06237881",
+    "kind": "registry",
+    "date": "2026-08-10",
+    "note": "直接支持特定干预、人群、分期与本试验登记状态；不自动支持疗效。"
+  },
+  {
     "title": "ClinicalTrials.gov: NCT06239636",
     "url": "https://clinicaltrials.gov/study/NCT06239636",
     "kind": "registry",
@@ -1638,6 +1694,27 @@
     "note": "核验产品、适应证、分期、登记状态及研究目标"
   },
   {
+    "title": "ACDN-01-001: Open-Label, Single Ascending Dose Study to Evaluate the Safety, Tolerability, and Preliminary Efficacy of Subretinal ACDN-01 in Participants With ABCA4-related Retinopathy",
+    "url": "https://clinicaltrials.gov/study/NCT06467344",
+    "kind": "registry",
+    "date": "2026-11-16",
+    "note": "直接支持特定干预、人群、分期与本试验登记状态；不自动支持疗效。"
+  },
+  {
+    "title": "A Phase 1, Open-Label, First-in-Human, Dose Escalation Study to Investigate the Safety, Pharmacokinetics, Pharmacodynamics and Preliminary Efficacy of MT-303 in Adults With Advanced or Metastatic GPC3-Expressing Cancers, Including Hepatocellular Carcinoma",
+    "url": "https://clinicaltrials.gov/study/NCT06478693",
+    "kind": "registry",
+    "date": "2025-12-18",
+    "note": "直接支持特定干预、人群、分期与本试验登记状态；不自动支持疗效。"
+  },
+  {
+    "title": "A Randomized, Open-label Study Evaluating the Efficacy and Safety of Cemacabtagene Ansegedleucel in Participants With Minimal Residual Disease After Response to First Line Therapy for Large B-cell Lymphoma",
+    "url": "https://clinicaltrials.gov/study/NCT06500273",
+    "kind": "registry",
+    "date": "2026-11-25",
+    "note": "直接支持特定干预、人群、分期与本试验登记状态；不自动支持疗效。"
+  },
+  {
     "title": "ClinicalTrials.gov: NCT06515002",
     "url": "https://clinicaltrials.gov/study/NCT06515002",
     "kind": "registry",
@@ -1645,11 +1722,25 @@
     "note": "支持具体干预、适应证、登记分期与该试验状态；登记存在不代表疗效已证实"
   },
   {
+    "title": "A Phase 1, Multicenter, Open-label Study of UB-VV111 in Combination With Rapamycin in Relapsed/Refractory (R/R) CD19+ B-cell Malignancies",
+    "url": "https://clinicaltrials.gov/study/NCT06528301",
+    "kind": "registry",
+    "date": "2026-11-30",
+    "note": "直接支持特定干预、人群、分期与本试验登记状态；不自动支持疗效。"
+  },
+  {
     "title": "A Phase IIb, Randomized, Assessor-Masked, Multicenter Clinical Trial to Assess the Safety and Efficacy of Subretinal Implantation of the CPCB-RPE1 Implant in Subjects With Advanced, Dry Age-Related Macular Degeneration (Geographic Atrophy) - PATCH AMD",
     "url": "https://clinicaltrials.gov/study/NCT06557460",
     "kind": "registry",
     "date": "2026-09-23",
     "note": "核验具体干预、疾病、阶段、研究状态、申办方及计划终点；不证明疗效。"
+  },
+  {
+    "title": "A Phase 1 Open-label, Single Ascending Dose Study of ABA-101 in Participants With Progressive Multiple Sclerosis",
+    "url": "https://clinicaltrials.gov/study/NCT06566261",
+    "kind": "registry",
+    "date": "2025-07-03",
+    "note": "直接支持特定干预、人群、分期与本试验登记状态；不自动支持疗效。"
   },
   {
     "title": "A Phase 2, Open-label, Study to Evaluate the Efficacy and Safety of Rapcabtagene Autoleucel in Patients With Active, Refractory Systemic Lupus Erythematosus (SLE) or Active, Refractory Lupus Nephritis (LN).",
@@ -1673,6 +1764,13 @@
     "note": "研究干预、人群、阶段及登记状态；不是疗效确认。"
   },
   {
+    "title": "A Phase 1, Open-label, Multiple-cohort, Dose-escalation Study to Evaluate the Safety and Tolerability of HG202 High-fidelity CRISPR-Cas13 (hfCas13Y) RNA-targeting Therapy for Neovascular Age-related Macular Degeneration (nAMD)",
+    "url": "https://clinicaltrials.gov/study/NCT06623279",
+    "kind": "registry",
+    "date": "2024-10-02",
+    "note": "直接支持特定干预、人群、分期与本试验登记状态；不自动支持疗效。"
+  },
+  {
     "title": "A Phase II, Multi-part, Randomized, Open-label, Assessor-blinded, Active-controlled, Multicenter Study to Evaluate the Efficacy and Safety of Rapcabtagene Autoleucel Versus Rituximab Treatment in Participants With Severe Refractory Diffuse Cutaneous Systemic Sclerosis",
     "url": "https://clinicaltrials.gov/study/NCT06655896",
     "kind": "registry",
@@ -1685,6 +1783,13 @@
     "kind": "registry",
     "date": "2026-06-23",
     "note": "核验产品、适应证、分期、登记状态及研究目标"
+  },
+  {
+    "title": "Phase 1b Multicenter, Open-Label Study to Assess the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of Tune-401 in Participants With Chronic Hepatitis B Infection",
+    "url": "https://clinicaltrials.gov/study/NCT06671093",
+    "kind": "registry",
+    "date": "2026-01-06",
+    "note": "直接支持特定干预、人群、分期与本试验登记状态；不自动支持疗效。"
   },
   {
     "title": "A Phase 1/2a, Open Label, Dose Escalation Study to Evaluate the Safety and Preliminary Efficacy of TRX103 in Subjects With Moderate to Severe Treatment-Refractory Crohn's Disease",
@@ -1722,6 +1827,20 @@
     "note": "核验具体干预、疾病、阶段、研究状态、申办方及计划终点；不证明疗效。"
   },
   {
+    "title": "A Phase 1/2 Open-label Dose-escalation Study to Evaluate the Safety, Tolerability, and Biological Activity of EPI-321, an AAVrh74-delivered Epigenetic Editing Therapy in Adult FSHD Patients",
+    "url": "https://clinicaltrials.gov/study/NCT06907875",
+    "kind": "registry",
+    "date": "2026-08-19",
+    "note": "直接支持特定干预、人群、分期与本试验登记状态；不自动支持疗效。"
+  },
+  {
+    "title": "POLARIS: A Phase 1, Single Dose, Open-label Study of GNTI-122 in Adults With Recently Diagnosed Type 1 Diabetes (T1D)",
+    "url": "https://clinicaltrials.gov/study/NCT06919354",
+    "kind": "registry",
+    "date": "2026-10-20",
+    "note": "直接支持特定干预、人群、分期与本试验登记状态；不自动支持疗效。"
+  },
+  {
     "title": "A Clinical Study Evaluating the Safety and Preliminary Efficacy of Universal Allogeneic CAR T-cell Therapy Targeting CD19 and BCMA in Patients With Relapsed / Refractory Systemic Lupus Erythematosus",
     "url": "https://clinicaltrials.gov/study/NCT06920433",
     "kind": "registry",
@@ -1734,6 +1853,13 @@
     "kind": "registry",
     "date": "2026-11-02",
     "note": "核验具体干预、疾病、阶段、研究状态、申办方及计划终点；不证明疗效。"
+  },
+  {
+    "title": "A Multicenter Phase 1 / 2 Double-blind, Randomized, Sham-controlled Dose Escalation Study to Determine Safety and Tolerability of Single Dose Intrathecal ST-503 Gene Therapy for Refractory Pain Due to Peripheral Neuropathy (Small Fiber Predominant, SFN)",
+    "url": "https://clinicaltrials.gov/study/NCT06980948",
+    "kind": "registry",
+    "date": "2026-11-03",
+    "note": "直接支持特定干预、人群、分期与本试验登记状态；不自动支持疗效。"
   },
   {
     "title": "RESET-MS: A Phase 1/2, Open-Label Study to Evaluate the Safety and Efficacy of Autologous CD19-specific Chimeric Antigen Receptor T Cells (CABA-201) in Participants With Multiple Sclerosis",
@@ -1771,6 +1897,13 @@
     "note": "核验具体干预、疾病、阶段、研究状态、申办方及计划终点；不证明疗效。"
   },
   {
+    "title": "A Multi-Center, Phase 1/2, Open-Label, Single and Multiple Ascending Dose Study of CRMA-1001 to Evaluate Safety, Tolerability, Pharmacokinetics, Pharmacodynamics, and Efficacy in Adults With Chronic Hepatitis B",
+    "url": "https://clinicaltrials.gov/study/NCT07200193",
+    "kind": "registry",
+    "date": "2026-11-18",
+    "note": "直接支持特定干预、人群、分期与本试验登记状态；不自动支持疗效。"
+  },
+  {
     "title": "ClinicalTrials.gov: NCT07223944",
     "url": "https://clinicaltrials.gov/study/NCT07223944",
     "kind": "registry",
@@ -1799,6 +1932,20 @@
     "note": "核验产品、适应证、分期、登记状态及研究目标"
   },
   {
+    "title": "A Phase 1 Study to Investigate the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of ORN252 in Healthy Participants",
+    "url": "https://clinicaltrials.gov/study/NCT07439796",
+    "kind": "registry",
+    "date": "2026-04-16",
+    "note": "直接支持特定干预、人群、分期与本试验登记状态；不自动支持疗效。"
+  },
+  {
+    "title": "Phase I/II Study of QEL-005 in Patients With Diffuse Cutaneous Systemic Sclerosis (dcSSc) and in Patients With Difficult to Treat Rheumatoid Arthritis (D2TRA).",
+    "url": "https://clinicaltrials.gov/study/NCT07473154",
+    "kind": "registry",
+    "date": "2026-11-30",
+    "note": "直接支持特定干预、人群、分期与本试验登记状态；不自动支持疗效。"
+  },
+  {
     "title": "ClinicalTrials.gov: NCT07491172",
     "url": "https://clinicaltrials.gov/study/NCT07491172",
     "kind": "registry",
@@ -1818,6 +1965,13 @@
     "kind": "registry",
     "date": "2026-09-14",
     "note": "核验产品、适应证、分期、登记状态及研究目标"
+  },
+  {
+    "title": "A Phase 1/2 Clinical Study to Evaluate Safety, Tolerability, Biological Activity, and Initial Efficacy of Prime Editing (PM577a) for the Treatment of Wilson Disease (WD) in Adult and Adolescent Participants With at Least One Allele Harboring the p.H1069Q Mutation in ATP7B",
+    "url": "https://clinicaltrials.gov/study/NCT07748403",
+    "kind": "registry",
+    "date": "2026-11-30",
+    "note": "直接支持特定干预、人群、分期与本试验登记状态；不自动支持疗效。"
   },
   {
     "title": "Microdystrophin (GNT0004) Gene Therapy Clinical Trial in Duchenne Muscular Dystrophy: A Phase I/II/III Study With a Dose Determination Part Followed by an Efficacy and Safety Evaluation, Quadruple Blind Placebo-controlled Part and Then by a Long-term Safety Follow up Part, in Ambulant Boys",
@@ -1865,7 +2019,7 @@
     "title": "Effect of Vocimagene Amiretrorepvec in Combination With Flucytosine vs Standard of Care on Survival Following Tumor Resection in Patients With Recurrent High-Grade Glioma: A Randomized Clinical Trial.",
     "url": "https://doi.org/10.1001/jamaoncol.2020.3161",
     "kind": "paper",
-    "date": "2020-12-01",
+    "date": "2020-10-29",
     "note": "原始研究题录与摘要；具体人群、研究阶段及局限以该文为准。"
   },
   {
@@ -2338,6 +2492,20 @@
     "note": "原始论文元数据与摘要核验实际临床结果；区别于登记计划终点。"
   },
   {
+    "title": "CAR-macrophage therapy for HER2-overexpressing advanced solid tumors: a phase 1 trial.",
+    "url": "https://doi.org/10.1038/s41591-025-03495-z",
+    "kind": "paper",
+    "date": "2025-02-07",
+    "note": "已取原始论文元数据与摘要；仅支持所述研究设计、模型/人群及结果，不是全球最新开发状态。"
+  },
+  {
+    "title": "A potent epigenetic editor targeting human PCSK9 for durable reduction of low-density lipoprotein cholesterol levels.",
+    "url": "https://doi.org/10.1038/s41591-025-03508-x",
+    "kind": "paper",
+    "date": "2025-02-10",
+    "note": "已取原始论文元数据与摘要；仅支持所述研究设计、模型/人群及结果，不是全球最新开发状态。"
+  },
+  {
     "title": "Autologous T cell therapy for PRAME<sup>+</sup> advanced solid tumors in HLA-A*02<sup>+</sup> patients: a phase 1 trial.",
     "url": "https://doi.org/10.1038/s41591-025-03650-6",
     "kind": "paper",
@@ -2352,11 +2520,25 @@
     "note": "原始研究题录与摘要；具体人群、研究阶段及局限以该文为准。"
   },
   {
+    "title": "Allogeneic CD19-targeting T cells for treatment-refractory systemic lupus erythematosus: a phase 1 trial.",
+    "url": "https://doi.org/10.1038/s41591-025-03899-x",
+    "kind": "paper",
+    "date": "2025-08-27",
+    "note": "已取原始论文元数据与摘要；仅支持所述研究设计、模型/人群及结果，不是全球最新开发状态。"
+  },
+  {
     "title": "Factor IX-Padua AAV gene therapy in hemophilia B: phases 1/2 and 3 trials.",
     "url": "https://doi.org/10.1038/s41591-025-04012-y",
     "kind": "paper",
     "date": "2025-11-20",
     "note": "原始研究元数据与摘要"
+  },
+  {
+    "title": "Human embryonic stem cell-derived dopaminergic cells for Parkinson's disease: a phase 1/2 open-label trial.",
+    "url": "https://doi.org/10.1038/s41591-026-04525-0",
+    "kind": "paper",
+    "date": "2026-07-09",
+    "note": "已取原始论文元数据与摘要；仅支持所述研究设计、模型/人群及结果，不是全球最新开发状态。"
   },
   {
     "title": "Intramyocardial injection of allogeneic human induced pluripotent stem cell-derived cardiomyocytes in advanced ischemic heart failure: an early-stage randomized trial.",
@@ -2450,11 +2632,32 @@
     "note": "核验该研究方案、研究对象与所述证据；编辑性限制另行标注"
   },
   {
+    "title": "Gene Editing for <i>CEP290</i>-Associated Retinal Degeneration.",
+    "url": "https://doi.org/10.1056/nejmoa2309915",
+    "kind": "paper",
+    "date": "2024-05-06",
+    "note": "已取原始论文元数据与摘要；仅支持所述研究设计、模型/人群及结果，不是全球最新开发状态。"
+  },
+  {
     "title": "Intraventricular CARv3-TEAM-E T Cells in Recurrent Glioblastoma.",
     "url": "https://doi.org/10.1056/nejmoa2314390",
     "kind": "paper",
     "date": "2024-03-13",
     "note": "原始研究题录与摘要；具体人群、研究阶段及局限以该文为准。"
+  },
+  {
+    "title": "Enhanced CAR T-Cell Therapy for Lymphoma after Previous Failure.",
+    "url": "https://doi.org/10.1056/nejmoa2408771",
+    "kind": "paper",
+    "date": "2025-05-01",
+    "note": "已取原始论文元数据与摘要；仅支持所述研究设计、模型/人群及结果，不是全球最新开发状态。"
+  },
+  {
+    "title": "Phase 1 Study of AAV9.LAMP2B Gene Therapy in Danon Disease.",
+    "url": "https://doi.org/10.1056/nejmoa2412392",
+    "kind": "paper",
+    "date": "2024-11-18",
+    "note": "已取原始论文元数据与摘要；仅支持所述研究设计、模型/人群及结果，不是全球最新开发状态。"
   },
   {
     "title": "CRISPR-Cas12a Gene Editing of <i>HBG1</i> and <i>HBG2</i> Promoters to Treat Sickle Cell Disease.",
@@ -2492,11 +2695,25 @@
     "note": "原始研究元数据与摘要"
   },
   {
+    "title": "Prime Editing for p47<sup>phox</sup>-Deficient Chronic Granulomatous Disease.",
+    "url": "https://doi.org/10.1056/nejmoa2509807",
+    "kind": "paper",
+    "date": "2025-12-07",
+    "note": "已取原始论文元数据与摘要；仅支持所述研究设计、模型/人群及结果，不是全球最新开发状态。"
+  },
+  {
     "title": "Stem-Cell-Derived Biologic Ventricular Assist Tissue in Heart Failure.",
     "url": "https://doi.org/10.1056/nejmoa2513525",
     "kind": "paper",
     "date": "2026-05-01",
     "note": "原始研究元数据与摘要"
+  },
+  {
+    "title": "Lonvoguran Ziclumeran - In Vivo CRISPR Gene Editing in Hereditary Angioedema.",
+    "url": "https://doi.org/10.1056/nejmoa2600931",
+    "kind": "paper",
+    "date": "2026-06-13",
+    "note": "已取原始论文元数据与摘要；仅支持所述研究设计、模型/人群及结果，不是全球最新开发状态。"
   },
   {
     "title": "In Vivo Base Editing of <i>PCSK9</i> with VERVE-102 for Hypercholesterolemia.",
@@ -2588,6 +2805,20 @@
     "kind": "paper",
     "date": "2021-02-01",
     "note": "支持离体灌注人肝的胆管上皮修复；明确不是存活患者治疗试验。"
+  },
+  {
+    "title": "CAR T cells produced in vivo to treat cardiac injury.",
+    "url": "https://doi.org/10.1126/science.abm0594",
+    "kind": "paper",
+    "date": "2022-01-06",
+    "note": "已取原始论文元数据与摘要；仅支持所述研究设计、模型/人群及结果，不是全球最新开发状态。"
+  },
+  {
+    "title": "Long-lasting analgesia via targeted in situ repression of Na<sub>V</sub>1.7 in mice.",
+    "url": "https://doi.org/10.1126/scitranslmed.aay9056",
+    "kind": "paper",
+    "date": "2021-03-01",
+    "note": "已取原始论文元数据与摘要；仅支持所述研究设计、模型/人群及结果，不是全球最新开发状态。"
   },
   {
     "title": "Exonic knockout and knockin gene editing in hematopoietic stem and progenitor cells rescues RAG1 immunodeficiency.",
@@ -2905,11 +3136,32 @@
     "note": "已读取完整原始正文，补充登记/元数据未含的临床结果及局限；RM-001为会议摘要正文"
   },
   {
+    "title": "AuToDeCRA original randomized phase 1 study",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5264217/",
+    "kind": "paper",
+    "date": "2016-04-26",
+    "note": "支持实际炎性关节炎人群、对照和局部/系统性结果。"
+  },
+  {
+    "title": "TOCA 5 original randomized study full text",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7596685/",
+    "kind": "paper",
+    "date": "2020-10-29",
+    "note": "支持II/III期设计、实际对照、总体阴性及安全集；不收录实施细节。"
+  },
+  {
     "title": "COL7A1编辑皮肤模型原始论文全文",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9372317/",
     "kind": "paper",
     "date": "2022-06-10",
     "note": "支持先导编辑相关组织结果及已观察的非预期编辑；仅保留非操作性结论。"
+  },
+  {
+    "title": "Neoantigen TCR gene therapy in pancreatic cancer: full text",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9531755/",
+    "kind": "paper",
+    "date": "2022-06-01",
+    "note": "支持主病例与另例结果及安全差异；不收录受体构建或治疗流程。"
   },
   {
     "title": "HOPE-B五年最终分析原始报告",
@@ -3003,6 +3255,20 @@
     "note": "核验细胞组成、机制、25人关键疗效分析及其分母、无对照设计、安全风险和附条件证据义务。"
   },
   {
+    "title": "EMA Abecma current EPAR",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/abecma",
+    "kind": "regulator",
+    "date": "",
+    "note": "直接核对产品现行适应证与所列地域事件；首次许可日期和后续扩展不混用。"
+  },
+  {
+    "title": "EMA Adstiladrin current EPAR",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/adstiladrin",
+    "kind": "regulator",
+    "date": "",
+    "note": "直接核对产品现行适应证与所列地域事件；首次许可日期和后续扩展不混用。"
+  },
+  {
     "title": "EMA Alofisel EPAR",
     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/alofisel",
     "kind": "regulator",
@@ -3010,11 +3276,32 @@
     "note": "EMA官方目录核验首次批准、当前状态、适应证与撤回时间"
   },
   {
+    "title": "EMA Amtagvi current EPAR",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/amtagvi",
+    "kind": "regulator",
+    "date": "",
+    "note": "直接核对产品现行适应证与所列地域事件；首次许可日期和后续扩展不混用。"
+  },
+  {
+    "title": "EMA Aucatzyl current EPAR",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/aucatzyl",
+    "kind": "regulator",
+    "date": "",
+    "note": "直接核对产品现行适应证与所列地域事件；首次许可日期和后续扩展不混用。"
+  },
+  {
     "title": "EMA: Beqvez (previously Durveqtix)",
     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/beqvez",
     "kind": "regulator",
     "date": "",
     "note": "2026-12-02官方药品数据库交叉核验：Withdrawn"
+  },
+  {
+    "title": "EMA Breyanzi current EPAR",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/breyanzi",
+    "kind": "regulator",
+    "date": "",
+    "note": "直接核对产品现行适应证与所列地域事件；首次许可日期和后续扩展不混用。"
   },
   {
     "title": "EMA Carvykti EPAR",
@@ -3031,11 +3318,32 @@
     "note": "2026-12-02官方药品数据库交叉核验：Authorised"
   },
   {
+    "title": "EMA ChondroCelect EPAR",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/chondrocelect",
+    "kind": "regulator",
+    "date": "",
+    "note": "支持本卡限定的产品身份、监管事件及人群；网页更新时间不是许可日期。"
+  },
+  {
     "title": "EMA Ebvallo EPAR",
     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ebvallo",
     "kind": "regulator",
     "date": "",
     "note": "当前有效授权及PTLD限定人群。"
+  },
+  {
+    "title": "EMA Elevidys current EPAR",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/elevidys",
+    "kind": "regulator",
+    "date": "",
+    "note": "直接核对产品现行适应证与所列地域事件；首次许可日期和后续扩展不混用。"
+  },
+  {
+    "title": "EMA Fanskya EPAR",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/fanskya",
+    "kind": "regulator",
+    "date": "",
+    "note": "支持本卡限定的产品身份、监管事件及人群；网页更新时间不是许可日期。"
   },
   {
     "title": "EMA: Glybera",
@@ -3059,11 +3367,25 @@
     "note": "EMA 当前药品目录标记 Authorised；核验标签人群与首次授权日期。"
   },
   {
+    "title": "EMA Imlygic current EPAR",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/imlygic",
+    "kind": "regulator",
+    "date": "",
+    "note": "直接核对产品现行适应证与所列地域事件；首次许可日期和后续扩展不混用。"
+  },
+  {
     "title": "Itvisma EMA EPAR",
     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/itvisma",
     "kind": "regulator",
     "date": "",
     "note": "核验欧盟当前状态和区域标签差异；同成分地区品牌合并展示。"
+  },
+  {
+    "title": "EMA Jelrix EPAR",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/jelrix",
+    "kind": "regulator",
+    "date": "",
+    "note": "支持本卡限定的产品身份、监管事件及人群；网页更新时间不是许可日期。"
   },
   {
     "title": "EMA Kymriah EPAR",
@@ -3085,6 +3407,13 @@
     "kind": "regulator",
     "date": "",
     "note": "核验欧盟当前状态和区域标签差异；同成分地区品牌合并展示。"
+  },
+  {
+    "title": "EMA Maci current EPAR",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/maci",
+    "kind": "regulator",
+    "date": "",
+    "note": "直接核对产品现行适应证与所列地域事件；首次许可日期和后续扩展不混用。"
   },
   {
     "title": "EMA Provenge EPAR",
@@ -3122,6 +3451,13 @@
     "note": "EMA官方目录核验首次批准、当前状态、适应证与撤回时间"
   },
   {
+    "title": "EMA Tecartus current EPAR",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tecartus",
+    "kind": "regulator",
+    "date": "",
+    "note": "直接核对产品现行适应证与所列地域事件；首次许可日期和后续扩展不混用。"
+  },
+  {
     "title": "Upstaza EMA EPAR",
     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/upstaza",
     "kind": "regulator",
@@ -3150,6 +3486,13 @@
     "note": "2026-12-02下载的EMA目录中核对当前状态和现行适应证；欧盟批准不等于欧洲所有地区可及。"
   },
   {
+    "title": "EMA Zalmoxis EPAR",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zalmoxis",
+    "kind": "regulator",
+    "date": "",
+    "note": "支持本卡限定的产品身份、监管事件及人群；网页更新时间不是许可日期。"
+  },
+  {
     "title": "Zemcelpro — EMA EPAR",
     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zemcelpro",
     "kind": "regulator",
@@ -3157,11 +3500,25 @@
     "note": "核验现行附条件许可、首次批准日期、限定适应证与爱尔兰上市许可持有人。"
   },
   {
+    "title": "EMA Zolgensma current EPAR",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zolgensma",
+    "kind": "regulator",
+    "date": "",
+    "note": "直接核对产品现行适应证与所列地域事件；首次许可日期和后续扩展不混用。"
+  },
+  {
     "title": "EMA: Zynteglo",
     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zynteglo",
     "kind": "regulator",
     "date": "",
     "note": "2026-12-02官方药品数据库交叉核验：Withdrawn"
+  },
+  {
+    "title": "EMA: Alofisel withdrawn from the EU market",
+    "url": "https://www.ema.europa.eu/en/news/alofisel-withdrawn-eu-market",
+    "kind": "regulator",
+    "date": "",
+    "note": "支持确认性试验阴性、无新安全信号及撤回的获益风险背景；不作为首次许可日期。"
   },
   {
     "title": "KYMRIAH FDA说明书",
@@ -3395,6 +3752,13 @@
     "note": "核验作用机制、适应证、警示及加速批准条件"
   },
   {
+    "title": "FDA PROVENGE package insert",
+    "url": "https://www.fda.gov/media/78511/download",
+    "kind": "regulator",
+    "date": "",
+    "note": "支持生存与进展时间的不同结果、实际对照及输注/脑血管风险观察。"
+  },
+  {
     "title": "LAVIV Prescribing Information",
     "url": "https://www.fda.gov/media/80838/download?attachment",
     "kind": "regulator",
@@ -3414,6 +3778,13 @@
     "kind": "regulator",
     "date": "",
     "note": "代表性说明书支持家族机制、限定用途及风险；不替代其他产品标签"
+  },
+  {
+    "title": "FDA IMLYGIC prescribing information",
+    "url": "https://www.fda.gov/media/94129/download",
+    "kind": "regulator",
+    "date": "",
+    "note": "支持禁忌、持续缓解终点、真实GM-CSF对照及总生存/内脏转移限制。"
   },
   {
     "title": "FDA first genetic hearing loss gene therapy approval",
@@ -3885,6 +4256,13 @@
     "note": "政府指南支持印度历史许可背景与限定CLI人群；并非2026年CDSCO许可状态记录。"
   },
   {
+    "title": "ISRCTN87426082 AuToDeCRA",
+    "url": "https://www.isrctn.com/pdf/ISRCTN87426082",
+    "kind": "registry",
+    "date": "2019-01-21",
+    "note": "支持英国登记申办者，与CT.gov机构字段并列注明。"
+  },
+  {
     "title": "MFDS — Pharmicell Cellgram",
     "url": "https://www.mfds.go.kr/eng/brd/m_30/view.do?itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&page=1&seq=70957",
     "kind": "regulator",
@@ -3897,6 +4275,13 @@
     "kind": "regulator",
     "date": "2026-11-16",
     "note": "最终通知列明 STEMIRAC、本批准日期、批准号及申办方。"
+  },
+  {
+    "title": "日本厚生劳动省2024-07-19再生医疗产品会议记录",
+    "url": "https://www.mhlw.go.jp/stf/newpage_63409.html",
+    "kind": "regulator",
+    "date": "2024-07-19",
+    "note": "支持HGF相关基因治疗身份及再申请背景；不收录操作细节。"
   },
   {
     "title": "MHLW — 承認された再生医療等製品について",
@@ -3920,11 +4305,11 @@
     "note": "2026—2027现行目录核对获批药品、持有人及标签人群。"
   },
   {
-    "title": "NIHS: Approved Regenerative Medical Products in Japan",
+    "title": "NIHS日本再生医疗产品表",
     "url": "https://www.nihs.go.jp/cbtp/home/en/materials.html",
-    "kind": "official",
+    "kind": "regulator",
     "date": "",
-    "note": "2026年公开列表核验产品、细胞类别、适应证及批准日期；不据此确认所有上市后临床问题。"
+    "note": "支持本卡限定的产品身份、监管事件及人群；网页更新时间不是许可日期。"
   },
   {
     "title": "国家药监局批准泊基奥仑赛注射液上市",
@@ -4058,6 +4443,20 @@
     "kind": "regulator",
     "date": "",
     "note": "核验异体脂肪来源间充质细胞片、Nivadstrocel 和 Ishin Pharma。"
+  },
+  {
+    "title": "Rocket Pharmaceuticals SEC Form 8-K: RP-L102/Fanskya aliases and BLA withdrawal",
+    "url": "https://www.sec.gov/Archives/edgar/data/1281895/000114036125037163/ef20056613_8k.htm",
+    "kind": "sponsor",
+    "date": "2025-10-03",
+    "note": "直接确认Fanskya、Fanca-cel、mozafancogene autotemcel与RP-L102同一身份，及公司停止新投资/撤回美国BLA。欧盟具体日期以EMA为准。"
+  },
+  {
+    "title": "uniQure 2026 Q3 Form 10-Q",
+    "url": "https://www.sec.gov/Archives/edgar/data/1590560/000110465926122367/qure-20260930x10q.htm",
+    "kind": "sponsor",
+    "date": "2026-11-04",
+    "note": "支持申办方披露的严重中枢炎症事件；不是监管批准或独立疗效确认。"
   },
   {
     "title": "REGENXBIO — Regulatory Update on Ultra Rare MPS Programs",

@@ -1018,7 +1018,10 @@
     "statusDate": "",
     "lastUpdate": "2026-04-15",
     "indication": "Knee Injuries;Cartilage Diseases;Knee Joint",
-    "conditional": false
+    "conditional": false,
+    "curatedRecordIds": [
+      "coverage-jelrix"
+    ]
   },
   {
     "id": "ema-waskyra",
@@ -1132,7 +1135,10 @@
     "statusDate": "",
     "lastUpdate": "2025-10-27",
     "indication": "Fanconi Anemia",
-    "conditional": false
+    "conditional": false,
+    "curatedRecordIds": [
+      "systemic-rp-l102"
+    ]
   },
   {
     "id": "ema-amtagvi",
@@ -1322,7 +1328,10 @@
     "statusDate": "",
     "lastUpdate": "2020-02-14",
     "indication": "Hematopoietic Stem Cell Transplantation;Graft vs Host Disease",
-    "conditional": true
+    "conditional": true,
+    "curatedRecordIds": [
+      "coverage-zalmoxis"
+    ]
   },
   {
     "id": "ema-maci",
@@ -1379,7 +1388,10 @@
     "statusDate": "2016-07-29",
     "lastUpdate": "2017-01-12",
     "indication": "Cartilage Diseases",
-    "conditional": false
+    "conditional": false,
+    "curatedRecordIds": [
+      "coverage-chondrocelect"
+    ]
   },
   {
     "id": "ema-provenge",
@@ -1518,7 +1530,10 @@
     "sourceScope": "NIHS Japan table; August 2026",
     "indication": "Ulcers associated with chronic arterial occlusive diseases, including arteriosclerosis obliterans and Buerger's disease",
     "approvalDateText": "March 26, 2019 (Conditional and time-limited approval) June 2024 Approval expired; marketing discontinued",
-    "additionalIndications": []
+    "additionalIndications": [],
+    "curatedRecordIds": [
+      "coverage-collategene"
+    ]
   },
   {
     "id": "jp-7",
@@ -1916,17 +1931,20 @@
     "name": "TELOMELYSIN Injection",
     "generic": "Suratadenoturev",
     "manufacturer": "",
-    "url": "https://www.pmda.go.jp/PmdaSearch/saiseiDetail/GeneralList/4900702X1025",
+    "url": "https://www.nihs.go.jp/cbtp/home/en/materials.html",
     "agency": "NIHS / PMDA",
     "region": "JP",
     "listingStatus": "official-list-entry",
-    "statusNote": "日本官方资料表收录；附条件/到期状态以原始资料为准，不能推断当前供应。",
+    "statusNote": "NIHS 官方资料表收录。该表所附 PMDA 外链当前指向另一产品，故本条跳转 NIHS 原表；TELOMELYSIN 的正确说明书链接仍待核对。目录收录不能推断当前供应。",
     "listedAsOf": "2026-12-02",
     "sourceUrl": "https://www.nihs.go.jp/cbtp/home/en/materials.html",
     "sourceScope": "NIHS Japan table; August 2026",
     "indication": "Esophageal cancer not eligible for curative resection or chemoradiotherapy",
     "approvalDateText": "August 12, 2026",
-    "additionalIndications": []
+    "additionalIndications": [],
+    "curatedRecordIds": [
+      "coverage-telomelysin"
+    ]
   },
   {
     "id": "curated-reg-6dc6a38780a7",

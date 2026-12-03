@@ -4,12 +4,13 @@ const mechanismGuides=[
     "id": "car-t",
     "name": "CAR-T",
     "subtitle": "识别细胞表面目标",
-    "patient": "患者或供者T细胞；具体来源取决于产品",
+    "patient": "相关T细胞；包括体外细胞产品，以及在体内形成CAR效应的研究路线。具体依产品和研究。",
     "action": "CAR识别相应细胞表面抗原，触发T细胞效应",
     "endpoint": "肿瘤负荷、缓解持续时间；自身免疫研究还需看疾病活动和用药变化",
     "gap": "靶细胞减少能否带来持续临床改善？抗原变化、细胞持续性和毒性如何影响结果？",
     "examples": [
-      "oncology-kymriah"
+      "oncology-kymriah",
+      "coverage-paper-10-1126-science-abm0594"
     ]
   },
   {
@@ -140,7 +141,7 @@ const mechanismGuides=[
     "name": "溶瘤病毒治疗",
     "subtitle": "局部肿瘤作用与免疫反应",
     "patient": "具体标签或研究规定的肿瘤患者；溶瘤治疗产品",
-    "action": "通过肿瘤局部破坏及相关抗肿瘤免疫产生作用",
+    "action": "局部肿瘤细胞破坏，并可能诱导抗肿瘤免疫",
     "endpoint": "局部病灶变化、其他病灶反应和疾病结局",
     "gap": "局部反应能否带来全身或生存获益？联合治疗的贡献、可治疗病灶及感染相关风险需要评估。",
     "examples": [
