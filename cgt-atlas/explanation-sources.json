@@ -1,0 +1,64 @@
+{
+  "as_of": "2026-12-02",
+  "annotations": [
+    {
+      "id": "tecelra-date-context",
+      "record_id": "oncology-tecelra",
+      "kind": "regulatory-date-semantics",
+      "region": "US",
+      "date": "2026-06-17",
+      "eventLabel": "转为常规批准并扩展适应证",
+      "note": "首次美国加速批准为2024-08-01。2026-06-17是补充批准：转为常规批准，并将标签扩展至12岁及以上儿童；不是首次上市日期。",
+      "sources": [
+        {
+          "title": "FDA TECELRA首次加速批准函（2024-08-01）",
+          "url": "https://www.fda.gov/media/180568/download?attachment=",
+          "note": "确认首次美国加速批准日期。"
+        },
+        {
+          "title": "FDA TECELRA补充批准函（2026-06-17）",
+          "url": "https://www.fda.gov/media/193220/download?attachment=",
+          "note": "明确常规批准转换及12岁及以上儿童适应证扩展。"
+        }
+      ]
+    },
+    {
+      "id": "zevaskyn-product-mechanism",
+      "kind": "mechanism-explanation",
+      "record_id": "neuro-approved-zevaskyn",
+      "name": "ZEVASKYN：基因修饰的表皮细胞片",
+      "patient": "成人及儿童隐性营养不良型大疱性表皮松解症（RDEB）创面；自体基因修饰表皮细胞片",
+      "action": "细胞表达VII型胶原，支持锚定纤维相关功能及表皮与真皮的连接",
+      "endpoint": "已治疗创面的愈合程度与疼痛变化；VIITAL评价了6个月终点",
+      "gap": "局部创面改善不能视为全身疾病根治；持续性、插入性致癌风险及创面相关并发症需分别评估。",
+      "evidence": "FDA标签中的VIITAL为患者内随机创面对照研究：11名患者共有86处创面。分析单位中的创面数不能当作患者数。",
+      "sources": [
+        {
+          "title": "FDA ZEVASKYN产品页",
+          "url": "https://www.fda.gov/vaccines-blood-biologics/zevaskyn",
+          "note": "自体细胞片基因治疗、成人及儿童RDEB创面适应证。"
+        },
+        {
+          "title": "FDA ZEVASKYN说明书，第12.1与14节",
+          "url": "https://www.fda.gov/media/186511/download",
+          "note": "VII型胶原与皮肤连接机制、VIITAL患者内对照、样本单位及终点；不重现制备或临床操作。"
+        }
+      ]
+    },
+    {
+      "id": "car-recognition-concept",
+      "kind": "mechanism-concept-diagram",
+      "record_id": "car-t",
+      "sources": [
+        {
+          "title": "FDA KYMRIAH说明书，第12.1节",
+          "url": "https://www.fda.gov/media/107296/download?attachment=",
+          "note": "识别CD19相关靶细胞与T细胞效应的机制概述；不展示受体构成、细胞制备或用法。"
+        }
+      ],
+      "verifiedAt": "2026-12-03",
+      "scope": "只核对标签第12.1节中识别与细胞效应关系，未在网站复制制备、构建或临床操作内容。"
+    }
+  ],
+  "editorial_note": "图解依据所列原始来源；疗法记录另按一手来源修正具体字段，数量与分类范围保持不变。模型意见不是事实来源或自动审核通过标志。"
+}

@@ -432,11 +432,7 @@
     "stage": "preclinical",
     "phase": "",
     "stageNote": "本卡限定所列原始论文中的临床前研究；未将该研究认定为获批产品，也不据此判断整个技术路线的最高临床进度。",
-    "sponsor": [
-      "University of Washington",
-      "University of Sydney",
-      "National Cheng Kung University"
-    ],
+    "sponsor": [],
     "countries": [
       "US",
       "AU",
@@ -445,7 +441,7 @@
     "target": "心肌再肌化与电机械耦联",
     "summary": "2014与2018年连续研究显示，人胚胎干细胞来源心肌细胞可在梗死猴心中形成心肌组织并与宿主耦联。后续研究观察到左心室功能改善，同时明确暴露移植物相关室性心律失常。",
     "input": "人胚胎干细胞来源心肌细胞；心肌梗死非人灵长类模型",
-    "output": "观察到心肌组织重建、与宿主的电机械连接和功能改善；部分动物出现室性心律失常。",
+    "output": "2014年主要观察到再肌化与宿主电机械耦联，未显示明确的左室功能改善；2018年小样本、非随机对照研究报告功能改善信号。两项研究均观察到室性心律失常。",
     "mechanism": "以新生心肌细胞替代部分丢失心肌，形成可收缩并与宿主心肌连接的移植物。",
     "evidenceSummary": "Nature 2014主要建立再肌化和电机械耦联证据；Nature Biotechnology 2018进一步报告对照比较中的左心室功能改善。两项均属非人灵长类研究，并发现不能忽视的移植物相关心律失常；合并为一条研究路线而非两项产品。",
     "pros": [
@@ -485,7 +481,12 @@
     ],
     "featured": true,
     "verification": "metadata-abstract",
-    "updatedAt": "2026-12-02"
+    "updatedAt": "2026-12-02",
+    "authorInstitutions": [
+      "University of Washington",
+      "University of Sydney",
+      "National Cheng Kung University"
+    ]
   },
   {
     "id": "neuro-preclin-skin-edit-0",
@@ -502,20 +503,16 @@
     "stage": "preclinical",
     "phase": "",
     "stageNote": "2022-06-10原始论文所述具体实验方案：临床前细胞/动物证据。条目不是对所有同机制项目当前临床阶段的概括。",
-    "sponsor": [
-      "Seoul National University",
-      "Yonsei University",
-      "Hanyang University"
-    ],
+    "sponsor": [],
     "countries": [
       "KR"
     ],
     "target": "COL7A1 / VII 型胶原",
-    "summary": "COL7A1 碱基／先导编辑皮肤等效组织研究评估COL7A1 / VII 型胶原相关干预。研究观察到 VII 型胶原沉积及锚定纤维形成。",
+    "summary": "研究比较患者来源细胞中的两类编辑路线；先导编辑细胞参与的皮肤等效组织在小鼠中形成VII型胶原沉积和锚定纤维。此处是临床前组织结果。",
     "input": "患者来源细胞及免疫缺陷小鼠皮肤等效组织模型；仅限论文描述的研究模型。",
-    "output": "论文观察：研究观察到 VII 型胶原沉积及锚定纤维形成；未证明人体临床获益。",
+    "output": "先导编辑细胞参与的皮肤等效组织在免疫缺陷小鼠中显示VII型胶原沉积与锚定纤维形成；不能归为两种编辑均已证明的组织结果，亦未证明人体临床获益。",
     "mechanism": "通过COL7A1 / VII 型胶原相关细胞或分子作用，探索疾病表型改善。",
-    "evidenceSummary": "原始论文：Therapeutic base editing and prime editing of COL7A1 mutations in recessive dystrophic epidermolysis bullosa. 研究观察到 VII 型胶原沉积及锚定纤维形成。该实验研究支持的是具体模型中的机制与功能信号，不能据此推定同路线产品已获准人体使用。",
+    "evidenceSummary": "原始论文在患者来源细胞中研究碱基编辑和先导编辑。论文的皮肤等效组织与锚定纤维结果来自先导编辑细胞相关模型。36名患者是变异调查人群，并非接受治疗的临床队列。",
     "pros": [
       "在患者来源细胞与组织层面连接分子校正和结构表型",
       "原始论文提供模型和功能读出的可追溯证据"
@@ -525,8 +522,8 @@
       "评估提醒：临床前观察不能确定人体获益、持久性或真实世界可用性。"
     ],
     "safety": [
-      "需评估编辑的非预期效应、细胞异常增生或免疫相关风险，具体适用性取决于技术路线。",
-      "本条是临床前证据，未建立人体不良事件发生率。"
+      "论文观察到旁观编辑，并在部分碱基编辑实验中检出脱靶信号；有限检测不能排除所有非预期编辑。",
+      "临床前细胞及免疫缺陷动物研究未建立人体长期不良事件发生率。"
     ],
     "comparators": [
       "同疾病的基因补充、细胞替代或标准支持治疗（非头对头比较）"
@@ -540,11 +537,23 @@
         "kind": "paper",
         "date": "2022-06-10",
         "note": "Europe PMC 原始元数据与摘要核验论文、模型、主要结果及作者机构；仅概述非操作性结论。"
+      },
+      {
+        "title": "COL7A1编辑皮肤模型原始论文全文",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9372317/",
+        "kind": "paper",
+        "date": "2022-06-10",
+        "note": "支持先导编辑相关组织结果及已观察的非预期编辑；仅保留非操作性结论。"
       }
     ],
     "featured": true,
     "verification": "metadata-abstract",
-    "updatedAt": "2026-12-02"
+    "updatedAt": "2026-12-02",
+    "authorInstitutions": [
+      "Seoul National University",
+      "Yonsei University",
+      "Hanyang University"
+    ]
   },
   {
     "id": "neuro-approved-vyjuvek",
@@ -562,7 +571,7 @@
     "modality": "in-vivo-gene",
     "stage": "approved",
     "phase": "",
-    "stageNote": "FDA 当前产品页核验美国批准；下列日期为首次美国批准日期（如可核验），当前人群以现行标签为准。",
+    "stageNote": "美国首次批准为2023-05-19（当时6月龄及以上）；2025-09-12扩展儿童年龄。以下美国监管行对应扩龄后的标签人群；欧盟范围单列。",
     "sponsor": [
       "Krystal Biotech, Inc."
     ],
@@ -571,10 +580,10 @@
     ],
     "target": "COL7A1 / VII 型胶原",
     "summary": "VYJUVEK用于营养不良型大疱性表皮松解症创面的列明人群。在局部创面补充 VII 型胶原相关表达，改善皮肤层间连接缺陷。",
-    "input": "成人及儿童 COL7A1 突变相关营养不良型大疱性表皮松解症创面；使用相应获批细胞或基因治疗产品。",
-    "output": "目标是促进受治疗创面闭合；具体获益以获批证据和产品研究为准，不表示每名患者均有相同结果。",
+    "input": "成人及儿童COL7A1突变相关营养不良型大疱性表皮松解症创面；局部用beremagene geperpavec-svdt。",
+    "output": "GEM-3评价受治疗创面的完全闭合；这是局部创面终点，不代表全身疾病根治或每名患者获益相同。",
     "mechanism": "在局部创面补充 VII 型胶原相关表达，改善皮肤层间连接缺陷。",
-    "evidenceSummary": "官方产品目录/监管标签核验产品、适应证及批准状态。本条未量化跨研究疗效；附条件或加速批准与常规批准的证据成熟度不同。",
+    "evidenceSummary": "GEM-3（NCT04491604）为31名患者的患者内配对创面随机、双盲研究，对照为安慰剂凝胶。现行标签以第24周附近连续两次访视确认的完全闭合评价疗效；患者数与每组创面数须区分。",
     "pros": [
       "围绕已知结构蛋白缺陷进行局部治疗",
       "有可追溯的区域监管来源与明确适用人群"
@@ -584,7 +593,8 @@
       "评估提醒：跨产品试验人群、终点和随访不同，不可仅按批准时间排列疗效。"
     ],
     "safety": [
-      "标签包括瘙痒等不良反应；亦需关注局部耐受和感染等创面问题。"
+      "标签列有瘙痒、红斑和皮疹等不良反应，并警示受治创面或敷料的意外接触。",
+      "基础疾病相关创面感染与药物不良反应应分别判断。"
     ],
     "comparators": [
       "ZEVASKYN",
@@ -595,7 +605,7 @@
         "region": "US",
         "agency": "FDA",
         "status": "approved",
-        "date": "2023-05-19",
+        "date": "2025-09-12",
         "indication": "成人及儿童 COL7A1 突变相关营养不良型大疱性表皮松解症创面",
         "url": "https://www.fda.gov/vaccines-blood-biologics/vyjuvek"
       },
@@ -608,7 +618,9 @@
         "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vyjuvek"
       }
     ],
-    "trialIds": [],
+    "trialIds": [
+      "NCT04491604"
+    ],
     "sources": [
       {
         "title": "VYJUVEK (beremagene geperpavec-svdt) FDA product page",
@@ -623,6 +635,20 @@
         "kind": "regulator",
         "date": "",
         "note": "核验欧盟当前状态和区域标签差异；同成分地区品牌合并展示。"
+      },
+      {
+        "title": "VYJUVEK FDA扩龄批准函",
+        "url": "https://www.fda.gov/media/188709/download?attachment=",
+        "kind": "regulator",
+        "date": "2025-09-12",
+        "note": "2025-09-12扩展儿童年龄范围；不是首次批准。"
+      },
+      {
+        "title": "VYJUVEK FDA说明书",
+        "url": "https://www.fda.gov/media/168350/download?attachment=",
+        "kind": "regulator",
+        "date": "",
+        "note": "支持GEM-3设计、局部创面终点和产品特异警示。"
       }
     ],
     "featured": true,
@@ -654,10 +680,10 @@
     ],
     "target": "COL7A1 / VII 型胶原",
     "summary": "ZEVASKYN用于隐性营养不良型大疱性表皮松解症创面的列明人群。自体经基因修饰的表皮细胞片补充 VII 型胶原功能，支持局部皮肤结构。",
-    "input": "成人及儿童隐性营养不良型大疱性表皮松解症创面；使用相应获批细胞或基因治疗产品。",
-    "output": "目标是受治疗创面的长期闭合与疼痛改善；具体获益以获批证据和产品研究为准，不表示每名患者均有相同结果。",
+    "input": "成人及儿童隐性营养不良型大疱性表皮松解症创面；自体经基因修饰的表皮细胞片。",
+    "output": "VIITAL共同主要终点为6个月创面至少50%愈合及疼痛减轻；完全闭合是另列的次要终点，不能混为长期完全闭合承诺。",
     "mechanism": "自体经基因修饰的表皮细胞片补充 VII 型胶原功能，支持局部皮肤结构。",
-    "evidenceSummary": "官方产品目录/监管标签核验产品、适应证及批准状态。本条未量化跨研究疗效；附条件或加速批准与常规批准的证据成熟度不同。",
+    "evidenceSummary": "VIITAL（NCT04227106）为11名患者、86处创面的患者内随机对照研究，比较ZEVASKYN与标准创面护理。证据单位包括创面与患者，86处创面不是86名患者；较长期结果须与6个月关键试验分开。",
     "pros": [
       "将自体细胞替代与病因相关基因补充结合",
       "有可追溯的区域监管来源与明确适用人群"
@@ -667,7 +693,8 @@
       "评估提醒：跨产品试验人群、终点和随访不同，不可仅按批准时间排列疗效。"
     ],
     "safety": [
-      "标签提示潜在插入性致癌风险；还需关注移植创面相关并发症。"
+      "潜在插入性致癌风险需终身恶性肿瘤监测；这不等于已确定产品致癌发生率。",
+      "标签另列严重超敏反应与感染性因子传播警示；常见不良反应包括操作相关疼痛和瘙痒。"
     ],
     "comparators": [
       "VYJUVEK",
@@ -683,7 +710,9 @@
         "url": "https://www.fda.gov/vaccines-blood-biologics/zevaskyn"
       }
     ],
-    "trialIds": [],
+    "trialIds": [
+      "NCT04227106"
+    ],
     "sources": [
       {
         "title": "ZEVASKYN (prademagene zamikeracel) FDA product page",
@@ -730,7 +759,7 @@
     ],
     "target": "凝血因子IX表达",
     "summary": "通过基因补充提高因子IX；须区分历史批准、监管撤销和商业退出。",
-    "input": "血友病B；成人血友病B患者",
+    "input": "仅为历史美国标签：中度至重度成年血友病B；正在接受FIX预防治疗，或当前/既往危及生命出血，或反复严重自发性出血；且经FDA批准检测未检出AAVRh74var中和抗体。许可现已自愿撤销。",
     "output": "目标／评价指标：因子IX表达与出血变化",
     "mechanism": "通过基因补充提高因子IX；须区分历史批准、监管撤销和商业退出。",
     "evidenceSummary": "2026年长期报告中，14名进入延长随访者有11名完成六年观察；凝血因子活性及出血控制总体保持。疗效随访结果不改变随后商业退出和监管撤销事实。",
@@ -743,7 +772,8 @@
       "评估提醒：商业撤出限制可获得性"
     ],
     "safety": [
-      "技术类别需关注免疫反应、目标器官损伤和表达持久性；不同递送系统风险并不相同"
+      "历史标签警示肝毒性和输注反应，并关注FIX活性及抑制物。",
+      "既往接受者仍需按历史标签与临床判断随访；肝癌高风险人群另有监测要求。许可撤销不等于安全性召回。"
     ],
     "comparators": [
       "HEMGENIX",
@@ -760,7 +790,7 @@
       },
       {
         "region": "EU",
-        "agency": "EMA",
+        "agency": "European Commission / EMA",
         "status": "withdrawn",
         "date": "2025-05-15",
         "indication": "欧盟上市许可于2025-05-15撤回。",
@@ -782,8 +812,8 @@
         "title": "Safety, efficacy, and patient-reported outcomes 6 years after fidanacogene elaparvovec in adults with hemophilia B.",
         "url": "https://doi.org/10.1182/bloodadvances.2025019174",
         "kind": "paper",
-        "date": "2026-05-01",
-        "note": "原始研究元数据与摘要"
+        "date": "2026-05-26",
+        "note": "正式刊期：2026-05-26（PMC全文与出版商Crossref元数据一致）；不将元数据创建日期当在线发表日。"
       },
       {
         "title": "EMA: Beqvez (previously Durveqtix)",
@@ -798,6 +828,20 @@
         "kind": "regulator",
         "date": "",
         "note": "2026-12-02表格核验：Disc / Voluntarily Revoked；撤销日期未在所读记录明确给出"
+      },
+      {
+        "title": "BEQVEZ历史FDA说明书",
+        "url": "https://www.fda.gov/media/178140/download?attachment=",
+        "kind": "regulator",
+        "date": "",
+        "note": "支持历史限定人群与产品风险；不表示当前可用。"
+      },
+      {
+        "title": "BEQVEZ六年随访原始论文全文",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13196507/",
+        "kind": "paper",
+        "date": "2026-05-26",
+        "note": "正式刊期及原始长期随访；与元数据创建日期分开。"
       }
     ],
     "featured": true,
@@ -839,8 +883,8 @@
     "summary": "通过改变患者血细胞的血红蛋白调控状态，提高胎儿血红蛋白，减少镰变或补偿珠蛋白不足。",
     "input": "美国当前STN125787标签：2岁及以上，反复血管阻塞危象的镰状细胞病，或输血依赖型β地中海贫血。 使用患者自体造血干细胞。",
     "output": "目标／评价指标：目标为减少血管阻塞危象或持续输血需求",
-    "mechanism": "通过改变患者血细胞的血红蛋白调控状态，提高胎儿血红蛋白，减少镰变或补偿珠蛋白不足。",
-    "evidenceSummary": "FDA当前页面区分STN125787（2岁及以上）与既有STN125785（12岁及以上）。本卡以2026年7月更新的人群范围为准；不能将美国扩展年龄直接套用到欧洲标签。",
+    "mechanism": "通过改变自体造血细胞的血红蛋白调控，提高胎儿血红蛋白，减少镰变或补偿珠蛋白不足；不是直接替换致病β珠蛋白变异。",
+    "evidenceSummary": "FDA当前STN125787为2岁及以上，2026-07-01为扩龄事件。标签中5至不足12岁有直接临床队列；2至不足5岁依据外推，不能当成已有该年龄直接试验结果。镰状细胞病与输血依赖型β地中海贫血的研究和终点分别评价。",
     "pros": [
       "无需异体供者",
       "同时覆盖两类血红蛋白病"
@@ -850,8 +894,8 @@
       "评估提醒：长期基因组安全性需持续随访"
     ],
     "safety": [
-      "技术类别需关注非预期编辑和长期遗传安全性；不能以短期无事件排除迟发风险",
-      "自体造血细胞移植及预处理相关感染、血细胞减少与器官毒性也需纳入评估"
+      "标签提示中性粒细胞植入失败、血小板植入延迟、超敏反应及潜在脱靶风险；脱靶的临床意义尚未确定。",
+      "仍需承担清髓预处理及造血恢复相关的感染、血细胞减少和生育力损伤风险；无需异体供者不等于无需移植相关支持。"
     ],
     "comparators": [
       "异体造血干细胞移植",
@@ -868,15 +912,18 @@
       },
       {
         "region": "EU",
-        "agency": "EMA",
+        "agency": "European Commission / EMA",
         "status": "conditional",
         "date": "2024-02-09",
-        "indication": "欧盟：12岁及以上，适宜造血干细胞移植但无HLA匹配亲属供者的输血依赖型β地中海贫血，或反复危象的严重镰状细胞病。",
+        "indication": "欧盟：输血依赖型β地中海贫血，或伴反复血管阻塞危象的严重镰状细胞病；两项均限定12岁及以上、适合造血干细胞移植且无HLA相合亲属造血干细胞供者。",
         "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/casgevy"
       }
     ],
     "trialIds": [
-      "NCT03655678"
+      "NCT03655678",
+      "NCT03745287",
+      "NCT05356195",
+      "NCT05329649"
     ],
     "sources": [
       {
@@ -899,6 +946,20 @@
         "kind": "regulator",
         "date": "",
         "note": "2026-12-02官方药品数据库交叉核验：Authorised"
+      },
+      {
+        "title": "CASGEVY FDA扩龄批准函",
+        "url": "https://www.fda.gov/media/193444/download?attachment=",
+        "kind": "regulator",
+        "date": "2026-07-01",
+        "note": "2026-07-01为2至不足12岁扩龄；不是首次批准。"
+      },
+      {
+        "title": "CASGEVY STN125787现行说明书",
+        "url": "https://www.fda.gov/media/174615/download?attachment=",
+        "kind": "regulator",
+        "date": "",
+        "note": "支持分年龄证据、四项关联研究及产品安全警示。"
       }
     ],
     "featured": true,
@@ -911,24 +972,24 @@
     "aliases": [],
     "area": "hematology",
     "diseases": [
-      "β地中海贫血"
+      "输血依赖型β地中海贫血"
     ],
     "diseaseEn": [
-      "Beta-thalassemia"
+      "Transfusion-dependent beta-thalassemia"
     ],
     "modality": "gene-editing",
     "stage": "clinical",
-    "phase": "Phase 1",
-    "stageNote": "临床证据以2026-04-08发表的人体研究为界；不据此断言截至更新日的全球最高开发阶段或招募状态。",
+    "phase": "Early Phase 1",
+    "stageNote": "NCT06024876登记分期为Early Phase 1；2026-04-08原始论文称一期研究。该具体试验完成不表示项目获批，也不据此判断整个路线的全球最高阶段。",
     "sponsor": [
-      "The First Affiliated Hospital of Guangxi Medical University"
+      "CorrectSequence Therapeutics Co., Ltd"
     ],
     "countries": [
       "CN"
     ],
-    "target": "胎儿血红蛋白的碱基编辑",
+    "target": "胎儿珠蛋白表达调控",
     "summary": "临床研究探索以碱基编辑调控血红蛋白，改善输血依赖相关疾病表现。",
-    "input": "β地中海贫血；自体造血干细胞",
+    "input": "输血依赖型β地中海贫血研究参与者；自体造血干细胞。",
     "output": "目标／评价指标：血红蛋白表达及输血需求",
     "mechanism": "临床研究探索以碱基编辑调控血红蛋白，改善输血依赖相关疾病表现。",
     "evidenceSummary": "2026年Nature论文报道五名一期患者，中位随访23个月，均停止红细胞输血并维持较高胎儿血红蛋白。五人单臂研究不足以估计罕见基因组风险或跨中心可复制性。",
@@ -959,11 +1020,21 @@
         "kind": "paper",
         "date": "2026-04-08",
         "note": "原始研究元数据与摘要"
+      },
+      {
+        "title": "ClinicalTrials.gov NCT06024876",
+        "url": "https://clinicaltrials.gov/study/NCT06024876",
+        "kind": "registry",
+        "date": "2026-02-12",
+        "note": "原始登记快照支持Early Phase 1、企业申办方及输血依赖型人群。"
       }
     ],
     "featured": true,
     "verification": "metadata-abstract",
-    "updatedAt": "2026-12-02"
+    "updatedAt": "2026-12-02",
+    "authorInstitutions": [
+      "The First Affiliated Hospital of Guangxi Medical University"
+    ]
   },
   {
     "id": "systemic-hemgenix",
@@ -990,10 +1061,10 @@
     ],
     "target": "凝血因子IX表达",
     "summary": "使肝脏提供凝血因子IX，研究减少出血与替代治疗负担。",
-    "input": "成年血友病B：正在接受FIX预防治疗，或有当前/既往危及生命出血，或反复严重自发性出血。 使用成人血友病B患者。",
+    "input": "成年血友病B：正在接受FIX预防治疗，或有当前/既往危及生命出血，或反复严重自发性出血；具体人群依美国标签。",
     "output": "目标／评价指标：因子IX活性、出血及预防治疗需求",
     "mechanism": "使肝脏提供凝血因子IX，研究减少出血与替代治疗负担。",
-    "evidenceSummary": "FDA官方页面确认上述限定人群和批准日期；临床使用仍受产品标签、中心能力和长期随访要求约束。",
+    "evidenceSummary": "HOPE-B五年原始报告全分析人群为54名男性，以各自既往FIX预防期作自身比较。导入期与治疗后第7至60月调整后全出血年化率为4.16和1.52；不是平行随机比较，亦非与其他基因或非因子疗法的头对头证据。",
     "pros": [
       "美国和欧盟有授权",
       "具有长期随访"
@@ -1003,8 +1074,8 @@
       "评估提醒：不能保证每人停止预防治疗"
     ],
     "safety": [
-      "需关注肝酶升高、免疫相关反应及凝血因子表达的个体差异",
-      "长期基因治疗安全性需依标签随访"
+      "现行标签警示肝毒性、输注反应和严重超敏反应；需关注肝脏状态、FIX活性及抑制物。",
+      "肝癌高风险人群有专门随访要求；持续表达和获益不能保证适用于每名患者。"
     ],
     "comparators": [
       "因子IX替代治疗",
@@ -1028,7 +1099,9 @@
         "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/hemgenix"
       }
     ],
-    "trialIds": [],
+    "trialIds": [
+      "NCT03569891"
+    ],
     "sources": [
       {
         "title": "FDA: HEMGENIX",
@@ -1043,6 +1116,20 @@
         "kind": "regulator",
         "date": "",
         "note": "2026-12-02官方药品数据库交叉核验：Authorised"
+      },
+      {
+        "title": "HEMGENIX FDA说明书",
+        "url": "https://www.fda.gov/media/163467/download?attachment=",
+        "kind": "regulator",
+        "date": "",
+        "note": "产品特异肝脏、输注和超敏风险；不同产品抗体筛选条件不可互换。"
+      },
+      {
+        "title": "HOPE-B五年最终分析原始报告",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41358585/",
+        "kind": "paper",
+        "date": "2025-12-07",
+        "note": "54人自身对照及第7至60月全出血年化率。"
       }
     ],
     "featured": true,
@@ -1076,7 +1163,7 @@
     "target": "抗镰变血红蛋白",
     "summary": "使患者的造血细胞持续产生具有抗镰变作用的血红蛋白，降低红细胞镰变相关损伤。",
     "input": "12岁及以上、患镰状细胞病并有血管阻塞事件史。 使用患者自体造血干细胞。",
-    "output": "目标／评价指标：减少血管阻塞相关事件",
+    "output": "FDA关键疗效分析32人：治疗后第6至18月，28人无方案定义的血管阻塞事件，30人无重度事件；无同期随机对照，不能视为永久无事件。",
     "mechanism": "使患者的造血细胞持续产生具有抗镰变作用的血红蛋白，降低红细胞镰变相关损伤。",
     "evidenceSummary": "NCT02140554登记为Phase 1/Phase 2、非随机、开放标签研究，针对镰状细胞病评价减少血管阻塞相关事件。登记状态为已完成；登记信息本身不能证明疗效。",
     "pros": [
@@ -1088,9 +1175,9 @@
       "评估提醒：需长期血液学监测"
     ],
     "safety": [
-      "FDA标签有血液系统恶性肿瘤黑框警告，需终身监测",
-      "技术类别需关注造血重建、感染及预处理毒性；具体风险依方案而异",
-      "基因修饰造血细胞需要长期克隆性及恶性肿瘤监测"
+      "FDA黑框警告：治疗后已出现血液系统恶性肿瘤，需终身监测；潜在插入性致癌风险与已观察病例分别评价。",
+      "标签另警示血小板植入延迟、中性粒细胞植入失败；清髓与移植相关感染和毒性仍需考虑。",
+      "特定双α珠蛋白基因缺失的α地贫性状人群可能出现需长期输血的贫血；超过两个α珠蛋白基因缺失者未经研究。"
     ],
     "comparators": [
       "CASGEVY",
@@ -1123,6 +1210,13 @@
         "kind": "registry",
         "date": "2025-03-14",
         "note": "支持具体干预、适应证、登记分期与该试验状态；登记存在不代表疗效已证实"
+      },
+      {
+        "title": "LYFGENIA FDA说明书",
+        "url": "https://www.fda.gov/media/174610/download?attachment=",
+        "kind": "regulator",
+        "date": "",
+        "note": "支持关键疗效分母、6至18月窗口、恶性肿瘤黑框及人群特异限制。"
       }
     ],
     "featured": true,
@@ -1150,7 +1244,7 @@
     "phase": "",
     "stageNote": "FDA当前产品页与标签列出两类限定人群；2023年首次批准血液恶性肿瘤移植用途，2025年新增重型再障。美国批准不代表其他地区可及性。",
     "sponsor": [
-      "Gamida Cell"
+      "Gamida Cell Ltd."
     ],
     "countries": [
       "US"
@@ -1205,8 +1299,8 @@
         "title": "FDA OMISIRGE current product page",
         "url": "https://www.fda.gov/vaccines-blood-biologics/omisirge",
         "kind": "regulator",
-        "date": "2026-02-12",
-        "note": "支持当前适应证、年龄界限和批准历史。"
+        "date": "",
+        "note": "支持现行适应证与批准历史；网页日期不作为批准日期。"
       },
       {
         "title": "OMISIRGE prescribing information",
@@ -1356,8 +1450,8 @@
       "评估提醒：须监测插入相关长期风险"
     ],
     "safety": [
-      "技术类别需关注造血重建、感染及预处理毒性；具体风险依方案而异",
-      "基因修饰造血细胞需要长期克隆性及恶性肿瘤监测"
+      "标签警示植入失败、血小板恢复延迟及潜在插入性致癌风险；清髓与造血重建风险仍需考虑。",
+      "需终身恶性肿瘤监测，标签另规定至少15年的血液学随访；随访队列未观察到某事件不能排除迟发风险。"
     ],
     "comparators": [
       "CASGEVY",
@@ -1374,7 +1468,7 @@
       },
       {
         "region": "EU",
-        "agency": "EMA",
+        "agency": "European Commission / EMA",
         "status": "withdrawn",
         "date": "2022-03-24",
         "indication": "欧盟上市许可已撤回；不代表美国许可同时失效。",
@@ -1396,8 +1490,8 @@
         "title": "Long-term efficacy and safety results of betibeglogene autotemcel gene therapy for transfusion-dependent β-thalassemia.",
         "url": "https://doi.org/10.1182/blood.2025029196",
         "kind": "paper",
-        "date": "2026-05-01",
-        "note": "原始研究元数据与摘要"
+        "date": "2026-05-07",
+        "note": "正式刊期：2026-05-07，核对出版商Crossref元数据；研究结果与跨期设计限制见原文。"
       },
       {
         "title": "EMA: Zynteglo",
@@ -1405,6 +1499,13 @@
         "kind": "regulator",
         "date": "",
         "note": "2026-12-02官方药品数据库交叉核验：Withdrawn"
+      },
+      {
+        "title": "ZYNTEGLO FDA说明书",
+        "url": "https://www.fda.gov/media/160991/download?attachment=",
+        "kind": "regulator",
+        "date": "",
+        "note": "支持本产品植入和潜在插入性致癌风险，以及终身监测要求。"
       }
     ],
     "featured": true,
@@ -2027,9 +2128,9 @@
       "ES",
       "GB"
     ],
-    "target": "靶组织相关抗原与免疫耐受",
+    "target": "HLA-A2相关移植耐受",
     "summary": "QEL-001使用患者自身改造调节性细胞，研究特定HLA不匹配肝移植后的免疫抑制撤减。",
-    "input": "符合研究条件的移植或自身免疫病人群；受体改造调节性T细胞。",
+    "input": "研究纳入已接受HLA-A2阳性供肝、本人HLA-A2/A28阴性的肝移植受者；使用受者自体调节性T细胞研究产品。",
     "output": "研究目标：移植耐受、安全性与撤减免疫抑制可行性；不是保证可达到的结果。",
     "mechanism": "受体定向的调节性T细胞聚焦相关组织或免疫细胞，尝试抑制病理炎症。",
     "evidenceSummary": "依据NCT05234190官方注册方案，研究设计为单组、开放标签。本条用于确认研究对象、产品和开发阶段，不将登记目标写成已证实疗效。",
@@ -2187,8 +2288,8 @@
       "评估提醒：不同MSC来源及产品不可互换"
     ],
     "safety": [
-      "过敏或急性输注反应",
-      "感染因子传播及异位组织形成风险"
+      "标签警示严重超敏或急性输注反应、感染性因子传播及潜在异位组织形成。",
+      "对DMSO或相关猪源、牛源蛋白已知超敏者为标签禁忌；潜在风险不等于已确定的发生率。"
     ],
     "comparators": [
       "对应适应证标准治疗",
@@ -2199,7 +2300,7 @@
         "region": "US",
         "agency": "FDA",
         "status": "approved",
-        "date": "2024-12-19",
+        "date": "2024-12-18",
         "indication": "2月龄及以上儿科激素难治性急性GvHD患者。",
         "url": "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/ryoncil"
       }
@@ -2210,7 +2311,7 @@
         "title": "FDA RYONCIL product information",
         "url": "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/ryoncil",
         "kind": "regulator",
-        "date": "2024-12-19",
+        "date": "2024-12-18",
         "note": "核验美国批准日期和限定适应证"
       },
       {
@@ -2218,7 +2319,14 @@
         "url": "https://www.fda.gov/media/184603/download?attachment",
         "kind": "regulator",
         "date": "",
-        "note": "核验作用机制、适应证、警示及加速批准条件"
+        "note": "核验机制、适应证、禁忌和警示；非加速批准。"
+      },
+      {
+        "title": "FDA RYONCIL签署批准函",
+        "url": "https://www.fda.gov/media/184605/download?attachment=",
+        "kind": "regulator",
+        "date": "2024-12-18",
+        "note": "正式签署批准日期为2024-12-18；产品页链接文字与文件正文曾差一天。"
       }
     ],
     "featured": true,
@@ -2349,7 +2457,7 @@
         "region": "US",
         "agency": "FDA",
         "status": "approved",
-        "date": "2026-07-01",
+        "date": "2026-06-30",
         "indication": "接受匹配供者造血干细胞移植及清髓预处理的成人血液恶性肿瘤患者，用于造血和免疫重建并改善无慢性GvHD生存。",
         "url": "https://www.fda.gov/vaccines-blood-biologics/tregzi"
       }
@@ -2360,7 +2468,7 @@
         "title": "FDA TREGZI product information",
         "url": "https://www.fda.gov/vaccines-blood-biologics/tregzi",
         "kind": "regulator",
-        "date": "2026-07-01",
+        "date": "2026-06-30",
         "note": "核验美国批准日期和限定适应证"
       },
       {
@@ -2368,7 +2476,14 @@
         "url": "https://www.fda.gov/media/193421/download?attachment",
         "kind": "regulator",
         "date": "",
-        "note": "核验作用机制、适应证、警示及加速批准条件"
+        "note": "核验机制、限定适应证与警示；非加速批准。"
+      },
+      {
+        "title": "FDA TREGZI更正批准函",
+        "url": "https://www.fda.gov/media/193424/download?attachment=",
+        "kind": "regulator",
+        "date": "2026-07-01",
+        "note": "文件日期2026-07-01；正文明确有效批准日仍为2026-06-30。"
       }
     ],
     "featured": true,
@@ -2894,6 +3009,7 @@
     "id": "systemic-lantidra",
     "name": "LANTIDRA（donislecel）",
     "aliases": [
+      "donislecel-jujn",
       "donislecel"
     ],
     "area": "metabolic",
@@ -2914,10 +3030,10 @@
       "US"
     ],
     "target": "胰岛素分泌细胞补充",
-    "summary": "用供者胰岛恢复内源性胰岛素分泌，适用人群由美国标签严格限定。",
-    "input": "成年1型糖尿病患者，尽管强化管理及教育仍反复严重低血糖，以致无法接近目标HbA1c。 使用供者胰岛细胞与标签限定成人患者。",
+    "summary": "移植供者胰岛可在部分受者提供足量胰岛素；适用人群严格限定，并需持续免疫抑制。",
+    "input": "成人1型糖尿病，尽管强化管理及教育，仍因当前反复严重低血糖无法接近目标HbA1c；使用供者胰岛，需合用免疫抑制。",
     "output": "目标／评价指标：血糖控制及严重低血糖",
-    "mechanism": "用供者胰岛恢复内源性胰岛素分泌，适用人群由美国标签严格限定。",
+    "mechanism": "移植供者胰岛分泌胰岛素，以补充缺失功能；不是修复患者原有胰岛，也不保证停止外源胰岛素。",
     "evidenceSummary": "FDA官方页面确认上述限定人群和批准日期；临床使用仍受产品标签、中心能力和长期随访要求约束。",
     "pros": [
       "已获FDA批准",
@@ -2928,8 +3044,8 @@
       "评估提醒：供者资源与持久性有限"
     ],
     "safety": [
-      "FDA指出细胞输注操作及长期免疫抑制相关风险，包括出血、感染与恶性肿瘤",
-      "免疫抑制停止可导致移植物功能丧失；获益需要与持续治疗负担权衡"
+      "输注相关风险包括严重出血及门静脉血栓；长期免疫抑制增加严重感染和恶性肿瘤风险。",
+      "免疫抑制禁忌者禁用；停止免疫抑制可能丧失移植物功能，不能把细胞替代理解为无需持续治疗。"
     ],
     "comparators": [
       "强化胰岛素管理",
@@ -2941,7 +3057,7 @@
         "agency": "FDA",
         "status": "approved",
         "date": "2023-06-28",
-        "indication": "成年1型糖尿病患者，尽管强化管理及教育仍反复严重低血糖，以致无法接近目标HbA1c。",
+        "indication": "成人1型糖尿病，尽管强化管理及教育，仍因当前反复严重低血糖无法接近目标HbA1c；需合用免疫抑制。",
         "url": "https://www.fda.gov/vaccines-blood-biologics/lantidra"
       }
     ],
@@ -2953,6 +3069,13 @@
         "kind": "regulator",
         "date": "2023-06-28",
         "note": "当前官方产品页面及许可适应证；日期为所列批准或指定扩展日期"
+      },
+      {
+        "title": "LANTIDRA FDA说明书",
+        "url": "https://www.fda.gov/media/169920/download?attachment=",
+        "kind": "regulator",
+        "date": "",
+        "note": "支持当前限定人群、机制边界及程序和免疫抑制风险。"
       }
     ],
     "featured": true,
@@ -4689,11 +4812,11 @@
     "countries": [
       "US"
     ],
-    "target": "患者肿瘤中的多种抗原反应",
-    "summary": "TIL通过患者肿瘤内已有免疫细胞应答治疗经治黑色素瘤；美国采用加速批准。整体治疗风险包括严重感染、长期血细胞减少和心肺肾功能损害。",
+    "target": "肿瘤来源自体T细胞的抗肿瘤反应；确切机制未知",
+    "summary": "美国加速批准用于列明的经治黑色素瘤人群。产品使用肿瘤来源的自体T细胞，确切作用机制尚不清楚；批准依据缓解率，尚需验证临床获益。",
     "input": "美国标签人群：成人不可切除或转移性黑色素瘤，既往接受PD-1阻断；BRAF V600突变阳性者还须接受BRAF抑制剂，可联用或不联用MEK抑制剂。产品来源：自体肿瘤浸润T细胞。",
     "output": "在标签人群中寻求疾病控制或持续缓解；批准代表特定获益风险判断，不保证个体疗效或治愈。",
-    "mechanism": "使用肿瘤中已有的免疫细胞群，尝试增强其对患者肿瘤抗原的识别与清除。 本条识别目标：患者肿瘤中的多种抗原反应。",
+    "mechanism": "使用患者肿瘤来源的自体T细胞，拟利用其抗肿瘤反应；FDA说明书指出确切作用机制尚不清楚，不能指定一组已证实贡献临床效应的抗原。",
     "evidenceSummary": "已核对FDA现行产品适应证及监管文件；获批范围不能外推到未列出的年龄、治疗线次或癌种。",
     "pros": [
       "不依赖单一通用表面抗原",
@@ -4704,8 +4827,8 @@
       "评估提醒：加速批准仍需确认临床获益"
     ],
     "safety": [
-      "整体治疗路径可发生严重感染、持续血细胞减少及心肺或肾脏并发症。",
-      "风险来自细胞、前处理和支持治疗的共同作用。"
+      "美国标签四类黑框风险：治疗相关死亡、持续严重血细胞减少、严重感染，以及心肺和肾功能损害。",
+      "风险涉及完整治疗路径；需具备重症救治能力的住院环境，不能将全部风险只归于细胞。"
     ],
     "comparators": [
       "TCR-T",
@@ -4716,7 +4839,7 @@
         "region": "US",
         "agency": "FDA",
         "status": "accelerated",
-        "date": "",
+        "date": "2024-02-16",
         "indication": "成人不可切除或转移性黑色素瘤，既往接受PD-1阻断；BRAF V600突变阳性者还须接受BRAF抑制剂，可联用或不联用MEK抑制剂",
         "url": "https://www.fda.gov/vaccines-blood-biologics/approved-blood-products/amtagvi"
       }
@@ -4736,6 +4859,13 @@
         "kind": "regulator",
         "date": "",
         "note": "已读取现行说明书适应证、批准条件及主要警示；不在本网站重现用法和制备信息。"
+      },
+      {
+        "title": "FDA AMTAGVI首次加速批准函",
+        "url": "https://www.fda.gov/media/176418/download?attachment=",
+        "kind": "regulator",
+        "date": "2024-02-16",
+        "note": "首次美国加速批准日期；批准仍需确认临床获益。"
       }
     ],
     "featured": true,
@@ -5100,6 +5230,7 @@
     ],
     "countries": [
       "US",
+      "EU",
       "BR"
     ],
     "target": "CD19",
@@ -5117,8 +5248,8 @@
       "评估提醒：抗原丢失可导致复发"
     ],
     "safety": [
-      "该类细胞治疗需关注细胞因子释放综合征及神经毒性，不能据平台类别推定个体风险。",
-      "血细胞减少、感染及长期继发肿瘤风险需随访；发生率不能从其他产品外推。"
+      "美国标签黑框警告包括细胞因子释放综合征、神经毒性及继发血液系统恶性肿瘤。",
+      "严重感染、持续血细胞减少和长期继发肿瘤风险需随访；发生率不能从其他产品外推。"
     ],
     "comparators": [
       "其他抗原CAR-T",
@@ -5131,7 +5262,15 @@
         "agency": "FDA",
         "status": "approved",
         "date": "",
-        "indication": "≤25岁难治或第二次及以后复发B细胞前体ALL；成人至少两线后复发难治大B细胞淋巴瘤（标签所列亚型）；成人至少两线后复发难治滤泡性淋巴瘤，后者属加速批准",
+        "indication": "≤25岁难治或第二次及以后复发B细胞前体ALL；成人至少两线治疗后复发难治大B细胞淋巴瘤，包括DLBCL非特指型、高级别B细胞淋巴瘤及由滤泡性淋巴瘤转化的DLBCL；不适用于原发性中枢神经系统淋巴瘤。",
+        "url": "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/kymriah"
+      },
+      {
+        "region": "US",
+        "agency": "FDA",
+        "status": "accelerated",
+        "date": "2022-05-27",
+        "indication": "成人至少两线治疗后复发或难治滤泡性淋巴瘤；加速批准仍需验证临床获益。",
         "url": "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/kymriah"
       },
       {
@@ -5139,7 +5278,7 @@
         "agency": "EMA / European Commission",
         "status": "approved",
         "date": "2018-08-23",
-        "indication": "≤25岁难治、移植后复发或第二次及以后复发B-ALL；成人至少两线后复发难治DLBCL；成人至少两线后复发难治滤泡性淋巴瘤",
+        "indication": "首次欧盟许可为2018-08-23：≤25岁难治、移植后复发或第二次及以后复发B-ALL；成人至少两线后复发难治DLBCL。2022-04-29扩展至成人至少两线后复发难治滤泡性淋巴瘤。",
         "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/kymriah"
       },
       {
@@ -5147,7 +5286,7 @@
         "agency": "Anvisa",
         "status": "approved",
         "date": "",
-        "indication": "批准信覆盖≤25岁难治、移植后复发或第二次及以后复发B细胞ALL；成人至少两线后复发难治DLBCL。本卡未核验所有后续适应证扩展",
+        "indication": "巴西首批许可覆盖≤25岁难治、移植后复发或第二次及以后复发B-ALL；成人至少两线后复发难治DLBCL。2023-09-19扩展至成人至少两线后复发难治滤泡性淋巴瘤。",
         "url": "https://www.gov.br/anvisa/pt-br/assuntos/sangue/terapias-avancadas/ensaios-clinicos-autorizados/cartas-de-aprovacao/carta-de-aprovacao-kymriah.pdf/@@display-file/file"
       }
     ],
@@ -5180,6 +5319,20 @@
         "kind": "regulator",
         "date": "2026-09-18",
         "note": "2026年更新的当前注册清单，区分有效注册与已注销。"
+      },
+      {
+        "title": "KYMRIAH FDA说明书",
+        "url": "https://www.fda.gov/media/107296/download?attachment=",
+        "kind": "regulator",
+        "date": "",
+        "note": "支持各适应证及使用限制、产品黑框与其他安全警示。"
+      },
+      {
+        "title": "Anvisa Kymriah上市后监测报告2025",
+        "url": "https://www.gov.br/anvisa/pt-br/assuntos/sangue/terapias-avancadas/ensaios-clinicos-autorizados/relatorios-de-monitoramento/rm-kymriah2025/@@display-file/file",
+        "kind": "regulator",
+        "date": "",
+        "note": "第8页支持首批人群及2023-09-19滤泡性淋巴瘤扩展。"
       }
     ],
     "featured": true,
@@ -5289,16 +5442,17 @@
     "modality": "tcr-t",
     "stage": "approved",
     "phase": "",
-    "stageNote": "截至2026-12-02核对FDA现行产品页面；本卡只陈述列出的监管地域及标签范围。部分病种可能另有加速批准条件，详见适应证。",
+    "stageNote": "2024-08-01首次获美国加速批准；2026-06-17转为常规批准并扩展至12岁及以上。此处仅列美国标签范围。",
     "sponsor": [
-      "Adaptimmune"
+      "USWM CT, LLC（现美国许可申请人）",
+      "Adaptimmune（历史开发者）"
     ],
     "countries": [
       "US"
     ],
     "target": "MAGE-A4抗原与特定HLA呈递",
     "summary": "将细胞疗法延伸至MAGE-A4阳性滑膜肉瘤，必须同时满足HLA和抗原表达条件。2026年6月标签扩展至12岁及以上，并移除加速批准声明。",
-    "input": "美国标签人群：成人及≥12岁儿童，不可切除或转移性滑膜肉瘤，既往化疗，HLA-A*02:01P、02:02P、02:03P或02:06P阳性且经授权伴随诊断确认MAGE-A4表达；HLA-A*02:05P为标签禁忌。产品来源：自体T细胞。",
+    "input": "美国标签人群：成人及≥12岁儿童，不可切除或转移性滑膜肉瘤，既往化疗，HLA-A*02:01P、02:02P、02:03P或02:06P阳性且经FDA批准或准许的伴随诊断确认MAGE-A4表达；HLA-A*02:05P杂合或纯合为标签禁忌。产品来源：自体T细胞。",
     "output": "在标签人群中寻求疾病控制或持续缓解；批准代表特定获益风险判断，不保证个体疗效或治愈。",
     "mechanism": "通过T细胞受体识别HLA呈递的抗原片段，触发针对肿瘤细胞的免疫效应。 本条识别目标：MAGE-A4抗原与特定HLA呈递。",
     "evidenceSummary": "已核对FDA现行产品适应证及监管文件；获批范围不能外推到未列出的年龄、治疗线次或癌种。",
@@ -5325,11 +5479,13 @@
         "agency": "FDA",
         "status": "approved",
         "date": "2026-06-17",
-        "indication": "成人及≥12岁儿童，不可切除或转移性滑膜肉瘤，既往化疗，HLA-A*02:01P、02:02P、02:03P或02:06P阳性且经授权伴随诊断确认MAGE-A4表达；HLA-A*02:05P为标签禁忌",
+        "indication": "成人及≥12岁儿童，不可切除或转移性滑膜肉瘤，既往化疗，HLA-A*02:01P、02:02P、02:03P或02:06P阳性且经FDA批准或准许的伴随诊断确认MAGE-A4表达；HLA-A*02:05P杂合或纯合为标签禁忌",
         "url": "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/tecelra"
       }
     ],
-    "trialIds": [],
+    "trialIds": [
+      "NCT04044768"
+    ],
     "sources": [
       {
         "title": "FDA TECELRA product information",
@@ -5344,6 +5500,13 @@
         "kind": "regulator",
         "date": "2026-06-17",
         "note": "已读取现行说明书适应证、批准条件及主要警示；不在本网站重现用法和制备信息。"
+      },
+      {
+        "title": "TECELRA转为常规批准及扩龄函",
+        "url": "https://www.fda.gov/media/193220/download?attachment=",
+        "kind": "regulator",
+        "date": "2026-06-17",
+        "note": "支持2026年许可转换、年龄扩展及当前美国许可申请人。"
       }
     ],
     "featured": true,
@@ -21737,10 +21900,10 @@
     ],
     "target": "CD19及抗体依赖性肿瘤识别",
     "summary": "标准化来源的CAR-NK已发表首次人体Ⅰ期结果；原主试验登记为终止。",
-    "input": "复发难治B细胞淋巴瘤；符合研究或标签限定条件的患者，细胞或产品来源为诱导多能干细胞来源NK细胞。",
+    "input": "论文分析为复发难治B细胞淋巴瘤；登记方案还允许符合条件的CLL。产品为诱导多能干细胞来源NK细胞；这是研究人群，不是批准标签。",
     "output": "目标为降低肿瘤负荷、获得持续缓解或延缓进展；实际获益须依据本项目结果判断。",
     "mechanism": "利用NK细胞杀伤功能及所定义的抗原或抗体依赖识别，研究对肿瘤细胞的清除。 本条识别目标：CD19及抗体依赖性肿瘤识别。",
-    "evidenceSummary": "ClinicalTrials.gov核验Phase 1及非随机或单臂设计。登记用于证明研究存在、入组病种和状态；不等于达到疗效终点。 已有独立原始论文摘要核验，不能把不同队列的结果直接合并。",
+    "evidenceSummary": "已核查申办方Fate资助的同行评议一期原始研究：86名B细胞淋巴瘤患者接受治疗，含单药及联合利妥昔单抗队列。非随机多队列结果不能直接合并为同一疗效估计，亦不证明相对CAR-T或抗体治疗优效。",
     "pros": [
       "可研究批次化供给",
       "结合NK及抗原识别机制"
@@ -21773,8 +21936,8 @@
         "title": "Induced pluripotent stem-cell-derived CD19-directed chimeric antigen receptor natural killer cells in B-cell lymphoma: a phase 1, first-in-human trial.",
         "url": "https://doi.org/10.1016/s0140-6736(24)02462-0",
         "kind": "paper",
-        "date": "2025-01-01",
-        "note": "原始研究题录与摘要；具体人群、研究阶段及局限以该文为准。"
+        "date": "2025-01-11",
+        "note": "正式刊期：2025-01-11，核对PMC全文citation_publication_date；原始研究由Fate资助。"
       }
     ],
     "featured": false,

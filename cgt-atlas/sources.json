@@ -1428,6 +1428,13 @@
     "note": "核验产品、适应证、分期、登记状态及研究目标"
   },
   {
+    "title": "ClinicalTrials.gov NCT06024876",
+    "url": "https://clinicaltrials.gov/study/NCT06024876",
+    "kind": "registry",
+    "date": "2026-02-12",
+    "note": "原始登记快照支持Early Phase 1、企业申办方及输血依赖型人群。"
+  },
+  {
     "title": "Descartes-08 for Patients With Systemic Lupus Erythematosus",
     "url": "https://clinicaltrials.gov/study/NCT06038474",
     "kind": "registry",
@@ -2131,8 +2138,8 @@
     "title": "Induced pluripotent stem-cell-derived CD19-directed chimeric antigen receptor natural killer cells in B-cell lymphoma: a phase 1, first-in-human trial.",
     "url": "https://doi.org/10.1016/s0140-6736(24)02462-0",
     "kind": "paper",
-    "date": "2025-01-01",
-    "note": "原始研究题录与摘要；具体人群、研究阶段及局限以该文为准。"
+    "date": "2025-01-11",
+    "note": "正式刊期：2025-01-11，核对PMC全文citation_publication_date；原始研究由Fate资助。"
   },
   {
     "title": "Claudin-18 isoform 2-specific CAR T-cell therapy (satri-cel) versus treatment of physician's choice for previously treated advanced gastric or gastro-oesophageal junction cancer (CT041-ST-01): a randomised, open-label, phase 2 trial.",
@@ -2628,8 +2635,8 @@
     "title": "Long-term efficacy and safety results of betibeglogene autotemcel gene therapy for transfusion-dependent β-thalassemia.",
     "url": "https://doi.org/10.1182/blood.2025029196",
     "kind": "paper",
-    "date": "2026-05-01",
-    "note": "原始研究元数据与摘要"
+    "date": "2026-05-07",
+    "note": "正式刊期：2026-05-07，核对出版商Crossref元数据；研究结果与跨期设计限制见原文。"
   },
   {
     "title": "Arlocabtagene autoleucel: a GPRC5D-targeted CAR T-cell therapy for heavily pretreated relapsed/refractory multiple myeloma.",
@@ -2656,8 +2663,8 @@
     "title": "Safety, efficacy, and patient-reported outcomes 6 years after fidanacogene elaparvovec in adults with hemophilia B.",
     "url": "https://doi.org/10.1182/bloodadvances.2025019174",
     "kind": "paper",
-    "date": "2026-05-01",
-    "note": "原始研究元数据与摘要"
+    "date": "2026-05-26",
+    "note": "正式刊期：2026-05-26（PMC全文与出版商Crossref元数据一致）；不将元数据创建日期当在线发表日。"
   },
   {
     "title": "Safety and efficacy of allogeneic CD19-directed CAR-T therapy CTX110 in relapsed/refractory B-cell non-Hodgkin lymphoma.",
@@ -2884,11 +2891,32 @@
     "note": "已读取完整原始正文，补充登记/元数据未含的临床结果及局限；RM-001为会议摘要正文"
   },
   {
+    "title": "BEQVEZ六年随访原始论文全文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13196507/",
+    "kind": "paper",
+    "date": "2026-05-26",
+    "note": "正式刊期及原始长期随访；与元数据创建日期分开。"
+  },
+  {
     "title": "PMC原始全文：PMC13352012",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13352012/",
     "kind": "paper",
     "date": "",
     "note": "已读取完整原始正文，补充登记/元数据未含的临床结果及局限；RM-001为会议摘要正文"
+  },
+  {
+    "title": "COL7A1编辑皮肤模型原始论文全文",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9372317/",
+    "kind": "paper",
+    "date": "2022-06-10",
+    "note": "支持先导编辑相关组织结果及已观察的非预期编辑；仅保留非操作性结论。"
+  },
+  {
+    "title": "HOPE-B五年最终分析原始报告",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41358585/",
+    "kind": "paper",
+    "date": "2025-12-07",
+    "note": "54人自身对照及第7至60月全出血年化率。"
   },
   {
     "title": "FDA Purple Book — BEQVEZ BLA 125786",
@@ -3136,6 +3164,13 @@
     "note": "2026-12-02官方药品数据库交叉核验：Withdrawn"
   },
   {
+    "title": "KYMRIAH FDA说明书",
+    "url": "https://www.fda.gov/media/107296/download?attachment=",
+    "kind": "regulator",
+    "date": "",
+    "note": "支持各适应证及使用限制、产品黑框与其他安全警示。"
+  },
+  {
     "title": "RETHYMIC Prescribing Information",
     "url": "https://www.fda.gov/media/152912/download?attachment",
     "kind": "regulator",
@@ -3148,6 +3183,20 @@
     "kind": "regulator",
     "date": "2021-10-08",
     "note": "核验首次批准日期"
+  },
+  {
+    "title": "ZYNTEGLO FDA说明书",
+    "url": "https://www.fda.gov/media/160991/download?attachment=",
+    "kind": "regulator",
+    "date": "",
+    "note": "支持本产品植入和潜在插入性致癌风险，以及终身监测要求。"
+  },
+  {
+    "title": "HEMGENIX FDA说明书",
+    "url": "https://www.fda.gov/media/163467/download?attachment=",
+    "kind": "regulator",
+    "date": "",
+    "note": "产品特异肝脏、输注和超敏风险；不同产品抗体筛选条件不可互换。"
   },
   {
     "title": "Package Insert - ADSTILADRIN",
@@ -3164,6 +3213,34 @@
     "note": "已读取当前标签：支持机制、两类临床证据和黑框警告。"
   },
   {
+    "title": "VYJUVEK FDA说明书",
+    "url": "https://www.fda.gov/media/168350/download?attachment=",
+    "kind": "regulator",
+    "date": "",
+    "note": "支持GEM-3设计、局部创面终点和产品特异警示。"
+  },
+  {
+    "title": "LANTIDRA FDA说明书",
+    "url": "https://www.fda.gov/media/169920/download?attachment=",
+    "kind": "regulator",
+    "date": "",
+    "note": "支持当前限定人群、机制边界及程序和免疫抑制风险。"
+  },
+  {
+    "title": "LYFGENIA FDA说明书",
+    "url": "https://www.fda.gov/media/174610/download?attachment=",
+    "kind": "regulator",
+    "date": "",
+    "note": "支持关键疗效分母、6至18月窗口、恶性肿瘤黑框及人群特异限制。"
+  },
+  {
+    "title": "CASGEVY STN125787现行说明书",
+    "url": "https://www.fda.gov/media/174615/download?attachment=",
+    "kind": "regulator",
+    "date": "",
+    "note": "支持分年龄证据、四项关联研究及产品安全警示。"
+  },
+  {
     "title": "Package Insert - AMTAGVI",
     "url": "https://www.fda.gov/media/176417/download?attachment",
     "kind": "regulator",
@@ -3171,11 +3248,25 @@
     "note": "已读取现行说明书适应证、批准条件及主要警示；不在本网站重现用法和制备信息。"
   },
   {
+    "title": "FDA AMTAGVI首次加速批准函",
+    "url": "https://www.fda.gov/media/176418/download?attachment=",
+    "kind": "regulator",
+    "date": "2024-02-16",
+    "note": "首次美国加速批准日期；批准仍需确认临床获益。"
+  },
+  {
     "title": "LENMELDY prescribing information",
     "url": "https://www.fda.gov/media/177109/download",
     "kind": "regulator",
     "date": "",
     "note": "支持标签风险、批准条件或现行安全更新。"
+  },
+  {
+    "title": "BEQVEZ历史FDA说明书",
+    "url": "https://www.fda.gov/media/178140/download?attachment=",
+    "kind": "regulator",
+    "date": "",
+    "note": "支持历史限定人群与产品风险；不表示当前可用。"
   },
   {
     "title": "Package Insert - TECELRA",
@@ -3189,7 +3280,14 @@
     "url": "https://www.fda.gov/media/184603/download?attachment",
     "kind": "regulator",
     "date": "",
-    "note": "核验作用机制、适应证、警示及加速批准条件"
+    "note": "核验机制、适应证、禁忌和警示；非加速批准。"
+  },
+  {
+    "title": "FDA RYONCIL签署批准函",
+    "url": "https://www.fda.gov/media/184605/download?attachment=",
+    "kind": "regulator",
+    "date": "2024-12-18",
+    "note": "正式签署批准日期为2024-12-18；产品页链接文字与文件正文曾差一天。"
   },
   {
     "title": "SYMVESS prescribing information",
@@ -3220,6 +3318,13 @@
     "note": "核验作用机制、适应证、警示及加速批准条件"
   },
   {
+    "title": "VYJUVEK FDA扩龄批准函",
+    "url": "https://www.fda.gov/media/188709/download?attachment=",
+    "kind": "regulator",
+    "date": "2025-09-12",
+    "note": "2025-09-12扩展儿童年龄范围；不是首次批准。"
+  },
+  {
     "title": "WASKYRA prescribing information",
     "url": "https://www.fda.gov/media/190096/download?attachment",
     "kind": "regulator",
@@ -3234,11 +3339,32 @@
     "note": "核验作用机制、适应证、警示及加速批准条件"
   },
   {
+    "title": "TECELRA转为常规批准及扩龄函",
+    "url": "https://www.fda.gov/media/193220/download?attachment=",
+    "kind": "regulator",
+    "date": "2026-06-17",
+    "note": "支持2026年许可转换、年龄扩展及当前美国许可申请人。"
+  },
+  {
     "title": "TREGZI prescribing information",
     "url": "https://www.fda.gov/media/193421/download?attachment",
     "kind": "regulator",
     "date": "",
-    "note": "核验作用机制、适应证、警示及加速批准条件"
+    "note": "核验机制、限定适应证与警示；非加速批准。"
+  },
+  {
+    "title": "FDA TREGZI更正批准函",
+    "url": "https://www.fda.gov/media/193424/download?attachment=",
+    "kind": "regulator",
+    "date": "2026-07-01",
+    "note": "文件日期2026-07-01；正文明确有效批准日仍为2026-06-30。"
+  },
+  {
+    "title": "CASGEVY FDA扩龄批准函",
+    "url": "https://www.fda.gov/media/193444/download?attachment=",
+    "kind": "regulator",
+    "date": "2026-07-01",
+    "note": "2026-07-01为2至不足12岁扩龄；不是首次批准。"
   },
   {
     "title": "Package Insert - TUDRIQEV",
@@ -3489,7 +3615,7 @@
     "title": "FDA RYONCIL product information",
     "url": "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/ryoncil",
     "kind": "regulator",
-    "date": "2024-12-19",
+    "date": "2024-12-18",
     "note": "核验美国批准日期和限定适应证"
   },
   {
@@ -3580,8 +3706,8 @@
     "title": "FDA OMISIRGE current product page",
     "url": "https://www.fda.gov/vaccines-blood-biologics/omisirge",
     "kind": "regulator",
-    "date": "2026-02-12",
-    "note": "支持当前适应证、年龄界限和批准历史。"
+    "date": "",
+    "note": "支持现行适应证与批准历史；网页日期不作为批准日期。"
   },
   {
     "title": "OTARMENI™ (lunsotogene parvec cwha) FDA product page",
@@ -3664,7 +3790,7 @@
     "title": "FDA TREGZI product information",
     "url": "https://www.fda.gov/vaccines-blood-biologics/tregzi",
     "kind": "regulator",
-    "date": "2026-07-01",
+    "date": "2026-06-30",
     "note": "核验美国批准日期和限定适应证"
   },
   {
@@ -3743,6 +3869,13 @@
     "kind": "regulator",
     "date": "2026-09-18",
     "note": "2026年更新的当前注册清单，区分有效注册与已注销。"
+  },
+  {
+    "title": "Anvisa Kymriah上市后监测报告2025",
+    "url": "https://www.gov.br/anvisa/pt-br/assuntos/sangue/terapias-avancadas/ensaios-clinicos-autorizados/relatorios-de-monitoramento/rm-kymriah2025/@@display-file/file",
+    "kind": "regulator",
+    "date": "",
+    "note": "第8页支持首批人群及2023-09-19滤泡性淋巴瘤扩展。"
   },
   {
     "title": "ICMR Evidence Based Status of Stem Cell Therapy for Human Diseases — 2021",

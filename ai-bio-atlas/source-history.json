@@ -1,0 +1,2924 @@
+{
+  "date": "2026-12-03",
+  "scope": "来源定位修订；不代表新增全文复核",
+  "records": [
+    {
+      "id": "gen-alphagenome",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Advancing+regulatory+variant+effect+prediction%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41586-025-10014-0&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "9714daad60892aa0fcc8867e36898e2fe9f48d5cdec25c3ec05ccf3b07ae7a2a"
+      ]
+    },
+    {
+      "id": "sc-state",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Predicting+cellular+responses+to+perturbation+across+diverse+contexts+with+State%22&format=json&resultType=core&pageSize=8",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1016%2Fj.cell.2026.07.052&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fd852ec9696774c95fcee500af1daee0aac74dc95ccf97805905212d7b020a0d",
+        "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d"
+      ]
+    },
+    {
+      "id": "gen-nucleotide-transformer",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Nucleotide+Transformer%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-024-02523-z&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "9714daad60892aa0fcc8867e36898e2fe9f48d5cdec25c3ec05ccf3b07ae7a2a"
+      ]
+    },
+    {
+      "id": "gen-borzoi",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Predicting+RNA-seq+coverage%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41588-024-02053-6&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "9714daad60892aa0fcc8867e36898e2fe9f48d5cdec25c3ec05ccf3b07ae7a2a"
+      ]
+    },
+    {
+      "id": "protein-bioemu",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Scalable+emulation+of+protein+equilibrium+ensembles+with+generative+deep+learning%22&format=json&resultType=core&pageSize=3",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1126%2Fscience.adv9817&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "3bdb8770b95302872a4de8ba8908117494b545b2dd7f50137140b651fcc19127"
+      ]
+    },
+    {
+      "id": "imaging-conch",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22A+visual-language+foundation+model%22+AND+TITLE%3A%22computational+pathology%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41591-024-02856-4&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
+      ]
+    },
+    {
+      "id": "imaging-gigapath",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22A+whole-slide+foundation+model%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41586-024-07441-w&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
+      ]
+    },
+    {
+      "id": "gen-rhofold",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Accurate+RNA+3D+structure+prediction%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-024-02487-0&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "9714daad60892aa0fcc8867e36898e2fe9f48d5cdec25c3ec05ccf3b07ae7a2a"
+      ]
+    },
+    {
+      "id": "protein-alphafold-3",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Accurate+structure+prediction+of+biomolecular+interactions+with+AlphaFold+3%22&format=json&resultType=core&pageSize=3",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41586-024-07487-w&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "3bdb8770b95302872a4de8ba8908117494b545b2dd7f50137140b651fcc19127"
+      ]
+    },
+    {
+      "id": "drug-10d3e3c6b7",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Chemprop%22&format=json&resultType=core&pageSize=4",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1021%2Facs.jcim.3c01250&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fcd774682a214c5388eada375469af2fd017c4485b1916371a97417c77977939",
+        "224c26da6606a447a37f53393f84d251d58641bec9bcf20e99dec0aa846c1490"
+      ]
+    },
+    {
+      "id": "drug-ada4454810",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22DynamicBind%22&format=json&resultType=core&pageSize=4",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41467-024-45461-2&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fcd774682a214c5388eada375469af2fd017c4485b1916371a97417c77977939",
+        "224c26da6606a447a37f53393f84d251d58641bec9bcf20e99dec0aa846c1490"
+      ]
+    },
+    {
+      "id": "sc-scfoundation",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Large-scale+foundation+model+on+single-cell+transcriptomics%22&format=json&resultType=core&pageSize=8",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-024-02305-7&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fd852ec9696774c95fcee500af1daee0aac74dc95ccf97805905212d7b020a0d",
+        "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d"
+      ]
+    },
+    {
+      "id": "protein-openfold",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22OpenFold+retraining+AlphaFold2+yields+new+insights+into+its+learning+mechanisms+and+capacity+for+generalization%22&format=json&resultType=core&pageSize=3",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-024-02272-z&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "3bdb8770b95302872a4de8ba8908117494b545b2dd7f50137140b651fcc19127"
+      ]
+    },
+    {
+      "id": "imaging-uni",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Towards+a+general-purpose+foundation+model%22+AND+TITLE%3A%22computational+pathology%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41591-024-02857-3&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
+      ]
+    },
+    {
+      "id": "sc-scgpt",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22scGPT+toward+building+a+foundation+model+for+single-cell+multi-omics+using+generative+AI%22&format=json&resultType=core&pageSize=8",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-024-02201-0&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fd852ec9696774c95fcee500af1daee0aac74dc95ccf97805905212d7b020a0d",
+        "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d"
+      ]
+    },
+    {
+      "id": "protein-alphamissense",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Accurate+proteome-wide+missense+variant+effect+prediction+with+AlphaMissense%22&format=json&resultType=core&pageSize=3",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1126%2Fscience.adg7492&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "9714daad60892aa0fcc8867e36898e2fe9f48d5cdec25c3ec05ccf3b07ae7a2a",
+        "3bdb8770b95302872a4de8ba8908117494b545b2dd7f50137140b651fcc19127"
+      ]
+    },
+    {
+      "id": "protein-esmfold",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Evolutionary-scale+prediction+of+atomic-level+protein+structure+with+a+language+model%22&format=json&resultType=core&pageSize=3",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1126%2Fscience.ade2574&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "3bdb8770b95302872a4de8ba8908117494b545b2dd7f50137140b651fcc19127"
+      ]
+    },
+    {
+      "id": "imaging-cebra",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Learnable+latent+embeddings%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41586-023-06031-6&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
+      ]
+    },
+    {
+      "id": "sc-gears",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Predicting+transcriptional+outcomes+of+novel+multigene+perturbations+with+GEARS%22&format=json&resultType=core&pageSize=8",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41587-023-01905-6&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fd852ec9696774c95fcee500af1daee0aac74dc95ccf97805905212d7b020a0d",
+        "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d"
+      ]
+    },
+    {
+      "id": "sc-geneformer",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Transfer+learning+enables+predictions+in+network+biology%22&format=json&resultType=core&pageSize=8",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41586-023-06139-9&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fd852ec9696774c95fcee500af1daee0aac74dc95ccf97805905212d7b020a0d",
+        "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d"
+      ]
+    },
+    {
+      "id": "sc-cell2location",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Cell2location+maps+fine-grained+cell+types+in+spatial+transcriptomics%22&format=json&resultType=core&pageSize=8",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41587-021-01139-4&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fd852ec9696774c95fcee500af1daee0aac74dc95ccf97805905212d7b020a0d",
+        "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d"
+      ]
+    },
+    {
+      "id": "gen-rna-fm",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Interpretable+RNA+foundation+model%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1101%2F2022.08.06.503062&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "9714daad60892aa0fcc8867e36898e2fe9f48d5cdec25c3ec05ccf3b07ae7a2a"
+      ]
+    },
+    {
+      "id": "protein-prottrans",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22ProtTrans+Toward+Understanding+the+Language+of+Life+Through+Self-Supervised+Learning%22&format=json&resultType=core&pageSize=3",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1109%2Ftpami.2021.3095381&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "3bdb8770b95302872a4de8ba8908117494b545b2dd7f50137140b651fcc19127"
+      ]
+    },
+    {
+      "id": "imaging-mesmer",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Whole-cell+segmentation+of+tissue+images%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41587-021-01094-0&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
+      ]
+    },
+    {
+      "id": "protein-rosettafold",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Accurate+prediction+of+protein+structures+and+interactions+using+a+three-track+neural+network%22&format=json&resultType=core&pageSize=3",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1126%2Fscience.abj8754&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "3bdb8770b95302872a4de8ba8908117494b545b2dd7f50137140b651fcc19127"
+      ]
+    },
+    {
+      "id": "protein-esm-1b",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Biological+structure+and+function+emerge+from+scaling+unsupervised+learning+to+250+million+protein+sequences%22&format=json&resultType=core&pageSize=3",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1073%2Fpnas.2016239118&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "3bdb8770b95302872a4de8ba8908117494b545b2dd7f50137140b651fcc19127"
+      ]
+    },
+    {
+      "id": "imaging-cellpose",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Cellpose%3A+a+generalist+algorithm%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-020-01018-x&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
+      ]
+    },
+    {
+      "id": "imaging-cryodrgn",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22CryoDRGN%22+AND+FIRST_PDATE%3A%5B2021-01-01+TO+2021-12-31%5D&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-020-01049-4&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
+      ]
+    },
+    {
+      "id": "gen-enformer",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Effective+gene+expression+prediction+from+sequence%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-021-01252-x&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "9714daad60892aa0fcc8867e36898e2fe9f48d5cdec25c3ec05ccf3b07ae7a2a"
+      ]
+    },
+    {
+      "id": "drug-2b91bbccc0",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22GraphDTA%22&format=json&resultType=core&pageSize=4",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1093%2Fbioinformatics%2Fbtaa921&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fcd774682a214c5388eada375469af2fd017c4485b1916371a97417c77977939",
+        "224c26da6606a447a37f53393f84d251d58641bec9bcf20e99dec0aa846c1490"
+      ]
+    },
+    {
+      "id": "protein-alphafold-2",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Highly+accurate+protein+structure+prediction+with+AlphaFold%22&format=json&resultType=core&pageSize=3",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41586-021-03819-2&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "3bdb8770b95302872a4de8ba8908117494b545b2dd7f50137140b651fcc19127"
+      ]
+    },
+    {
+      "id": "sc-seurat-wnn",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Integrated+analysis+of+multimodal+single-cell+data%22&format=json&resultType=core&pageSize=8",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1016%2Fj.cell.2021.04.048&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fd852ec9696774c95fcee500af1daee0aac74dc95ccf97805905212d7b020a0d",
+        "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d"
+      ]
+    },
+    {
+      "id": "sc-totalvi",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Joint+probabilistic+modeling+of+single-cell+multi-omic+data+with+totalVI%22&format=json&resultType=core&pageSize=8",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-020-01050-x&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fd852ec9696774c95fcee500af1daee0aac74dc95ccf97805905212d7b020a0d",
+        "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d"
+      ]
+    },
+    {
+      "id": "protein-deepfri",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Structure-based+protein+function+prediction+using+graph+convolutional+networks%22&format=json&resultType=core&pageSize=3",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41467-021-23303-9&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "3bdb8770b95302872a4de8ba8908117494b545b2dd7f50137140b651fcc19127"
+      ]
+    },
+    {
+      "id": "drug-29af3adace",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22A+deep+learning+approach+to+antibiotic+discovery%22&format=json&resultType=core&pageSize=4",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1016%2Fj.cell.2020.01.021&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fcd774682a214c5388eada375469af2fd017c4485b1916371a97417c77977939",
+        "224c26da6606a447a37f53393f84d251d58641bec9bcf20e99dec0aa846c1490"
+      ]
+    },
+    {
+      "id": "sc-scvelo",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Generalizing+RNA+velocity+to+transient+cell+states+through+dynamical+modeling%22&format=json&resultType=core&pageSize=8",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41587-020-0591-3&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fd852ec9696774c95fcee500af1daee0aac74dc95ccf97805905212d7b020a0d",
+        "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d"
+      ]
+    },
+    {
+      "id": "drug-91492f3228",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Predicting+Drug+Response+and+Synergy+Using+a+Deep+Learning+Model+of+Human+Cancer+Cells%22&format=json&resultType=core&pageSize=4",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1016%2Fj.ccell.2020.09.014&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "5acd6cce5f839c138395a4a4b54a77dac8633d7d807ddf7c4d9eee1bc01aebda",
+        "fcd774682a214c5388eada375469af2fd017c4485b1916371a97417c77977939"
+      ]
+    },
+    {
+      "id": "drug-9f5b5c0dc4",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Pushing+the+Boundaries+of+Molecular+Representation%22&format=json&resultType=core&pageSize=4",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1021%2Facs.jmedchem.9b00959&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fcd774682a214c5388eada375469af2fd017c4485b1916371a97417c77977939",
+        "224c26da6606a447a37f53393f84d251d58641bec9bcf20e99dec0aa846c1490"
+      ]
+    },
+    {
+      "id": "drug-6b69e138ce",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Analyzing+Learned+Molecular+Representations%22&format=json&resultType=core&pageSize=4",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1021%2Facs.jcim.9b00237&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fcd774682a214c5388eada375469af2fd017c4485b1916371a97417c77977939",
+        "224c26da6606a447a37f53393f84d251d58641bec9bcf20e99dec0aa846c1490"
+      ]
+    },
+    {
+      "id": "gen-spliceai",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Predicting+Splicing+from+Primary+Sequence%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1016%2Fj.cell.2018.12.015&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "9714daad60892aa0fcc8867e36898e2fe9f48d5cdec25c3ec05ccf3b07ae7a2a"
+      ]
+    },
+    {
+      "id": "gen-deepvariant",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22A+universal+SNP+and+small-indel+variant+caller%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fnbt.4235&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "9714daad60892aa0fcc8867e36898e2fe9f48d5cdec25c3ec05ccf3b07ae7a2a"
+      ]
+    },
+    {
+      "id": "imaging-care",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Content-aware+image+restoration%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-018-0216-7&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
+      ]
+    },
+    {
+      "id": "sc-scvi",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Deep+generative+modeling+for+single-cell+transcriptomics%22&format=json&resultType=core&pageSize=8",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-018-0229-2&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fd852ec9696774c95fcee500af1daee0aac74dc95ccf97805905212d7b020a0d",
+        "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d"
+      ]
+    },
+    {
+      "id": "imaging-deeplabcut",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22DeepLabCut%3A+markerless+pose+estimation%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41593-018-0209-y&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
+      ]
+    },
+    {
+      "id": "drug-6a3162ae05",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Modeling+polypharmacy+side+effects+with+graph+convolutional+networks%22&format=json&resultType=core&pageSize=4",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1093%2Fbioinformatics%2Fbty294&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "5acd6cce5f839c138395a4a4b54a77dac8633d7d807ddf7c4d9eee1bc01aebda",
+        "fcd774682a214c5388eada375469af2fd017c4485b1916371a97417c77977939"
+      ]
+    },
+    {
+      "id": "drug-9f1ec8c03d",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22MoleculeNet%22&format=json&resultType=core&pageSize=4",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1039%2Fc7sc02664a&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fcd774682a214c5388eada375469af2fd017c4485b1916371a97417c77977939",
+        "224c26da6606a447a37f53393f84d251d58641bec9bcf20e99dec0aa846c1490"
+      ]
+    },
+    {
+      "id": "gen-deepsea",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Predicting+effects+of+noncoding+variants%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fnmeth.3547&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "9714daad60892aa0fcc8867e36898e2fe9f48d5cdec25c3ec05ccf3b07ae7a2a"
+      ]
+    },
+    {
+      "id": "gen-spliceai2",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22A+unified+framework+for+quantitative+splicing%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.64898%2F2026.10.08.757673&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "9714daad60892aa0fcc8867e36898e2fe9f48d5cdec25c3ec05ccf3b07ae7a2a"
+      ]
+    },
+    {
+      "id": "imaging-titan",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22A+multimodal%22+AND+TITLE%3A%22foundation+model%22+AND+TITLE%3A%22pathology%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41591-025-03982-3&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
+      ]
+    },
+    {
+      "id": "gen-genome-benchmark",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Benchmarking+DNA+foundation+models+for+genomic+and+genetic+tasks%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41467-025-65823-8&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "9714daad60892aa0fcc8867e36898e2fe9f48d5cdec25c3ec05ccf3b07ae7a2a"
+      ]
+    },
+    {
+      "id": "gen-rna-benchmark",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Benchmarking+pre-trained+genomic+language+models+for+RNA%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41467-025-66899-y&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "9714daad60892aa0fcc8867e36898e2fe9f48d5cdec25c3ec05ccf3b07ae7a2a"
+      ]
+    },
+    {
+      "id": "drug-4a3726c658",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22BindingDB+in+2024%22&format=json&resultType=core&pageSize=4",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1093%2Fnar%2Fgkae1075&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "5acd6cce5f839c138395a4a4b54a77dac8633d7d807ddf7c4d9eee1bc01aebda",
+        "fcd774682a214c5388eada375469af2fd017c4485b1916371a97417c77977939"
+      ]
+    },
+    {
+      "id": "imaging-cellposesam",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Cellpose-SAM%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1101%2F2025.04.28.651001&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
+      ]
+    },
+    {
+      "id": "imaging-cellpose3",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Cellpose3%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-025-02595-5&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
+      ]
+    },
+    {
+      "id": "sc-mrvi",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Deep+generative+modeling+of+sample-level+heterogeneity+in+single-cell+genomics%22&format=json&resultType=core&pageSize=8",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-025-02808-x&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fd852ec9696774c95fcee500af1daee0aac74dc95ccf97805905212d7b020a0d",
+        "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d"
+      ]
+    },
+    {
+      "id": "gen-gena-lm",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22GENA-LM%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1093%2Fnar%2Fgkae1310&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "9714daad60892aa0fcc8867e36898e2fe9f48d5cdec25c3ec05ccf3b07ae7a2a"
+      ]
+    },
+    {
+      "id": "drug-d06a7d015f",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22GNINA%22&format=json&resultType=core&pageSize=4",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1186%2Fs13321-025-00973-x&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fcd774682a214c5388eada375469af2fd017c4485b1916371a97417c77977939",
+        "224c26da6606a447a37f53393f84d251d58641bec9bcf20e99dec0aa846c1490"
+      ]
+    },
+    {
+      "id": "sc-moscot",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Mapping+cells+through+time+and+space+with+moscot%22&format=json&resultType=core&pageSize=8",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41586-024-08453-2&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fd852ec9696774c95fcee500af1daee0aac74dc95ccf97805905212d7b020a0d",
+        "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d"
+      ]
+    },
+    {
+      "id": "gen-expression-review",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Predicting+gene+expression+from+DNA+sequence+using+deep+learning+models%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41576-025-00841-2&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "9714daad60892aa0fcc8867e36898e2fe9f48d5cdec25c3ec05ccf3b07ae7a2a"
+      ]
+    },
+    {
+      "id": "gen-rinalmo",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3ARiNALMo+sort_cited%3Ay&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41467-025-60872-5&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "9714daad60892aa0fcc8867e36898e2fe9f48d5cdec25c3ec05ccf3b07ae7a2a"
+      ]
+    },
+    {
+      "id": "imaging-microsam",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Segment+Anything+for+Microscopy%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-024-02580-4&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
+      ]
+    },
+    {
+      "id": "gen-utr-lm",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22UTR+language+model%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs42256-024-00823-9&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "9714daad60892aa0fcc8867e36898e2fe9f48d5cdec25c3ec05ccf3b07ae7a2a"
+      ]
+    },
+    {
+      "id": "imaging-virchow",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22A+foundation+model+for+clinical-grade+computational+pathology%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41591-024-03141-0&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
+      ]
+    },
+    {
+      "id": "imaging-chief",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22A+pathology+foundation+model+for+cancer+diagnosis%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41586-024-07894-z&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
+      ]
+    },
+    {
+      "id": "drug-3f90193296",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22ADMETlab+3.0%22&format=json&resultType=core&pageSize=4",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1093%2Fnar%2Fgkae236&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fcd774682a214c5388eada375469af2fd017c4485b1916371a97417c77977939",
+        "224c26da6606a447a37f53393f84d251d58641bec9bcf20e99dec0aa846c1490"
+      ]
+    },
+    {
+      "id": "protein-alphafold-db-2024",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22AlphaFold+Protein+Structure+Database+in+2024+providing+structure+coverage+for+over+214+million+protein+sequences%22&format=json&resultType=core&pageSize=3",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1093%2Fnar%2Fgkad1011&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "3bdb8770b95302872a4de8ba8908117494b545b2dd7f50137140b651fcc19127"
+      ]
+    },
+    {
+      "id": "gen-plantrna-fm",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22An+interpretable+RNA+foundation+model%22+sort_cited%3Ay&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs42256-024-00946-z&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "9714daad60892aa0fcc8867e36898e2fe9f48d5cdec25c3ec05ccf3b07ae7a2a"
+      ]
+    },
+    {
+      "id": "imaging-modelangelo",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Automated+model+building%22+AND+FIRST_PDATE%3A%5B2024-01-01+TO+2024-12-31%5D&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41586-024-07215-4&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
+      ]
+    },
+    {
+      "id": "sc-banksy",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22BANKSY+unifies+cell+typing+and+tissue+domain+segmentation+for+scalable+spatial+omics+data+analysis%22&format=json&resultType=core&pageSize=8",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41588-024-01664-3&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fd852ec9696774c95fcee500af1daee0aac74dc95ccf97805905212d7b020a0d",
+        "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d"
+      ]
+    },
+    {
+      "id": "gen-cadd2024",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22CADD+v1.7%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1093%2Fnar%2Fgkad989&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "9714daad60892aa0fcc8867e36898e2fe9f48d5cdec25c3ec05ccf3b07ae7a2a"
+      ]
+    },
+    {
+      "id": "sc-cellrank-2",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22CellRank+2+unified+fate+mapping+in+multiview+single-cell+data%22&format=json&resultType=core&pageSize=8",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-024-02303-9&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fd852ec9696774c95fcee500af1daee0aac74dc95ccf97805905212d7b020a0d",
+        "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d"
+      ]
+    },
+    {
+      "id": "imaging-cellvit",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22CellViT%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1016%2Fj.media.2024.103143&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
+      ]
+    },
+    {
+      "id": "drug-63b31b879b",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22DrugBank+6.0%22&format=json&resultType=core&pageSize=4",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1093%2Fnar%2Fgkad976&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "5acd6cce5f839c138395a4a4b54a77dac8633d7d807ddf7c4d9eee1bc01aebda",
+        "fcd774682a214c5388eada375469af2fd017c4485b1916371a97417c77977939"
+      ]
+    },
+    {
+      "id": "imaging-dynamight",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22DynaMight%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-024-02377-5&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
+      ]
+    },
+    {
+      "id": "protein-rosettafold-all-atom",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Generalized+biomolecular+modeling+and+design+with+RoseTTAFold+All-Atom%22&format=json&resultType=core&pageSize=3",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1126%2Fscience.adl2528&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "3bdb8770b95302872a4de8ba8908117494b545b2dd7f50137140b651fcc19127"
+      ]
+    },
+    {
+      "id": "gen-rna-msm",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Multiple+sequence+alignment-based+RNA+language+model%22+sort_cited%3Ay&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1093%2Fnar%2Fgkad1031&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "9714daad60892aa0fcc8867e36898e2fe9f48d5cdec25c3ec05ccf3b07ae7a2a"
+      ]
+    },
+    {
+      "id": "protein-af-conformations",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Predicting+multiple+conformations+via+sequence+clustering+and+AlphaFold2%22&format=json&resultType=core&pageSize=3",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41586-023-06832-9&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "3bdb8770b95302872a4de8ba8908117494b545b2dd7f50137140b651fcc19127"
+      ]
+    },
+    {
+      "id": "drug-0585a6c2a2",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22REINVENT+4%22&format=json&resultType=core&pageSize=4",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1186%2Fs13321-024-00812-5&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "5acd6cce5f839c138395a4a4b54a77dac8633d7d807ddf7c4d9eee1bc01aebda",
+        "fcd774682a214c5388eada375469af2fd017c4485b1916371a97417c77977939"
+      ]
+    },
+    {
+      "id": "imaging-medsam",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Segment+anything+in+medical+images%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41467-024-44824-z&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
+      ]
+    },
+    {
+      "id": "sc-sedr",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Unsupervised+spatially+embedded+deep+representation+of+spatial+transcriptomics%22&format=json&resultType=core&pageSize=8",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1186%2Fs13073-024-01283-x&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fd852ec9696774c95fcee500af1daee0aac74dc95ccf97805905212d7b020a0d",
+        "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d"
+      ]
+    },
+    {
+      "id": "sc-scdisinfact",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3AscDisInFact&format=json&resultType=core&pageSize=20",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41467-024-45227-w&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fd852ec9696774c95fcee500af1daee0aac74dc95ccf97805905212d7b020a0d",
+        "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d"
+      ]
+    },
+    {
+      "id": "sc-sctab",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22scTab+scaling+cross-tissue+single-cell+annotation+models%22&format=json&resultType=core&pageSize=8",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41467-024-51059-5&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fd852ec9696774c95fcee500af1daee0aac74dc95ccf97805905212d7b020a0d",
+        "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d"
+      ]
+    },
+    {
+      "id": "drug-47bc050e99",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22A+systematic+study+of+key+elements+underlying+molecular+property+prediction%22&format=json&resultType=core&pageSize=4",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41467-023-41948-6&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "5acd6cce5f839c138395a4a4b54a77dac8633d7d807ddf7c4d9eee1bc01aebda",
+        "fcd774682a214c5388eada375469af2fd017c4485b1916371a97417c77977939"
+      ]
+    },
+    {
+      "id": "imaging-plip",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22A+visual-language+foundation+model+for+pathology+image+analysis%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41591-023-02504-3&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
+      ]
+    },
+    {
+      "id": "protein-afsample",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22AFsample+improving+multimer+prediction+with+AlphaFold+using+massive+sampling%22&format=json&resultType=core&pageSize=3",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1093%2Fbioinformatics%2Fbtad573&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "3bdb8770b95302872a4de8ba8908117494b545b2dd7f50137140b651fcc19127"
+      ]
+    },
+    {
+      "id": "sc-gpsa",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Alignment+of+spatial+genomics+data+using+deep+Gaussian+processes%22&format=json&resultType=core&pageSize=8",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-023-01972-2&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fd852ec9696774c95fcee500af1daee0aac74dc95ccf97805905212d7b020a0d",
+        "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d"
+      ]
+    },
+    {
+      "id": "protein-ddmut",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22DDMut+predicting+effects+of+mutations+on+protein+stability+using+deep+learning%22&format=json&resultType=core&pageSize=3",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1093%2Fnar%2Fgkad472&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "3bdb8770b95302872a4de8ba8908117494b545b2dd7f50137140b651fcc19127"
+      ]
+    },
+    {
+      "id": "sc-velovi",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Deep+generative+modeling+of+transcriptional+dynamics+for+RNA+velocity+analysis+in+single+cells%22&format=json&resultType=core&pageSize=8",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-023-01994-w&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fd852ec9696774c95fcee500af1daee0aac74dc95ccf97805905212d7b020a0d",
+        "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d"
+      ]
+    },
+    {
+      "id": "drug-08c07526c1",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22DrugCentral+2023%22&format=json&resultType=core&pageSize=4",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1093%2Fnar%2Fgkac1085&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "5acd6cce5f839c138395a4a4b54a77dac8633d7d807ddf7c4d9eee1bc01aebda",
+        "fcd774682a214c5388eada375469af2fd017c4485b1916371a97417c77977939"
+      ]
+    },
+    {
+      "id": "drug-e090e6203e",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22DrugEx%22&format=json&resultType=core&pageSize=4",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1021%2Facs.jcim.3c00434&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fcd774682a214c5388eada375469af2fd017c4485b1916371a97417c77977939",
+        "224c26da6606a447a37f53393f84d251d58641bec9bcf20e99dec0aa846c1490"
+      ]
+    },
+    {
+      "id": "drug-d68d4779be",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22KarmaDock%22&format=json&resultType=core&pageSize=4",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-023-00511-5&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fcd774682a214c5388eada375469af2fd017c4485b1916371a97417c77977939",
+        "224c26da6606a447a37f53393f84d251d58641bec9bcf20e99dec0aa846c1490"
+      ]
+    },
+    {
+      "id": "sc-scvidr",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Generative+modeling+of+single-cell+gene+expression+for+dose-dependent+chemical+perturbations%22&format=json&resultType=core&pageSize=8",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1016%2Fj.patter.2023.100817&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fd852ec9696774c95fcee500af1daee0aac74dc95ccf97805905212d7b020a0d",
+        "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d"
+      ]
+    },
+    {
+      "id": "sc-staligner",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Integrating+spatial+transcriptomics+data+across+different+conditions%2C+technologies+and+developmental+stages%22&format=json&resultType=core&pageSize=8",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-023-00528-w&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fd852ec9696774c95fcee500af1daee0aac74dc95ccf97805905212d7b020a0d",
+        "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d"
+      ]
+    },
+    {
+      "id": "sc-cellot",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Learning+single-cell+perturbation+responses+using+neural+optimal+transport%22&format=json&resultType=core&pageSize=8",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-023-01969-x&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fd852ec9696774c95fcee500af1daee0aac74dc95ccf97805905212d7b020a0d",
+        "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d"
+      ]
+    },
+    {
+      "id": "sc-multivi",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22MultiVI+deep+generative+model+for+the+integration+of+multimodal+data%22&format=json&resultType=core&pageSize=8",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-023-01909-9&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fd852ec9696774c95fcee500af1daee0aac74dc95ccf97805905212d7b020a0d",
+        "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d"
+      ]
+    },
+    {
+      "id": "sc-paste2",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Partial+alignment+of+multislice+spatially+resolved+transcriptomics+data%22&format=json&resultType=core&pageSize=8",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1101%2Fgr.277670.123&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fd852ec9696774c95fcee500af1daee0aac74dc95ccf97805905212d7b020a0d",
+        "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d"
+      ]
+    },
+    {
+      "id": "gen-expression-failure",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Personal+transcriptome+variation+is+poorly+explained%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41588-023-01574-w&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "9714daad60892aa0fcc8867e36898e2fe9f48d5cdec25c3ec05ccf3b07ae7a2a"
+      ]
+    },
+    {
+      "id": "sc-cpa",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Predicting+cellular+responses+to+complex+perturbations+in+high-throughput+screens%22&format=json&resultType=core&pageSize=8",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.15252%2Fmsb.202211517&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fd852ec9696774c95fcee500af1daee0aac74dc95ccf97805905212d7b020a0d",
+        "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d"
+      ]
+    },
+    {
+      "id": "drug-be1e8feb9e",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Protein-ligand+binding+affinity+prediction+with+edge+awareness+and+supervised+attention%22&format=json&resultType=core&pageSize=4",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1016%2Fj.isci.2022.105892&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "5acd6cce5f839c138395a4a4b54a77dac8633d7d807ddf7c4d9eee1bc01aebda",
+        "fcd774682a214c5388eada375469af2fd017c4485b1916371a97417c77977939"
+      ]
+    },
+    {
+      "id": "sc-graphst",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Spatially+informed+clustering%2C+integration%2C+and+deconvolution+of+spatial+transcriptomics+with+GraphST%22&format=json&resultType=core&pageSize=8",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41467-023-36796-3&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fd852ec9696774c95fcee500af1daee0aac74dc95ccf97805905212d7b020a0d",
+        "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d"
+      ]
+    },
+    {
+      "id": "protein-primateai-3d",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22The+landscape+of+tolerated+genetic+variation+in+humans+and+primates%22&format=json&resultType=core&pageSize=3",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1126%2Fscience.abn8197&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "9714daad60892aa0fcc8867e36898e2fe9f48d5cdec25c3ec05ccf3b07ae7a2a",
+        "3bdb8770b95302872a4de8ba8908117494b545b2dd7f50137140b651fcc19127"
+      ]
+    },
+    {
+      "id": "protein-alphafold-interactions",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Towards+a+structurally+resolved+human+protein+interaction+network%22&format=json&resultType=core&pageSize=3",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41594-022-00910-8&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "3bdb8770b95302872a4de8ba8908117494b545b2dd7f50137140b651fcc19127"
+      ]
+    },
+    {
+      "id": "drug-f7c4522990",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22A+deep-learning+system+bridging+molecule+structure+and+biomedical+text+with+comprehension+comparable+to+human+professionals%22&format=json&resultType=core&pageSize=4",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41467-022-28494-3&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "5acd6cce5f839c138395a4a4b54a77dac8633d7d807ddf7c4d9eee1bc01aebda",
+        "fcd774682a214c5388eada375469af2fd017c4485b1916371a97417c77977939"
+      ]
+    },
+    {
+      "id": "gen-sei",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22A+sequence-based+global+map%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41588-022-01102-2&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "9714daad60892aa0fcc8867e36898e2fe9f48d5cdec25c3ec05ccf3b07ae7a2a"
+      ]
+    },
+    {
+      "id": "sc-paste",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Alignment+and+integration+of+spatial+transcriptomics+data%22&format=json&resultType=core&pageSize=8",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-022-01459-6&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fd852ec9696774c95fcee500af1daee0aac74dc95ccf97805905212d7b020a0d",
+        "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d"
+      ]
+    },
+    {
+      "id": "protein-alphafold-db",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22AlphaFold+Protein+Structure+Database+massively+expanding+the+structural+coverage+of+protein-sequence+space+with+high-accuracy+models%22&format=json&resultType=core&pageSize=3",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1093%2Fnar%2Fgkab1061&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "3bdb8770b95302872a4de8ba8908117494b545b2dd7f50137140b651fcc19127"
+      ]
+    },
+    {
+      "id": "imaging-bioimagemodelzoo",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22BioImage+Model+Zoo%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1101%2F2022.06.07.495102&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
+      ]
+    },
+    {
+      "id": "sc-cellrank",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22CellRank+for+directed+single-cell+fate+mapping%22&format=json&resultType=core&pageSize=8",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-021-01346-6&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fd852ec9696774c95fcee500af1daee0aac74dc95ccf97805905212d7b020a0d",
+        "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d"
+      ]
+    },
+    {
+      "id": "imaging-cellpose2",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Cellpose+2.0%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-022-01663-4&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
+      ]
+    },
+    {
+      "id": "protein-colabfold",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22ColabFold+making+protein+folding+accessible+to+all%22&format=json&resultType=core&pageSize=3",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-022-01488-1&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "3bdb8770b95302872a4de8ba8908117494b545b2dd7f50137140b651fcc19127"
+      ]
+    },
+    {
+      "id": "sc-celltypist",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Cross-tissue+immune+cell+analysis+reveals+tissue-specific+features+in+humans%22&format=json&resultType=core&pageSize=8",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1126%2Fscience.abl5197&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fd852ec9696774c95fcee500af1daee0aac74dc95ccf97805905212d7b020a0d",
+        "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d"
+      ]
+    },
+    {
+      "id": "imaging-delta2",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22DeLTA+2.0%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1371%2Fjournal.pcbi.1009797&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
+      ]
+    },
+    {
+      "id": "sc-stagate",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Deciphering+spatial+domains+from+spatially+resolved+transcriptomics+with+an+adaptive+graph+attention+auto-encoder%22&format=json&resultType=core&pageSize=8",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41467-022-29439-6&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fd852ec9696774c95fcee500af1daee0aac74dc95ccf97805905212d7b020a0d",
+        "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d"
+      ]
+    },
+    {
+      "id": "imaging-deepliif",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Deep+learning-inferred+multiplex+immunofluorescence%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs42256-022-00471-x&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
+      ]
+    },
+    {
+      "id": "drug-71316c47c4",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22DeepDDS%22&format=json&resultType=core&pageSize=4",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1093%2Fbib%2Fbbab390&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fcd774682a214c5388eada375469af2fd017c4485b1916371a97417c77977939",
+        "224c26da6606a447a37f53393f84d251d58641bec9bcf20e99dec0aa846c1490"
+      ]
+    },
+    {
+      "id": "protein-deepgozero",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22DeepGOZero+improving+protein+function+prediction+from+sequence+and+zero-shot+learning+based+on+ontology+axioms%22&format=json&resultType=core&pageSize=3",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1093%2Fbioinformatics%2Fbtac256&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "3bdb8770b95302872a4de8ba8908117494b545b2dd7f50137140b651fcc19127"
+      ]
+    },
+    {
+      "id": "protein-deeploc-2-0",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22DeepLoc+2.0+multi-label+subcellular+localization+prediction+using+protein+language+models%22&format=json&resultType=core&pageSize=3",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1093%2Fnar%2Fgkac278&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "3bdb8770b95302872a4de8ba8908117494b545b2dd7f50137140b651fcc19127"
+      ]
+    },
+    {
+      "id": "protein-deeptmhmm",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22DeepTMHMM+predicts+alpha+and+beta+transmembrane+proteins+using+deep+neural+networks%22&format=json&resultType=core&pageSize=3",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1101%2F2022.04.08.487609&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "3bdb8770b95302872a4de8ba8908117494b545b2dd7f50137140b651fcc19127"
+      ]
+    },
+    {
+      "id": "sc-destvi",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22DestVI+identifies+continuums+of+cell+types+in+spatial+transcriptomics+data%22&format=json&resultType=core&pageSize=8",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41587-022-01272-8&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fd852ec9696774c95fcee500af1daee0aac74dc95ccf97805905212d7b020a0d",
+        "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d"
+      ]
+    },
+    {
+      "id": "imaging-vame",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Identifying+behavioral+structure+from+deep+variational+embeddings%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs42003-022-04080-7&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
+      ]
+    },
+    {
+      "id": "sc-spaceflow",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Identifying+multicellular+spatiotemporal+organization+of+cells+with+SpaceFlow%22&format=json&resultType=core&pageSize=8",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41467-022-31739-w&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fd852ec9696774c95fcee500af1daee0aac74dc95ccf97805905212d7b020a0d",
+        "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d"
+      ]
+    },
+    {
+      "id": "protein-alphafold-complexes",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Improved+prediction+of+protein-protein+interactions+using+AlphaFold2%22&format=json&resultType=core&pageSize=3",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41467-022-28865-w&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "3bdb8770b95302872a4de8ba8908117494b545b2dd7f50137140b651fcc19127"
+      ]
+    },
+    {
+      "id": "gen-rnabert",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22RNA+structural+alignment%22+sort_cited%3Ay&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1093%2Fnargab%2Flqac012&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "9714daad60892aa0fcc8867e36898e2fe9f48d5cdec25c3ec05ccf3b07ae7a2a"
+      ]
+    },
+    {
+      "id": "protein-representation-geometry",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Learning+meaningful+representations+of+protein+sequences%22&format=json&resultType=core&pageSize=3",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41467-022-29443-w&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "3bdb8770b95302872a4de8ba8908117494b545b2dd7f50137140b651fcc19127"
+      ]
+    },
+    {
+      "id": "protein-netsurfp-3-0",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22NetSurfP-3.0+accurate+and+fast+prediction+of+protein+structural+features+by+protein+language+models+and+deep+learning%22&format=json&resultType=core&pageSize=3",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1093%2Fnar%2Fgkac439&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "3bdb8770b95302872a4de8ba8908117494b545b2dd7f50137140b651fcc19127"
+      ]
+    },
+    {
+      "id": "imaging-omnipose",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Omnipose%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-022-01639-4&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
+      ]
+    },
+    {
+      "id": "imaging-porpoise",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Pan-cancer+integrative+histology-genomic+analysis%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1016%2Fj.ccell.2022.07.004&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
+      ]
+    },
+    {
+      "id": "imaging-pathomicfusion",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Pathomic+Fusion%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1109%2Ftmi.2020.3021387&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
+      ]
+    },
+    {
+      "id": "sc-peakvi",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22PeakVI+A+deep+generative+model+for+single-cell+chromatin+accessibility+analysis%22&format=json&resultType=core&pageSize=8",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1016%2Fj.crmeth.2022.100182&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fd852ec9696774c95fcee500af1daee0aac74dc95ccf97805905212d7b020a0d",
+        "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d"
+      ]
+    },
+    {
+      "id": "gen-pangolin",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Predicting+RNA+splicing+from+DNA+sequence%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1186%2Fs13059-022-02664-4&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "9714daad60892aa0fcc8867e36898e2fe9f48d5cdec25c3ec05ccf3b07ae7a2a"
+      ]
+    },
+    {
+      "id": "protein-proteinbert",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22ProteinBERT+a+universal+deep-learning+model+of+protein+sequence+and+function%22&format=json&resultType=core&pageSize=3",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1093%2Fbioinformatics%2Fbtac020&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "3bdb8770b95302872a4de8ba8908117494b545b2dd7f50137140b651fcc19127"
+      ]
+    },
+    {
+      "id": "imaging-sleap",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22SLEAP%3A+A+deep+learning+system%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-022-01426-1&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
+      ]
+    },
+    {
+      "id": "protein-af2-alternative-states",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Sampling+alternative+conformational+states+of+transporters+and+receptors+with+AlphaFold2%22&format=json&resultType=core&pageSize=3",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.7554%2Felife.75751&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "3bdb8770b95302872a4de8ba8908117494b545b2dd7f50137140b651fcc19127"
+      ]
+    },
+    {
+      "id": "protein-scannet",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22ScanNet+an+interpretable+geometric+deep+learning+model+for+structure-based+protein+binding+site+prediction%22&format=json&resultType=core&pageSize=3",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-022-01490-7&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "3bdb8770b95302872a4de8ba8908117494b545b2dd7f50137140b651fcc19127"
+      ]
+    },
+    {
+      "id": "gen-orca",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Sequence-based+modeling+of+three-dimensional+genome+architecture%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41588-022-01065-4&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "9714daad60892aa0fcc8867e36898e2fe9f48d5cdec25c3ec05ccf3b07ae7a2a"
+      ]
+    },
+    {
+      "id": "protein-signalp-6-0",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22SignalP+6.0+predicts+all+five+types+of+signal+peptides+using+protein+language+models%22&format=json&resultType=core&pageSize=3",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41587-021-01156-3&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "3bdb8770b95302872a4de8ba8908117494b545b2dd7f50137140b651fcc19127"
+      ]
+    },
+    {
+      "id": "imaging-hist2st",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Spatial+transcriptomics+prediction+from+histology%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1093%2Fbib%2Fbbac297&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
+      ]
+    },
+    {
+      "id": "gen-clair3",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Symphonizing+pileup+and+full-alignment%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs43588-022-00387-x&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "9714daad60892aa0fcc8867e36898e2fe9f48d5cdec25c3ec05ccf3b07ae7a2a"
+      ]
+    },
+    {
+      "id": "protein-tmbed",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22TMbed+transmembrane+proteins+predicted+through+language+model+embeddings%22&format=json&resultType=core&pageSize=3",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1186%2Fs12859-022-04873-x&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "3bdb8770b95302872a4de8ba8908117494b545b2dd7f50137140b651fcc19127"
+      ]
+    },
+    {
+      "id": "gen-saluki",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22The+genetic+and+biochemical+determinants%22+sort_cited%3Ay&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1186%2Fs13059-022-02811-x&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "9714daad60892aa0fcc8867e36898e2fe9f48d5cdec25c3ec05ccf3b07ae7a2a"
+      ]
+    },
+    {
+      "id": "imaging-ctranspath",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Transformer-based+unsupervised+contrastive+learning%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1016%2Fj.media.2022.102559&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
+      ]
+    },
+    {
+      "id": "gen-ufold",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22UFold%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1093%2Fnar%2Fgkab1074&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "9714daad60892aa0fcc8867e36898e2fe9f48d5cdec25c3ec05ccf3b07ae7a2a"
+      ]
+    },
+    {
+      "id": "drug-74cc4325f8",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22ADMETlab+2.0%22&format=json&resultType=core&pageSize=4",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1093%2Fnar%2Fgkab255&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fcd774682a214c5388eada375469af2fd017c4485b1916371a97417c77977939",
+        "224c26da6606a447a37f53393f84d251d58641bec9bcf20e99dec0aa846c1490"
+      ]
+    },
+    {
+      "id": "imaging-toad",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22AI-based+pathology+predicts+origins%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41586-021-03512-4&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
+      ]
+    },
+    {
+      "id": "gen-dv-glnexus",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Accurate%2C+scalable+cohort+variant+calls%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1093%2Fbioinformatics%2Fbtaa1081&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "9714daad60892aa0fcc8867e36898e2fe9f48d5cdec25c3ec05ccf3b07ae7a2a"
+      ]
+    },
+    {
+      "id": "imaging-bsoid",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22B-SOiD%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41467-021-25420-x&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
+      ]
+    },
+    {
+      "id": "sc-babel",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22BABEL+enables+cross-modality+translation+between+multiomic+profiles+at+single-cell+resolution%22&format=json&resultType=core&pageSize=8",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1073%2Fpnas.2023070118&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fd852ec9696774c95fcee500af1daee0aac74dc95ccf97805905212d7b020a0d",
+        "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d"
+      ]
+    },
+    {
+      "id": "gen-bpnet",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Base-resolution+models+of+transcription-factor+binding%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41588-021-00782-6&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "9714daad60892aa0fcc8867e36898e2fe9f48d5cdec25c3ec05ccf3b07ae7a2a"
+      ]
+    },
+    {
+      "id": "imaging-cellprofiler4",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22CellProfiler+4%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1186%2Fs12859-021-04344-9&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
+      ]
+    },
+    {
+      "id": "protein-d-script",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22D-SCRIPT%22&format=json&resultType=core&pageSize=10",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1016%2Fj.cels.2021.08.010&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "18424c61f06db49f55aed17b6f61f0662c86002b23f61f23234eb8d5ec6ab71a"
+      ]
+    },
+    {
+      "id": "imaging-clam",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Data-efficient+and+weakly+supervised%22+AND+TITLE%3A%22pathology%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41551-020-00682-w&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
+      ]
+    },
+    {
+      "id": "sc-tangram",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Deep+learning+and+alignment+of+spatially+resolved+single-cell+transcriptomes+with+Tangram%22&format=json&resultType=core&pageSize=8",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-021-01264-7&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fd852ec9696774c95fcee500af1daee0aac74dc95ccf97805905212d7b020a0d",
+        "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d"
+      ]
+    },
+    {
+      "id": "drug-ed35527a35",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Deep+learning+for+drug+response+prediction+in+cancer%22&format=json&resultType=core&pageSize=4",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1093%2Fbib%2Fbbz171&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "5acd6cce5f839c138395a4a4b54a77dac8633d7d807ddf7c4d9eee1bc01aebda",
+        "fcd774682a214c5388eada375469af2fd017c4485b1916371a97417c77977939"
+      ]
+    },
+    {
+      "id": "protein-deepdist",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22DeepDist+real-value+inter-residue+distance+prediction+with+deep+residual+convolutional+network%22&format=json&resultType=core&pageSize=3",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1186%2Fs12859-021-03960-9&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "3bdb8770b95302872a4de8ba8908117494b545b2dd7f50137140b651fcc19127"
+      ]
+    },
+    {
+      "id": "imaging-deepemhancer",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22DeepEMhancer%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs42003-021-02399-1&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
+      ]
+    },
+    {
+      "id": "imaging-deepethogram",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22DeepEthogram%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.7554%2Felife.63377&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
+      ]
+    },
+    {
+      "id": "imaging-deepimagej",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22DeepImageJ%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-021-01262-9&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
+      ]
+    },
+    {
+      "id": "drug-855fb23de0",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22DeepPurpose%22&format=json&resultType=core&pageSize=4",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1093%2Fbioinformatics%2Fbtaa1005&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fcd774682a214c5388eada375469af2fd017c4485b1916371a97417c77977939",
+        "224c26da6606a447a37f53393f84d251d58641bec9bcf20e99dec0aa846c1490"
+      ]
+    },
+    {
+      "id": "protein-deeprank",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22DeepRank+a+deep+learning+framework+for+data+mining+3D+protein-protein+interfaces%22&format=json&resultType=core&pageSize=3",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41467-021-27396-0&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "3bdb8770b95302872a4de8ba8908117494b545b2dd7f50137140b651fcc19127"
+      ]
+    },
+    {
+      "id": "gen-deeptrio",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22DeepTrio%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1101%2F2021.04.05.438434&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "9714daad60892aa0fcc8867e36898e2fe9f48d5cdec25c3ec05ccf3b07ae7a2a"
+      ]
+    },
+    {
+      "id": "imaging-csbdeep",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22ZeroCostDL4Mic%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41467-021-22518-0&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
+      ]
+    },
+    {
+      "id": "gen-fraser",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Detection+of+aberrant+splicing+events+in+RNA-seq+data%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41467-020-20573-7&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "9714daad60892aa0fcc8867e36898e2fe9f48d5cdec25c3ec05ccf3b07ae7a2a"
+      ]
+    },
+    {
+      "id": "protein-eve",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Disease+variant+prediction+with+deep+generative+models+of+evolutionary+data%22&format=json&resultType=core&pageSize=3",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41586-021-04043-8&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "9714daad60892aa0fcc8867e36898e2fe9f48d5cdec25c3ec05ccf3b07ae7a2a",
+        "3bdb8770b95302872a4de8ba8908117494b545b2dd7f50137140b651fcc19127"
+      ]
+    },
+    {
+      "id": "protein-dynamut2",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22DynaMut2+Assessing+changes+in+stability+and+flexibility+upon+single+and+multiple+point+missense+mutations%22&format=json&resultType=core&pageSize=3",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1002%2Fpro.3942&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "3bdb8770b95302872a4de8ba8908117494b545b2dd7f50137140b651fcc19127"
+      ]
+    },
+    {
+      "id": "protein-flip",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22FLIP+Benchmark+tasks+in+fitness+landscape+inference+for+proteins%22&format=json&resultType=core&pageSize=3",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1101%2F2021.11.09.467890&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "3bdb8770b95302872a4de8ba8908117494b545b2dd7f50137140b651fcc19127"
+      ]
+    },
+    {
+      "id": "drug-e1d5de936f",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22GNINA+1.0%22&format=json&resultType=core&pageSize=4",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1186%2Fs13321-021-00522-2&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "5acd6cce5f839c138395a4a4b54a77dac8633d7d807ddf7c4d9eee1bc01aebda",
+        "fcd774682a214c5388eada375469af2fd017c4485b1916371a97417c77977939"
+      ]
+    },
+    {
+      "id": "sc-celligner",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Global+computational+alignment+of+tumor+and+cell+line+transcriptional+profiles%22&format=json&resultType=core&pageSize=8",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41467-020-20294-x&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fd852ec9696774c95fcee500af1daee0aac74dc95ccf97805905212d7b020a0d",
+        "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d"
+      ]
+    },
+    {
+      "id": "gen-pepper",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Haplotype-aware+variant+calling%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-021-01299-w&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "9714daad60892aa0fcc8867e36898e2fe9f48d5cdec25c3ec05ccf3b07ae7a2a"
+      ]
+    },
+    {
+      "id": "protein-deepaccnet",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Improved+protein+structure+refinement+guided+by+deep+learning+based+accuracy+estimation%22&format=json&resultType=core&pageSize=3",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41467-021-21511-x&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "3bdb8770b95302872a4de8ba8908117494b545b2dd7f50137140b651fcc19127"
+      ]
+    },
+    {
+      "id": "imaging-livecell",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22LIVECell%22+AND+TITLE%3A%22dataset%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-021-01249-6&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
+      ]
+    },
+    {
+      "id": "protein-esm-1v",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Language+models+enable+zero-shot+prediction+of+the+effects+of+mutations+on+protein+function%22&format=json&resultType=core&pageSize=3",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1101%2F2021.07.09.450648&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "3bdb8770b95302872a4de8ba8908117494b545b2dd7f50137140b651fcc19127"
+      ]
+    },
+    {
+      "id": "drug-ea3e8c81f6",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Learning+protein+ligand+binding+affinity+with+atomic+environment+vectors%22&format=json&resultType=core&pageSize=4",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1186%2Fs13321-021-00536-w&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fcd774682a214c5388eada375469af2fd017c4485b1916371a97417c77977939",
+        "224c26da6606a447a37f53393f84d251d58641bec9bcf20e99dec0aa846c1490"
+      ]
+    },
+    {
+      "id": "sc-scarches",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Mapping+single-cell+data+to+reference+atlases+by+transfer+learning%22&format=json&resultType=core&pageSize=8",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41587-021-01001-7&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fd852ec9696774c95fcee500af1daee0aac74dc95ccf97805905212d7b020a0d",
+        "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d"
+      ]
+    },
+    {
+      "id": "drug-a937faaed6",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22MolTrans%22&format=json&resultType=core&pageSize=4",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1093%2Fbioinformatics%2Fbtaa880&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fcd774682a214c5388eada375469af2fd017c4485b1916371a97417c77977939",
+        "224c26da6606a447a37f53393f84d251d58641bec9bcf20e99dec0aa846c1490"
+      ]
+    },
+    {
+      "id": "protein-netgo-2-0",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22NetGO+2.0+improving+large-scale+protein+function+prediction+with+massive+sequence+text+domain+family+and+network+information%22&format=json&resultType=core&pageSize=3",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1093%2Fnar%2Fgkab398&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "3bdb8770b95302872a4de8ba8908117494b545b2dd7f50137140b651fcc19127"
+      ]
+    },
+    {
+      "id": "sc-scanvi",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Probabilistic+harmonization+and+annotation+of+single-cell+transcriptomics+data+with+deep+generative+models%22&format=json&resultType=core&pageSize=8",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.15252%2Fmsb.20209620&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fd852ec9696774c95fcee500af1daee0aac74dc95ccf97805905212d7b020a0d",
+        "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d"
+      ]
+    },
+    {
+      "id": "gen-mxfold2",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22RNA+secondary+structure+prediction+using+deep+learning+with+thermodynamic+integration%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41467-021-21194-4&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "9714daad60892aa0fcc8867e36898e2fe9f48d5cdec25c3ec05ccf3b07ae7a2a"
+      ]
+    },
+    {
+      "id": "sc-rctd",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Robust+decomposition+of+cell+type+mixtures+in+spatial+transcriptomics%22&format=json&resultType=core&pageSize=8",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41587-021-00830-w&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fd852ec9696774c95fcee500af1daee0aac74dc95ccf97805905212d7b020a0d",
+        "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d"
+      ]
+    },
+    {
+      "id": "sc-spark-x",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22SPARK-X+non-parametric+modeling+enables+scalable+and+robust+detection+of+spatial+expression+patterns+for+large+spatial+transcriptomic+studies%22&format=json&resultType=core&pageSize=8",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1186%2Fs13059-021-02404-0&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fd852ec9696774c95fcee500af1daee0aac74dc95ccf97805905212d7b020a0d",
+        "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d"
+      ]
+    },
+    {
+      "id": "sc-spotlight",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22SPOTlight+seeded+NMF+regression+to+deconvolute+spatial+transcriptomics+spots+with+single-cell+transcriptomes%22&format=json&resultType=core&pageSize=8",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1093%2Fnar%2Fgkab043&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fd852ec9696774c95fcee500af1daee0aac74dc95ccf97805905212d7b020a0d",
+        "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d"
+      ]
+    },
+    {
+      "id": "sc-scnym",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Semisupervised+adversarial+neural+networks+for+single-cell+classification%22&format=json&resultType=core&pageSize=8",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1101%2Fgr.268581.120&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fd852ec9696774c95fcee500af1daee0aac74dc95ccf97805905212d7b020a0d",
+        "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d"
+      ]
+    },
+    {
+      "id": "sc-spagcn",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22SpaGCN+Integrating+gene+expression%2C+spatial+location+and+histology+to+identify+spatial+domains+and+spatially+variable+genes+by+graph+convolutional+network%22&format=json&resultType=core&pageSize=8",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-021-01255-8&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fd852ec9696774c95fcee500af1daee0aac74dc95ccf97805905212d7b020a0d",
+        "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d"
+      ]
+    },
+    {
+      "id": "drug-dfb0818481",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22TranSynergy%22&format=json&resultType=core&pageSize=4",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1371%2Fjournal.pcbi.1008653&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fcd774682a214c5388eada375469af2fd017c4485b1916371a97417c77977939",
+        "224c26da6606a447a37f53393f84d251d58641bec9bcf20e99dec0aa846c1490"
+      ]
+    },
+    {
+      "id": "imaging-he2rna",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22A+deep+learning+model+to+predict+RNA-Seq+expression%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41467-020-17678-4&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
+      ]
+    },
+    {
+      "id": "drug-11b259269e",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22An+open-source+drug+discovery+platform+enables+ultra-large+virtual+screens%22&format=json&resultType=core&pageSize=4",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41586-020-2117-z&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "5acd6cce5f839c138395a4a4b54a77dac8633d7d807ddf7c4d9eee1bc01aebda",
+        "fcd774682a214c5388eada375469af2fd017c4485b1916371a97417c77977939"
+      ]
+    },
+    {
+      "id": "sc-trvae",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Conditional+out-of-distribution+generation+for+unpaired+data+using+transfer+VAE%22&format=json&resultType=core&pageSize=8",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1093%2Fbioinformatics%2Fbtaa800&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fd852ec9696774c95fcee500af1daee0aac74dc95ccf97805905212d7b020a0d",
+        "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d"
+      ]
+    },
+    {
+      "id": "gen-basenji2",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Cross-species+regulatory+sequence+activity+prediction%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1371%2Fjournal.pcbi.1008050&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "9714daad60892aa0fcc8867e36898e2fe9f48d5cdec25c3ec05ccf3b07ae7a2a"
+      ]
+    },
+    {
+      "id": "imaging-delta",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22DeLTA%22+AND+TITLE%3A%22segmentation%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1371%2Fjournal.pcbi.1007673&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
+      ]
+    },
+    {
+      "id": "protein-masif",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Deciphering+interaction+fingerprints+from+protein+molecular+surfaces+using+geometric+deep+learning%22&format=json&resultType=core&pageSize=3",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-019-0666-6&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "3bdb8770b95302872a4de8ba8908117494b545b2dd7f50137140b651fcc19127"
+      ]
+    },
+    {
+      "id": "gen-deepripe",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Deep+neural+networks+for+interpreting+RNA-binding+protein%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1101%2Fgr.247494.118&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "9714daad60892aa0fcc8867e36898e2fe9f48d5cdec25c3ec05ccf3b07ae7a2a"
+      ]
+    },
+    {
+      "id": "gen-deepc",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22DeepC%22+AND+TITLE%3Agenome+sort_cited%3Ay&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-020-0960-3&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "9714daad60892aa0fcc8867e36898e2fe9f48d5cdec25c3ec05ccf3b07ae7a2a"
+      ]
+    },
+    {
+      "id": "gen-deepclip",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22DeepCLIP%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1093%2Fnar%2Fgkaa530&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "9714daad60892aa0fcc8867e36898e2fe9f48d5cdec25c3ec05ccf3b07ae7a2a"
+      ]
+    },
+    {
+      "id": "protein-deepgoplus",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22DeepGOPlus+improved+protein+function+prediction+from+sequence%22&format=json&resultType=core&pageSize=3",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1093%2Fbioinformatics%2Fbtz595&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "3bdb8770b95302872a4de8ba8908117494b545b2dd7f50137140b651fcc19127"
+      ]
+    },
+    {
+      "id": "drug-cf65d7aa15",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22DrugCombDB%22&format=json&resultType=core&pageSize=4",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1093%2Fnar%2Fgkz1007&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fcd774682a214c5388eada375469af2fd017c4485b1916371a97417c77977939",
+        "224c26da6606a447a37f53393f84d251d58641bec9bcf20e99dec0aa846c1490"
+      ]
+    },
+    {
+      "id": "protein-alphafold",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Improved+protein+structure+prediction+using+potentials+from+deep+learning%22&format=json&resultType=core&pageSize=3",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41586-019-1923-7&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "3bdb8770b95302872a4de8ba8908117494b545b2dd7f50137140b651fcc19127"
+      ]
+    },
+    {
+      "id": "protein-trrosetta",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Improved+protein+structure+prediction+using+predicted+interresidue+orientations%22&format=json&resultType=core&pageSize=3",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1073%2Fpnas.1914677117&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "3bdb8770b95302872a4de8ba8908117494b545b2dd7f50137140b651fcc19127"
+      ]
+    },
+    {
+      "id": "protein-mutpred2",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Inferring+the+molecular+and+phenotypic+impact+of+amino+acid+variants+with+MutPred2%22&format=json&resultType=core&pageSize=3",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41467-020-19669-x&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "3bdb8770b95302872a4de8ba8908117494b545b2dd7f50137140b651fcc19127"
+      ]
+    },
+    {
+      "id": "imaging-stnet",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Integrating+spatial+gene+expression%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41551-020-0578-x&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
+      ]
+    },
+    {
+      "id": "drug-02866556f3",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22LIT-PCBA%22&format=json&resultType=core&pageSize=4",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1021%2Facs.jcim.0c00155&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "5acd6cce5f839c138395a4a4b54a77dac8633d7d807ddf7c4d9eee1bc01aebda",
+        "fcd774682a214c5388eada375469af2fd017c4485b1916371a97417c77977939"
+      ]
+    },
+    {
+      "id": "imaging-nuclick",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22NuClick%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1016%2Fj.media.2020.101771&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
+      ]
+    },
+    {
+      "id": "gen-akita",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Predicting+3D+genome+folding%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-020-0958-x&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "9714daad60892aa0fcc8867e36898e2fe9f48d5cdec25c3ec05ccf3b07ae7a2a"
+      ]
+    },
+    {
+      "id": "protein-thermonet",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Predicting+changes+in+protein+thermodynamic+stability+upon+point+mutation+with+deep+3D+convolutional+neural+networks%22&format=json&resultType=core&pageSize=3",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1371%2Fjournal.pcbi.1008291&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "3bdb8770b95302872a4de8ba8908117494b545b2dd7f50137140b651fcc19127"
+      ]
+    },
+    {
+      "id": "sc-scibet",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22SciBet+as+a+portable+and+fast+single+cell+type+identifier%22&format=json&resultType=core&pageSize=8",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41467-020-15523-2&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fd852ec9696774c95fcee500af1daee0aac74dc95ccf97805905212d7b020a0d",
+        "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d"
+      ]
+    },
+    {
+      "id": "sc-stereoscope",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Single-cell+and+spatial+transcriptomics+enables+probabilistic+inference+of+cell+type+topography%22&format=json&resultType=core&pageSize=8",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs42003-020-01247-y&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fd852ec9696774c95fcee500af1daee0aac74dc95ccf97805905212d7b020a0d",
+        "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d"
+      ]
+    },
+    {
+      "id": "sc-spark",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Statistical+analysis+of+spatial+expression+patterns+for+spatially+resolved+transcriptomic+studies%22&format=json&resultType=core&pageSize=8",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-019-0701-7&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fd852ec9696774c95fcee500af1daee0aac74dc95ccf97805905212d7b020a0d",
+        "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d"
+      ]
+    },
+    {
+      "id": "drug-1ec53f5d5a",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Target+identification+among+known+drugs+by+deep+learning+from+heterogeneous+networks%22&format=json&resultType=core&pageSize=4",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1039%2Fc9sc04336e&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "5acd6cce5f839c138395a4a4b54a77dac8633d7d807ddf7c4d9eee1bc01aebda",
+        "fcd774682a214c5388eada375469af2fd017c4485b1916371a97417c77977939"
+      ]
+    },
+    {
+      "id": "drug-5efeaafd27",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22TransformerCPI%22&format=json&resultType=core&pageSize=4",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1093%2Fbioinformatics%2Fbtaa524&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fcd774682a214c5388eada375469af2fd017c4485b1916371a97417c77977939",
+        "224c26da6606a447a37f53393f84d251d58641bec9bcf20e99dec0aa846c1490"
+      ]
+    },
+    {
+      "id": "drug-22dad884ee",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22GraphDelta%22&format=json&resultType=core&pageSize=4",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1021%2Facsomega.9b04162&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "5acd6cce5f839c138395a4a4b54a77dac8633d7d807ddf7c4d9eee1bc01aebda",
+        "fcd774682a214c5388eada375469af2fd017c4485b1916371a97417c77977939"
+      ]
+    },
+    {
+      "id": "sc-stlearn",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22stLearn+integrating+spatial+location%2C+tissue+morphology+and+gene+expression+to+find+cell+types%2C+cell-cell+interactions+and+spatial+trajectories+within+undissociated+tissues%22&format=json&resultType=core&pageSize=8",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1101%2F2020.05.31.125658&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fd852ec9696774c95fcee500af1daee0aac74dc95ccf97805905212d7b020a0d",
+        "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d"
+      ]
+    },
+    {
+      "id": "gen-aparent",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22A+deep+neural+network+for+predicting+and+engineering+alternative+polyadenylation%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1016%2Fj.cell.2019.04.046&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "9714daad60892aa0fcc8867e36898e2fe9f48d5cdec25c3ec05ccf3b07ae7a2a"
+      ]
+    },
+    {
+      "id": "gen-clair",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22A+multi-task+convolutional+deep+neural+network+for+variant+calling%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41467-019-09025-z&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "9714daad60892aa0fcc8867e36898e2fe9f48d5cdec25c3ec05ccf3b07ae7a2a"
+      ]
+    },
+    {
+      "id": "drug-2fb12252d6",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Accurate+and+transferable+multitask+prediction+of+chemical+properties+with+an+atoms-in-molecules+neural+network%22&format=json&resultType=core&pageSize=4",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1126%2Fsciadv.aav6490&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "5acd6cce5f839c138395a4a4b54a77dac8633d7d807ddf7c4d9eee1bc01aebda",
+        "fcd774682a214c5388eada375469af2fd017c4485b1916371a97417c77977939"
+      ]
+    },
+    {
+      "id": "imaging-caiman",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22CaImAn+an+open+source+tool%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.7554%2Felife.38173&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
+      ]
+    },
+    {
+      "id": "sc-palantir",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Characterization+of+cell+fate+probabilities+in+single-cell+data+with+Palantir%22&format=json&resultType=core&pageSize=8",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41587-019-0068-4&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fd852ec9696774c95fcee500af1daee0aac74dc95ccf97805905212d7b020a0d",
+        "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d"
+      ]
+    },
+    {
+      "id": "imaging-campanella",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Clinical-grade+computational+pathology%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41591-019-0508-1&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
+      ]
+    },
+    {
+      "id": "sc-seurat-integration",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Comprehensive+Integration+of+Single-Cell+Data%22&format=json&resultType=core&pageSize=8",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1016%2Fj.cell.2019.05.031&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fd852ec9696774c95fcee500af1daee0aac74dc95ccf97805905212d7b020a0d",
+        "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d"
+      ]
+    },
+    {
+      "id": "drug-aa399037a8",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Deep+learning+enables+rapid+identification+of+potent+DDR1+kinase+inhibitors%22&format=json&resultType=core&pageSize=4",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41587-019-0224-x&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fcd774682a214c5388eada375469af2fd017c4485b1916371a97417c77977939",
+        "224c26da6606a447a37f53393f84d251d58641bec9bcf20e99dec0aa846c1490"
+      ]
+    },
+    {
+      "id": "drug-71249c78dc",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22DeepAffinity%22&format=json&resultType=core&pageSize=4",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1093%2Fbioinformatics%2Fbtz111&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fcd774682a214c5388eada375469af2fd017c4485b1916371a97417c77977939",
+        "224c26da6606a447a37f53393f84d251d58641bec9bcf20e99dec0aa846c1490"
+      ]
+    },
+    {
+      "id": "drug-dca7a36f26",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22DeepCPI%22&format=json&resultType=core&pageSize=4",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1016%2Fj.gpb.2019.04.003&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fcd774682a214c5388eada375469af2fd017c4485b1916371a97417c77977939",
+        "224c26da6606a447a37f53393f84d251d58641bec9bcf20e99dec0aa846c1490"
+      ]
+    },
+    {
+      "id": "drug-d27f95a2df",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22DeepConv-DTI%22&format=json&resultType=core&pageSize=4",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1371%2Fjournal.pcbi.1007129&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fcd774682a214c5388eada375469af2fd017c4485b1916371a97417c77977939",
+        "224c26da6606a447a37f53393f84d251d58641bec9bcf20e99dec0aa846c1490"
+      ]
+    },
+    {
+      "id": "protein-deepddg",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22DeepDDG+Predicting+the+Stability+Change+of+Protein+Point+Mutations+Using+Neural+Networks%22&format=json&resultType=core&pageSize=3",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1021%2Facs.jcim.8b00697&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "3bdb8770b95302872a4de8ba8908117494b545b2dd7f50137140b651fcc19127"
+      ]
+    },
+    {
+      "id": "gen-deepribo",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22DeepRibo%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1093%2Fnar%2Fgkz061&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "9714daad60892aa0fcc8867e36898e2fe9f48d5cdec25c3ec05ccf3b07ae7a2a"
+      ]
+    },
+    {
+      "id": "gen-deepsignal",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22DeepSignal%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1093%2Fbioinformatics%2Fbtz276&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "9714daad60892aa0fcc8867e36898e2fe9f48d5cdec25c3ec05ccf3b07ae7a2a"
+      ]
+    },
+    {
+      "id": "gen-deepmod",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DeepMod+AND+TITLE%3Amodifications+sort_cited%3Ay&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41467-019-10168-2&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "9714daad60892aa0fcc8867e36898e2fe9f48d5cdec25c3ec05ccf3b07ae7a2a"
+      ]
+    },
+    {
+      "id": "drug-04bf5ec399",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22DrugComb%22&format=json&resultType=core&pageSize=4",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1093%2Fnar%2Fgkz337&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fcd774682a214c5388eada375469af2fd017c4485b1916371a97417c77977939",
+        "224c26da6606a447a37f53393f84d251d58641bec9bcf20e99dec0aa846c1490"
+      ]
+    },
+    {
+      "id": "sc-scanorama",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Efficient+integration+of+heterogeneous+single-cell+transcriptomes+using+Scanorama%22&format=json&resultType=core&pageSize=8",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41587-019-0113-3&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fd852ec9696774c95fcee500af1daee0aac74dc95ccf97805905212d7b020a0d",
+        "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d"
+      ]
+    },
+    {
+      "id": "protein-tape",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Evaluating+Protein+Transfer+Learning+with+TAPE%22&format=json&resultType=core&pageSize=3",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.48550%2Farxiv.1906.08230&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "3bdb8770b95302872a4de8ba8908117494b545b2dd7f50137140b651fcc19127"
+      ]
+    },
+    {
+      "id": "gen-factornet",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22FactorNet%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1016%2Fj.ymeth.2019.03.020&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "9714daad60892aa0fcc8867e36898e2fe9f48d5cdec25c3ec05ccf3b07ae7a2a"
+      ]
+    },
+    {
+      "id": "imaging-leap",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Fast+animal+pose+estimation%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-018-0234-5&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
+      ]
+    },
+    {
+      "id": "sc-harmony",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Fast%2C+sensitive+and+accurate+integration+of+single-cell+data+with+Harmony%22&format=json&resultType=core&pageSize=8",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-019-0619-0&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fd852ec9696774c95fcee500af1daee0aac74dc95ccf97805905212d7b020a0d",
+        "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d"
+      ]
+    },
+    {
+      "id": "protein-gemme",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22GEMME+a+simple+and+fast+global+epistatic+model+predicting+mutational+effects%22&format=json&resultType=core&pageSize=3",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1093%2Fmolbev%2Fmsz179&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "3bdb8770b95302872a4de8ba8908117494b545b2dd7f50137140b651fcc19127"
+      ]
+    },
+    {
+      "id": "drug-ab5eb9fa59",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22GuacaMol%22&format=json&resultType=core&pageSize=4",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1021%2Facs.jcim.8b00839&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fcd774682a214c5388eada375469af2fd017c4485b1916371a97417c77977939",
+        "224c26da6606a447a37f53393f84d251d58641bec9bcf20e99dec0aa846c1490"
+      ]
+    },
+    {
+      "id": "imaging-hovernet",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22HoVer-Net%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1016%2Fj.media.2019.101563&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
+      ]
+    },
+    {
+      "id": "gen-mrl",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22UTR+design+and+variant+effect+prediction%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41587-019-0164-5&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "9714daad60892aa0fcc8867e36898e2fe9f48d5cdec25c3ec05ccf3b07ae7a2a"
+      ]
+    },
+    {
+      "id": "protein-spot-1d",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Improving+prediction+of+protein+secondary+structure+backbone+angles+solvent+accessibility+and+contact+numbers+by+using+predicted+contact+maps+and+an+ensemble+of+recurrent+and+residual+convolutional+neural+networks%22&format=json&resultType=core&pageSize=3",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1093%2Fbioinformatics%2Fbty1006&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "3bdb8770b95302872a4de8ba8908117494b545b2dd7f50137140b651fcc19127"
+      ]
+    },
+    {
+      "id": "drug-8731fea3e1",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Learning+continuous+and+data-driven+molecular+descriptors+by+translating+equivalent+chemical+representations%22&format=json&resultType=core&pageSize=4",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1039%2Fc8sc04175j&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "5acd6cce5f839c138395a4a4b54a77dac8633d7d807ddf7c4d9eee1bc01aebda",
+        "fcd774682a214c5388eada375469af2fd017c4485b1916371a97417c77977939"
+      ]
+    },
+    {
+      "id": "gen-mmsplice",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22MMSplice%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1186%2Fs13059-019-1653-z&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "9714daad60892aa0fcc8867e36898e2fe9f48d5cdec25c3ec05ccf3b07ae7a2a"
+      ]
+    },
+    {
+      "id": "protein-seqvec",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Modeling+aspects+of+the+language+of+life+through+transfer-learning+protein+sequences%22&format=json&resultType=core&pageSize=3",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1186%2Fs12859-019-3220-8&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "3bdb8770b95302872a4de8ba8908117494b545b2dd7f50137140b651fcc19127"
+      ]
+    },
+    {
+      "id": "drug-761a2d97f0",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Molecular+transformer%3A+a+model+for+uncertainty-calibrated+chemical+reaction+prediction%22&format=json&resultType=core&pageSize=4",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1021%2Facscentsci.9b00576&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "5acd6cce5f839c138395a4a4b54a77dac8633d7d807ddf7c4d9eee1bc01aebda",
+        "fcd774682a214c5388eada375469af2fd017c4485b1916371a97417c77977939"
+      ]
+    },
+    {
+      "id": "protein-pipr",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Multifaceted+protein-protein+interaction+prediction+based+on+Siamese+residual+RCNN%22&format=json&resultType=core&pageSize=3",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1093%2Fbioinformatics%2Fbtz328&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "3bdb8770b95302872a4de8ba8908117494b545b2dd7f50137140b651fcc19127"
+      ]
+    },
+    {
+      "id": "drug-baa88041e5",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22NeoDTI%22&format=json&resultType=core&pageSize=4",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1093%2Fbioinformatics%2Fbty543&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fcd774682a214c5388eada375469af2fd017c4485b1916371a97417c77977939",
+        "224c26da6606a447a37f53393f84d251d58641bec9bcf20e99dec0aa846c1490"
+      ]
+    },
+    {
+      "id": "protein-netgo",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22NetGO+improving+large-scale+protein+function+prediction+with+massive+network+information%22&format=json&resultType=core&pageSize=3",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1093%2Fnar%2Fgkz388&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "3bdb8770b95302872a4de8ba8908117494b545b2dd7f50137140b651fcc19127"
+      ]
+    },
+    {
+      "id": "protein-netsurfp-2-0",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22NetSurfP-2.0+Improved+prediction+of+protein+structural+features+by+integrated+deep+learning%22&format=json&resultType=core&pageSize=3",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1002%2Fprot.25674&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "3bdb8770b95302872a4de8ba8908117494b545b2dd7f50137140b651fcc19127"
+      ]
+    },
+    {
+      "id": "drug-c36d38fe84",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22OnionNet%22&format=json&resultType=core&pageSize=4",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1021%2Facsomega.9b01997&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fcd774682a214c5388eada375469af2fd017c4485b1916371a97417c77977939",
+        "224c26da6606a447a37f53393f84d251d58641bec9bcf20e99dec0aa846c1490"
+      ]
+    },
+    {
+      "id": "sc-paga",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22PAGA+graph+abstraction+reconciles+clustering+with+trajectory+inference+through+a+topology+preserving+map+of+single+cells%22&format=json&resultType=core&pageSize=8",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1186%2Fs13059-019-1663-x&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fd852ec9696774c95fcee500af1daee0aac74dc95ccf97805905212d7b020a0d",
+        "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d"
+      ]
+    },
+    {
+      "id": "imaging-phasestain",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22PhaseStain%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41377-019-0129-y&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
+      ]
+    },
+    {
+      "id": "imaging-topaz",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Positive-unlabeled+convolutional+neural+networks%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-019-0575-8&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
+      ]
+    },
+    {
+      "id": "gen-spot-rna",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22RNA+secondary+structure+prediction+using+an+ensemble%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41467-019-13395-9&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "9714daad60892aa0fcc8867e36898e2fe9f48d5cdec25c3ec05ccf3b07ae7a2a"
+      ]
+    },
+    {
+      "id": "sc-singler",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Reference-based+analysis+of+lung+single-cell+sequencing+reveals+a+transitional+profibrotic+macrophage%22&format=json&resultType=core&pageSize=8",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41590-018-0276-y&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fd852ec9696774c95fcee500af1daee0aac74dc95ccf97805905212d7b020a0d",
+        "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d"
+      ]
+    },
+    {
+      "id": "imaging-cryolo",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22SPHIRE-crYOLO%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs42003-019-0437-z&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
+      ]
+    },
+    {
+      "id": "sc-liger",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Single-Cell+Multi-omic+Integration+Compares+and+Contrasts+Features+of+Brain+Cell+Identity%22&format=json&resultType=core&pageSize=8",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1016%2Fj.cell.2019.05.006&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fd852ec9696774c95fcee500af1daee0aac74dc95ccf97805905212d7b020a0d",
+        "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d"
+      ]
+    },
+    {
+      "id": "sc-dca",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Single-cell+RNA-seq+denoising+using+a+deep+count+autoencoder%22&format=json&resultType=core&pageSize=8",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41467-018-07931-2&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fd852ec9696774c95fcee500af1daee0aac74dc95ccf97805905212d7b020a0d",
+        "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d"
+      ]
+    },
+    {
+      "id": "sc-monocle-3",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22The+single-cell+transcriptional+landscape+of+mammalian+organogenesis%22&format=json&resultType=core&pageSize=8",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41586-019-0969-x&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fd852ec9696774c95fcee500af1daee0aac74dc95ccf97805905212d7b020a0d",
+        "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d"
+      ]
+    },
+    {
+      "id": "protein-unirep",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Unified+rational+protein+engineering+with+sequence-based+deep+representation+learning%22&format=json&resultType=core&pageSize=3",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-019-0598-1&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "3bdb8770b95302872a4de8ba8908117494b545b2dd7f50137140b651fcc19127"
+      ]
+    },
+    {
+      "id": "imaging-virtualstaining",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Virtual+histological+staining%22+AND+FIRST_PDATE%3A%5B2019-01-01+TO+2019-12-31%5D&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41551-019-0362-y&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
+      ]
+    },
+    {
+      "id": "sc-phate",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Visualizing+structure+and+transitions+in+high-dimensional+biological+data%22&format=json&resultType=core&pageSize=8",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41587-019-0336-3&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fd852ec9696774c95fcee500af1daee0aac74dc95ccf97805905212d7b020a0d",
+        "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d"
+      ]
+    },
+    {
+      "id": "drug-0266217e70",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22admetSAR+2.0%22&format=json&resultType=core&pageSize=4",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1093%2Fbioinformatics%2Fbty707&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fcd774682a214c5388eada375469af2fd017c4485b1916371a97417c77977939",
+        "224c26da6606a447a37f53393f84d251d58641bec9bcf20e99dec0aa846c1490"
+      ]
+    },
+    {
+      "id": "drug-6066e98659",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22DeepDR%22&format=json&resultType=core&pageSize=4",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1093%2Fbioinformatics%2Fbtz418&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fcd774682a214c5388eada375469af2fd017c4485b1916371a97417c77977939",
+        "224c26da6606a447a37f53393f84d251d58641bec9bcf20e99dec0aa846c1490"
+      ]
+    },
+    {
+      "id": "imaging-ilastik",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22ilastik%22+AND+FIRST_PDATE%3A%5B2019-01-01+TO+2019-12-31%5D&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-019-0582-9&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
+      ]
+    },
+    {
+      "id": "sc-scgen",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22scGen+predicts+single-cell+perturbation+responses%22&format=json&resultType=core&pageSize=8",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-019-0494-8&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fd852ec9696774c95fcee500af1daee0aac74dc95ccf97805905212d7b020a0d",
+        "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d"
+      ]
+    },
+    {
+      "id": "drug-f563a8bd0a",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22ADMETlab%22&format=json&resultType=core&pageSize=4",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1186%2Fs13321-018-0283-x&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fcd774682a214c5388eada375469af2fd017c4485b1916371a97417c77977939",
+        "224c26da6606a447a37f53393f84d251d58641bec9bcf20e99dec0aa846c1490"
+      ]
+    },
+    {
+      "id": "drug-4528125b45",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Automatic+chemical+design+using+a+data-driven+continuous+representation%22&format=json&resultType=core&pageSize=4",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1021%2Facscentsci.7b00572&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fcd774682a214c5388eada375469af2fd017c4485b1916371a97417c77977939",
+        "224c26da6606a447a37f53393f84d251d58641bec9bcf20e99dec0aa846c1490"
+      ]
+    },
+    {
+      "id": "imaging-cellprofiler3",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22CellProfiler+3.0%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1371%2Fjournal.pbio.2005970&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
+      ]
+    },
+    {
+      "id": "imaging-coudray",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Classification+and+mutation+prediction%22+AND+TITLE%3A%22lung+cancer%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41591-018-0177-5&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
+      ]
+    },
+    {
+      "id": "protein-deepsequence",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Deep+generative+models+of+genetic+variation+capture+the+effects+of+mutations%22&format=json&resultType=core&pageSize=3",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-018-0138-4&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "3bdb8770b95302872a4de8ba8908117494b545b2dd7f50137140b651fcc19127"
+      ]
+    },
+    {
+      "id": "drug-38531d7be9",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Deep+learning+improves+prediction+of+drug+drug+and+drug+food+interactions%22&format=json&resultType=core&pageSize=4",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1073%2Fpnas.1803294115&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fcd774682a214c5388eada375469af2fd017c4485b1916371a97417c77977939",
+        "224c26da6606a447a37f53393f84d251d58641bec9bcf20e99dec0aa846c1490"
+      ]
+    },
+    {
+      "id": "gen-expecto",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Deep+learning+sequence-based+ab+initio+prediction%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41588-018-0160-6&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "9714daad60892aa0fcc8867e36898e2fe9f48d5cdec25c3ec05ccf3b07ae7a2a"
+      ]
+    },
+    {
+      "id": "drug-8ca7243040",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22DeepDTA%22&format=json&resultType=core&pageSize=4",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1093%2Fbioinformatics%2Fbty593&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fcd774682a214c5388eada375469af2fd017c4485b1916371a97417c77977939",
+        "224c26da6606a447a37f53393f84d251d58641bec9bcf20e99dec0aa846c1490"
+      ]
+    },
+    {
+      "id": "protein-deepgo",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22DeepGO+predicting+protein+functions+from+sequence+and+interactions+using+a+deep+ontology-aware+classifier%22&format=json&resultType=core&pageSize=3",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1093%2Fbioinformatics%2Fbtx624&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "3bdb8770b95302872a4de8ba8908117494b545b2dd7f50137140b651fcc19127"
+      ]
+    },
+    {
+      "id": "drug-b729e65183",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22DeepSynergy%22&format=json&resultType=core&pageSize=4",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1093%2Fbioinformatics%2Fbtx806&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fcd774682a214c5388eada375469af2fd017c4485b1916371a97417c77977939",
+        "224c26da6606a447a37f53393f84d251d58641bec9bcf20e99dec0aa846c1490"
+      ]
+    },
+    {
+      "id": "drug-1a39e2093a",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Development+and+evaluation+of+a+deep+learning+model+for+protein-ligand+binding+affinity+prediction%22&format=json&resultType=core&pageSize=4",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1093%2Fbioinformatics%2Fbty374&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "5acd6cce5f839c138395a4a4b54a77dac8633d7d807ddf7c4d9eee1bc01aebda",
+        "fcd774682a214c5388eada375469af2fd017c4485b1916371a97417c77977939"
+      ]
+    },
+    {
+      "id": "protein-iupred2a",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22IUPred2A+context-dependent+prediction+of+protein+disorder+as+a+function+of+redox+state+and+protein+binding%22&format=json&resultType=core&pageSize=3",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1093%2Fnar%2Fgky384&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "3bdb8770b95302872a4de8ba8908117494b545b2dd7f50137140b651fcc19127"
+      ]
+    },
+    {
+      "id": "imaging-insilicolabeling",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22In+Silico+Labeling%22+AND+FIRST_PDATE%3A%5B2018-01-01+TO+2018-12-31%5D&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1016%2Fj.cell.2018.03.040&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
+      ]
+    },
+    {
+      "id": "imaging-lfads",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Inferring+single-trial+neural+population+dynamics%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-018-0109-9&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
+      ]
+    },
+    {
+      "id": "imaging-labelfree",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Label-free+prediction+of+three-dimensional+fluorescence+images%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-018-0111-2&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
+      ]
+    },
+    {
+      "id": "drug-0472451e24",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Large-scale+comparison+of+machine+learning+methods+for+drug+target+prediction+on+ChEMBL%22&format=json&resultType=core&pageSize=4",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1039%2Fc8sc00148k&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "5acd6cce5f839c138395a4a4b54a77dac8633d7d807ddf7c4d9eee1bc01aebda",
+        "fcd774682a214c5388eada375469af2fd017c4485b1916371a97417c77977939"
+      ]
+    },
+    {
+      "id": "gen-outrider",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22OUTRIDER%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1016%2Fj.ajhg.2018.10.025&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "9714daad60892aa0fcc8867e36898e2fe9f48d5cdec25c3ec05ccf3b07ae7a2a"
+      ]
+    },
+    {
+      "id": "drug-45f4d4f671",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22PotentialNet%22&format=json&resultType=core&pageSize=4",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1021%2Facscentsci.8b00507&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fcd774682a214c5388eada375469af2fd017c4485b1916371a97417c77977939",
+        "224c26da6606a447a37f53393f84d251d58641bec9bcf20e99dec0aa846c1490"
+      ]
+    },
+    {
+      "id": "gen-ideep",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Predicting+RNA-protein+binding+sites%22+sort_cited%3Ay&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1093%2Fbioinformatics%2Fbty364&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "9714daad60892aa0fcc8867e36898e2fe9f48d5cdec25c3ec05ccf3b07ae7a2a"
+      ]
+    },
+    {
+      "id": "gen-primateai",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Predicting+the+clinical+impact+of+human+mutation%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41588-018-0167-z&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "9714daad60892aa0fcc8867e36898e2fe9f48d5cdec25c3ec05ccf3b07ae7a2a"
+      ]
+    },
+    {
+      "id": "gen-ideeps",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Prediction+of+RNA-protein+sequence+and+structure+binding+preferences%22+sort_cited%3Ay&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1186%2Fs12864-018-4889-1&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "9714daad60892aa0fcc8867e36898e2fe9f48d5cdec25c3ec05ccf3b07ae7a2a"
+      ]
+    },
+    {
+      "id": "sc-magic",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Recovering+Gene+Interactions+from+Single-Cell+Data+Using+Data+Diffusion%22&format=json&resultType=core&pageSize=8",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1016%2Fj.cell.2018.05.061&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fd852ec9696774c95fcee500af1daee0aac74dc95ccf97805905212d7b020a0d",
+        "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d"
+      ]
+    },
+    {
+      "id": "sc-saver",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22SAVER+gene+expression+recovery+for+single-cell+RNA+sequencing%22&format=json&resultType=core&pageSize=8",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-018-0033-z&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fd852ec9696774c95fcee500af1daee0aac74dc95ccf97805905212d7b020a0d",
+        "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d"
+      ]
+    },
+    {
+      "id": "gen-basenji",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Sequential+regulatory+activity+prediction%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1101%2Fgr.227819.117&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "9714daad60892aa0fcc8867e36898e2fe9f48d5cdec25c3ec05ccf3b07ae7a2a"
+      ]
+    },
+    {
+      "id": "sc-slingshot",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Slingshot+cell+lineage+and+pseudotime+inference+for+single-cell+transcriptomics%22&format=json&resultType=core&pageSize=8",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1186%2Fs12864-018-4772-0&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fd852ec9696774c95fcee500af1daee0aac74dc95ccf97805905212d7b020a0d",
+        "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d"
+      ]
+    },
+    {
+      "id": "sc-spatialde",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22SpatialDE+identification+of+spatially+variable+genes%22&format=json&resultType=core&pageSize=8",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fnmeth.4636&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fd852ec9696774c95fcee500af1daee0aac74dc95ccf97805905212d7b020a0d",
+        "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d"
+      ]
+    },
+    {
+      "id": "sc-scmap",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22scmap+projection+of+single-cell+RNA-seq+data+across+data+sets%22&format=json&resultType=core&pageSize=8",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fnmeth.4644&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fd852ec9696774c95fcee500af1daee0aac74dc95ccf97805905212d7b020a0d",
+        "5574fae7f19ae201da9844aa28509d840de0c22c4a4c061d24aa346a9742771d"
+      ]
+    },
+    {
+      "id": "drug-446e5fc33b",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22A+network+integration+approach+for+drug-target+interaction+prediction+and+computational+drug+repositioning+from+heterogeneous+information%22&format=json&resultType=core&pageSize=4",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41467-017-00680-8&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "5acd6cce5f839c138395a4a4b54a77dac8633d7d807ddf7c4d9eee1bc01aebda",
+        "fcd774682a214c5388eada375469af2fd017c4485b1916371a97417c77977939"
+      ]
+    },
+    {
+      "id": "gen-mpra-dragonn",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Deep+learning+of+the+regulatory+grammar%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1101%2Fgr.224964.117&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "9714daad60892aa0fcc8867e36898e2fe9f48d5cdec25c3ec05ccf3b07ae7a2a"
+      ]
+    },
+    {
+      "id": "gen-deepcpg",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22DeepCpG%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1186%2Fs13059-017-1189-z&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "9714daad60892aa0fcc8867e36898e2fe9f48d5cdec25c3ec05ccf3b07ae7a2a"
+      ]
+    },
+    {
+      "id": "protein-deeploc",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22DeepLoc+prediction+of+protein+subcellular+localization+using+deep+learning%22&format=json&resultType=core&pageSize=3",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1093%2Fbioinformatics%2Fbtx431&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "3bdb8770b95302872a4de8ba8908117494b545b2dd7f50137140b651fcc19127"
+      ]
+    },
+    {
+      "id": "drug-6f1408758a",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22ExCAPE-DB%22&format=json&resultType=core&pageSize=4",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1186%2Fs13321-017-0203-5&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "5acd6cce5f839c138395a4a4b54a77dac8633d7d807ddf7c4d9eee1bc01aebda",
+        "fcd774682a214c5388eada375469af2fd017c4485b1916371a97417c77977939"
+      ]
+    },
+    {
+      "id": "drug-501b0db826",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22SwissADME%3A+a+free+web+tool%22&format=json&resultType=core&pageSize=4",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fsrep42717&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "5acd6cce5f839c138395a4a4b54a77dac8633d7d807ddf7c4d9eee1bc01aebda",
+        "fcd774682a214c5388eada375469af2fd017c4485b1916371a97417c77977939"
+      ]
+    },
+    {
+      "id": "imaging-cryosparc",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22cryoSPARC%3A+algorithms%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fnmeth.4169&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
+      ]
+    },
+    {
+      "id": "gen-basset",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3ABasset+AND+TITLE%3Alearning+sort_cited%3Ay&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1101%2Fgr.200535.115&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "9714daad60892aa0fcc8867e36898e2fe9f48d5cdec25c3ec05ccf3b07ae7a2a"
+      ]
+    },
+    {
+      "id": "imaging-cellpainting",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Cell+Painting%2C+a+high-content+image-based+assay%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fnprot.2016.105&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
+      ]
+    },
+    {
+      "id": "gen-danq",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22DanQ%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1093%2Fnar%2Fgkw226&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "9714daad60892aa0fcc8867e36898e2fe9f48d5cdec25c3ec05ccf3b07ae7a2a"
+      ]
+    },
+    {
+      "id": "imaging-deepcell",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Deep+learning+automates+the+quantitative+analysis%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1371%2Fjournal.pcbi.1005177&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
+      ]
+    },
+    {
+      "id": "gen-deepchrome",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22DeepChrome%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1093%2Fbioinformatics%2Fbtw427&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "9714daad60892aa0fcc8867e36898e2fe9f48d5cdec25c3ec05ccf3b07ae7a2a"
+      ]
+    },
+    {
+      "id": "imaging-deeppicker",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22DeepPicker%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1016%2Fj.jsb.2016.07.006&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
+      ]
+    },
+    {
+      "id": "drug-cedc21713f",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Molecular+graph+convolutions%22&format=json&resultType=core&pageSize=4",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1007%2Fs10822-016-9938-8&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fcd774682a214c5388eada375469af2fd017c4485b1916371a97417c77977939",
+        "224c26da6606a447a37f53393f84d251d58641bec9bcf20e99dec0aa846c1490"
+      ]
+    },
+    {
+      "id": "gen-revel",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3AREVEL+AND+TITLE%3Arare+sort_cited%3Ay&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1016%2Fj.ajhg.2016.08.016&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "9714daad60892aa0fcc8867e36898e2fe9f48d5cdec25c3ec05ccf3b07ae7a2a"
+      ]
+    },
+    {
+      "id": "imaging-suite2p",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Suite2p%3A+beyond%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1101%2F061507&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
+      ]
+    },
+    {
+      "id": "drug-2f7300c098",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Deep+learning+for+drug-induced+liver+injury%22&format=json&resultType=core&pageSize=4",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1021%2Facs.jcim.5b00238&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "5acd6cce5f839c138395a4a4b54a77dac8633d7d807ddf7c4d9eee1bc01aebda",
+        "fcd774682a214c5388eada375469af2fd017c4485b1916371a97417c77977939"
+      ]
+    },
+    {
+      "id": "imaging-moseq",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Mapping+sub-second+structure+in+mouse+behavior%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1016%2Fj.neuron.2015.11.031&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
+      ]
+    },
+    {
+      "id": "gen-deepbind",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Predicting+the+sequence+specificities%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fnbt.3300&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "9714daad60892aa0fcc8867e36898e2fe9f48d5cdec25c3ec05ccf3b07ae7a2a"
+      ]
+    },
+    {
+      "id": "drug-3ac634d3bb",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22pkCSM%22&format=json&resultType=core&pageSize=4",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1021%2Facs.jmedchem.5b00104&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "fcd774682a214c5388eada375469af2fd017c4485b1916371a97417c77977939",
+        "224c26da6606a447a37f53393f84d251d58641bec9bcf20e99dec0aa846c1490"
+      ]
+    },
+    {
+      "id": "gen-cadd",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22A+general+framework+for+estimating+the+relative+pathogenicity%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fng.2892&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "9714daad60892aa0fcc8867e36898e2fe9f48d5cdec25c3ec05ccf3b07ae7a2a"
+      ]
+    },
+    {
+      "id": "gen-rnafold-learning",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3ACONTRAfold+sort_cited%3Ay&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1093%2Fbioinformatics%2Fbtl246&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "9714daad60892aa0fcc8867e36898e2fe9f48d5cdec25c3ec05ccf3b07ae7a2a"
+      ]
+    },
+    {
+      "id": "imaging-cellprofiler",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22CellProfiler%3A+image+analysis+software%22&format=json&resultType=core&pageSize=5",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1186%2Fgb-2006-7-10-r100&format=json&resultType=core&pageSize=3",
+      "reason": "以原始快照中精确 DOI 匹配替换模糊标题检索定位；不改变论文身份、引用数或科学结论。",
+      "sourceSnapshotHashes": [
+        "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
+      ]
+    }
+  ]
+}

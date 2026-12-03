@@ -1,0 +1,2153 @@
+{
+  "schemaVersion": "1.0",
+  "asOf": "2026-12-03",
+  "publicationReady": true,
+  "revision": "第一轮 · 复核进行中 · 回执截至 00:25:48 UTC",
+  "snapshotAt": "2026-12-03T00:25:48+00:00",
+  "reviewStatus": "in-progress",
+  "auditProvenance": {
+    "unitsSnapshotSha256": "188393bf5164247c1273b8babd89c3f17c5c2d6d710a6bfe074159725d35d76e",
+    "summarySnapshotSha256": "02fe793682ddee541631f9e04f77047b5585f23803ac27f5199e8e2d7de91a30",
+    "generatedAt": "2026-12-03T00:25:48+00:00"
+  },
+  "summary": "这是一份复核进行中的阶段快照：记录截至本次快照收到的模型稿、来源追溯结果和已做的编辑修订，不代表全站复核完成。",
+  "model": "gpt-6.2-sol-healthcare",
+  "reasoningEffort": "max",
+  "notice": "模型辅助证据复核不是医学认证、监管认可，也不能替代专业医疗判断。",
+  "coverage": [
+    {
+      "id": "aibio-core",
+      "site": "AI × Bio",
+      "url": "https://alexbiotech.github.io/ai-bio-atlas/",
+      "scope": "主资料",
+      "total": 349,
+      "received": 10,
+      "completed": 2,
+      "sourceChecked": 2,
+      "sourceGap": 8,
+      "editorBoundReceived": 0,
+      "editorBoundUnitIds": [],
+      "notReceived": 339,
+      "unit": "文献或资源记录",
+      "corpus": {
+        "total": 349,
+        "unit": "项文献与资源"
+      },
+      "note": "此行对应首轮提交版本。已完成的编辑修订另列；科学改文再审尚在进行。",
+      "queueEvidence": [
+        {
+          "name": "queues/aibio.jsonl",
+          "sha256": "2d8e66d92b60f981d6d53669636190522469c55e22696cef5bc267ff972382a7",
+          "manifestSha256": "c00ace417b4ce85f349750ca6dc28f988fbad71b1d2b812c4153f1331b038682"
+        }
+      ],
+      "receivedUnitIds": [
+        "aibio:drug-10d3e3c6b7",
+        "aibio:drug-ada4454810",
+        "aibio:gen-borzoi",
+        "aibio:gen-nucleotide-transformer",
+        "aibio:gen-rhofold",
+        "aibio:imaging-conch",
+        "aibio:imaging-gigapath",
+        "aibio:protein-alphafold-3",
+        "aibio:protein-bioemu",
+        "aibio:sc-vcc2026"
+      ],
+      "completedUnitIds": [
+        "aibio:gen-nucleotide-transformer",
+        "aibio:sc-vcc2026"
+      ],
+      "derivedUnitEvidence": [
+        {
+          "unitId": "aibio:sc-vcc2026",
+          "unitSha256": "f5a3bd6ab8e04c6e9fa4b3a882189284de31ce69aa64576019cc93e90d360835",
+          "responseIdSha256": "52da5c2219f8497298c59001e4deb3a390392eee07760411b7c201f52d132474",
+          "reviewReceived": true,
+          "editorConfirmedUnitBinding": false,
+          "originalReturnedUnitSha256": "",
+          "manualBindingNote": "",
+          "sourceProvenanceChecked": true
+        },
+        {
+          "unitId": "aibio:gen-nucleotide-transformer",
+          "unitSha256": "fadb0bd908c87cf647fe1acb99251ae5a6d208329235bef01448a27c37373041",
+          "responseIdSha256": "52da5c2219f8497298c59001e4deb3a390392eee07760411b7c201f52d132474",
+          "reviewReceived": true,
+          "editorConfirmedUnitBinding": false,
+          "originalReturnedUnitSha256": "",
+          "manualBindingNote": "",
+          "sourceProvenanceChecked": true
+        },
+        {
+          "unitId": "aibio:gen-borzoi",
+          "unitSha256": "00f65b1e9281d017adf2d9c8a7ca294564a9a0a09cfb45e3722e87ff4ebe268f",
+          "responseIdSha256": "52da5c2219f8497298c59001e4deb3a390392eee07760411b7c201f52d132474",
+          "reviewReceived": true,
+          "editorConfirmedUnitBinding": false,
+          "originalReturnedUnitSha256": "",
+          "manualBindingNote": "",
+          "sourceProvenanceChecked": false
+        },
+        {
+          "unitId": "aibio:protein-bioemu",
+          "unitSha256": "0032513b8cec4efdc96e0a7e531f26eab65bbc2e806c85fef4256ec7c17095af",
+          "responseIdSha256": "52da5c2219f8497298c59001e4deb3a390392eee07760411b7c201f52d132474",
+          "reviewReceived": true,
+          "editorConfirmedUnitBinding": false,
+          "originalReturnedUnitSha256": "",
+          "manualBindingNote": "",
+          "sourceProvenanceChecked": false
+        },
+        {
+          "unitId": "aibio:imaging-conch",
+          "unitSha256": "f6bc005ea357a897dbdcf588bdeeca6cee4290ddead856c414cda9fc77114a28",
+          "responseIdSha256": "52da5c2219f8497298c59001e4deb3a390392eee07760411b7c201f52d132474",
+          "reviewReceived": true,
+          "editorConfirmedUnitBinding": false,
+          "originalReturnedUnitSha256": "",
+          "manualBindingNote": "",
+          "sourceProvenanceChecked": false
+        },
+        {
+          "unitId": "aibio:imaging-gigapath",
+          "unitSha256": "4a75458195593729688d2cb2aad7075a9458087b4b28a87b48fb12bcd8f7208c",
+          "responseIdSha256": "52da5c2219f8497298c59001e4deb3a390392eee07760411b7c201f52d132474",
+          "reviewReceived": true,
+          "editorConfirmedUnitBinding": false,
+          "originalReturnedUnitSha256": "",
+          "manualBindingNote": "",
+          "sourceProvenanceChecked": false
+        },
+        {
+          "unitId": "aibio:gen-rhofold",
+          "unitSha256": "e6410c349b943618b0dd809512ad63aace344b9cdf827797038ad541f88c3242",
+          "responseIdSha256": "52da5c2219f8497298c59001e4deb3a390392eee07760411b7c201f52d132474",
+          "reviewReceived": true,
+          "editorConfirmedUnitBinding": false,
+          "originalReturnedUnitSha256": "",
+          "manualBindingNote": "",
+          "sourceProvenanceChecked": false
+        },
+        {
+          "unitId": "aibio:protein-alphafold-3",
+          "unitSha256": "713e3ba60b0daf02a1564788d59b132677c4a6370688e58ece147c82a87b0c89",
+          "responseIdSha256": "52da5c2219f8497298c59001e4deb3a390392eee07760411b7c201f52d132474",
+          "reviewReceived": true,
+          "editorConfirmedUnitBinding": false,
+          "originalReturnedUnitSha256": "",
+          "manualBindingNote": "",
+          "sourceProvenanceChecked": false
+        },
+        {
+          "unitId": "aibio:drug-10d3e3c6b7",
+          "unitSha256": "8279121923fbcdc17c4a68a53fab62cd05cfd84176a1339790c76f55f876c769",
+          "responseIdSha256": "52da5c2219f8497298c59001e4deb3a390392eee07760411b7c201f52d132474",
+          "reviewReceived": true,
+          "editorConfirmedUnitBinding": false,
+          "originalReturnedUnitSha256": "",
+          "manualBindingNote": "",
+          "sourceProvenanceChecked": false
+        },
+        {
+          "unitId": "aibio:drug-ada4454810",
+          "unitSha256": "9dbc84a9dd16a1392e5e0e9e6b6fea70457c72b209ad4bc9d9ca2772cd5847f7",
+          "responseIdSha256": "52da5c2219f8497298c59001e4deb3a390392eee07760411b7c201f52d132474",
+          "reviewReceived": true,
+          "editorConfirmedUnitBinding": false,
+          "originalReturnedUnitSha256": "",
+          "manualBindingNote": "",
+          "sourceProvenanceChecked": false
+        }
+      ],
+      "excludedReviewUnitCount": 0,
+      "validatedResponseCount": 1,
+      "excludedAttemptCount": 0,
+      "receiptEvidence": [
+        {
+          "responseIdSha256": "52da5c2219f8497298c59001e4deb3a390392eee07760411b7c201f52d132474",
+          "unitIds": [
+            "aibio:gen-nucleotide-transformer",
+            "aibio:sc-vcc2026"
+          ],
+          "model": "gpt-6.2-sol-healthcare",
+          "effort": "max"
+        }
+      ]
+    },
+    {
+      "id": "cgt-core",
+      "site": "CGT",
+      "url": "https://alexbiotech.github.io/cgt-atlas/",
+      "scope": "疗法与适应证资料",
+      "total": 421,
+      "received": 10,
+      "completed": 8,
+      "sourceChecked": 8,
+      "sourceGap": 2,
+      "editorBoundReceived": 0,
+      "editorBoundUnitIds": [],
+      "notReceived": 411,
+      "unit": "疗法—适应证资料卡",
+      "corpus": {
+        "total": 421,
+        "unit": "张资料卡"
+      },
+      "note": "含不同证据阶段、失败或停止记录；不代表421项获批产品。",
+      "queueEvidence": [
+        {
+          "name": "queues/cgt.jsonl",
+          "sha256": "fe4caad9db1baec5497cc95db1ab9be6a8fac775b185a97e11f49df44a8b180d",
+          "manifestSha256": "1ef1711d70a8f68f32222d2909f130124cd9145f08abd3d93bd36a7eb3333515"
+        }
+      ],
+      "receivedUnitIds": [
+        "cgt:neuro-approved-vyjuvek",
+        "cgt:neuro-approved-zevaskyn",
+        "cgt:neuro-preclin-skin-edit-0",
+        "cgt:systemic-beqvez",
+        "cgt:systemic-casgevy",
+        "cgt:systemic-cs-101",
+        "cgt:systemic-hemgenix",
+        "cgt:systemic-lyfgenia",
+        "cgt:systemic-omisirge",
+        "cgt:systemic-pre-hesc-cardiomyocyte-primate"
+      ],
+      "completedUnitIds": [
+        "cgt:neuro-approved-zevaskyn",
+        "cgt:neuro-preclin-skin-edit-0",
+        "cgt:systemic-beqvez",
+        "cgt:systemic-casgevy",
+        "cgt:systemic-cs-101",
+        "cgt:systemic-hemgenix",
+        "cgt:systemic-omisirge",
+        "cgt:systemic-pre-hesc-cardiomyocyte-primate"
+      ],
+      "derivedUnitEvidence": [
+        {
+          "unitId": "cgt:systemic-pre-hesc-cardiomyocyte-primate",
+          "unitSha256": "70f73987aa8a24621ab5d2836ef04f7fc106461290b577d9af28eadde91ba21b",
+          "responseIdSha256": "3d09cee3595ae9c865bc02123b3b6dafa06f8000b2ed49cd00cbb960b2521df7",
+          "reviewReceived": true,
+          "editorConfirmedUnitBinding": false,
+          "originalReturnedUnitSha256": "",
+          "manualBindingNote": "",
+          "sourceProvenanceChecked": true
+        },
+        {
+          "unitId": "cgt:neuro-preclin-skin-edit-0",
+          "unitSha256": "2be929d365a621f79c2181c09c002bcf3ebcb6f495cdc6626b4ccdb94b50bfbd",
+          "responseIdSha256": "3d09cee3595ae9c865bc02123b3b6dafa06f8000b2ed49cd00cbb960b2521df7",
+          "reviewReceived": true,
+          "editorConfirmedUnitBinding": false,
+          "originalReturnedUnitSha256": "",
+          "manualBindingNote": "",
+          "sourceProvenanceChecked": true
+        },
+        {
+          "unitId": "cgt:neuro-approved-vyjuvek",
+          "unitSha256": "6c87855e2d4d8646227839d62aa9a6d142b61d1b7c534730942f8ce0a010f9a9",
+          "responseIdSha256": "3d09cee3595ae9c865bc02123b3b6dafa06f8000b2ed49cd00cbb960b2521df7",
+          "reviewReceived": true,
+          "editorConfirmedUnitBinding": false,
+          "originalReturnedUnitSha256": "",
+          "manualBindingNote": "",
+          "sourceProvenanceChecked": false
+        },
+        {
+          "unitId": "cgt:neuro-approved-zevaskyn",
+          "unitSha256": "9c28718700102929470a3508a31c761a866ad1e17b3f3ee8945e3529ad2c5a9a",
+          "responseIdSha256": "3d09cee3595ae9c865bc02123b3b6dafa06f8000b2ed49cd00cbb960b2521df7",
+          "reviewReceived": true,
+          "editorConfirmedUnitBinding": false,
+          "originalReturnedUnitSha256": "",
+          "manualBindingNote": "",
+          "sourceProvenanceChecked": true
+        },
+        {
+          "unitId": "cgt:systemic-beqvez",
+          "unitSha256": "79b9e3cd81499bfbac5125957c149b019641765705c1ef4f54bf88dc0fe4b25c",
+          "responseIdSha256": "3d09cee3595ae9c865bc02123b3b6dafa06f8000b2ed49cd00cbb960b2521df7",
+          "reviewReceived": true,
+          "editorConfirmedUnitBinding": false,
+          "originalReturnedUnitSha256": "",
+          "manualBindingNote": "",
+          "sourceProvenanceChecked": true
+        },
+        {
+          "unitId": "cgt:systemic-casgevy",
+          "unitSha256": "f5624070374b5d6befd9009b5f47f9710cd1844b8a39c3a5121bd1f5e192dcea",
+          "responseIdSha256": "3d09cee3595ae9c865bc02123b3b6dafa06f8000b2ed49cd00cbb960b2521df7",
+          "reviewReceived": true,
+          "editorConfirmedUnitBinding": false,
+          "originalReturnedUnitSha256": "",
+          "manualBindingNote": "",
+          "sourceProvenanceChecked": true
+        },
+        {
+          "unitId": "cgt:systemic-cs-101",
+          "unitSha256": "09925b062525fd21fdcd5f998de2c114501fdf513b1e62337ff86cb587867688",
+          "responseIdSha256": "3d09cee3595ae9c865bc02123b3b6dafa06f8000b2ed49cd00cbb960b2521df7",
+          "reviewReceived": true,
+          "editorConfirmedUnitBinding": false,
+          "originalReturnedUnitSha256": "",
+          "manualBindingNote": "",
+          "sourceProvenanceChecked": true
+        },
+        {
+          "unitId": "cgt:systemic-hemgenix",
+          "unitSha256": "bdcba952f33e023694eb0383134b1ba5cc2c8191fd1c3a7e6412d46af4a39d16",
+          "responseIdSha256": "3d09cee3595ae9c865bc02123b3b6dafa06f8000b2ed49cd00cbb960b2521df7",
+          "reviewReceived": true,
+          "editorConfirmedUnitBinding": false,
+          "originalReturnedUnitSha256": "",
+          "manualBindingNote": "",
+          "sourceProvenanceChecked": true
+        },
+        {
+          "unitId": "cgt:systemic-lyfgenia",
+          "unitSha256": "84bd3d93e91656d9d6e47c18d8513fd69179942c40b8fea112f4b06baeaf935c",
+          "responseIdSha256": "3d09cee3595ae9c865bc02123b3b6dafa06f8000b2ed49cd00cbb960b2521df7",
+          "reviewReceived": true,
+          "editorConfirmedUnitBinding": false,
+          "originalReturnedUnitSha256": "",
+          "manualBindingNote": "",
+          "sourceProvenanceChecked": false
+        },
+        {
+          "unitId": "cgt:systemic-omisirge",
+          "unitSha256": "b3cd230edfdad3018bb137b661e56952bb0b59d1410e49e95b41d5d5d0a5e687",
+          "responseIdSha256": "3d09cee3595ae9c865bc02123b3b6dafa06f8000b2ed49cd00cbb960b2521df7",
+          "reviewReceived": true,
+          "editorConfirmedUnitBinding": false,
+          "originalReturnedUnitSha256": "",
+          "manualBindingNote": "",
+          "sourceProvenanceChecked": true
+        }
+      ],
+      "excludedReviewUnitCount": 0,
+      "validatedResponseCount": 1,
+      "excludedAttemptCount": 0,
+      "receiptEvidence": [
+        {
+          "responseIdSha256": "3d09cee3595ae9c865bc02123b3b6dafa06f8000b2ed49cd00cbb960b2521df7",
+          "unitIds": [
+            "cgt:neuro-approved-zevaskyn",
+            "cgt:neuro-preclin-skin-edit-0",
+            "cgt:systemic-beqvez",
+            "cgt:systemic-casgevy",
+            "cgt:systemic-cs-101",
+            "cgt:systemic-hemgenix",
+            "cgt:systemic-omisirge",
+            "cgt:systemic-pre-hesc-cardiomyocyte-primate"
+          ],
+          "model": "gpt-6.2-sol-healthcare",
+          "effort": "max"
+        }
+      ]
+    },
+    {
+      "id": "biomed-core",
+      "site": "生物医药研发图谱",
+      "url": "https://alexbiotech.github.io/biomedicine-rd-landscape/",
+      "scope": "机制、平台与疗法路线",
+      "total": 97,
+      "received": 0,
+      "completed": 0,
+      "sourceChecked": 0,
+      "sourceGap": 0,
+      "editorBoundReceived": 0,
+      "editorBoundUnitIds": [],
+      "notReceived": 97,
+      "unit": "机制或研发路线节点",
+      "corpus": {
+        "total": 97,
+        "unit": "个图谱节点"
+      },
+      "note": "截至本快照的20项未完成API草稿不计收到，也不因曾发起请求而计完成。",
+      "queueEvidence": [
+        {
+          "name": "bg-biomed-final/public-input.jsonl",
+          "sha256": "6dbd6149506165e319a000848a6ac51c0e1eb0d039a7e0e1d38f4090831d086f",
+          "manifestSha256": "f68d89ebeb3e8f739ddcae9a39c23f05b4eb25f6d4257cdab5e12c91b814aacd"
+        }
+      ],
+      "receivedUnitIds": [],
+      "completedUnitIds": [],
+      "derivedUnitEvidence": [],
+      "excludedReviewUnitCount": 20,
+      "validatedResponseCount": 0,
+      "excludedAttemptCount": 0,
+      "receiptEvidence": []
+    },
+    {
+      "id": "aibio-explanations",
+      "site": "AI × Bio",
+      "url": "https://alexbiotech.github.io/ai-bio-atlas/",
+      "scope": "流程与研究问题说明",
+      "total": 32,
+      "received": 0,
+      "completed": 0,
+      "sourceChecked": 0,
+      "sourceGap": 0,
+      "editorBoundReceived": 0,
+      "editorBoundUnitIds": [],
+      "notReceived": 32,
+      "unit": "说明或规则单元",
+      "corpus": {
+        "total": 32,
+        "unit": "组说明与规则"
+      },
+      "note": "覆盖机制说明、生成规则与代表性输出；不涵盖所有未来输入或研究组合。",
+      "queueEvidence": [
+        {
+          "name": "bg-aibio-explanations/public-input.jsonl",
+          "sha256": "19d1432dfd32bdbffd6ccc5f7a3468e8b4df9d8f4dd9b161289b7e42c1abf238",
+          "manifestSha256": "584279d045ad1fd7b97c50fc0e396c66623002a9aacba9fd87f56d3fe52d32d0"
+        }
+      ],
+      "receivedUnitIds": [],
+      "completedUnitIds": [],
+      "derivedUnitEvidence": [],
+      "excludedReviewUnitCount": 0,
+      "validatedResponseCount": 0,
+      "excludedAttemptCount": 0,
+      "receiptEvidence": []
+    },
+    {
+      "id": "cgt-explanations",
+      "site": "CGT",
+      "url": "https://alexbiotech.github.io/cgt-atlas/",
+      "scope": "机制与研究问题说明",
+      "total": 21,
+      "received": 9,
+      "completed": 7,
+      "sourceChecked": 7,
+      "sourceGap": 3,
+      "editorBoundReceived": 1,
+      "editorBoundUnitIds": [
+        "cgt-explain:mechanism-tcr-t"
+      ],
+      "notReceived": 11,
+      "unit": "机制说明或代表性输出",
+      "corpus": {
+        "total": 21,
+        "unit": "组说明与输出"
+      },
+      "note": "机制说明15组、代表性脑暴输出6组。TCR-T的哈希回显错误由编辑单例关联，单列显示。",
+      "queueEvidence": [
+        {
+          "name": "bg-cgt-explanations/public-input.jsonl",
+          "sha256": "95cc967162858612ea40caef12bcb0aeef4a9eeb85adcc3f5a928f892382e505",
+          "manifestSha256": "1e728dd4f203226e990bd4db15dd9fd54fc899efa4eb0f03997535d073310faf"
+        }
+      ],
+      "receivedUnitIds": [
+        "cgt-explain:mechanism-car-t",
+        "cgt-explain:mechanism-cell-replacement",
+        "cgt-explain:mechanism-gene-editing",
+        "cgt-explain:mechanism-hsc-gene",
+        "cgt-explain:mechanism-in-vivo-gene",
+        "cgt-explain:mechanism-msc",
+        "cgt-explain:mechanism-nk",
+        "cgt-explain:mechanism-til",
+        "cgt-explain:mechanism-treg"
+      ],
+      "completedUnitIds": [
+        "cgt-explain:mechanism-cell-replacement",
+        "cgt-explain:mechanism-gene-editing",
+        "cgt-explain:mechanism-in-vivo-gene",
+        "cgt-explain:mechanism-nk",
+        "cgt-explain:mechanism-tcr-t",
+        "cgt-explain:mechanism-til",
+        "cgt-explain:mechanism-treg"
+      ],
+      "derivedUnitEvidence": [
+        {
+          "unitId": "cgt-explain:mechanism-car-t",
+          "unitSha256": "98c8958200ee2bb905e78f6f9b2555a509c9499d7ef6316e2af8520ba89496ae",
+          "responseIdSha256": "d1e6ad601ef582143e1ed095778ba885182cca2da676d16d1bb2aa5a97bb2382",
+          "reviewReceived": true,
+          "editorConfirmedUnitBinding": false,
+          "originalReturnedUnitSha256": "",
+          "manualBindingNote": "",
+          "sourceProvenanceChecked": false
+        },
+        {
+          "unitId": "cgt-explain:mechanism-tcr-t",
+          "unitSha256": "6443e26a046e6c6c6c582fe720e94d6eb04c99f85b11261de4517861c3719cc5",
+          "responseIdSha256": "d1e6ad601ef582143e1ed095778ba885182cca2da676d16d1bb2aa5a97bb2382",
+          "reviewReceived": false,
+          "editorConfirmedUnitBinding": true,
+          "originalReturnedUnitSha256": "6443e26a046e6c6c582fe720e94d6eb04c99f85b11261de4517861c3719cc5",
+          "manualBindingNote": "该项返回哈希字符有误；编辑依据唯一单元、响应及内容核对后关联，未将原始哈希视为正确。",
+          "sourceProvenanceChecked": true
+        },
+        {
+          "unitId": "cgt-explain:mechanism-til",
+          "unitSha256": "db9519ca4ed863846ab0c81ed7b5a151dbaea2788a6e9854b4bc0c959b5770e0",
+          "responseIdSha256": "d1e6ad601ef582143e1ed095778ba885182cca2da676d16d1bb2aa5a97bb2382",
+          "reviewReceived": true,
+          "editorConfirmedUnitBinding": false,
+          "originalReturnedUnitSha256": "",
+          "manualBindingNote": "",
+          "sourceProvenanceChecked": true
+        },
+        {
+          "unitId": "cgt-explain:mechanism-nk",
+          "unitSha256": "a92dd4854eddf3bae753dd42a08ad16054aeafc26d5e925391d362cf0c824883",
+          "responseIdSha256": "d1e6ad601ef582143e1ed095778ba885182cca2da676d16d1bb2aa5a97bb2382",
+          "reviewReceived": true,
+          "editorConfirmedUnitBinding": false,
+          "originalReturnedUnitSha256": "",
+          "manualBindingNote": "",
+          "sourceProvenanceChecked": true
+        },
+        {
+          "unitId": "cgt-explain:mechanism-treg",
+          "unitSha256": "cf12c1abc1768843a304b34422688bd54e2b98b780810f73da9cfaa329b30781",
+          "responseIdSha256": "d1e6ad601ef582143e1ed095778ba885182cca2da676d16d1bb2aa5a97bb2382",
+          "reviewReceived": true,
+          "editorConfirmedUnitBinding": false,
+          "originalReturnedUnitSha256": "",
+          "manualBindingNote": "",
+          "sourceProvenanceChecked": true
+        },
+        {
+          "unitId": "cgt-explain:mechanism-msc",
+          "unitSha256": "afbf7633df9e0110918f83143c5e7d075449b4385f286622168b932cdec066d9",
+          "responseIdSha256": "d1e6ad601ef582143e1ed095778ba885182cca2da676d16d1bb2aa5a97bb2382",
+          "reviewReceived": true,
+          "editorConfirmedUnitBinding": false,
+          "originalReturnedUnitSha256": "",
+          "manualBindingNote": "",
+          "sourceProvenanceChecked": false
+        },
+        {
+          "unitId": "cgt-explain:mechanism-hsc-gene",
+          "unitSha256": "71e86d4a8b5a3fe4627bb939b9b1211f502ac0516e21784c80cc6f846465c83a",
+          "responseIdSha256": "d1e6ad601ef582143e1ed095778ba885182cca2da676d16d1bb2aa5a97bb2382",
+          "reviewReceived": true,
+          "editorConfirmedUnitBinding": false,
+          "originalReturnedUnitSha256": "",
+          "manualBindingNote": "",
+          "sourceProvenanceChecked": false
+        },
+        {
+          "unitId": "cgt-explain:mechanism-in-vivo-gene",
+          "unitSha256": "5998a372d08f17cabb9c679f33dfa162fc7bac46e2ac73190e9ac7a093f950b2",
+          "responseIdSha256": "d1e6ad601ef582143e1ed095778ba885182cca2da676d16d1bb2aa5a97bb2382",
+          "reviewReceived": true,
+          "editorConfirmedUnitBinding": false,
+          "originalReturnedUnitSha256": "",
+          "manualBindingNote": "",
+          "sourceProvenanceChecked": true
+        },
+        {
+          "unitId": "cgt-explain:mechanism-gene-editing",
+          "unitSha256": "e8d5eb04934973fcb2d3597f379cda4159a023b5974fb2ce9cbb2239e2dc46f9",
+          "responseIdSha256": "d1e6ad601ef582143e1ed095778ba885182cca2da676d16d1bb2aa5a97bb2382",
+          "reviewReceived": true,
+          "editorConfirmedUnitBinding": false,
+          "originalReturnedUnitSha256": "",
+          "manualBindingNote": "",
+          "sourceProvenanceChecked": true
+        },
+        {
+          "unitId": "cgt-explain:mechanism-cell-replacement",
+          "unitSha256": "e94db953cec57184a0d0c394b846ccafcc182a0d373e188f1160680a07c370d0",
+          "responseIdSha256": "d1e6ad601ef582143e1ed095778ba885182cca2da676d16d1bb2aa5a97bb2382",
+          "reviewReceived": true,
+          "editorConfirmedUnitBinding": false,
+          "originalReturnedUnitSha256": "",
+          "manualBindingNote": "",
+          "sourceProvenanceChecked": true
+        }
+      ],
+      "excludedReviewUnitCount": 0,
+      "validatedResponseCount": 1,
+      "excludedAttemptCount": 0,
+      "receiptEvidence": [
+        {
+          "responseIdSha256": "d1e6ad601ef582143e1ed095778ba885182cca2da676d16d1bb2aa5a97bb2382",
+          "unitIds": [
+            "cgt-explain:mechanism-cell-replacement",
+            "cgt-explain:mechanism-gene-editing",
+            "cgt-explain:mechanism-in-vivo-gene",
+            "cgt-explain:mechanism-nk",
+            "cgt-explain:mechanism-tcr-t",
+            "cgt-explain:mechanism-til",
+            "cgt-explain:mechanism-treg"
+          ],
+          "model": "gpt-6.2-sol-healthcare",
+          "effort": "max"
+        }
+      ]
+    },
+    {
+      "id": "biomed-explanations",
+      "site": "生物医药研发图谱",
+      "url": "https://alexbiotech.github.io/biomedicine-rd-landscape/",
+      "scope": "比较与研究问题规则",
+      "total": 3,
+      "received": 0,
+      "completed": 0,
+      "sourceChecked": 0,
+      "sourceGap": 0,
+      "editorBoundReceived": 0,
+      "editorBoundUnitIds": [],
+      "notReceived": 3,
+      "unit": "生成规则或代表性输出",
+      "corpus": {
+        "total": 3,
+        "unit": "组规则与输出"
+      },
+      "note": "仅审核已提交的规则和样例，不表示所有未来问题均经过审核。",
+      "queueEvidence": [
+        {
+          "name": "bg-biomed-explanations/public-input.jsonl",
+          "sha256": "ce5ec25325fca80f0cd031c25e4cae7adc55c1980b251bd26098d8bd790db5e6",
+          "manifestSha256": "efbf996d210896f8a3d68628b21328b3f18d9b5541196df68465d9994b358656"
+        }
+      ],
+      "receivedUnitIds": [],
+      "completedUnitIds": [],
+      "derivedUnitEvidence": [],
+      "excludedReviewUnitCount": 0,
+      "validatedResponseCount": 0,
+      "excludedAttemptCount": 0,
+      "receiptEvidence": []
+    },
+    {
+      "id": "biomed-depth",
+      "site": "生物医药研发图谱",
+      "url": "https://alexbiotech.github.io/biomedicine-rd-landscape/",
+      "scope": "详细产品例证补充",
+      "total": 38,
+      "received": 0,
+      "completed": 0,
+      "sourceChecked": 0,
+      "sourceGap": 0,
+      "editorBoundReceived": 0,
+      "editorBoundUnitIds": [],
+      "notReceived": 38,
+      "unit": "详细资料单元",
+      "corpus": {
+        "total": 38,
+        "unit": "组详细资料"
+      },
+      "note": "与97个主节点分开计量；一组可涉及多个产品，不能当作38项独立产品。",
+      "queueEvidence": [
+        {
+          "name": "bg-biomed-depth/public-input.jsonl",
+          "sha256": "a1ce5a29e7e927a401e12711bb4872c47fea44aea7064b09952119a61ec77149",
+          "manifestSha256": "6212cd80326712498be7121e91f5910846312c575d7b9ae4d24cf6ef3a36be43"
+        }
+      ],
+      "receivedUnitIds": [],
+      "completedUnitIds": [],
+      "derivedUnitEvidence": [],
+      "excludedReviewUnitCount": 0,
+      "validatedResponseCount": 0,
+      "excludedAttemptCount": 0,
+      "receiptEvidence": []
+    },
+    {
+      "id": "regulatory",
+      "site": "CGT",
+      "url": "https://alexbiotech.github.io/cgt-atlas/",
+      "scope": "监管资料索引",
+      "total": 139,
+      "received": 10,
+      "completed": 10,
+      "sourceChecked": 10,
+      "sourceGap": 0,
+      "editorBoundReceived": 0,
+      "editorBoundUnitIds": [],
+      "notReceived": 129,
+      "unit": "产品—地区目录条目",
+      "corpus": {
+        "total": 139,
+        "unit": "条目录记录"
+      },
+      "note": "官方目录、许可状态、撤销与商业供应分别判断；条目数不是当前获批产品数。",
+      "queueEvidence": [
+        {
+          "name": "bg-regulatory/public-input.jsonl",
+          "sha256": "9357a49afc89714b61f3a9b469262f14befb8ead9ccedbab3ffb1b73bb2af35b",
+          "manifestSha256": "d8a448b5907f9ade2c3745fd22c3a97f091bfb7cb259a9794123642513da6c63"
+        }
+      ],
+      "receivedUnitIds": [
+        "regulatory:fda-1",
+        "regulatory:fda-10",
+        "regulatory:fda-2",
+        "regulatory:fda-3",
+        "regulatory:fda-4",
+        "regulatory:fda-5",
+        "regulatory:fda-6",
+        "regulatory:fda-7",
+        "regulatory:fda-8",
+        "regulatory:fda-9"
+      ],
+      "completedUnitIds": [
+        "regulatory:fda-1",
+        "regulatory:fda-10",
+        "regulatory:fda-2",
+        "regulatory:fda-3",
+        "regulatory:fda-4",
+        "regulatory:fda-5",
+        "regulatory:fda-6",
+        "regulatory:fda-7",
+        "regulatory:fda-8",
+        "regulatory:fda-9"
+      ],
+      "derivedUnitEvidence": [
+        {
+          "unitId": "regulatory:fda-1",
+          "unitSha256": "fdffa2975f907cdc242b5f1c5acff9ba4c0caff558767e55a9bf50ff77645973",
+          "responseIdSha256": "6b25396ee88dd4fbe2f42e51f1c6ed514dfe87156e000ca41e01105877114b7f",
+          "reviewReceived": true,
+          "editorConfirmedUnitBinding": false,
+          "originalReturnedUnitSha256": "",
+          "manualBindingNote": "",
+          "sourceProvenanceChecked": true
+        },
+        {
+          "unitId": "regulatory:fda-2",
+          "unitSha256": "96d7ae3a1d56f622a4b126193534236f7ae616a032a1a92d76f710f91d9bf8f5",
+          "responseIdSha256": "6b25396ee88dd4fbe2f42e51f1c6ed514dfe87156e000ca41e01105877114b7f",
+          "reviewReceived": true,
+          "editorConfirmedUnitBinding": false,
+          "originalReturnedUnitSha256": "",
+          "manualBindingNote": "",
+          "sourceProvenanceChecked": true
+        },
+        {
+          "unitId": "regulatory:fda-3",
+          "unitSha256": "48a583683597547bc3143fc8894234a22b029d897c782cbe5dfd7866e5aad2ba",
+          "responseIdSha256": "6b25396ee88dd4fbe2f42e51f1c6ed514dfe87156e000ca41e01105877114b7f",
+          "reviewReceived": true,
+          "editorConfirmedUnitBinding": false,
+          "originalReturnedUnitSha256": "",
+          "manualBindingNote": "",
+          "sourceProvenanceChecked": true
+        },
+        {
+          "unitId": "regulatory:fda-4",
+          "unitSha256": "d210b2052dd36aaf5a630105944731b055fa342f2bce6c14ca56fa72aeeeed32",
+          "responseIdSha256": "6b25396ee88dd4fbe2f42e51f1c6ed514dfe87156e000ca41e01105877114b7f",
+          "reviewReceived": true,
+          "editorConfirmedUnitBinding": false,
+          "originalReturnedUnitSha256": "",
+          "manualBindingNote": "",
+          "sourceProvenanceChecked": true
+        },
+        {
+          "unitId": "regulatory:fda-5",
+          "unitSha256": "e76526c6d685587ad12b25a2aa950b570511fda50bc83175cfab5850436d1f36",
+          "responseIdSha256": "6b25396ee88dd4fbe2f42e51f1c6ed514dfe87156e000ca41e01105877114b7f",
+          "reviewReceived": true,
+          "editorConfirmedUnitBinding": false,
+          "originalReturnedUnitSha256": "",
+          "manualBindingNote": "",
+          "sourceProvenanceChecked": true
+        },
+        {
+          "unitId": "regulatory:fda-6",
+          "unitSha256": "0e5486e93d1f5adc45ae03e103caf84f93569454c68cf24e32a1e8363310ac8a",
+          "responseIdSha256": "6b25396ee88dd4fbe2f42e51f1c6ed514dfe87156e000ca41e01105877114b7f",
+          "reviewReceived": true,
+          "editorConfirmedUnitBinding": false,
+          "originalReturnedUnitSha256": "",
+          "manualBindingNote": "",
+          "sourceProvenanceChecked": true
+        },
+        {
+          "unitId": "regulatory:fda-7",
+          "unitSha256": "3ceca13786622db1ac791ded5529c3d2a3fce769809c4a26f1f6b63b04a20444",
+          "responseIdSha256": "6b25396ee88dd4fbe2f42e51f1c6ed514dfe87156e000ca41e01105877114b7f",
+          "reviewReceived": true,
+          "editorConfirmedUnitBinding": false,
+          "originalReturnedUnitSha256": "",
+          "manualBindingNote": "",
+          "sourceProvenanceChecked": true
+        },
+        {
+          "unitId": "regulatory:fda-8",
+          "unitSha256": "30ff44da69a4e9b4d8ea6088847bd28b7acd8a96f931374befecba3889a0127a",
+          "responseIdSha256": "6b25396ee88dd4fbe2f42e51f1c6ed514dfe87156e000ca41e01105877114b7f",
+          "reviewReceived": true,
+          "editorConfirmedUnitBinding": false,
+          "originalReturnedUnitSha256": "",
+          "manualBindingNote": "",
+          "sourceProvenanceChecked": true
+        },
+        {
+          "unitId": "regulatory:fda-9",
+          "unitSha256": "c55fd72b11cb731170b372ea7e4bd6d097023ebec83ef40989bc8df1edf17362",
+          "responseIdSha256": "6b25396ee88dd4fbe2f42e51f1c6ed514dfe87156e000ca41e01105877114b7f",
+          "reviewReceived": true,
+          "editorConfirmedUnitBinding": false,
+          "originalReturnedUnitSha256": "",
+          "manualBindingNote": "",
+          "sourceProvenanceChecked": true
+        },
+        {
+          "unitId": "regulatory:fda-10",
+          "unitSha256": "d73c742d7fed810461a42e0837d1794742e63cefe88f24d53e856b6017f8a5b0",
+          "responseIdSha256": "6b25396ee88dd4fbe2f42e51f1c6ed514dfe87156e000ca41e01105877114b7f",
+          "reviewReceived": true,
+          "editorConfirmedUnitBinding": false,
+          "originalReturnedUnitSha256": "",
+          "manualBindingNote": "",
+          "sourceProvenanceChecked": true
+        }
+      ],
+      "excludedReviewUnitCount": 0,
+      "validatedResponseCount": 1,
+      "excludedAttemptCount": 0,
+      "receiptEvidence": [
+        {
+          "responseIdSha256": "6b25396ee88dd4fbe2f42e51f1c6ed514dfe87156e000ca41e01105877114b7f",
+          "unitIds": [
+            "regulatory:fda-1",
+            "regulatory:fda-10",
+            "regulatory:fda-2",
+            "regulatory:fda-3",
+            "regulatory:fda-4",
+            "regulatory:fda-5",
+            "regulatory:fda-6",
+            "regulatory:fda-7",
+            "regulatory:fda-8",
+            "regulatory:fda-9"
+          ],
+          "model": "gpt-6.2-sol-healthcare",
+          "effort": "max"
+        }
+      ]
+    },
+    {
+      "id": "registry",
+      "site": "CGT",
+      "url": "https://alexbiotech.github.io/cgt-atlas/",
+      "scope": "ClinicalTrials.gov宽索引",
+      "total": 80,
+      "received": 2,
+      "completed": 0,
+      "sourceChecked": 0,
+      "sourceGap": 2,
+      "editorBoundReceived": 0,
+      "editorBoundUnitIds": [],
+      "notReceived": 78,
+      "unit": "登记元数据批次（最多100条）",
+      "corpus": {
+        "total": 7975,
+        "unit": "条登记记录"
+      },
+      "note": "本快照2批真实返回，对应200条批内记录；不是200项逐一医学复核。其余批次待返回，未提交部分的分类队列后续将替换，不在此推算CGT真实纳入总数。",
+      "queueEvidence": [
+        {
+          "name": "bg-registry/public-input.jsonl",
+          "sha256": "f987405bab2a4ac0279bf1a81d31e71049e77060c6d1357cea4081db5b443723",
+          "manifestSha256": "f3d9f6241b03dbfe1ce02b20b87338f20336d3691ad5c2c908303e2ccaa2d6b1"
+        }
+      ],
+      "receivedUnitIds": [
+        "registry:001",
+        "registry:002"
+      ],
+      "completedUnitIds": [],
+      "derivedUnitEvidence": [
+        {
+          "unitId": "registry:001",
+          "unitSha256": "e668071a3de1995795b503b2308283c5043a956742ee904817a07e5b687ed76e",
+          "responseIdSha256": "af92881366e821dd704940e52d52806e5d8dc7ad3cd14b08ec69ca389d8abd27",
+          "reviewReceived": true,
+          "editorConfirmedUnitBinding": false,
+          "originalReturnedUnitSha256": "",
+          "manualBindingNote": "",
+          "sourceProvenanceChecked": false
+        },
+        {
+          "unitId": "registry:002",
+          "unitSha256": "284ca7b13c6e3bdcfd6275c29b430c94487fd7c28ce21cfe17379c2cbb0ca82b",
+          "responseIdSha256": "06f9b3e43f7f4e01d2805dc3cdb2556d93cf3a45c6783b6766afaef4ca0e9775",
+          "reviewReceived": true,
+          "editorConfirmedUnitBinding": false,
+          "originalReturnedUnitSha256": "",
+          "manualBindingNote": "",
+          "sourceProvenanceChecked": false
+        }
+      ],
+      "excludedReviewUnitCount": 0,
+      "validatedResponseCount": 0,
+      "excludedAttemptCount": 0,
+      "receiptEvidence": []
+    },
+    {
+      "id": "synbio-articles",
+      "site": "生物技术人物与机制",
+      "url": "https://alexbiotech.github.io/synbio-column/",
+      "scope": "原文章内容",
+      "total": 24,
+      "received": 0,
+      "completed": 0,
+      "sourceChecked": 0,
+      "sourceGap": 0,
+      "editorBoundReceived": 0,
+      "editorBoundUnitIds": [],
+      "notReceived": 24,
+      "unit": "文章单元",
+      "corpus": {
+        "total": 24,
+        "unit": "篇文章"
+      },
+      "note": "与新增机制导读及图片文字分开，不把一类材料的复核算作整篇文章均已复核。",
+      "queueEvidence": [
+        {
+          "name": "bg-synbio/public-input.jsonl",
+          "sha256": "8d6bbcd704e9d8c578299b95b5c6a9857f0d08ce48dd0e91076082c91aa882ce",
+          "manifestSha256": "dfe7dafb8eb24df870d5f72d6c5988428954e423281c62421d6e5b330f950cb0"
+        }
+      ],
+      "receivedUnitIds": [],
+      "completedUnitIds": [],
+      "derivedUnitEvidence": [],
+      "excludedReviewUnitCount": 0,
+      "validatedResponseCount": 0,
+      "excludedAttemptCount": 0,
+      "receiptEvidence": []
+    },
+    {
+      "id": "synbio-guides",
+      "site": "生物技术人物与机制",
+      "url": "https://alexbiotech.github.io/synbio-column/",
+      "scope": "新增机制导读",
+      "total": 24,
+      "received": 10,
+      "completed": 7,
+      "sourceChecked": 7,
+      "sourceGap": 3,
+      "editorBoundReceived": 0,
+      "editorBoundUnitIds": [],
+      "notReceived": 14,
+      "unit": "机制导读单元",
+      "corpus": {
+        "total": 24,
+        "unit": "组导读"
+      },
+      "note": "此行为原25单元混合队列中明确属于本站的24组导读；mRNAx解释另列。",
+      "queueEvidence": [
+        {
+          "name": "bg-related-delta/public-input.jsonl",
+          "sha256": "e8c7f15235a40fdf18b4834ffde9a9739dcc1f47231c86677bab47fddc3ab6e9",
+          "manifestSha256": "b9890a390193eca43172ed5bf11d02fc37d38dc408d49a84e7b92bfa16190085"
+        }
+      ],
+      "receivedUnitIds": [
+        "synbio:ep01-reading-delta",
+        "synbio:ep02-reading-delta",
+        "synbio:ep03-reading-delta",
+        "synbio:ep04-reading-delta",
+        "synbio:ep05-reading-delta",
+        "synbio:ep06-reading-delta",
+        "synbio:ep07-reading-delta",
+        "synbio:ep08-reading-delta",
+        "synbio:ep09-reading-delta",
+        "synbio:ep10-reading-delta"
+      ],
+      "completedUnitIds": [
+        "synbio:ep01-reading-delta",
+        "synbio:ep03-reading-delta",
+        "synbio:ep05-reading-delta",
+        "synbio:ep06-reading-delta",
+        "synbio:ep08-reading-delta",
+        "synbio:ep09-reading-delta",
+        "synbio:ep10-reading-delta"
+      ],
+      "derivedUnitEvidence": [
+        {
+          "unitId": "synbio:ep01-reading-delta",
+          "unitSha256": "46bf2c7aff77aa9c9145d0a12ab408eee07f4e371a7f174584bde1244a5f2362",
+          "responseIdSha256": "7110302dcf6ce677e3c8d6524ea95f7cb71e500d10b5d4a184d0c110a4342fde",
+          "reviewReceived": true,
+          "editorConfirmedUnitBinding": false,
+          "originalReturnedUnitSha256": "",
+          "manualBindingNote": "",
+          "sourceProvenanceChecked": true
+        },
+        {
+          "unitId": "synbio:ep02-reading-delta",
+          "unitSha256": "c637c66ee65f76b38518087cdefc99d4a83131680437a5e302c86d7123cfce8f",
+          "responseIdSha256": "7110302dcf6ce677e3c8d6524ea95f7cb71e500d10b5d4a184d0c110a4342fde",
+          "reviewReceived": true,
+          "editorConfirmedUnitBinding": false,
+          "originalReturnedUnitSha256": "",
+          "manualBindingNote": "",
+          "sourceProvenanceChecked": false
+        },
+        {
+          "unitId": "synbio:ep03-reading-delta",
+          "unitSha256": "b4fcdf2a3fd013636d9ce9f3a210ba5d1297be894c14c1682219318d168d6a8e",
+          "responseIdSha256": "7110302dcf6ce677e3c8d6524ea95f7cb71e500d10b5d4a184d0c110a4342fde",
+          "reviewReceived": true,
+          "editorConfirmedUnitBinding": false,
+          "originalReturnedUnitSha256": "",
+          "manualBindingNote": "",
+          "sourceProvenanceChecked": true
+        },
+        {
+          "unitId": "synbio:ep04-reading-delta",
+          "unitSha256": "d1f1039c5421414c24ce6941ecf51eb3385e4c5c4ec70744af3ee9a79dd52e9a",
+          "responseIdSha256": "7110302dcf6ce677e3c8d6524ea95f7cb71e500d10b5d4a184d0c110a4342fde",
+          "reviewReceived": true,
+          "editorConfirmedUnitBinding": false,
+          "originalReturnedUnitSha256": "",
+          "manualBindingNote": "",
+          "sourceProvenanceChecked": false
+        },
+        {
+          "unitId": "synbio:ep05-reading-delta",
+          "unitSha256": "f25feff31e21da90062f1fb65a8d45581c503d9bc3f5cc6aeed28eeedd017625",
+          "responseIdSha256": "7110302dcf6ce677e3c8d6524ea95f7cb71e500d10b5d4a184d0c110a4342fde",
+          "reviewReceived": true,
+          "editorConfirmedUnitBinding": false,
+          "originalReturnedUnitSha256": "",
+          "manualBindingNote": "",
+          "sourceProvenanceChecked": true
+        },
+        {
+          "unitId": "synbio:ep06-reading-delta",
+          "unitSha256": "5a5ae5562ff1d65a1e7ca71da53a2def5ac3da1676f9d66fd3807d6103ab7d90",
+          "responseIdSha256": "7110302dcf6ce677e3c8d6524ea95f7cb71e500d10b5d4a184d0c110a4342fde",
+          "reviewReceived": true,
+          "editorConfirmedUnitBinding": false,
+          "originalReturnedUnitSha256": "",
+          "manualBindingNote": "",
+          "sourceProvenanceChecked": true
+        },
+        {
+          "unitId": "synbio:ep07-reading-delta",
+          "unitSha256": "484ab5ec82d50c7cda24395d7612926c08693c5bbc75577289bb8b9e47878a5b",
+          "responseIdSha256": "7110302dcf6ce677e3c8d6524ea95f7cb71e500d10b5d4a184d0c110a4342fde",
+          "reviewReceived": true,
+          "editorConfirmedUnitBinding": false,
+          "originalReturnedUnitSha256": "",
+          "manualBindingNote": "",
+          "sourceProvenanceChecked": false
+        },
+        {
+          "unitId": "synbio:ep08-reading-delta",
+          "unitSha256": "88bbc48f1cf4f76846af7916b8fa3014209b93f27ecadb45a2211170647f2dbf",
+          "responseIdSha256": "7110302dcf6ce677e3c8d6524ea95f7cb71e500d10b5d4a184d0c110a4342fde",
+          "reviewReceived": true,
+          "editorConfirmedUnitBinding": false,
+          "originalReturnedUnitSha256": "",
+          "manualBindingNote": "",
+          "sourceProvenanceChecked": true
+        },
+        {
+          "unitId": "synbio:ep09-reading-delta",
+          "unitSha256": "f6a5504b7eda89390f0b2364231f9f38622e18068c1326665c3bcda78ccea522",
+          "responseIdSha256": "7110302dcf6ce677e3c8d6524ea95f7cb71e500d10b5d4a184d0c110a4342fde",
+          "reviewReceived": true,
+          "editorConfirmedUnitBinding": false,
+          "originalReturnedUnitSha256": "",
+          "manualBindingNote": "",
+          "sourceProvenanceChecked": true
+        },
+        {
+          "unitId": "synbio:ep10-reading-delta",
+          "unitSha256": "a58538b04de72e60a8804b7de35cc2868fecf7f5007e2913d3d024f1fac9e140",
+          "responseIdSha256": "7110302dcf6ce677e3c8d6524ea95f7cb71e500d10b5d4a184d0c110a4342fde",
+          "reviewReceived": true,
+          "editorConfirmedUnitBinding": false,
+          "originalReturnedUnitSha256": "",
+          "manualBindingNote": "",
+          "sourceProvenanceChecked": true
+        }
+      ],
+      "excludedReviewUnitCount": 0,
+      "validatedResponseCount": 1,
+      "excludedAttemptCount": 0,
+      "receiptEvidence": [
+        {
+          "responseIdSha256": "7110302dcf6ce677e3c8d6524ea95f7cb71e500d10b5d4a184d0c110a4342fde",
+          "unitIds": [
+            "synbio:ep01-reading-delta",
+            "synbio:ep03-reading-delta",
+            "synbio:ep05-reading-delta",
+            "synbio:ep06-reading-delta",
+            "synbio:ep08-reading-delta",
+            "synbio:ep09-reading-delta",
+            "synbio:ep10-reading-delta"
+          ],
+          "model": "gpt-6.2-sol-healthcare",
+          "effort": "max"
+        }
+      ]
+    },
+    {
+      "id": "synbio-visible",
+      "site": "生物技术人物与机制",
+      "url": "https://alexbiotech.github.io/synbio-column/",
+      "scope": "可见图片文字与收尾说明",
+      "total": 25,
+      "received": 0,
+      "completed": 0,
+      "sourceChecked": 0,
+      "sourceGap": 0,
+      "editorBoundReceived": 0,
+      "editorBoundUnitIds": [],
+      "notReceived": 25,
+      "unit": "图片文字或说明单元",
+      "corpus": {
+        "total": 25,
+        "unit": "组可见文字"
+      },
+      "note": "24组图片OCR与1项收尾文字修订。OCR提取与科学核实是不同步骤。",
+      "queueEvidence": [
+        {
+          "name": "bg-related-visual/public-input.jsonl",
+          "sha256": "435d6a962302e3f7d933017fde10114305206de4b792297de06ee5ee6bfe30d6",
+          "manifestSha256": "942505cd4c20223f9272ac5a96c35552a879802017fbffd8e772b972f33b0945"
+        }
+      ],
+      "receivedUnitIds": [],
+      "completedUnitIds": [],
+      "derivedUnitEvidence": [],
+      "excludedReviewUnitCount": 0,
+      "validatedResponseCount": 0,
+      "excludedAttemptCount": 0,
+      "receiptEvidence": []
+    },
+    {
+      "id": "personal-pages",
+      "site": "个人站",
+      "url": "https://alexbiotech.github.io/",
+      "scope": "公开科学页面",
+      "total": 18,
+      "received": 0,
+      "completed": 0,
+      "sourceChecked": 0,
+      "sourceGap": 0,
+      "editorBoundReceived": 0,
+      "editorBoundUnitIds": [],
+      "notReceived": 18,
+      "unit": "公开页面单元",
+      "corpus": {
+        "total": 18,
+        "unit": "组页面资料"
+      },
+      "note": "仅为列入队列的公开内容，不能推为个人站全部历史文章的覆盖量。",
+      "queueEvidence": [
+        {
+          "name": "bg-personal/public-input.jsonl",
+          "sha256": "cfe4b3a4e1197358f1cdff147aa0d6a10be5ece42511eb5f841e0825c60a49a2",
+          "manifestSha256": "cf4daca021fe17d40dbaffe0260aa400bbf1b2291ede9da1797988a3b3a6b3de"
+        }
+      ],
+      "receivedUnitIds": [],
+      "completedUnitIds": [],
+      "derivedUnitEvidence": [],
+      "excludedReviewUnitCount": 0,
+      "validatedResponseCount": 0,
+      "excludedAttemptCount": 0,
+      "receiptEvidence": []
+    },
+    {
+      "id": "people-science",
+      "site": "人物资料",
+      "url": "https://alexbiotech.github.io/people/",
+      "scope": "选定科学人物表述",
+      "total": 43,
+      "received": 6,
+      "completed": 3,
+      "sourceChecked": 3,
+      "sourceGap": 3,
+      "editorBoundReceived": 0,
+      "editorBoundUnitIds": [],
+      "notReceived": 37,
+      "unit": "人物科学表述单元",
+      "corpus": {
+        "total": 43,
+        "unit": "组选定表述"
+      },
+      "note": "不是对166条人物资料或所有职业信息的全面医学审查。",
+      "queueEvidence": [
+        {
+          "name": "bg-people-science/public-input.jsonl",
+          "sha256": "97e3b14be64025b503eedf3a015d97d6e0941848e6135ad97f2d1d6ce9d77bfb",
+          "manifestSha256": "22a40ffba7dd0c1e130bba63df1e392bf8fa918ddb719f48edb331b7cbe80bcc"
+        }
+      ],
+      "receivedUnitIds": [
+        "people:p005",
+        "people:p053",
+        "people:p056",
+        "people:p059",
+        "people:p063",
+        "people:p073"
+      ],
+      "completedUnitIds": [
+        "people:p005",
+        "people:p059",
+        "people:p073"
+      ],
+      "derivedUnitEvidence": [
+        {
+          "unitId": "people:p005",
+          "unitSha256": "dfc314d697f60d20beea9563190416b1ecb684e34e9f58175e849665cc206bcc",
+          "responseIdSha256": "535459385641ac57875918338d75c43f30888bcad3d1c8bc6260fe934ffe2869",
+          "reviewReceived": true,
+          "editorConfirmedUnitBinding": false,
+          "originalReturnedUnitSha256": "",
+          "manualBindingNote": "",
+          "sourceProvenanceChecked": true
+        },
+        {
+          "unitId": "people:p053",
+          "unitSha256": "b0606b5b9f0c486b22cf09aa6746b733f1735c06ec874bf65602ca1182762eab",
+          "responseIdSha256": "535459385641ac57875918338d75c43f30888bcad3d1c8bc6260fe934ffe2869",
+          "reviewReceived": true,
+          "editorConfirmedUnitBinding": false,
+          "originalReturnedUnitSha256": "",
+          "manualBindingNote": "",
+          "sourceProvenanceChecked": false
+        },
+        {
+          "unitId": "people:p063",
+          "unitSha256": "b717017d6dfba38d291db711b3dd3cd21d794e87ef3622307897a632a7f6cb99",
+          "responseIdSha256": "535459385641ac57875918338d75c43f30888bcad3d1c8bc6260fe934ffe2869",
+          "reviewReceived": true,
+          "editorConfirmedUnitBinding": false,
+          "originalReturnedUnitSha256": "",
+          "manualBindingNote": "",
+          "sourceProvenanceChecked": false
+        },
+        {
+          "unitId": "people:p059",
+          "unitSha256": "ec7877bb15ee16c5b49ce172fbeeb40109cc25f6edcd10bbd09bf52af332848a",
+          "responseIdSha256": "535459385641ac57875918338d75c43f30888bcad3d1c8bc6260fe934ffe2869",
+          "reviewReceived": true,
+          "editorConfirmedUnitBinding": false,
+          "originalReturnedUnitSha256": "",
+          "manualBindingNote": "",
+          "sourceProvenanceChecked": true
+        },
+        {
+          "unitId": "people:p056",
+          "unitSha256": "7fd911a5bfa1182be016b7793115a4d942294c2db329833b3c34114ad8c8606b",
+          "responseIdSha256": "535459385641ac57875918338d75c43f30888bcad3d1c8bc6260fe934ffe2869",
+          "reviewReceived": true,
+          "editorConfirmedUnitBinding": false,
+          "originalReturnedUnitSha256": "",
+          "manualBindingNote": "",
+          "sourceProvenanceChecked": false
+        },
+        {
+          "unitId": "people:p073",
+          "unitSha256": "6f0663f0357b311e9edf0cffacbd07a636a6a1925b40a2842f8e108a08021836",
+          "responseIdSha256": "535459385641ac57875918338d75c43f30888bcad3d1c8bc6260fe934ffe2869",
+          "reviewReceived": true,
+          "editorConfirmedUnitBinding": false,
+          "originalReturnedUnitSha256": "",
+          "manualBindingNote": "",
+          "sourceProvenanceChecked": true
+        }
+      ],
+      "excludedReviewUnitCount": 0,
+      "validatedResponseCount": 1,
+      "excludedAttemptCount": 0,
+      "receiptEvidence": [
+        {
+          "responseIdSha256": "535459385641ac57875918338d75c43f30888bcad3d1c8bc6260fe934ffe2869",
+          "unitIds": [
+            "people:p005",
+            "people:p059",
+            "people:p073"
+          ],
+          "model": "gpt-6.2-sol-healthcare",
+          "effort": "max"
+        }
+      ]
+    },
+    {
+      "id": "mrnax-ui",
+      "site": "mRNAx",
+      "url": "https://alexbiotech.github.io/mRNAx/",
+      "scope": "公共界面",
+      "total": 1,
+      "received": 0,
+      "completed": 0,
+      "sourceChecked": 0,
+      "sourceGap": 0,
+      "editorBoundReceived": 0,
+      "editorBoundUnitIds": [],
+      "notReceived": 1,
+      "unit": "公共界面单元",
+      "corpus": {
+        "total": 1,
+        "unit": "组界面资料"
+      },
+      "note": "不包含用户输入，不检查或运行RNA生成引擎，也不代表候选结果获生物学验证。",
+      "queueEvidence": [
+        {
+          "name": "bg-mrnax/public-input.jsonl",
+          "sha256": "52cbe1125cc04f98d7720b07ade8d52a46a8f5e26d2f975f0c03e4fa8b73271e",
+          "manifestSha256": "23b93afbc4e0b4d51a745c08549eaf3d71fb3310ae136c551b334fe0a0879c12"
+        }
+      ],
+      "receivedUnitIds": [],
+      "completedUnitIds": [],
+      "derivedUnitEvidence": [],
+      "excludedReviewUnitCount": 0,
+      "validatedResponseCount": 0,
+      "excludedAttemptCount": 0,
+      "receiptEvidence": []
+    },
+    {
+      "id": "mrnax-explanation",
+      "site": "mRNAx",
+      "url": "https://alexbiotech.github.io/mRNAx/",
+      "scope": "新增输出解释",
+      "total": 1,
+      "received": 0,
+      "completed": 0,
+      "sourceChecked": 0,
+      "sourceGap": 0,
+      "editorBoundReceived": 0,
+      "editorBoundUnitIds": [],
+      "notReceived": 1,
+      "unit": "解释文案单元",
+      "corpus": {
+        "total": 1,
+        "unit": "组解释"
+      },
+      "note": "从混合队列中按实际unit ID确定；仅覆盖公共解释，不覆盖未来生成结果。",
+      "queueEvidence": [
+        {
+          "name": "bg-related-delta/public-input.jsonl",
+          "sha256": "e8c7f15235a40fdf18b4834ffde9a9739dcc1f47231c86677bab47fddc3ab6e9",
+          "manifestSha256": "b9890a390193eca43172ed5bf11d02fc37d38dc408d49a84e7b92bfa16190085"
+        }
+      ],
+      "receivedUnitIds": [],
+      "completedUnitIds": [],
+      "derivedUnitEvidence": [],
+      "excludedReviewUnitCount": 0,
+      "validatedResponseCount": 0,
+      "excludedAttemptCount": 0,
+      "receiptEvidence": []
+    },
+    {
+      "id": "aibio-science-delta",
+      "site": "AI × Bio",
+      "url": "https://alexbiotech.github.io/ai-bio-atlas/",
+      "scope": "本轮科学改文再审",
+      "total": 3,
+      "received": 0,
+      "completed": 0,
+      "sourceChecked": 0,
+      "sourceGap": 0,
+      "editorBoundReceived": 0,
+      "editorBoundUnitIds": [],
+      "notReceived": 3,
+      "unit": "修订记录单元",
+      "corpus": {
+        "total": 3,
+        "unit": "组科学改文"
+      },
+      "note": "VCC、BioEmu、GigaPath的具体修订；与主资料首轮覆盖分开，尚未返回不表示原编辑未做。",
+      "queueEvidence": [
+        {
+          "name": "bg-aibio-scientific-delta/public-input.jsonl",
+          "sha256": "7fbdf333ffb043041d9bdda6483235e3c2439c90b4f657b4e62bd7a7ed734586",
+          "manifestSha256": "b3134178ec95023bbfbd5491a385d9e348fc5e409cfd20e39393e4d66fb615c1"
+        }
+      ],
+      "receivedUnitIds": [],
+      "completedUnitIds": [],
+      "derivedUnitEvidence": [],
+      "excludedReviewUnitCount": 0,
+      "validatedResponseCount": 0,
+      "excludedAttemptCount": 0,
+      "receiptEvidence": []
+    },
+    {
+      "id": "synbio-science-delta",
+      "site": "生物技术人物与机制",
+      "url": "https://alexbiotech.github.io/synbio-column/",
+      "scope": "本轮科学改文再审",
+      "total": 5,
+      "received": 0,
+      "completed": 0,
+      "sourceChecked": 0,
+      "sourceGap": 0,
+      "editorBoundReceived": 0,
+      "editorBoundUnitIds": [],
+      "notReceived": 5,
+      "unit": "修订导读单元",
+      "corpus": {
+        "total": 5,
+        "unit": "组修订导读"
+      },
+      "note": "第一轮原始来源裁定后的修订版本，与旧版导读分开计量。",
+      "queueEvidence": [
+        {
+          "name": "bg-synbio-scientific-round1/public-input.jsonl",
+          "sha256": "c2b2b1e0801174e64046b5578da1d4399721df50ec27646de88096dfa28a2d9a",
+          "manifestSha256": "b449ddeaced7408e4255380f2db0c7877d824497ec8d5c4c92fc2572f8bb1c15"
+        }
+      ],
+      "receivedUnitIds": [],
+      "completedUnitIds": [],
+      "derivedUnitEvidence": [],
+      "excludedReviewUnitCount": 0,
+      "validatedResponseCount": 0,
+      "excludedAttemptCount": 0,
+      "receiptEvidence": []
+    }
+  ],
+  "decisions": [
+    {
+      "id": "edit-aibio:sc-vcc2026",
+      "site": "AI × Bio",
+      "title": "Virtual Cell Challenge 2026",
+      "action": "实际读取 Arc 官方赛后总结：本届无赛事专用训练集，只发放未扰动对照和靶标清单，外部数据由团队选用。将两种来源分开表述。；官方分别报告参考数据覆盖与重新提交，并把榜单爬升列作一种可能解释；现将观察事实与未证实的因果解释分开。",
+      "status": "changed",
+      "sourceURLs": [
+        "https://arcinstitute.org/news/virtual-cell-challenge-2026-wrap-up"
+      ],
+      "unitIds": [
+        "aibio:sc-vcc2026"
+      ]
+    },
+    {
+      "id": "edit-aibio:protein-bioemu",
+      "site": "AI × Bio",
+      "title": "BioEmu",
+      "action": "作者接收稿首页同时列出 Microsoft Research、Freie Universität Berlin 和 Rice University，补齐已核实单位。；实际读取作者接收稿：模型以蛋白氨基酸序列为条件，面向固定热力学条件；多链、温度/pH和配体条件扩展属于未来方向。收窄输入并补充适用边界。",
+      "status": "changed",
+      "sourceURLs": [
+        "https://www.microsoft.com/en-us/research/wp-content/uploads/2024/12/accepted_paper.pdf",
+        "https://doi.org/10.1126/science.adv9817",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1126%2Fscience.adv9817&format=json&resultType=core&pageSize=3"
+      ],
+      "unitIds": [
+        "aibio:protein-bioemu"
+      ]
+    },
+    {
+      "id": "edit-aibio:imaging-gigapath",
+      "site": "AI × Bio",
+      "title": "Prov-GigaPath",
+      "action": "实际读取 PMC 原文署名和预训练数据段落，确认 Providence 参与；补列该机构。；原文讨论全切片计算复杂度与内存成本，但未给出通用部署存储成本比较；改为算力/内存要求，存储成本需按配置评估。",
+      "status": "changed",
+      "sourceURLs": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11153137/",
+        "https://doi.org/10.1038/s41586-024-07441-w",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41586-024-07441-w&format=json&resultType=core&pageSize=3"
+      ],
+      "unitIds": [
+        "aibio:imaging-gigapath"
+      ]
+    },
+    {
+      "id": "edit-aibio:gen-rhofold",
+      "site": "AI × Bio",
+      "title": "RhoFold+",
+      "action": "实际读取正式稿完整单位表，列出 The Chinese University of Hong Kong，未列 University of Hong Kong；删除混淆的香港大学。其余列表仍为部分署名单位。",
+      "status": "changed",
+      "sourceURLs": [
+        "https://yin.hms.harvard.edu/publications/2024.accurate-rna.pdf",
+        "https://doi.org/10.1038/s41592-024-02487-0",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-024-02487-0&format=json&resultType=core&pageSize=3"
+      ],
+      "unitIds": [
+        "aibio:gen-rhofold"
+      ]
+    },
+    {
+      "id": "edit-aibio:drug-10d3e3c6b7",
+      "site": "AI × Bio",
+      "title": "Chemprop",
+      "action": "原始期刊全文和 DOI 匹配快照列出六所单位，补充 TU Wien、National Taiwan University、KU Leuven、Virginia Commonwealth University。；按原文 National Taiwan University 的台北署名补列 TW；地区仅表示作者单位所在地，不表示临床或监管适用范围。",
+      "status": "changed",
+      "sourceURLs": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10777403/",
+        "https://doi.org/10.1021/acs.jcim.3c01250",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1021%2Facs.jcim.3c01250&format=json&resultType=core&pageSize=3"
+      ],
+      "unitIds": [
+        "aibio:drug-10d3e3c6b7"
+      ]
+    },
+    {
+      "id": "edit-aibio:drug-ada4454810",
+      "site": "AI × Bio",
+      "title": "DynamicBind",
+      "action": "原始期刊全文和 DOI 匹配快照列出 Rice University；补列以解释已有 US 署名标签。",
+      "status": "changed",
+      "sourceURLs": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10844226/",
+        "https://doi.org/10.1038/s41467-024-45461-2",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41467-024-45461-2&format=json&resultType=core&pageSize=3"
+      ],
+      "unitIds": [
+        "aibio:drug-ada4454810"
+      ]
+    },
+    {
+      "id": "aibio-source-locators",
+      "site": "AI × Bio",
+      "title": "310条来源定位改为精确DOI",
+      "action": "以已有原始快照的精确DOI匹配替换标题查询，保留旧查询与快照哈希；不改变研究数量或据此宣称新增全文复核。",
+      "status": "changed",
+      "sourceURLs": [
+        "https://alexbiotech.github.io/ai-bio-atlas/source-history.json"
+      ],
+      "unitIds": []
+    },
+    {
+      "id": "aibio-citations",
+      "site": "AI × Bio",
+      "title": "引用计数保留历史快照口径",
+      "action": "331项引用计数与已保存的Europe PMC精确DOI记录一致，保留并显示索引及快照日期；不把模型未获取旧日志当作数值已被反证。其他未补齐索引口径的计数单独标记。",
+      "status": "retained",
+      "sourceURLs": [
+        "https://alexbiotech.github.io/ai-bio-atlas/data.json",
+        "https://europepmc.org/RestfulWebService"
+      ],
+      "unitIds": []
+    },
+    {
+      "id": "edit-cgt:systemic-pre-hesc-cardiomyocyte-primate",
+      "site": "CGT",
+      "title": "人胚胎干细胞来源心肌细胞：灵长类心肌修复研究",
+      "action": "将2014年的结构/耦联证据与2018年小样本非随机功能信号分开，避免合并为共同的功能改善结论。；将论文署名机构移入authorInstitutions，避免把作者机构当作正式申办方。",
+      "status": "changed",
+      "sourceURLs": [
+        "https://doi.org/10.1038/nature13233",
+        "https://doi.org/10.1038/nbt.4162",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4154594/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6329375/",
+        "https://pubmed.ncbi.nlm.nih.gov/29969440/"
+      ],
+      "unitIds": [
+        "cgt:systemic-pre-hesc-cardiomyocyte-primate"
+      ]
+    },
+    {
+      "id": "edit-cgt:neuro-preclin-skin-edit-0",
+      "site": "CGT",
+      "title": "COL7A1 碱基／先导编辑皮肤等效组织研究",
+      "action": "根据原始论文摘要与全文，将皮肤组织/锚定纤维结果明确归于先导编辑相关细胞模型。；全文确有旁观编辑和部分碱基编辑实验脱靶信号，补充已观察信号并保留人体风险未建立的界限。；将三所大学移入作者/研究机构字段；国家字段的方法说明明确不是许可地区清单。",
+      "status": "changed",
+      "sourceURLs": [
+        "https://doi.org/10.1016/j.ymthe.2022.06.005",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9372317/",
+        "https://pubmed.ncbi.nlm.nih.gov/35690907/"
+      ],
+      "unitIds": [
+        "cgt:neuro-preclin-skin-edit-0"
+      ]
+    },
+    {
+      "id": "edit-cgt:neuro-approved-vyjuvek",
+      "site": "CGT",
+      "title": "VYJUVEK",
+      "action": "以2025-09-12扩龄函对应当前美国人群，stageNote另列2023-05-19首次批准及原年龄范围。；用具体局部用beremagene geperpavec-svdt替代通用输入模板；保留DEB而非仅RDEB。；补GEM-3的31人患者内配对、随机双盲设计与创面闭合终点；不引入跨论文分析数值。；按FDA说明书补意外接触警示，将基础创面感染与药物不良反应分开。；补GEM-3 NCT04491604，替换通用批准证据模板，避免暗示加速批准。",
+      "status": "changed",
+      "sourceURLs": [
+        "https://www.ema.europa.eu/en/medicines/human/EPAR/vyjuvek",
+        "https://www.fda.gov/media/168350/download?attachment=",
+        "https://www.fda.gov/media/168356/download?attachment=",
+        "https://www.fda.gov/media/188709/download?attachment=",
+        "https://www.fda.gov/media/195837/download?attachment=",
+        "https://www.fda.gov/vaccines-blood-biologics/vyjuvek",
+        "https://www.nejm.org/doi/full/10.1056/NEJMoa2206663"
+      ],
+      "unitIds": [
+        "cgt:neuro-approved-vyjuvek"
+      ]
+    },
+    {
+      "id": "edit-cgt:neuro-approved-zevaskyn",
+      "site": "CGT",
+      "title": "ZEVASKYN",
+      "action": "按VIITAL标签区分6个月至少50%愈合/疼痛共同主要终点与完全闭合次要终点。；按FDA标签补终身监测、严重超敏和感染性因子传播警示，潜在致癌风险不写成已证实发生率。；补VIITAL NCT04227106，并明确11人86创面的随机患者内设计。",
+      "status": "changed",
+      "sourceURLs": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9574807/",
+        "https://www.fda.gov/media/186511/download",
+        "https://www.fda.gov/vaccines-blood-biologics/zevaskyn",
+        "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f8782480-8782-4748-9764-b9ed60979d47",
+        "https://www.fda.gov/media/186513/download?attachment="
+      ],
+      "unitIds": [
+        "cgt:neuro-approved-zevaskyn"
+      ]
+    },
+    {
+      "id": "edit-cgt:systemic-beqvez",
+      "site": "CGT",
+      "title": "BEQVEZ／Durveqtix",
+      "action": "保留美国历史/许可撤销状态、首次日期与撤销日期未核实的区别；原Purple Book快照支持。；保留撤回日期，将决定机关标为European Commission，EMA为资料来源；不称安全召回。；按历史FDA标签补严重度、三种入口条件和中和抗体限定，并醒目标记仅历史标签。；按历史FDA标签补肝毒性、输注反应与相关长期安全关注，面向既往接受者，不给当前治疗操作。；不采用模型建议2026-02-24：该日为Crossref创建/题录入库日。PMC全文与出版商Crossref共同支持正式刊期2026-05-26，采用该日期并标注日期类型。",
+      "status": "changed",
+      "sourceURLs": [
+        "https://doi.org/10.1182/bloodadvances.2025019174",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13196507/",
+        "https://purplebooksearch.fda.gov/advanced-search",
+        "https://www.ema.europa.eu/en/medicines/human/EPAR/beqvez",
+        "https://www.fda.gov/media/178140/download?attachment=",
+        "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/beqvez",
+        "https://ashpublications.org/bloodadvances/article/doi/10.1182/bloodadvances.2025019174/566833"
+      ],
+      "unitIds": [
+        "cgt:systemic-beqvez"
+      ]
+    },
+    {
+      "id": "edit-cgt:systemic-casgevy",
+      "site": "CGT",
+      "title": "CASGEVY（exa-cel）",
+      "action": "保留2岁及以上美国标签及2026-07-01扩龄；说明首次与扩龄不同，不因模型网页抓取限制推翻当前FDA标签。；重写欧盟句式，明确两项疾病均适用年龄、适合HSCT和无HLA相合亲属供者三条件。；机制明确改变血红蛋白调控、非直接替换致病β珠蛋白变异；保留清髓风险。；补直接临床年龄层与2至不足5岁外推的证据区别；保持临床终点概览，不增加永久停输血等推断。；依据FDA现行标签补四个疾病/年龄研究NCT，保留原登记更新日期。；按标签分别列植入、超敏、潜在脱靶与预处理风险。",
+      "status": "changed",
+      "sourceURLs": [
+        "https://clinicaltrials.gov/study/NCT03655678",
+        "https://www.ema.europa.eu/en/medicines/human/EPAR/casgevy",
+        "https://www.fda.gov/media/174615/download?attachment=",
+        "https://www.fda.gov/media/193444/download?attachment=",
+        "https://www.fda.gov/vaccines-blood-biologics/casgevy",
+        "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=7c3e12ad-e2fe-4d3f-a630-ea7364d9e846",
+        "https://clinicaltrials.gov/study/NCT03655678?tab=history"
+      ],
+      "unitIds": [
+        "cgt:systemic-casgevy"
+      ]
+    },
+    {
+      "id": "edit-cgt:systemic-cs-101",
+      "site": "CGT",
+      "title": "CS-101",
+      "action": "病种及输入明确输血依赖型研究人群，不称已批准人群。；靶点改为胎儿珠蛋白表达调控，HbF升高保留为下游功能，不给编辑位点或构建细节。；原始ClinicalTrials.gov JSON支持EARLY_PHASE1；结构化分期纠正，stageNote保留论文称一期的区别。；原始登记列CorrectSequence为leadSponsor，医院另列研究机构。",
+      "status": "changed",
+      "sourceURLs": [
+        "https://clinicaltrials.gov/study/NCT06024876",
+        "https://doi.org/10.1038/s41586-026-10342-9",
+        "https://pubmed.ncbi.nlm.nih.gov/41951736/",
+        "https://clinicaltrials.gov/study/NCT06024876?rank=5&spons=CorrectSequence+Therapeutics"
+      ],
+      "unitIds": [
+        "cgt:systemic-cs-101"
+      ]
+    },
+    {
+      "id": "edit-cgt:systemic-hemgenix",
+      "site": "CGT",
+      "title": "HEMGENIX",
+      "action": "按现行说明书补肝毒性、超敏、FIX抑制物及高风险肝脏随访，未套用BEQVEZ抗体条件。；补HOPE-B NCT03569891与五年原始报告，分开登记和疗效依据。",
+      "status": "changed",
+      "sourceURLs": [
+        "https://pubmed.ncbi.nlm.nih.gov/41358585/",
+        "https://www.ema.europa.eu/en/medicines/human/EPAR/hemgenix",
+        "https://www.fda.gov/media/163467/download?attachment=",
+        "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/beqvez",
+        "https://www.fda.gov/vaccines-blood-biologics/vaccines/hemgenix",
+        "https://www.fda.gov/media/192258/download?attachment="
+      ],
+      "unitIds": [
+        "cgt:systemic-hemgenix"
+      ]
+    },
+    {
+      "id": "edit-cgt:systemic-lyfgenia",
+      "site": "CGT",
+      "title": "LYFGENIA（lovo-cel）",
+      "action": "按FDA关键分析补第6至18月窗口、32人分母，以及任何VOE与重度VOE区别。；补标签特定α地贫限制和植入风险；黑框、已观察肿瘤及终身监测分开表述。",
+      "status": "changed",
+      "sourceURLs": [
+        "https://clinicaltrials.gov/study/NCT02140554",
+        "https://www.fda.gov/media/174610/download?attachment=",
+        "https://www.fda.gov/vaccines-blood-biologics/lyfgenia",
+        "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0d1b475e-5781-2bd1-e063-6294a90a7311"
+      ],
+      "unitIds": [
+        "cgt:systemic-lyfgenia"
+      ]
+    },
+    {
+      "id": "edit-cgt:systemic-omisirge",
+      "site": "CGT",
+      "title": "OMISIRGE（omidubicel-onlv）",
+      "action": "页面日期类型不明确，清空sources日期并保留已核实监管事件日期。",
+      "status": "changed",
+      "sourceURLs": [
+        "https://www.fda.gov/media/167202/download",
+        "https://www.fda.gov/media/191086/download?attachment=",
+        "https://www.fda.gov/vaccines-blood-biologics/omisirge"
+      ],
+      "unitIds": [
+        "cgt:systemic-omisirge"
+      ]
+    },
+    {
+      "id": "edit-cgt-explain:mechanism-car-t",
+      "site": "CGT",
+      "title": "Kymriah（tisa-cel）",
+      "action": "将FL美国加速批准独立成监管行，补大B细胞淋巴瘤亚型及原发CNS限制。；EU文字区分2018首次许可与2022滤泡性淋巴瘤扩展，避免单一日期覆盖全部人群。；独立读取Anvisa 2025官方监测报告，补2023-09-19滤泡性淋巴瘤扩展；不声称穷尽全球批准。；按KYMRIAH现行标签列三类黑框及其他主要警示，不套其他CAR-T发生率。",
+      "status": "changed",
+      "sourceURLs": [
+        "https://www.ema.europa.eu/en/medicines/human/EPAR/kymriah",
+        "https://www.fda.gov/drugs/cancer-approvals/ongoing-cancer-accelerated-approvals",
+        "https://www.fda.gov/media/107296/download?attachment=",
+        "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/kymriah",
+        "https://www.gov.br/anvisa/pt-br/assuntos/sangue/terapias-avancadas/ensaios-clinicos-autorizados/cartas-de-aprovacao/carta-de-aprovacao-kymriah.pdf/@@display-file/file",
+        "https://www.gov.br/anvisa/pt-br/assuntos/sangue/terapias-avancadas/ensaios-clinicos-autorizados/documentos-registros",
+        "https://www.gov.br/anvisa/pt-br/assuntos/sangue/terapias-avancadas/ensaios-clinicos-autorizados/relatorios-de-monitoramento/rm-kymriah2025/@@display-file/file",
+        "https://www.ema.europa.eu/en/medicines/human/orphan-designations/eu-3-21-2464",
+        "https://dailymed.awsprod.nlm.nih.gov/dailymed/drugInfo.cfm?setid=aad3ba54-dfd3-4cb3-9e2b-c5ef89559189"
+      ],
+      "unitIds": [
+        "cgt-explain:mechanism-car-t"
+      ]
+    },
+    {
+      "id": "edit-cgt-explain:mechanism-tcr-t",
+      "site": "CGT",
+      "title": "Tecelra（afami-cel）",
+      "action": "保留2026-06-17传统批准转换，细化FDA批准或准许伴随诊断及HLA-A*02:05P杂合/纯合禁忌。；以FDA补充批准函收件人USWM CT, LLC标明现许可申请人，同时保留Adaptimmune历史开发身份。",
+      "status": "changed",
+      "sourceURLs": [
+        "https://www.fda.gov/media/180565/download?attachment",
+        "https://www.fda.gov/media/180565/download?attachment=",
+        "https://www.fda.gov/media/193220/download?attachment=",
+        "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/tecelra",
+        "https://purplebooksearch.fda.gov/index.cfm?blaNo=125789&event=productdetails"
+      ],
+      "unitIds": [
+        "cgt-explain:mechanism-tcr-t"
+      ]
+    },
+    {
+      "id": "edit-cgt-explain:mechanism-til",
+      "site": "CGT",
+      "title": "Amtagvi（lifileucel）",
+      "action": "按照FDA机制章节，改为拟利用肿瘤来源自体T细胞抗肿瘤反应，确切机制未知；相应修正TIL概览及SVG说明。；补2024-02-16首次加速批准，摘要醒目标明美国加速批准和确认临床获益要求。；补四类AMTAGVI黑框，尤其治疗相关死亡及持续严重血细胞减少；完整路径风险与细胞单独作用分开。",
+      "status": "changed",
+      "sourceURLs": [
+        "https://www.fda.gov/media/176417/download?attachment",
+        "https://www.fda.gov/media/176417/download?attachment=",
+        "https://www.fda.gov/media/176418/download?attachment=",
+        "https://www.fda.gov/vaccines-blood-biologics/approved-blood-products/amtagvi",
+        "https://www.fda.gov/drugs/cancer-approvals/fda-grants-accelerated-approval-lifileucel-unresectable-or-metastatic-melanoma"
+      ],
+      "unitIds": [
+        "cgt-explain:mechanism-til"
+      ]
+    },
+    {
+      "id": "edit-cgt-explain:mechanism-nk",
+      "site": "CGT",
+      "title": "FT596",
+      "action": "去掉或标签，分开登记允许的CLL和已发表B细胞淋巴瘤人群。；删除独立措辞，明确Fate资助、非随机多队列；PMC全文元标签支持刊期2025-01-11。",
+      "status": "changed",
+      "sourceURLs": [
+        "https://clinicaltrials.gov/study/NCT04245722",
+        "https://doi.org/10.1016/s0140-6736(24)02462-0",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11827677/",
+        "https://www.cancer.gov/research/participate/clinical-trials-search/v?id=NCI-2020-01589",
+        "https://pubmed.ncbi.nlm.nih.gov/39798981/"
+      ],
+      "unitIds": [
+        "cgt-explain:mechanism-nk"
+      ]
+    },
+    {
+      "id": "edit-cgt-explain:mechanism-treg",
+      "site": "CGT",
+      "title": "TREGZI",
+      "action": "读取FDA更正函正文，将有效批准日改2026-06-30，来源保留更正文件2026-07-01并移除加速批准模板。；以原始登记限定HLA不匹配肝移植受者，去除自身免疫病泛化，靶点明确HLA-A2。",
+      "status": "changed",
+      "sourceURLs": [
+        "https://www.fda.gov/drugs/cancer-approvals/fda-approves-allogeneic-regulatory-t-cell-based-immunotherapy-hspc-and-t-cells-vldq-use-matched",
+        "https://www.fda.gov/media/193421/download?attachment",
+        "https://www.fda.gov/media/193424/download?attachment=",
+        "https://www.fda.gov/vaccines-blood-biologics/tregzi",
+        "https://clinicaltrials.gov/study/NCT05234190",
+        "https://www.clinicaltrialsregister.eu/ctr-search/trial/2021-001379-18/ES",
+        "https://www.hra.nhs.uk/planning-and-improving-research/application-summaries/research-summaries/phase-iii-study-of-qel-001-in-a2-mismatch-liver-transplant-patients/"
+      ],
+      "unitIds": [
+        "cgt-explain:mechanism-treg"
+      ]
+    },
+    {
+      "id": "edit-cgt-explain:mechanism-msc",
+      "site": "CGT",
+      "title": "MSC机制与Ryoncil证据范围",
+      "action": "MSC主机制与SVG改为拟影响炎症/组织微环境，机制和临床效应依产品与疾病而异。；独立读取FDA签署批准函，改2024-12-18并移除不适用的加速批准条件模板。；按标签补已知DMSO/相关猪牛源蛋白超敏禁忌，并区分潜在异位组织风险。",
+      "status": "changed",
+      "sourceURLs": [
+        "https://www.fda.gov/media/184603/download?attachment=",
+        "https://www.fda.gov/media/184603/download?attachment",
+        "https://www.fda.gov/media/184605/download?attachment=",
+        "https://www.fda.gov/media/185192/download?attachment=",
+        "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/ryoncil"
+      ],
+      "unitIds": [
+        "cgt-explain:mechanism-msc"
+      ]
+    },
+    {
+      "id": "edit-cgt-explain:mechanism-hsc-gene",
+      "site": "CGT",
+      "title": "ZYNTEGLO（beti-cel）",
+      "action": "保留EU撤回日期，明确欧盟委员会决定/EMA来源及美国不同状态。；用ZYNTEGLO自身FDA标签补终身监测和至少15年血液学随访，不套用LYFGENIA黑框。",
+      "status": "changed",
+      "sourceURLs": [
+        "https://doi.org/10.1182/blood.2025029196",
+        "https://www.ema.europa.eu/en/medicines/human/EPAR/zynteglo",
+        "https://www.fda.gov/media/160991/download?attachment=",
+        "https://www.fda.gov/vaccines-blood-biologics/zynteglo",
+        "https://pubmed.ncbi.nlm.nih.gov/41525466/"
+      ],
+      "unitIds": [
+        "cgt-explain:mechanism-hsc-gene"
+      ]
+    },
+    {
+      "id": "edit-cgt-explain:mechanism-cell-replacement",
+      "site": "CGT",
+      "title": "LANTIDRA（donislecel）",
+      "action": "改为移植供者胰岛提供胰岛素，明确不是修复患者原有胰岛且不保证停外源胰岛素。；补当前反复严重低血糖与合用免疫抑制，通用名补完整-jujn后缀。；按FDA说明书补门静脉血栓、免疫抑制禁忌与持续治疗负担。",
+      "status": "changed",
+      "sourceURLs": [
+        "https://www.fda.gov/media/169920/download?attachment=",
+        "https://www.fda.gov/news-events/press-announcements/fda-approves-first-cellular-therapy-treat-patients-type-1-diabetes",
+        "https://www.fda.gov/vaccines-blood-biologics/lantidra",
+        "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=24610d9f-0c5a-4f55-93b3-d456300bfd5d"
+      ],
+      "unitIds": [
+        "cgt-explain:mechanism-cell-replacement"
+      ]
+    },
+    {
+      "id": "cgt-comparator-label",
+      "site": "CGT",
+      "title": "“相关路线”与“实际研究对照”分开",
+      "action": "在界面和导出中说明comparators是相关路线或治疗选项，并不表示原研究实际设置了这些对照。",
+      "status": "changed",
+      "sourceURLs": [
+        "https://doi.org/10.1038/nature13233",
+        "https://doi.org/10.1038/nbt.4162",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6329375/",
+        "https://doi.org/10.1016/j.ymthe.2022.06.005",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9372317/"
+      ],
+      "unitIds": [
+        "cgt:systemic-pre-hesc-cardiomyocyte-primate",
+        "cgt:neuro-preclin-skin-edit-0"
+      ]
+    },
+    {
+      "id": "edit-synbio:ep01-reading-delta",
+      "site": "生物技术人物与机制",
+      "title": "ep01 机制导读",
+      "action": "原导读把外部信号作为共享研究对象，确会混淆触发型开关与内部反馈振荡。改成细胞状态与调控网络，并在作用关系和解释中分别陈述。原始两篇摘要已独立核对。",
+      "status": "changed",
+      "sourceURLs": [
+        "https://pubmed.ncbi.nlm.nih.gov/10659856/",
+        "https://pubmed.ncbi.nlm.nih.gov/10659857/"
+      ],
+      "unitIds": [
+        "synbio:ep01-reading-delta"
+      ]
+    },
+    {
+      "id": "edit-synbio:ep03-reading-delta",
+      "site": "生物技术人物与机制",
+      "title": "ep03 机制导读",
+      "action": "真实的归属与取样问题：导读此前选择 RADAR 与 CellREADR，不能代表标题三位研究者。改标题为蛋白与 RNA 感知；三条文献分别对应 Chen 蛋白逻辑、Gao RADAR、Jiang 参与的 RADARS，并明确三者不是同一技术。保留原文章较完整的参考文献。",
+      "status": "changed",
+      "sourceURLs": [
+        "https://pubmed.ncbi.nlm.nih.gov/32241946/",
+        "https://pubmed.ncbi.nlm.nih.gov/36198772/",
+        "https://pubmed.ncbi.nlm.nih.gov/36302988/"
+      ],
+      "unitIds": [
+        "synbio:ep03-reading-delta"
+      ]
+    },
+    {
+      "id": "edit-synbio:ep04-reading-delta",
+      "site": "生物技术人物与机制",
+      "title": "ep04 机制导读",
+      "action": "导读节点是研究对象而非构建设计输入，改为遗传变异与研究问题，避免把功能缺失当作可直接编辑的分子对象。不增加位点、序列或设计参数。；将分子修复与功能变化改为目标改变与功能读数，消除每次编辑都修复功能的含义；功能恢复不由编辑比例单独证明。；保留科学边界，将修复比例精确为编辑比例，并加入不能单独证明功能恢复；同一含义与上方输出术语同步。",
+      "status": "changed",
+      "sourceURLs": [
+        "https://pubmed.ncbi.nlm.nih.gov/27096365/",
+        "https://pubmed.ncbi.nlm.nih.gov/31634902/",
+        "https://www.fda.gov/media/156894/download"
+      ],
+      "unitIds": [
+        "synbio:ep04-reading-delta"
+      ]
+    },
+    {
+      "id": "edit-synbio:ep09-reading-delta",
+      "site": "生物技术人物与机制",
+      "title": "ep09 机制导读",
+      "action": "将必然增加失效模式改为可能出现额外的漏识别或非预期作用，避免把评价提醒写成必然事实；保留临床前选择性不能替代人体证据。",
+      "status": "changed",
+      "sourceURLs": [
+        "https://pubmed.ncbi.nlm.nih.gov/26830879/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4752902/"
+      ],
+      "unitIds": [
+        "synbio:ep09-reading-delta"
+      ]
+    },
+    {
+      "id": "edit-regulatory:fda-7",
+      "site": "监管资料",
+      "title": "美国许可撤销与停止营销分别标明",
+      "action": "保留通用机器分类withdrawn；新增公开中文精确标签，明确为美国生物制品许可自愿撤销。FDA Purple Book原始表125786同时列Disc与Voluntarily Revoked，分别对应营销与许可状态，不填未经核实的撤销日期。",
+      "status": "changed",
+      "sourceURLs": [
+        "https://purplebooksearch.fda.gov/advanced-search",
+        "https://purplebooksearch.fda.gov/index.cfm?event=productdetails&blaNo=125786"
+      ],
+      "unitIds": [
+        "regulatory:fda-7"
+      ]
+    },
+    {
+      "id": "pending-source-trace",
+      "site": "跨站",
+      "title": "仍有来源追溯缺口",
+      "action": "本轮已有真实模型稿，但部分引用未能与实际检索记录对应，或字段定位仍存在缺口。收到模型稿与来源追溯检查分别计数，未将这些缺口记作科学结论已确认。",
+      "status": "unresolved",
+      "sourceURLs": [],
+      "unitIds": []
+    },
+    {
+      "id": "pending-model-responses",
+      "site": "跨站",
+      "title": "未完成或尚未返回的复核",
+      "action": "未完成API草稿、超时或只有请求记录的项目不计收到。生物医药图谱的20项未完成草稿尤其不能因为已有部分文本就算作完成。",
+      "status": "unresolved",
+      "sourceURLs": [],
+      "unitIds": []
+    },
+    {
+      "id": "pending-delta-reviews",
+      "site": "跨站",
+      "title": "修订版本还需后续复核",
+      "action": "本页列出的编辑动作已经依据具体来源执行；其中科学改文已另建修订队列。原版本有模型稿不等于修订版本已再次收到复核。",
+      "status": "unresolved",
+      "sourceURLs": [
+        "https://alexbiotech.github.io/ai-bio-atlas/",
+        "https://alexbiotech.github.io/cgt-atlas/",
+        "https://alexbiotech.github.io/synbio-column/"
+      ],
+      "unitIds": []
+    }
+  ],
+  "skills": [
+    {
+      "name": "frontend-design",
+      "version": "pinned commit",
+      "commit": "6e83444ffacecd38b93d1be8381967de84a427f6",
+      "license": "Apache-2.0",
+      "scope": "用于页面结构、排版和设计自评；不负责科学内容判断。",
+      "sourceURL": "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/frontend-design/SKILL.md",
+      "files": [
+        {
+          "name": "SKILL.md",
+          "sha256": "d91970639e9f5c37682ac7ab60094d35f1c7c1f38d731bd56396563aee10c1d3",
+          "sourceURL": "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/frontend-design/SKILL.md"
+        },
+        {
+          "name": "LICENSE.txt",
+          "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+          "sourceURL": "https://github.com/anthropics/skills/blob/6e83444ffacecd38b93d1be8381967de84a427f6/skills/frontend-design/LICENSE.txt"
+        }
+      ]
+    },
+    {
+      "name": "humanizer",
+      "version": "4.0.0",
+      "commit": "a32f24407364c74c812b43c15926d638bee1e072",
+      "license": "MIT",
+      "scope": "用于删去空泛修辞、保留有来源的具体陈述与限定。",
+      "sourceURL": "https://github.com/blader/humanizer/blob/a32f24407364c74c812b43c15926d638bee1e072/SKILL.md",
+      "files": [
+        {
+          "name": "SKILL.md",
+          "sha256": "3013910ef5433dab12f0d2b86d9cf9e3421a253ef986518a68ef07aa29629bdc",
+          "sourceURL": "https://github.com/blader/humanizer/blob/a32f24407364c74c812b43c15926d638bee1e072/SKILL.md"
+        },
+        {
+          "name": "LICENSE",
+          "sha256": "4ac4810254ab36d45419141aeb8e69bf50652cfafe5b2dab947d06d44e5cbf96",
+          "sourceURL": "https://github.com/blader/humanizer/blob/a32f24407364c74c812b43c15926d638bee1e072/LICENSE"
+        }
+      ]
+    },
+    {
+      "name": "web-design-guidelines",
+      "version": "1.1.0",
+      "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+      "license": "MIT",
+      "scope": "用于表单、焦点、键盘、移动布局和界面可访问性检查。",
+      "sourceURL": "https://github.com/vercel-labs/agent-skills/blob/5a37a6329fbad3666c3207392a6a7c0110e92efb/skills/web-design-guidelines/SKILL.md",
+      "files": [
+        {
+          "name": "SKILL.md",
+          "sha256": "360b1240acfffa95e76373db9f837a1f28aba8f6d4c361e3d588be0eaefaa070",
+          "sourceURL": "https://github.com/vercel-labs/agent-skills/blob/5a37a6329fbad3666c3207392a6a7c0110e92efb/skills/web-design-guidelines/SKILL.md"
+        },
+        {
+          "name": "command.md",
+          "sha256": "d246b026f4f29b5823a9cc857f9edf3d2507002e055e32040cadeaf3b38e0234",
+          "sourceURL": "https://github.com/vercel-labs/agent-skills/blob/5a37a6329fbad3666c3207392a6a7c0110e92efb/skills/web-design-guidelines/references/command.md"
+        },
+        {
+          "name": "UPSTREAM-README.md",
+          "sha256": "9429e781e3fb2f005e619b96fe18cdc59f8db38b619a4c98f0c46c86357e56a0",
+          "sourceURL": "https://github.com/vercel-labs/agent-skills/blob/5a37a6329fbad3666c3207392a6a7c0110e92efb/README.md"
+        }
+      ]
+    }
+  ],
+  "browserChecks": [
+    {
+      "site": "AI × Bio",
+      "date": "2026-12-03",
+      "browser": "Chromium / Python Playwright",
+      "summary": "重跑21项功能检查，未记录浏览器脚本错误；另核对了具体科学修订的显示。",
+      "viewports": [
+        "1440 × 1050",
+        "768px",
+        "390px",
+        "320px"
+      ],
+      "checks": [
+        "数据加载与24项分页",
+        "领域、年份、地区、机构及证据筛选",
+        "研究深链接、复制、刷新与Escape关闭",
+        "收藏持久化、最多4项对比",
+        "研究问题修改后旧输出失效",
+        "JSON、CSV、Markdown实际下载内容",
+        "移动布局无横向溢出"
+      ],
+      "failedChecks": [],
+      "evidenceURLs": []
+    },
+    {
+      "site": "生物医药研发图谱",
+      "date": "2026-12-03",
+      "browser": "Chromium / Python Playwright",
+      "summary": "真实浏览器检查覆盖详细例证、比较与研究问题画布。",
+      "viewports": [
+        "320px",
+        "390px",
+        "768px",
+        "1440px"
+      ],
+      "checks": [
+        "搜索与详细产品例证",
+        "对比表、证据筛选、来源搜索",
+        "画布持久化与Markdown导出",
+        "各测试视口无横向溢出"
+      ],
+      "failedChecks": [],
+      "evidenceURLs": []
+    },
+    {
+      "site": "人物页（中英文）",
+      "date": "2026-12-03",
+      "browser": "Chromium / Python Playwright",
+      "summary": "每种语言166条记录；界面测试不能代替逐条科学和职业来源核验。",
+      "viewports": [
+        "1440px",
+        "768px",
+        "390px",
+        "320px"
+      ],
+      "checks": [
+        "中英文记录数量与元数据一致",
+        "日期显示",
+        "禁用JavaScript可阅读",
+        "各测试视口无横向溢出"
+      ],
+      "failedChecks": [],
+      "evidenceURLs": []
+    },
+    {
+      "site": "个人站选定文章",
+      "date": "2026-12-03",
+      "browser": "Chromium / Python Playwright",
+      "summary": "实际检查了AI语境、生物学语境、可探索解释与工具能动性等选定页面。",
+      "viewports": [
+        "1440px",
+        "390px"
+      ],
+      "checks": [
+        "页面加载状态200",
+        "无脚本错误",
+        "桌面与手机无横向溢出"
+      ],
+      "failedChecks": [],
+      "evidenceURLs": []
+    },
+    {
+      "site": "已发布的Synbio与mRNAx界面",
+      "date": "2026-12-03",
+      "browser": "Chromium / Python Playwright",
+      "summary": "检查仅覆盖页面交互与可见解释；未发起RNA生成请求。",
+      "viewports": [
+        "桌面",
+        "390px"
+      ],
+      "checks": [
+        "Synbio的24组导读、搜索与EP04选择",
+        "mRNAx四类输出解释、Escape和返回链接",
+        "手机布局"
+      ],
+      "failedChecks": [],
+      "evidenceURLs": []
+    },
+    {
+      "site": "复核记录页",
+      "date": "2026-12-03",
+      "browser": "Chromium / Python Playwright",
+      "summary": "真实浏览器验证静态阅读；计数逻辑另有构建器测试。",
+      "viewports": [
+        "1440 × 1050",
+        "768px",
+        "390px",
+        "320px"
+      ],
+      "checks": [
+        "禁用JavaScript仍可阅读",
+        "来源详情可用键盘展开",
+        "移动表格转为带标签的行",
+        "无原始API内容或私人路径输出"
+      ],
+      "failedChecks": [],
+      "evidenceURLs": []
+    }
+  ],
+  "limitations": [
+    "覆盖表仅列已经明确归属的队列范围，不自行推算所有网站的统一总量。不同材料、版本与复核单位不相加。",
+    "来源追溯程序检查通过不代表每个科学陈述都被证实；返回仍可能包含冲突、待证、假设或未核字段。",
+    "人工关联的单例哈希回显错误已显式单列；原始返回未被改写为正确哈希。",
+    "主资料、说明模板、网页和修订版本分别计量。对机制说明、生成规则与代表性输出的审查不涵盖所有未来用户输入或组合。",
+    "登记数据是ClinicalTrials.gov宽索引；来源覆盖不均，登记状态可能滞后，尚未据此认定所有记录均为CGT。",
+    "模型复核范围以提交时的文本哈希为准；编辑已改的新版本可能仍在后续队列中。",
+    "原始来源可能受访问限制；浏览器测试通过不证明科学内容准确。"
+  ]
+}

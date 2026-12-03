@@ -1,0 +1,134 @@
+/* Local to the context-note comparisons and reading collections. */
+.context-note .essay-body > .relation-explorer {
+  width: 100%;
+  max-width: none;
+  padding-block: 10px;
+}
+.relation-explorer .relation-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  margin: 20px 0 24px;
+}
+.relation-explorer .relation-controls[hidden],
+.relation-explorer .relation-pane[hidden] { display: none; }
+.relation-controls button {
+  min-height: 44px;
+  padding: 8px 2px;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: transparent;
+  color: var(--secondary-ink, #565656);
+  font: inherit;
+  font-size: 14px;
+  line-height: 1.5;
+  text-align: left;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.relation-controls button:hover {
+  color: var(--accent, #a01f37);
+  border-bottom-color: var(--accent-soft, #ecdde0);
+}
+.relation-controls button[aria-pressed="true"] {
+  color: var(--accent, #a01f37);
+  border-bottom-color: currentColor;
+  font-weight: 600;
+}
+.relation-controls button:focus-visible {
+  outline: 2px solid var(--accent, #a01f37);
+  outline-offset: 4px;
+}
+.relation-explorer .relation-pane {
+  margin-top: 24px;
+  padding-top: 24px;
+  border-top: 1px solid #dedede;
+  scroll-margin-top: 24px;
+}
+.relation-pane > p { max-width: 72ch; }
+.relation-explorer .relation-flow {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 44px minmax(0, 1fr);
+  align-items: stretch;
+  margin-top: 24px;
+}
+.relation-explorer .relation-node {
+  min-width: 0;
+  border: 1px solid #b8b8b8;
+  padding: 18px 22px;
+  background: #fff;
+}
+.relation-explorer .relation-node .relation-label {
+  margin: 0 0 8px;
+  color: var(--secondary-ink, #565656);
+  font-size: 13px;
+  line-height: 1.5;
+}
+.relation-explorer .relation-node p + p {
+  margin: 0;
+  color: var(--ink, #171717);
+  font-size: 19px;
+  line-height: 1.6;
+  overflow-wrap: break-word;
+}
+.relation-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--accent, #a01f37);
+  font-size: 25px;
+  line-height: 1;
+}
+.relation-arrow::after { content: "→"; }
+.relation-explorer .relation-check {
+  margin-top: 20px;
+  padding: 4px 0 4px 18px;
+  border-left: 3px solid var(--accent, #a01f37);
+}
+.relation-check h4 {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.5;
+  font-weight: 600;
+}
+.relation-explorer .relation-check p {
+  max-width: 76ch;
+  margin-top: 5px;
+  font-size: 16px;
+}
+.relation-explorer .relation-question {
+  margin-top: 18px;
+  color: var(--secondary-ink, #565656);
+  font-size: 16px;
+}
+.relation-status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.reading-collection .collection-intro {
+  max-width: 65ch;
+  margin: 0 0 20px;
+  color: var(--body-ink, #343434);
+  font-size: 17px;
+  line-height: 1.8;
+}
+@media (max-width: 600px) {
+  .relation-explorer .relation-controls { gap: 6px 16px; }
+  .relation-controls button { font-size: 14px; }
+  .relation-explorer .relation-flow { grid-template-columns: minmax(0, 1fr); }
+  .relation-arrow { min-height: 34px; }
+  .relation-arrow::after { content: "↓"; }
+  .relation-explorer .relation-node { padding: 15px 18px; }
+  .relation-explorer .relation-node p + p { font-size: 18px; }
+}
+@media print {
+  .relation-explorer .relation-controls { display: none; }
+  .relation-explorer .relation-pane[hidden] { display: block; }
+  .relation-pane { break-inside: avoid; }
+}

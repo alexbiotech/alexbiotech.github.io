@@ -89,7 +89,8 @@
     "sourceUrl": "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/approved-cellular-and-gene-therapy-products",
     "statusNote": "FDA目录保留历史产品入口；FDA Purple Book 当前列为 Voluntarily Revoked（自愿撤销许可），不能当作当前可供应产品。",
     "sourceScope": "FDA official product list",
-    "currentStatusSource": "https://purplebooksearch.fda.gov/advanced-search"
+    "currentStatusSource": "https://purplebooksearch.fda.gov/advanced-search",
+    "listingStatusLabel": "美国生物制品许可已自愿撤销"
   },
   {
     "id": "fda-8",

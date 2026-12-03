@@ -80,7 +80,7 @@ a:has(.link-mark):hover { text-decoration: none; color: var(--accent); }
 .project-card h3 { margin: 0; font-size: 18px; line-height: 1.4; font-weight: 600; letter-spacing: -.3px; text-wrap: balance; }
 .project-card h3 a { text-decoration: underline; text-decoration-color: #cfcfcf; text-decoration-thickness: 1px; text-underline-offset: 5px; }
 .project-card h3 a:hover { color: var(--accent); text-decoration-color: var(--accent); }
-.project-card .ext-arrow { display: inline-block; margin-left: .25em; font-weight: 400; color: var(--secondary-ink); }
+.project-card .ext-arrow { display: inline-block; margin-left: .25em; font-family: Arial, "DejaVu Sans", sans-serif; font-weight: 400; color: var(--secondary-ink); }
 .project-card h3 a:hover .ext-arrow { color: var(--accent); }
 .project-card p { margin-top: 8px; font-size: 14.5px; line-height: 1.65; color: var(--secondary-ink); text-wrap: balance; }
 html:lang(zh-CN) .project-card h3 { letter-spacing: 0; line-height: 1.5; }

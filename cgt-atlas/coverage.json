@@ -44,14 +44,14 @@
     "nk": 7
   },
   "sourceKinds": {
-    "registry": 260,
-    "paper": 144,
+    "registry": 261,
+    "paper": 147,
     "official": 26,
-    "regulator": 150,
+    "regulator": 165,
     "sponsor": 13
   },
-  "diseaseLabels": 337,
-  "trialIdsLinked": 300,
+  "diseaseLabels": 336,
+  "trialIdsLinked": 307,
   "featured": 86,
   "scopeNotes": [
     "Selected preclinical research; no universal preclinical registry exists.",
