@@ -1,7 +1,7 @@
 {
   "trials.json": {
-    "bytes": 6658585,
-    "sha256": "a0c56f8f282486b15d46782d93bc4af2bcce098133593dd8b59a3d3fd4af245c"
+    "bytes": 6658628,
+    "sha256": "edc504a1b0d5820e6c402523278c0ffc7f1939bc5fe03b5ffd92840bffec97a1"
   },
   "style.css": {
     "bytes": 50520,
@@ -32,8 +32,8 @@
     "sha256": "e33cd49011500b9de6bf336d9469aece5e1fdd5acf11ed6ff860181dd300dba9"
   },
   "registry-coverage.json": {
-    "bytes": 327012,
-    "sha256": "9288eb0b17826fc99f49daf4498422a180e55d6695ff17413a45bff394eea2ac"
+    "bytes": 328342,
+    "sha256": "f48d0e94fdbdc15367424b73244920a9ff083b973dfc722a72f95c9845c71eab"
   },
   "trials-supplemental.json": {
     "bytes": 219151,
@@ -64,7 +64,7 @@
     "sha256": "dac06acfa02f9b70b7f9b8054bf57febf4ee58a64c26c71406b22e4e84385836"
   },
   "registry-classification.md": {
-    "bytes": 5146,
-    "sha256": "e9d18ed19da4682e4db03a2d7a0d032a70f2cb96d61b1a3040e97e5bca70d5dc"
+    "bytes": 6190,
+    "sha256": "5e40dd5e6d29c7536e1195903142450edc048b8db8e4c4018d3e93a6d3402e34"
   }
 }

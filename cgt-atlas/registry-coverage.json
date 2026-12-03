@@ -789,21 +789,21 @@
     "no-explicit-CGT-intervention-name-or-alias": 7697,
     "acellular-title-without-explicit-cell-comparator": 2
   },
-  "unknownModalityCount": 256,
+  "unknownModalityCount": 253,
   "unknownDiseaseAreaCount": 959,
   "modalityCounts": {
     "tcr-t": 141,
     "msc": 1173,
-    "car-t": 1578,
+    "car-t": 1580,
     "til": 189,
-    "hsc-transplant": 1706,
-    "other-cell": 1501,
+    "hsc-transplant": 1707,
+    "other-cell": 1500,
     "nk": 426,
-    "hsc-gene": 68,
+    "in-vivo-gene": 160,
+    "hsc-gene": 69,
     "dendritic": 375,
     "treg": 72,
     "cell-replacement": 231,
-    "in-vivo-gene": 159,
     "oncolytic": 143,
     "gene-editing": 35,
     "tissue-engineering": 21
@@ -7304,16 +7304,16 @@
   "combinedModalityCounts": {
     "tcr-t": 145,
     "msc": 1179,
-    "car-t": 1619,
+    "car-t": 1621,
     "til": 189,
-    "hsc-transplant": 1706,
-    "other-cell": 1506,
+    "hsc-transplant": 1707,
+    "other-cell": 1505,
     "nk": 431,
     "cell-replacement": 247,
-    "hsc-gene": 75,
+    "in-vivo-gene": 227,
+    "hsc-gene": 76,
     "dendritic": 379,
     "treg": 75,
-    "in-vivo-gene": 226,
     "oncolytic": 150,
     "gene-editing": 48,
     "tissue-engineering": 25
@@ -7467,12 +7467,12 @@
   "classificationRevision": {
     "version": "intervention-identity-v2-20261203",
     "records": 7975,
-    "changedRecords": 947,
-    "modalityChanges": 630,
+    "changedRecords": 949,
+    "modalityChanges": 633,
     "areaChanges": 354,
     "metadataUnchanged": true,
     "unknownBefore": 188,
-    "unknownAfter": 265,
+    "unknownAfter": 262,
     "missingRaw": [],
     "beforeCounts": {
       "tcr-t": 157,
@@ -7494,25 +7494,47 @@
     "afterCounts": {
       "tcr-t": 145,
       "msc": 1179,
-      "car-t": 1619,
+      "car-t": 1621,
       "til": 189,
-      "hsc-transplant": 1706,
-      "other-cell": 1506,
+      "hsc-transplant": 1707,
+      "other-cell": 1505,
       "nk": 431,
       "cell-replacement": 247,
-      "hsc-gene": 75,
+      "in-vivo-gene": 227,
+      "hsc-gene": 76,
       "dendritic": 379,
       "treg": 75,
-      "in-vivo-gene": 226,
       "oncolytic": 150,
       "gene-editing": 48,
       "tissue-engineering": 25
     },
     "beforeHash": "c30b457b9b3beae93645706df2b7e3399168cd5ba2bda43a628ce26c6d1d27a1",
-    "afterHash": "8d2a0a444a602473325b73efdf806546d661e0ecad1316c17fa53eaa4eed8b1d",
+    "afterHash": "4818f7bbc9c3467a39e6bf4d408dcf40227420961044999b4e7ef571b1d3c0a4",
     "scope": "Only modalities and areas revised. NCT count/order, raw metadata, dates/status, queryMatches and hasResults remain unchanged.",
     "auditDescription": "Reproducible rules plus product-specific corrections; all 7975 overview source records available; independent per-record clinical adjudication is not claimed.",
     "ruleDescriptionFile": "registry-classification.md",
-    "historicalFields": "Search coverage, query pagination, original inclusion/exclusion and supplemental linkage provenance remain historical snapshot records. previousClassificationSummary preserves pre-revision labels/counts/rules."
+    "historicalFields": "Search coverage, query pagination, original inclusion/exclusion and supplemental linkage provenance remain historical snapshot records. previousClassificationSummary preserves pre-revision labels/counts/rules.",
+    "additionalIdentityEvidence": [
+      {
+        "id": "NCT05541627",
+        "source": "https://essaisclic.girci-idf.fr/EssaiClinique/Detail/Essai/NCT05541627",
+        "scope": "GIRCI Île-de-France 同号试验与登记干预名明确 AB-1001 为直接给药的基因治疗；不把该身份依据解释为疗效或批准。"
+      },
+      {
+        "id": "NCT07113743",
+        "source": "https://clinicalstudies.info.nih.gov/protocoldetails.aspx?id=000186-I&query=1+Open",
+        "scope": "NIH 同号 Part B 项目明确 G1X-CGD 是基因修饰的 CD34+ 细胞制品；原登记干预项只列载体名称不能完整表达制品身份。"
+      },
+      {
+        "id": "NCT01087294",
+        "source": "https://www.cancer.gov/research/participate/clinical-trials-search/v?id=NCI-2018-02121",
+        "scope": "原登记干预名明确供者来源 CAR 转导 T 细胞，补全带连字符写法的 CAR-T 身份；保留原有移植标签，标签不表示移植是本研究新比较的主要干预。"
+      },
+      {
+        "id": "NCT07162038",
+        "source": "https://www.cancer.gov/research/participate/clinical-trials-search/v?id=NCI-2025-06701",
+        "scope": "NCI 同号试验明确将 CAR-T 与造血细胞移植组合；只补充涉及的干预类别，不增添临床有效性判断。"
+      }
+    ]
   }
 }

@@ -2478,7 +2478,7 @@
     ],
     "methods": [
       "Variational autoencoder",
-      "Negative binomial"
+      "Zero-inflated negative binomial (2018 paper)"
     ],
     "tasks": [
       "数据整合",

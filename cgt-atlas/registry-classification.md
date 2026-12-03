@@ -31,7 +31,9 @@
 
 `queryMatches` 是原检索审计键，包括 `marketed-*`；这些键不是该研究或其用法已上市的证明。`hasResults` 只表示 ClinicalTrials.gov 的结果模块是否发布，`false` 不等于没有外部论文。原始状态与日期不是整个产品项目的状态；计划人数不是论文的分析分母。
 
-本轮按可复现规则修订 947 条记录：630 条涉及干预类型，354 条涉及领域，二者有交集；类型未确立的记录为 265 条。全部 7,975 条的其他字段逐项比较保持不变。对 20 个产品身份实例、6 个疾病／器官实例及多组常见误命中进行了回归和人工抽查；不声称完成了对全部记录的独立临床审定。`registry-coverage.json` 保留原检索覆盖信息、旧分类摘要和本轮统计。
+原链接审计中的 `exactMatchedNames` 记录历史匹配方式：其中有些比较在去除标点或非英文字元后进行，不表示原文每个字元完全一致。本轮保留这些历史字段；产品身份仍需同号试验或可核对的制品证据，不能只凭归一化代号判断。
+
+本轮按可复现规则修订 949 条记录：633 条涉及干预类型，354 条涉及领域，二者有交集；类型未确立的记录为 262 条。全部 7,975 条的其他字段逐项比较保持不变。对 24 个产品身份实例、6 个疾病／器官实例及多组常见误命中进行了回归和人工抽查；不声称完成了对全部记录的独立临床审定。`registry-coverage.json` 保留原检索覆盖信息、旧分类摘要和本轮统计。
 
 ## 部分纠错依据
 
@@ -39,4 +41,8 @@
 - [CTx001 眼科基因递送原始论文](https://pubmed.ncbi.nlm.nih.gov/41377064/)：区分与血液病产品重复的代号；此论文是产品身份依据，不替代 Opti-GAIN 的临床状态或疗效证据。
 - [Dana-Farber 对 ARC-T／SPRX002 的同号试验说明](https://www.dana-farber.org/clinical-trials/23-287)：区分细胞与适配蛋白，补入 CAR-T 类型。
 - [NCI 对 ADAGiO 的同号试验说明](https://www.cancer.gov/research/participate/clinical-trials-search/v?id=NCI-2024-10210)：分别识别树突细胞、过继淋巴细胞与造血细胞支持。
+- [GIRCI 对 AB-1001 的同号试验说明](https://essaisclic.girci-idf.fr/EssaiClinique/Detail/Essai/NCT05541627)：确认直接给予的基因治疗身份。
+- [NIH 对 G1X-CGD Part B 的说明](https://clinicalstudies.info.nih.gov/protocoldetails.aspx?id=000186-I&query=1+Open)：确认基因修饰 CD34+ 细胞制品，避免只按登记中载体简称漏分。
+- [NCI 对供者 CAR-T 试验的说明](https://www.cancer.gov/research/participate/clinical-trials-search/v?id=NCI-2018-02121)：确认带连字符原名的 CAR 转导 T 细胞身份。
+- [NCI 对 CAR-T 与造血细胞移植组合的说明](https://www.cancer.gov/research/participate/clinical-trials-search/v?id=NCI-2025-06701)：同号记录同时涉及两类干预。
 - [ClinicalTrials.gov：如何阅读登记记录](https://clinicaltrials.gov/study-basics/how-to-read-study-record)：登记方案、状态和结果模块的含义。
