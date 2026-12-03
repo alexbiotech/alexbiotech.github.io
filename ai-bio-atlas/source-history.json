@@ -2976,6 +2976,1736 @@
         "b82cb6a62ba91a6b30ee624c703f039d905a4b708ad409ca69ea18e629ba9217"
       ],
       "addedAt": "2026-12-03"
+    },
+    {
+      "id": "sc-cellgemma",
+      "changeType": "new_record",
+      "currentSourceURL": "https://gemma.ai/models/cellgemma/model-card/",
+      "sourceURLs": [
+        "https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf",
+        "https://gemma.ai/models/cellgemma/model-card/",
+        "https://deepmind.google/models/gemma/cellgemma/",
+        "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "sc-c2s",
+      "changeType": "new_record",
+      "currentSourceURL": "https://proceedings.mlr.press/v235/levine24a.html",
+      "sourceURLs": [
+        "https://proceedings.mlr.press/v235/levine24a.html",
+        "https://raw.githubusercontent.com/mlresearch/v235/main/assets/levine24a/levine24a.pdf"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "sc-c2s-scale",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1101%2F2025.04.14.648850%22&format=json&resultType=core&pageSize=5",
+      "sourceURLs": [
+        "https://doi.org/10.1101/2025.04.14.648850",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1101%2F2025.04.14.648850%22&format=json&resultType=core&pageSize=5",
+        "https://research.google/pubs/scaling-large-language-models-for-next-generation-single-cell-analysis/",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12632461/fullTextXML"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "sc-transcriptformer",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1126%2Fscience.aec8514%22&format=json&resultType=core&pageSize=5",
+      "sourceURLs": [
+        "https://doi.org/10.1126/science.aec8514",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1126%2Fscience.aec8514%22&format=json&resultType=core&pageSize=5",
+        "https://chanzuckerberg.com/blog/transcriptformer-model-overview/"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "sc-nicheformer",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs41592-025-02814-z%22&format=json&resultType=core&pageSize=5",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41592-025-02814-z",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs41592-025-02814-z%22&format=json&resultType=core&pageSize=5"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "sc-scprint",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs41467-025-58699-1%22&format=json&resultType=core&pageSize=5",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41467-025-58699-1",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs41467-025-58699-1%22&format=json&resultType=core&pageSize=5"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "sc-cellfm",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs41467-025-59926-5%22&format=json&resultType=core&pageSize=5",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41467-025-59926-5",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs41467-025-59926-5%22&format=json&resultType=core&pageSize=5"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "sc-genecompass",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs41422-024-01034-y%22&format=json&resultType=core&pageSize=5",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41422-024-01034-y",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs41422-024-01034-y%22&format=json&resultType=core&pageSize=5"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "sc-scimilarity",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs41586-024-08411-y%22&format=json&resultType=core&pageSize=5",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41586-024-08411-y",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs41586-024-08411-y%22&format=json&resultType=core&pageSize=5"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "sc-genept",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs41551-024-01284-6%22&format=json&resultType=core&pageSize=5",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41551-024-01284-6",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs41551-024-01284-6%22&format=json&resultType=core&pageSize=5"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "sc-langcell",
+      "changeType": "new_record",
+      "currentSourceURL": "https://proceedings.mlr.press/v235/zhao24u.html",
+      "sourceURLs": [
+        "https://proceedings.mlr.press/v235/zhao24u.html",
+        "https://raw.githubusercontent.com/mlresearch/v235/main/assets/zhao24u/zhao24u.pdf"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "sc-sccello",
+      "changeType": "new_record",
+      "currentSourceURL": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/0be40478ab6ee0006ee3b38b158bbc8f-Abstract-Conference.html",
+      "sourceURLs": [
+        "https://proceedings.neurips.cc/paper_files/paper/2024/hash/0be40478ab6ee0006ee3b38b158bbc8f-Abstract-Conference.html",
+        "https://proceedings.neurips.cc/paper_files/paper/2024/file/0be40478ab6ee0006ee3b38b158bbc8f-Paper-Conference.pdf"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "sc-cellama",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1002%2Fadvs.202513210%22&format=json&resultType=core&pageSize=5",
+      "sourceURLs": [
+        "https://doi.org/10.1002/advs.202513210",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1002%2Fadvs.202513210%22&format=json&resultType=core&pageSize=5"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "sc-cellwhisperer",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs41587-025-02857-9%22&format=json&resultType=core&pageSize=5",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41587-025-02857-9",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs41587-025-02857-9%22&format=json&resultType=core&pageSize=5",
+        "https://cellwhisperer.cemm.at/"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "sc-tahoe-x1",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1101%2F2025.10.23.683759%22&format=json&resultType=core&pageSize=5",
+      "sourceURLs": [
+        "https://doi.org/10.1101/2025.10.23.683759",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1101%2F2025.10.23.683759%22&format=json&resultType=core&pageSize=5",
+        "https://huggingface.co/tahoebio/Tahoe-x1",
+        "https://www.tahoelabs.ai/news/tahoe-x1-blog"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "sc-tahoe100m",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Tahoe-100M%22+AND+SRC%3AMED&format=json&resultType=core&pageSize=10",
+      "sourceURLs": [
+        "https://doi.org/10.1016/j.cell.2026.08.035",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Tahoe-100M%22+AND+SRC%3AMED&format=json&resultType=core&pageSize=10",
+        "https://www.tahoelabs.ai/news/open-sourcing-tahoe-100m"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "dataset",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "sc-scprint2",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.64898%2F2025.12.11.693702%22&format=json&resultType=core&pageSize=5",
+      "sourceURLs": [
+        "https://doi.org/10.64898/2025.12.11.693702",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.64898%2F2025.12.11.693702%22&format=json&resultType=core&pageSize=5",
+        "https://www.jkobject.com/projects/scprint-2/",
+        "https://cantinilab.github.io/scPRINT-2/"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "sc-geneformer2",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs43588-026-00972-4%22&format=json&resultType=core&pageSize=5",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s43588-026-00972-4",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs43588-026-00972-4%22&format=json&resultType=core&pageSize=5",
+        "https://huggingface.co/ctheodoris/Geneformer"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "sc-maxtoki",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.64898%2F2026.03.30.715396%22&format=json&resultType=core&pageSize=5",
+      "sourceURLs": [
+        "https://doi.org/10.64898/2026.03.30.715396",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.64898%2F2026.03.30.715396%22&format=json&resultType=core&pageSize=5",
+        "https://github.com/NVIDIA/maxToki",
+        "https://www.theodorislab.gladstone.org/post/maxtoki",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13060336/fullTextXML"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "sc-txpert",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs41587-026-03113-4%22&format=json&resultType=core&pageSize=5",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41587-026-03113-4",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs41587-026-03113-4%22&format=json&resultType=core&pageSize=5"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "sc-celllm",
+      "changeType": "new_record",
+      "currentSourceURL": "https://arxiv.org/abs/2306.04371",
+      "sourceURLs": [
+        "https://arxiv.org/abs/2306.04371"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "sc-scfoundry",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.64898%2F2026.01.06.698060%22&format=json&resultType=core&pageSize=5",
+      "sourceURLs": [
+        "https://doi.org/10.64898/2026.01.06.698060",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.64898%2F2026.01.06.698060%22&format=json&resultType=core&pageSize=5",
+        "https://svvord.github.io/scFoundry-docs/results/index.html",
+        "https://svvord.github.io/scFoundry-docs/about/citation.html",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12803055/fullTextXML"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "benchmark",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "sc-linear-benchmark",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs41592-025-02772-6%22&format=json&resultType=core&pageSize=5",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41592-025-02772-6",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs41592-025-02772-6%22&format=json&resultType=core&pageSize=5"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "benchmark",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "sc-zero-shot-benchmark",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1186%2Fs13059-025-03574-x%22&format=json&resultType=core&pageSize=5",
+      "sourceURLs": [
+        "https://doi.org/10.1186/s13059-025-03574-x",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1186%2Fs13059-025-03574-x%22&format=json&resultType=core&pageSize=5"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "benchmark",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "sc-calibrated-benchmark",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs41587-026-03307-w%22&format=json&resultType=core&pageSize=5",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41587-026-03307-w",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs41587-026-03307-w%22&format=json&resultType=core&pageSize=5"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "benchmark",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "sc-foundation-benchmark",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.64898%2F2026.02.18.706454%22&format=json&resultType=core&pageSize=5",
+      "sourceURLs": [
+        "https://doi.org/10.64898/2026.02.18.706454",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.64898%2F2026.02.18.706454%22&format=json&resultType=core&pageSize=5",
+        "https://github.com/genbio-ai/foundation-models-perturbation"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "benchmark",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "sc-cinema-ot",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs41592-023-02040-5%22&format=json&resultType=core&pageSize=5",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41592-023-02040-5",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs41592-023-02040-5%22&format=json&resultType=core&pageSize=5"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "sc-chemcpa",
+      "changeType": "new_record",
+      "currentSourceURL": "https://proceedings.neurips.cc/paper_files/paper/2022/hash/aa933b5abc1be30baece1d230ec575a7-Abstract-Conference.html",
+      "sourceURLs": [
+        "https://proceedings.neurips.cc/paper_files/paper/2022/hash/aa933b5abc1be30baece1d230ec575a7-Abstract-Conference.html",
+        "https://proceedings.neurips.cc/paper_files/paper/2022/file/aa933b5abc1be30baece1d230ec575a7-Paper-Conference.pdf"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "sc-tgpt",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A37187700+AND+SRC%3AMED&format=json&resultType=core&pageSize=10",
+      "sourceURLs": [
+        "https://doi.org/10.1016/j.isci.2023.106536",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A37187700+AND+SRC%3AMED&format=json&resultType=core&pageSize=10"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "sc-x-cell",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.64898%2F2026.03.18.712807%22&format=json&resultType=core&pageSize=5",
+      "sourceURLs": [
+        "https://doi.org/10.64898/2026.03.18.712807",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.64898%2F2026.03.18.712807%22&format=json&resultType=core&pageSize=5",
+        "https://huggingface.co/Xaira-Therapeutics/X-Cell",
+        "https://www.cdn.xaira.com/papers/X_CELL_V1_0316_final.pdf"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "sc-perturbgen",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.64898%2F2026.03.04.709254%22&format=json&resultType=core&pageSize=5",
+      "sourceURLs": [
+        "https://doi.org/10.64898/2026.03.04.709254",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.64898%2F2026.03.04.709254%22&format=json&resultType=core&pageSize=5",
+        "https://perturbgen.cog.sanger.ac.uk/",
+        "https://www.paediatrics.ox.ac.uk/publication/2397119"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "sc-rhaister",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.64898%2F2026.06.09.731197%22&format=json&resultType=core&pageSize=5",
+      "sourceURLs": [
+        "https://doi.org/10.64898/2026.06.09.731197",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.64898%2F2026.06.09.731197%22&format=json&resultType=core&pageSize=5",
+        "https://huggingface.co/tahoebio/Rhaister"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "sc-scdiffusion",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1093%2Fbioinformatics%2Fbtae518%22&format=json&resultType=core&pageSize=5",
+      "sourceURLs": [
+        "https://doi.org/10.1093/bioinformatics/btae518",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1093%2Fbioinformatics%2Fbtae518%22&format=json&resultType=core&pageSize=5",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11368386/fullTextXML"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "protein-proteingym",
+      "changeType": "new_record",
+      "currentSourceURL": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/cac723e5ff29f65e3fcbb0739ae91bee-Abstract-Datasets_and_Benchmarks.html",
+      "sourceURLs": [
+        "https://proceedings.neurips.cc/paper_files/paper/2023/hash/cac723e5ff29f65e3fcbb0739ae91bee-Abstract-Datasets_and_Benchmarks.html"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "benchmark",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "protein-esm3",
+      "changeType": "new_record",
+      "currentSourceURL": "https://doi.org/10.1126/science.ads0018",
+      "sourceURLs": [
+        "https://doi.org/10.1126/science.ads0018"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "protein-esmc",
+      "changeType": "new_record",
+      "currentSourceURL": "https://biohub.org/research/",
+      "sourceURLs": [
+        "https://doi.org/10.64898/2026.06.03.729735",
+        "https://biohub.org/research/"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "protein-boltz2",
+      "changeType": "new_record",
+      "currentSourceURL": "https://pubmed.ncbi.nlm.nih.gov/40667369/",
+      "sourceURLs": [
+        "https://doi.org/10.1101/2025.06.14.659707",
+        "https://pubmed.ncbi.nlm.nih.gov/40667369/"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "protein-chai1",
+      "changeType": "new_record",
+      "currentSourceURL": "https://github.com/chaidiscovery/chai-lab",
+      "sourceURLs": [
+        "https://doi.org/10.1101/2024.10.10.615955",
+        "https://github.com/chaidiscovery/chai-lab"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "protein-neuralplexer",
+      "changeType": "new_record",
+      "currentSourceURL": "https://authors.library.caltech.edu/records/rhxkg-vj009",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s42256-024-00792-z",
+        "https://authors.library.caltech.edu/records/rhxkg-vj009"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "protein-protenix-v2",
+      "changeType": "new_record",
+      "currentSourceURL": "https://github.com/bytedance/Protenix",
+      "sourceURLs": [
+        "https://doi.org/10.64898/2026.04.10.717613",
+        "https://github.com/bytedance/Protenix"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "protein-saprot-original",
+      "changeType": "new_record",
+      "currentSourceURL": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/1c42513b8895ab11fbbb5b7e8e6b6b02-Abstract-Conference.html",
+      "sourceURLs": [
+        "https://proceedings.iclr.cc/paper_files/paper/2024/hash/1c42513b8895ab11fbbb5b7e8e6b6b02-Abstract-Conference.html"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "protein-prosst",
+      "changeType": "new_record",
+      "currentSourceURL": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/3ed57b293db0aab7cc30c44f45262348-Abstract-Conference.html",
+      "sourceURLs": [
+        "https://proceedings.neurips.cc/paper_files/paper/2024/hash/3ed57b293db0aab7cc30c44f45262348-Abstract-Conference.html"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "protein-xtrimopglm",
+      "changeType": "new_record",
+      "currentSourceURL": "https://doi.org/10.1038/s41592-025-02636-z",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41592-025-02636-z"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "protein-proteinmpnn",
+      "changeType": "new_record",
+      "currentSourceURL": "https://doi.org/10.1126/science.add2187",
+      "sourceURLs": [
+        "https://doi.org/10.1126/science.add2187"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "protein-rfdiffusion",
+      "changeType": "new_record",
+      "currentSourceURL": "https://doi.org/10.1038/s41586-023-06415-8",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41586-023-06415-8"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "protein-instanovop",
+      "changeType": "new_record",
+      "currentSourceURL": "https://doi.org/10.1038/s41467-026-75138-x",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41467-026-75138-x"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "protein-flip2",
+      "changeType": "new_record",
+      "currentSourceURL": "https://flip.protein.properties/",
+      "sourceURLs": [
+        "https://proceedings.mlr.press/v306/didi26a.html",
+        "https://flip.protein.properties/"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "benchmark",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "protein-protrek",
+      "changeType": "new_record",
+      "currentSourceURL": "https://doi.org/10.1038/s41587-025-02836-0",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41587-025-02836-0"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "gen-bend",
+      "changeType": "new_record",
+      "currentSourceURL": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/429e7b31625a8b7839f9e4d6e2aa9bb9-Abstract-Conference.html",
+      "sourceURLs": [
+        "https://proceedings.iclr.cc/paper_files/paper/2024/hash/429e7b31625a8b7839f9e4d6e2aa9bb9-Abstract-Conference.html"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "benchmark",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "gen-bend2",
+      "changeType": "new_record",
+      "currentSourceURL": "https://arxiv.org/abs/2611.03806",
+      "sourceURLs": [
+        "https://arxiv.org/abs/2611.03806"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "benchmark",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "gen-dart-eval",
+      "changeType": "new_record",
+      "currentSourceURL": "https://papers.nips.cc/paper_files/paper/2024/hash/71998bfc3217ffe1cca1ee084dfadadd-Abstract-Datasets_and_Benchmarks_Track.html",
+      "sourceURLs": [
+        "https://papers.nips.cc/paper_files/paper/2024/hash/71998bfc3217ffe1cca1ee084dfadadd-Abstract-Datasets_and_Benchmarks_Track.html"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "benchmark",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "gen-segmentnt",
+      "changeType": "new_record",
+      "currentSourceURL": "https://doi.org/10.1038/s41592-025-02881-2",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41592-025-02881-2"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "gen-ntv3",
+      "changeType": "new_record",
+      "currentSourceURL": "https://instadeep.com/research/paper/a-foundational-model-for-joint-sequence-function-multi-species-modeling-at-scale-for-long-range-genomic-prediction/",
+      "sourceURLs": [
+        "https://instadeep.com/wp-content/uploads/2025/12/NT_v3.pdf",
+        "https://instadeep.com/research/paper/a-foundational-model-for-joint-sequence-function-multi-species-modeling-at-scale-for-long-range-genomic-prediction/"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "gen-gpn-msa",
+      "changeType": "new_record",
+      "currentSourceURL": "https://doi.org/10.1038/s41587-024-02511-w",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41587-024-02511-w"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "gen-gpn-star",
+      "changeType": "new_record",
+      "currentSourceURL": "https://gpn.readthedocs.io/en/latest/models/",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41586-026-11005-5",
+        "https://gpn.readthedocs.io/en/latest/models/"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "gen-get",
+      "changeType": "new_record",
+      "currentSourceURL": "https://doi.org/10.1038/s41586-024-08391-z",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41586-024-08391-z"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "gen-puffin",
+      "changeType": "new_record",
+      "currentSourceURL": "https://doi.org/10.1126/science.adj0116",
+      "sourceURLs": [
+        "https://doi.org/10.1126/science.adj0116"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "gen-splicetransformer",
+      "changeType": "new_record",
+      "currentSourceURL": "https://doi.org/10.1038/s41467-024-53088-6",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41467-024-53088-6"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "gen-deepsomatic",
+      "changeType": "new_record",
+      "currentSourceURL": "https://doi.org/10.1038/s41587-025-02839-x",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41587-025-02839-x"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "gen-princeton-methylation",
+      "changeType": "new_record",
+      "currentSourceURL": "https://doi.org/10.1038/s41588-026-02807-4",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41588-026-02807-4"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "gen-seal",
+      "changeType": "new_record",
+      "currentSourceURL": "https://doi.org/10.1038/s41593-026-02470-2",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41593-026-02470-2"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "gen-dnaberts",
+      "changeType": "new_record",
+      "currentSourceURL": "https://doi.org/10.1093/bioinformatics/btaf188",
+      "sourceURLs": [
+        "https://doi.org/10.1093/bioinformatics/btaf188"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "clinical-medpalm",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41586-023-06291-2&format=json&resultType=core&pageSize=3",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41586-023-06291-2",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41586-023-06291-2&format=json&resultType=core&pageSize=3"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "clinical-medpalm2",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Toward+expert-level+medical+question+answering%22&format=json&resultType=core&pageSize=3",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41591-024-03423-7",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Toward+expert-level+medical+question+answering%22&format=json&resultType=core&pageSize=3"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "clinical-amie-diagnostic",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41586-025-08866-7&format=json&resultType=core&pageSize=3",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41586-025-08866-7",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41586-025-08866-7&format=json&resultType=core&pageSize=3"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "clinical-amie-multimodal",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41591-026-04371-0&format=json&resultType=core&pageSize=3",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41591-026-04371-0",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41591-026-04371-0&format=json&resultType=core&pageSize=3"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "clinical-amie-management",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41586-026-10764-5&format=json&resultType=core&pageSize=3",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41586-026-10764-5",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41586-026-10764-5&format=json&resultType=core&pageSize=3"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "clinical-medgemma",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41591-026-04626-w&format=json&resultType=core&pageSize=3",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41591-026-04626-w",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41591-026-04626-w&format=json&resultType=core&pageSize=3"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "clinical-survivehr",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41746-026-02709-z&format=json&resultType=core&pageSize=3",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41746-026-02709-z",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41746-026-02709-z&format=json&resultType=core&pageSize=3"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "clinical-medgemma15",
+      "changeType": "new_record",
+      "currentSourceURL": "https://developers.google.com/health-ai-developer-foundations/medgemma/model-card",
+      "sourceURLs": [
+        "https://arxiv.org/abs/2604.05081",
+        "https://developers.google.com/health-ai-developer-foundations/medgemma/model-card"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "imaging-medsiglip",
+      "changeType": "new_record",
+      "currentSourceURL": "https://developers.google.com/health-ai-developer-foundations/medsiglip/model-card",
+      "sourceURLs": [
+        "https://developers.google.com/health-ai-developer-foundations/medsiglip/model-card"
+      ],
+      "reason": "根据明确来源清单查漏并核对一手资料后补录；不是全球穷尽或独立复现。",
+      "recordKind": "resource",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "sc-stlearn",
+      "changeType": "publication_version_update",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1101%2F2020.05.31.125658&format=json&resultType=core&pageSize=3",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41467-023-43120-6&format=json&resultType=core&pageSize=3",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41467-023-43120-6",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41467-023-43120-6&format=json&resultType=core&pageSize=3",
+        "https://github.com/BiomedicalMachineLearning/stLearn/blob/master/README.md"
+      ],
+      "previousMetadata": {
+        "title": "stLearn: integrating spatial location, tissue morphology and gene expression to find cell types, cell-cell interactions and spatial trajectories within undissociated tissues",
+        "year": 2020,
+        "doi": "10.1101/2020.05.31.125658",
+        "venue": "bioRxiv",
+        "evidence": "preprint",
+        "citations": 91,
+        "citationSource": "Europe PMC",
+        "citationSnapshotDate": "2026-12-02"
+      },
+      "reason": "同一研究保留ID采用正式发表版本；旧预印本引用计数保留历史，当前数值置null。",
+      "updatedAt": "2026-12-03"
+    },
+    {
+      "id": "protein-flip",
+      "changeType": "publication_version_update",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1101%2F2021.11.09.467890&format=json&resultType=core&pageSize=3",
+      "currentSourceURL": "https://datasets-benchmarks-proceedings.neurips.cc/paper_files/paper/2021/hash/2b44928ae11fb9384c4cf38708677c48-Abstract-round2.html",
+      "sourceURLs": [
+        "https://datasets-benchmarks-proceedings.neurips.cc/paper_files/paper/2021/hash/2b44928ae11fb9384c4cf38708677c48-Abstract-round2.html",
+        "https://datasets-benchmarks-proceedings.neurips.cc/paper_files/paper/2021/file/2b44928ae11fb9384c4cf38708677c48-Paper-round2.pdf"
+      ],
+      "previousMetadata": {
+        "title": "FLIP: Benchmark tasks in fitness landscape inference for proteins",
+        "year": 2021,
+        "doi": "10.1101/2021.11.09.467890",
+        "venue": "bioRxiv / preprint",
+        "evidence": "preprint",
+        "citations": 75,
+        "citationSource": "Europe PMC",
+        "citationSnapshotDate": "2026-12-02"
+      },
+      "reason": "同一研究保留ID采用正式发表版本；旧预印本引用计数保留历史，当前数值置null。",
+      "updatedAt": "2026-12-03"
+    },
+    {
+      "id": "clinical-foresight",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A38519155+AND+SRC%3AMED&format=json&resultType=core&pageSize=3",
+      "sourceURLs": [
+        "https://doi.org/10.1016/s2589-7500(24)00025-6",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A38519155+AND+SRC%3AMED&format=json&resultType=core&pageSize=3"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "f342554795f12168d98c2a1cc301cbc9248481f0298110533ae6c485a23e536b"
+    },
+    {
+      "id": "clinical-motor",
+      "changeType": "new_record",
+      "currentSourceURL": "https://proceedings.iclr.cc/paper_files/paper/2024/file/b36554b97da741b1c48c9de05c73993e-Paper-Conference.pdf",
+      "sourceURLs": [
+        "https://proceedings.iclr.cc/paper_files/paper/2024/file/b36554b97da741b1c48c9de05c73993e-Paper-Conference.pdf"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "f342554795f12168d98c2a1cc301cbc9248481f0298110533ae6c485a23e536b"
+    },
+    {
+      "id": "clinical-huatuogpt",
+      "changeType": "new_record",
+      "currentSourceURL": "https://aclanthology.org/2023.findings-emnlp.725.pdf",
+      "sourceURLs": [
+        "https://aclanthology.org/2023.findings-emnlp.725/",
+        "https://aclanthology.org/2023.findings-emnlp.725.pdf"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "f342554795f12168d98c2a1cc301cbc9248481f0298110533ae6c485a23e536b"
+    },
+    {
+      "id": "clinical-huatuogpt-o1",
+      "changeType": "new_record",
+      "currentSourceURL": "https://aclanthology.org/2025.findings-acl.751.pdf",
+      "sourceURLs": [
+        "https://aclanthology.org/2025.findings-acl.751/",
+        "https://aclanthology.org/2025.findings-acl.751.pdf"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "f342554795f12168d98c2a1cc301cbc9248481f0298110533ae6c485a23e536b"
+    },
+    {
+      "id": "clinical-huatuogpt-vision",
+      "changeType": "new_record",
+      "currentSourceURL": "https://aclanthology.org/2024.emnlp-main.418.pdf",
+      "sourceURLs": [
+        "https://aclanthology.org/2024.emnlp-main.418/",
+        "https://aclanthology.org/2024.emnlp-main.418.pdf"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "f342554795f12168d98c2a1cc301cbc9248481f0298110533ae6c485a23e536b"
+    },
+    {
+      "id": "clinical-medasr",
+      "changeType": "new_record",
+      "currentSourceURL": "https://developers.google.com/health-ai-developer-foundations/medasr/model-card",
+      "sourceURLs": [
+        "https://arxiv.org/abs/2605.16555",
+        "https://developers.google.com/health-ai-developer-foundations/medasr/model-card"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "f342554795f12168d98c2a1cc301cbc9248481f0298110533ae6c485a23e536b"
+    },
+    {
+      "id": "clinical-raven",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.nature.com/articles/s41746-026-03386-8?code=1&error=cookies_not_supported",
+      "sourceURLs": [
+        "https://www.nature.com/articles/s41746-026-03386-8",
+        "https://www.nature.com/articles/s41746-026-03386-8?code=1&error=cookies_not_supported"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "f342554795f12168d98c2a1cc301cbc9248481f0298110533ae6c485a23e536b"
+    },
+    {
+      "id": "clinical-gmai-perspective",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs41586-023-05881-4%22&format=json&resultType=core&pageSize=3",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41586-023-05881-4",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs41586-023-05881-4%22&format=json&resultType=core&pageSize=3"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "perspective",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "f342554795f12168d98c2a1cc301cbc9248481f0298110533ae6c485a23e536b"
+    },
+    {
+      "id": "tools-era",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs41586-026-10658-6%22&format=json&resultType=core&pageSize=3",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41586-026-10658-6",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs41586-026-10658-6%22&format=json&resultType=core&pageSize=3"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "f342554795f12168d98c2a1cc301cbc9248481f0298110533ae6c485a23e536b"
+    },
+    {
+      "id": "tools-google-coscientist",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs41586-026-10644-y%22&format=json&resultType=core&pageSize=3",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41586-026-10644-y",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs41586-026-10644-y%22&format=json&resultType=core&pageSize=3"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "f342554795f12168d98c2a1cc301cbc9248481f0298110533ae6c485a23e536b"
+    },
+    {
+      "id": "tools-openscientist",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs41591-026-04808-6%22&format=json&resultType=core&pageSize=3",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41591-026-04808-6",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs41591-026-04808-6%22&format=json&resultType=core&pageSize=3"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "f342554795f12168d98c2a1cc301cbc9248481f0298110533ae6c485a23e536b"
+    },
+    {
+      "id": "tools-coscientist-cmu",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs41586-023-06792-0%22&format=json&resultType=core&pageSize=3",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41586-023-06792-0",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs41586-023-06792-0%22&format=json&resultType=core&pageSize=3"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "f342554795f12168d98c2a1cc301cbc9248481f0298110533ae6c485a23e536b"
+    },
+    {
+      "id": "tools-chemcrow",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs42256-024-00832-8%22&format=json&resultType=core&pageSize=3",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s42256-024-00832-8",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs42256-024-00832-8%22&format=json&resultType=core&pageSize=3"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "f342554795f12168d98c2a1cc301cbc9248481f0298110533ae6c485a23e536b"
+    },
+    {
+      "id": "tools-labos",
+      "changeType": "new_record",
+      "currentSourceURL": "https://arxiv.org/abs/2510.14861v2",
+      "sourceURLs": [
+        "https://arxiv.org/abs/2510.14861",
+        "https://arxiv.org/abs/2510.14861v2"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "f342554795f12168d98c2a1cc301cbc9248481f0298110533ae6c485a23e536b"
+    },
+    {
+      "id": "clinical-medhelm",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs41591-025-04151-2%22&format=json&resultType=core&pageSize=3",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41591-025-04151-2",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs41591-025-04151-2%22&format=json&resultType=core&pageSize=3"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "benchmark",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "04448ed0e691a0c735030867b3d84baa8957640fd0a0d101d58a6e6a0c8b33f3"
+    },
+    {
+      "id": "clinical-ehr-foundations-review",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs41746-023-00879-8%22&format=json&resultType=core&pageSize=3",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41746-023-00879-8",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs41746-023-00879-8%22&format=json&resultType=core&pageSize=3"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "review",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "04448ed0e691a0c735030867b3d84baa8957640fd0a0d101d58a6e6a0c8b33f3"
+    },
+    {
+      "id": "clinical-healthbench",
+      "changeType": "new_record",
+      "currentSourceURL": "https://openai.com/index/healthbench/",
+      "sourceURLs": [
+        "https://openai.com/index/healthbench/"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "benchmark",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "04448ed0e691a0c735030867b3d84baa8957640fd0a0d101d58a6e6a0c8b33f3"
+    },
+    {
+      "id": "clinical-healthbench-professional",
+      "changeType": "new_record",
+      "currentSourceURL": "https://cdn.openai.com/dd128428-0184-4e25-b155-3a7686c7d744/HealthBench-Professional.pdf",
+      "sourceURLs": [
+        "https://cdn.openai.com/dd128428-0184-4e25-b155-3a7686c7d744/HealthBench-Professional.pdf"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "benchmark",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "04448ed0e691a0c735030867b3d84baa8957640fd0a0d101d58a6e6a0c8b33f3"
+    },
+    {
+      "id": "imaging-cellsam",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-025-02879-w&format=json&resultType=core&pageSize=100",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41592-025-02879-w",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-025-02879-w&format=json&resultType=core&pageSize=100"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "0640cd3385fe23822ab90abddde52f08be3bb3b84fab7b7f283ddb9031bfbf1e"
+    },
+    {
+      "id": "imaging-cell-dino",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1371%2Fjournal.pcbi.1013828&format=json&resultType=core&pageSize=100",
+      "sourceURLs": [
+        "https://doi.org/10.1371/journal.pcbi.1013828",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1371%2Fjournal.pcbi.1013828&format=json&resultType=core&pageSize=100"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "0640cd3385fe23822ab90abddde52f08be3bb3b84fab7b7f283ddb9031bfbf1e"
+    },
+    {
+      "id": "imaging-gpfm",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41551-025-01488-4&format=json&resultType=core&pageSize=100",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41551-025-01488-4",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41551-025-01488-4&format=json&resultType=core&pageSize=100"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "0640cd3385fe23822ab90abddde52f08be3bb3b84fab7b7f283ddb9031bfbf1e"
+    },
+    {
+      "id": "imaging-prism2",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41591-026-04521-4&format=json&resultType=core&pageSize=100",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41591-026-04521-4",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41591-026-04521-4&format=json&resultType=core&pageSize=100"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "0640cd3385fe23822ab90abddde52f08be3bb3b84fab7b7f283ddb9031bfbf1e"
+    },
+    {
+      "id": "imaging-pathbench",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41467-026-76004-6&format=json&resultType=core&pageSize=100",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41467-026-76004-6",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41467-026-76004-6&format=json&resultType=core&pageSize=100"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "benchmark",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "0640cd3385fe23822ab90abddde52f08be3bb3b84fab7b7f283ddb9031bfbf1e"
+    },
+    {
+      "id": "imaging-pathology-robustness",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41467-026-73923-2&format=json&resultType=core&pageSize=100",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41467-026-73923-2",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41467-026-73923-2&format=json&resultType=core&pageSize=100"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "benchmark",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "0640cd3385fe23822ab90abddde52f08be3bb3b84fab7b7f283ddb9031bfbf1e"
+    },
+    {
+      "id": "imaging-clinical-pathology-benchmark",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41467-025-58796-1&format=json&resultType=core&pageSize=100",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41467-025-58796-1",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41467-025-58796-1&format=json&resultType=core&pageSize=100"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "benchmark",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "0640cd3385fe23822ab90abddde52f08be3bb3b84fab7b7f283ddb9031bfbf1e"
+    },
+    {
+      "id": "imaging-intraoperative-fm",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41591-026-04703-0&format=json&resultType=core&pageSize=100",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41591-026-04703-0",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41591-026-04703-0&format=json&resultType=core&pageSize=100"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "0640cd3385fe23822ab90abddde52f08be3bb3b84fab7b7f283ddb9031bfbf1e"
+    },
+    {
+      "id": "imaging-jump-genetic",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-025-02753-9&format=json&resultType=core&pageSize=100",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41592-025-02753-9",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-025-02753-9&format=json&resultType=core&pageSize=100"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "dataset",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "0640cd3385fe23822ab90abddde52f08be3bb3b84fab7b7f283ddb9031bfbf1e"
+    },
+    {
+      "id": "imaging-jump-three-million",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-024-02241-6&format=json&resultType=core&pageSize=100",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41592-024-02241-6",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-024-02241-6&format=json&resultType=core&pageSize=100"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "dataset",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "0640cd3385fe23822ab90abddde52f08be3bb3b84fab7b7f283ddb9031bfbf1e"
+    },
+    {
+      "id": "imaging-jump-chemical",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22JUMP+Cell+Painting+chemical+dataset%22&format=json&resultType=core&pageSize=100",
+      "sourceURLs": [
+        "https://doi.org/10.1101/2023.03.23.534023",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22JUMP+Cell+Painting+chemical+dataset%22&format=json&resultType=core&pageSize=100"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "dataset",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "0640cd3385fe23822ab90abddde52f08be3bb3b84fab7b7f283ddb9031bfbf1e"
+    },
+    {
+      "id": "imaging-morphology-ssl-benchmark",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-026-03270-z&format=json&resultType=core&pageSize=100",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41592-026-03270-z",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-026-03270-z&format=json&resultType=core&pageSize=100"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "benchmark",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "0640cd3385fe23822ab90abddde52f08be3bb3b84fab7b7f283ddb9031bfbf1e"
+    },
+    {
+      "id": "imaging-dl4miceverywhere",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3ADL4MicEverywhere&format=json&resultType=core&pageSize=100",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41592-024-02295-6",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3ADL4MicEverywhere&format=json&resultType=core&pageSize=100"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "software",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "0640cd3385fe23822ab90abddde52f08be3bb3b84fab7b7f283ddb9031bfbf1e"
+    },
+    {
+      "id": "imaging-bioimage-chatbot",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-024-02370-y&format=json&resultType=core&pageSize=100",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41592-024-02370-y",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-024-02370-y&format=json&resultType=core&pageSize=100"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "0640cd3385fe23822ab90abddde52f08be3bb3b84fab7b7f283ddb9031bfbf1e"
+    },
+    {
+      "id": "imaging-cytoself",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Self-supervised+deep+learning+encodes+high-resolution+features+of+protein+subcellular+localization%22&format=json&resultType=core&pageSize=100",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41592-022-01541-z",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Self-supervised+deep+learning+encodes+high-resolution+features+of+protein+subcellular+localization%22&format=json&resultType=core&pageSize=100"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "0640cd3385fe23822ab90abddde52f08be3bb3b84fab7b7f283ddb9031bfbf1e"
+    },
+    {
+      "id": "imaging-threads",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3ATHREADS+AND+AUTH%3AMahmood&format=json&resultType=core&pageSize=100",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s43018-026-01252-w",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3ATHREADS+AND+AUTH%3AMahmood&format=json&resultType=core&pageSize=100"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "0640cd3385fe23822ab90abddde52f08be3bb3b84fab7b7f283ddb9031bfbf1e"
+    },
+    {
+      "id": "imaging-musk-exact",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A39779851+AND+SRC%3AMED&format=json&resultType=core&pageSize=100",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41586-024-08378-w",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A39779851+AND+SRC%3AMED&format=json&resultType=core&pageSize=100"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "0640cd3385fe23822ab90abddde52f08be3bb3b84fab7b7f283ddb9031bfbf1e"
+    },
+    {
+      "id": "imaging-pathchat",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41586-024-07618-3&format=json&resultType=core&pageSize=100",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41586-024-07618-3",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41586-024-07618-3&format=json&resultType=core&pageSize=100"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "0640cd3385fe23822ab90abddde52f08be3bb3b84fab7b7f283ddb9031bfbf1e"
+    },
+    {
+      "id": "imaging-virchow2",
+      "changeType": "new_record",
+      "currentSourceURL": "https://arxiv.org/abs/2408.00738",
+      "sourceURLs": [
+        "https://arxiv.org/abs/2408.00738"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "0640cd3385fe23822ab90abddde52f08be3bb3b84fab7b7f283ddb9031bfbf1e"
+    },
+    {
+      "id": "imaging-phikon2",
+      "changeType": "new_record",
+      "currentSourceURL": "https://arxiv.org/abs/2409.09173",
+      "sourceURLs": [
+        "https://arxiv.org/abs/2409.09173"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "0640cd3385fe23822ab90abddde52f08be3bb3b84fab7b7f283ddb9031bfbf1e"
+    },
+    {
+      "id": "imaging-hoptimus1",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.bioptimus.com/news/bioptimus-launches-h-optimus-1",
+      "sourceURLs": [
+        "https://www.bioptimus.com/news/bioptimus-launches-h-optimus-1"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "resource",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "0640cd3385fe23822ab90abddde52f08be3bb3b84fab7b7f283ddb9031bfbf1e"
+    },
+    {
+      "id": "imaging-hest",
+      "changeType": "new_record",
+      "currentSourceURL": "https://papers.neurips.cc/paper_files/paper/2024/hash/60a899cc31f763be0bde781a75e04458-Abstract-Datasets_and_Benchmarks_Track.html",
+      "sourceURLs": [
+        "https://papers.neurips.cc/paper_files/paper/2024/hash/60a899cc31f763be0bde781a75e04458-Abstract-Datasets_and_Benchmarks_Track.html"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "dataset",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "0640cd3385fe23822ab90abddde52f08be3bb3b84fab7b7f283ddb9031bfbf1e"
+    },
+    {
+      "id": "imaging-kronos",
+      "changeType": "new_record",
+      "currentSourceURL": "https://arxiv.org/abs/2506.03373",
+      "sourceURLs": [
+        "https://arxiv.org/abs/2506.03373"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "0640cd3385fe23822ab90abddde52f08be3bb3b84fab7b7f283ddb9031bfbf1e"
+    },
+    {
+      "id": "imaging-vortex",
+      "changeType": "new_record",
+      "currentSourceURL": "https://arxiv.org/abs/2502.17761",
+      "sourceURLs": [
+        "https://arxiv.org/abs/2502.17761"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "0640cd3385fe23822ab90abddde52f08be3bb3b84fab7b7f283ddb9031bfbf1e"
+    },
+    {
+      "id": "imaging-stardist",
+      "changeType": "new_record",
+      "currentSourceURL": "https://publications.mpi-cbg.de/itemConferencePaper.html?lid=7250",
+      "sourceURLs": [
+        "https://doi.org/10.1007/978-3-030-00934-2_30",
+        "https://publications.mpi-cbg.de/itemConferencePaper.html?lid=7250"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "0640cd3385fe23822ab90abddde52f08be3bb3b84fab7b7f283ddb9031bfbf1e"
+    },
+    {
+      "id": "imaging-noise2void",
+      "changeType": "new_record",
+      "currentSourceURL": "https://openaccess.thecvf.com/content_CVPR_2019/html/Krull_Noise2Void_-_Learning_Denoising_From_Single_Noisy_Images_CVPR_2019_paper.html",
+      "sourceURLs": [
+        "https://openaccess.thecvf.com/content_CVPR_2019/html/Krull_Noise2Void_-_Learning_Denoising_From_Single_Noisy_Images_CVPR_2019_paper.html"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "0640cd3385fe23822ab90abddde52f08be3bb3b84fab7b7f283ddb9031bfbf1e"
+    },
+    {
+      "id": "drug-txgnn",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41591-024-03233-x&format=json&resultType=core&pageSize=100",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41591-024-03233-x",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41591-024-03233-x&format=json&resultType=core&pageSize=100"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "0640cd3385fe23822ab90abddde52f08be3bb3b84fab7b7f283ddb9031bfbf1e"
+    },
+    {
+      "id": "drug-rentosertib-phase2a",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41591-025-03743-2&format=json&resultType=core&pageSize=100",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41591-025-03743-2",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41591-025-03743-2&format=json&resultType=core&pageSize=100"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "0640cd3385fe23822ab90abddde52f08be3bb3b84fab7b7f283ddb9031bfbf1e"
+    },
+    {
+      "id": "drug-posebench",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs42256-025-01160-1&format=json&resultType=core&pageSize=100",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s42256-025-01160-1",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs42256-025-01160-1&format=json&resultType=core&pageSize=100"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "benchmark",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "0640cd3385fe23822ab90abddde52f08be3bb3b84fab7b7f283ddb9031bfbf1e"
+    },
+    {
+      "id": "drug-runs-n-poses",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41594-026-01797-5&format=json&resultType=core&pageSize=100",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41594-026-01797-5",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41594-026-01797-5&format=json&resultType=core&pageSize=100"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "benchmark",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "0640cd3385fe23822ab90abddde52f08be3bb3b84fab7b7f283ddb9031bfbf1e"
+    },
+    {
+      "id": "drug-tdc2",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1101%2F2024.06.12.598655&format=json&resultType=core&pageSize=100",
+      "sourceURLs": [
+        "https://doi.org/10.1101/2024.06.12.598655",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1101%2F2024.06.12.598655&format=json&resultType=core&pageSize=100"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "resource",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "0640cd3385fe23822ab90abddde52f08be3bb3b84fab7b7f283ddb9031bfbf1e"
+    },
+    {
+      "id": "drug-unimol-plus",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Data-driven+quantum+chemical+property+prediction%22&format=json&resultType=core&pageSize=100",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41467-024-51321-w",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Data-driven+quantum+chemical+property+prediction%22&format=json&resultType=core&pageSize=100"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "0640cd3385fe23822ab90abddde52f08be3bb3b84fab7b7f283ddb9031bfbf1e"
+    },
+    {
+      "id": "drug-nexttopdocker",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1021%2Facs.jmedchem.6c01143&format=json&resultType=core&pageSize=100",
+      "sourceURLs": [
+        "https://doi.org/10.1021/acs.jmedchem.6c01143",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1021%2Facs.jmedchem.6c01143&format=json&resultType=core&pageSize=100"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "benchmark",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "0640cd3385fe23822ab90abddde52f08be3bb3b84fab7b7f283ddb9031bfbf1e"
+    },
+    {
+      "id": "drug-drugplayground",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs44386-026-00089-8&format=json&resultType=core&pageSize=100",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s44386-026-00089-8",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs44386-026-00089-8&format=json&resultType=core&pageSize=100"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "benchmark",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "0640cd3385fe23822ab90abddde52f08be3bb3b84fab7b7f283ddb9031bfbf1e"
+    },
+    {
+      "id": "drug-benchmarking-platforms",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1093%2Fbioinformatics%2Fbtaf604&format=json&resultType=core&pageSize=100",
+      "sourceURLs": [
+        "https://doi.org/10.1093/bioinformatics/btaf604",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1093%2Fbioinformatics%2Fbtaf604&format=json&resultType=core&pageSize=100"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "benchmark",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "0640cd3385fe23822ab90abddde52f08be3bb3b84fab7b7f283ddb9031bfbf1e"
+    },
+    {
+      "id": "drug-gem",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.nature.com/articles/s42256-021-00438-4",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s42256-021-00438-4",
+        "https://www.nature.com/articles/s42256-021-00438-4"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "0640cd3385fe23822ab90abddde52f08be3bb3b84fab7b7f283ddb9031bfbf1e"
+    },
+    {
+      "id": "drug-molformer",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.nature.com/articles/s42256-022-00580-7",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s42256-022-00580-7",
+        "https://www.nature.com/articles/s42256-022-00580-7"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "0640cd3385fe23822ab90abddde52f08be3bb3b84fab7b7f283ddb9031bfbf1e"
+    },
+    {
+      "id": "drug-grover",
+      "changeType": "new_record",
+      "currentSourceURL": "https://papers.neurips.cc/paper_files/paper/2020/hash/94aef38441efa3380a3bed3faf1f9d5d-Abstract.html",
+      "sourceURLs": [
+        "https://papers.neurips.cc/paper_files/paper/2020/hash/94aef38441efa3380a3bed3faf1f9d5d-Abstract.html"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "0640cd3385fe23822ab90abddde52f08be3bb3b84fab7b7f283ddb9031bfbf1e"
+    },
+    {
+      "id": "drug-unimol2",
+      "changeType": "new_record",
+      "currentSourceURL": "https://papers.neurips.cc/paper_files/paper/2024/hash/53923bb44655a7defb31c7744c01b62b-Abstract-Conference.html",
+      "sourceURLs": [
+        "https://papers.neurips.cc/paper_files/paper/2024/hash/53923bb44655a7defb31c7744c01b62b-Abstract-Conference.html"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "0640cd3385fe23822ab90abddde52f08be3bb3b84fab7b7f283ddb9031bfbf1e"
+    },
+    {
+      "id": "drug-unimol-original",
+      "changeType": "new_record",
+      "currentSourceURL": "https://openreview.net/forum?id=6K2RM6wVqKu",
+      "sourceURLs": [
+        "https://openreview.net/forum?id=6K2RM6wVqKu"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "0640cd3385fe23822ab90abddde52f08be3bb3b84fab7b7f283ddb9031bfbf1e"
+    },
+    {
+      "id": "drug-diffdock-l",
+      "changeType": "new_record",
+      "currentSourceURL": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/db334db287337b2a365120b524300ef3-Abstract-Conference.html",
+      "sourceURLs": [
+        "https://proceedings.iclr.cc/paper_files/paper/2024/hash/db334db287337b2a365120b524300ef3-Abstract-Conference.html"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "0640cd3385fe23822ab90abddde52f08be3bb3b84fab7b7f283ddb9031bfbf1e"
+    },
+    {
+      "id": "drug-unimol-docking2",
+      "changeType": "new_record",
+      "currentSourceURL": "https://arxiv.org/abs/2405.11769",
+      "sourceURLs": [
+        "https://arxiv.org/abs/2405.11769"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "0640cd3385fe23822ab90abddde52f08be3bb3b84fab7b7f283ddb9031bfbf1e"
+    },
+    {
+      "id": "drug-plinder",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1101%2F2024.07.17.603955&format=json&resultType=core&pageSize=100",
+      "sourceURLs": [
+        "https://doi.org/10.1101/2024.07.17.603955",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1101%2F2024.07.17.603955&format=json&resultType=core&pageSize=100"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "dataset",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "0640cd3385fe23822ab90abddde52f08be3bb3b84fab7b7f283ddb9031bfbf1e"
+    },
+    {
+      "id": "drug-interformer",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41467-024-54440-6&format=json&resultType=core&pageSize=5",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41467-024-54440-6",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41467-024-54440-6&format=json&resultType=core&pageSize=5"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "0640cd3385fe23822ab90abddde52f08be3bb3b84fab7b7f283ddb9031bfbf1e"
+    },
+    {
+      "id": "drug-surfdock",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-024-02516-y&format=json&resultType=core&pageSize=5",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41592-024-02516-y",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-024-02516-y&format=json&resultType=core&pageSize=5"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "0640cd3385fe23822ab90abddde52f08be3bb3b84fab7b7f283ddb9031bfbf1e"
+    },
+    {
+      "id": "drug-drugclip-science",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1126%2Fscience.ads9530&format=json&resultType=core&pageSize=5",
+      "sourceURLs": [
+        "https://doi.org/10.1126/science.ads9530",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1126%2Fscience.ads9530&format=json&resultType=core&pageSize=5"
+      ],
+      "reason": "按原始论文、模型卡或机构发布核实身份、任务和证据边界后补录。",
+      "recordKind": "research",
+      "addedAt": "2026-12-03",
+      "candidatePackageSHA256": "0640cd3385fe23822ab90abddde52f08be3bb3b84fab7b7f283ddb9031bfbf1e"
+    },
+    {
+      "id": "imaging-uni",
+      "fields": [
+        "aliases",
+        "versionHistory"
+      ],
+      "sourceURLs": [
+        "https://github.com/mahmoodlab/UNI"
+      ],
+      "sourceSHA256": "4ac024c83dbcdc39987a81f4983474b0e6c6f15352226677809a6fb492f9cdb8",
+      "decision": "metadata-version-resource-only",
+      "reason": "官方 README 明确 2025-01-14 发布；原论文、DOI、科学说明和引用数不变。",
+      "editedAt": "2026-12-03"
     }
   ]
 }

@@ -1,0 +1,1833 @@
+{
+  "snapshotDate": "2026-12-03",
+  "baselineRecords": 352,
+  "currentRecords": 487,
+  "addedRecords": 135,
+  "existingPublicationUpgrades": 2,
+  "countingNote": "单位是研究与资源；包含论文、数据、发布、观点和评测。同一研究的型号与发表版本不自动另计。",
+  "scope": "按明确来源清单查漏，核对原始论文、模型卡及发表状态；不是全球穷尽性检索。",
+  "reviewNote": "来源核对与医学模型复核不同。补录数量不表示复核完成；实际回执范围见 /research-audit/。",
+  "sourceFamilies": [
+    {
+      "name": "单细胞/虚拟细胞/细胞多模态",
+      "added": 33,
+      "recordIds": [
+        "sc-cellgemma",
+        "sc-c2s",
+        "sc-c2s-scale",
+        "sc-transcriptformer",
+        "sc-nicheformer",
+        "sc-scprint",
+        "sc-cellfm",
+        "sc-genecompass",
+        "sc-scimilarity",
+        "sc-genept",
+        "sc-langcell",
+        "sc-sccello",
+        "sc-cellama",
+        "sc-cellwhisperer",
+        "sc-tahoe-x1",
+        "sc-tahoe100m",
+        "sc-scprint2",
+        "sc-geneformer2",
+        "sc-maxtoki",
+        "sc-txpert",
+        "sc-celllm",
+        "sc-scfoundry",
+        "sc-linear-benchmark",
+        "sc-zero-shot-benchmark",
+        "sc-calibrated-benchmark",
+        "sc-foundation-benchmark",
+        "sc-cinema-ot",
+        "sc-chemcpa",
+        "sc-tgpt",
+        "sc-x-cell",
+        "sc-perturbgen",
+        "sc-rhaister",
+        "sc-scdiffusion"
+      ],
+      "evidence": {
+        "preprint": 11,
+        "conference": 4,
+        "journal": 18
+      },
+      "note": "原始来源比对；综述和目录仅用于发现线索。"
+    },
+    {
+      "name": "蛋白/基因组",
+      "added": 29,
+      "recordIds": [
+        "protein-proteingym",
+        "protein-esm3",
+        "protein-esmc",
+        "protein-boltz2",
+        "protein-chai1",
+        "protein-neuralplexer",
+        "protein-protenix-v2",
+        "protein-saprot-original",
+        "protein-prosst",
+        "protein-xtrimopglm",
+        "protein-proteinmpnn",
+        "protein-rfdiffusion",
+        "protein-instanovop",
+        "protein-flip2",
+        "protein-protrek",
+        "gen-bend",
+        "gen-bend2",
+        "gen-dart-eval",
+        "gen-segmentnt",
+        "gen-ntv3",
+        "gen-gpn-msa",
+        "gen-gpn-star",
+        "gen-get",
+        "gen-puffin",
+        "gen-splicetransformer",
+        "gen-deepsomatic",
+        "gen-princeton-methylation",
+        "gen-seal",
+        "gen-dnaberts"
+      ],
+      "evidence": {
+        "conference": 6,
+        "journal": 17,
+        "preprint": 6
+      },
+      "note": "原始来源比对；综述和目录仅用于发现线索。"
+    },
+    {
+      "name": "医学研究/科研工具",
+      "added": 27,
+      "recordIds": [
+        "clinical-medpalm",
+        "clinical-medpalm2",
+        "clinical-amie-diagnostic",
+        "clinical-amie-multimodal",
+        "clinical-amie-management",
+        "clinical-medgemma",
+        "clinical-survivehr",
+        "clinical-medgemma15",
+        "imaging-medsiglip",
+        "clinical-foresight",
+        "clinical-motor",
+        "clinical-huatuogpt",
+        "clinical-huatuogpt-o1",
+        "clinical-huatuogpt-vision",
+        "clinical-medasr",
+        "clinical-raven",
+        "clinical-gmai-perspective",
+        "tools-era",
+        "tools-google-coscientist",
+        "tools-openscientist",
+        "tools-coscientist-cmu",
+        "tools-chemcrow",
+        "tools-labos",
+        "clinical-medhelm",
+        "clinical-ehr-foundations-review",
+        "clinical-healthbench",
+        "clinical-healthbench-professional"
+      ],
+      "evidence": {
+        "journal": 17,
+        "preprint": 3,
+        "resource": 3,
+        "conference": 4
+      },
+      "note": "原始来源比对；综述和目录仅用于发现线索。"
+    },
+    {
+      "name": "生物成像/药物",
+      "added": 46,
+      "recordIds": [
+        "imaging-cellsam",
+        "imaging-cell-dino",
+        "imaging-gpfm",
+        "imaging-prism2",
+        "imaging-pathbench",
+        "imaging-pathology-robustness",
+        "imaging-clinical-pathology-benchmark",
+        "imaging-intraoperative-fm",
+        "imaging-jump-genetic",
+        "imaging-jump-three-million",
+        "imaging-jump-chemical",
+        "imaging-morphology-ssl-benchmark",
+        "imaging-dl4miceverywhere",
+        "imaging-bioimage-chatbot",
+        "imaging-cytoself",
+        "imaging-threads",
+        "imaging-musk-exact",
+        "imaging-pathchat",
+        "imaging-virchow2",
+        "imaging-phikon2",
+        "imaging-hoptimus1",
+        "imaging-hest",
+        "imaging-kronos",
+        "imaging-vortex",
+        "imaging-stardist",
+        "imaging-noise2void",
+        "drug-txgnn",
+        "drug-rentosertib-phase2a",
+        "drug-posebench",
+        "drug-runs-n-poses",
+        "drug-tdc2",
+        "drug-unimol-plus",
+        "drug-nexttopdocker",
+        "drug-drugplayground",
+        "drug-benchmarking-platforms",
+        "drug-gem",
+        "drug-molformer",
+        "drug-grover",
+        "drug-unimol2",
+        "drug-unimol-original",
+        "drug-diffdock-l",
+        "drug-unimol-docking2",
+        "drug-plinder",
+        "drug-interformer",
+        "drug-surfdock",
+        "drug-drugclip-science"
+      ],
+      "evidence": {
+        "journal": 30,
+        "preprint": 8,
+        "resource": 1,
+        "conference": 7
+      },
+      "note": "原始来源比对；综述和目录仅用于发现线索。"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "sc-cellgemma",
+      "title": "Predicting Transcriptional Responses to Diverse Perturbations with CellGemma",
+      "category": "singlecell",
+      "evidence": "preprint",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf",
+        "https://gemma.ai/models/cellgemma/model-card/",
+        "https://deepmind.google/models/gemma/cellgemma/",
+        "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+      ]
+    },
+    {
+      "id": "sc-c2s",
+      "title": "Cell2Sentence: Teaching Large Language Models the Language of Biology",
+      "category": "singlecell",
+      "evidence": "conference",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://proceedings.mlr.press/v235/levine24a.html",
+        "https://raw.githubusercontent.com/mlresearch/v235/main/assets/levine24a/levine24a.pdf"
+      ]
+    },
+    {
+      "id": "sc-c2s-scale",
+      "title": "Scaling Large Language Models for Next-Generation Single-Cell Analysis",
+      "category": "singlecell",
+      "evidence": "preprint",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1101/2025.04.14.648850",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1101%2F2025.04.14.648850%22&format=json&resultType=core&pageSize=5",
+        "https://research.google/pubs/scaling-large-language-models-for-next-generation-single-cell-analysis/",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12632461/fullTextXML"
+      ]
+    },
+    {
+      "id": "sc-transcriptformer",
+      "title": "TranscriptFormer: A generative cell atlas across 1.5 billion years of evolution",
+      "category": "singlecell",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1126/science.aec8514",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1126%2Fscience.aec8514%22&format=json&resultType=core&pageSize=5",
+        "https://chanzuckerberg.com/blog/transcriptformer-model-overview/"
+      ]
+    },
+    {
+      "id": "sc-nicheformer",
+      "title": "Nicheformer: a foundation model for single-cell and spatial omics",
+      "category": "singlecell",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41592-025-02814-z",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs41592-025-02814-z%22&format=json&resultType=core&pageSize=5"
+      ]
+    },
+    {
+      "id": "sc-scprint",
+      "title": "scPRINT: pre-training on 50 million cells allows robust gene network predictions",
+      "category": "singlecell",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41467-025-58699-1",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs41467-025-58699-1%22&format=json&resultType=core&pageSize=5"
+      ]
+    },
+    {
+      "id": "sc-cellfm",
+      "title": "CellFM: a large-scale foundation model pre-trained on transcriptomics of 100 million human cells",
+      "category": "singlecell",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41467-025-59926-5",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs41467-025-59926-5%22&format=json&resultType=core&pageSize=5"
+      ]
+    },
+    {
+      "id": "sc-genecompass",
+      "title": "GeneCompass: deciphering universal gene regulatory mechanisms with a knowledge-informed cross-species foundation model",
+      "category": "singlecell",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41422-024-01034-y",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs41422-024-01034-y%22&format=json&resultType=core&pageSize=5"
+      ]
+    },
+    {
+      "id": "sc-scimilarity",
+      "title": "A cell atlas foundation model for scalable search of similar human cells",
+      "category": "singlecell",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41586-024-08411-y",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs41586-024-08411-y%22&format=json&resultType=core&pageSize=5"
+      ]
+    },
+    {
+      "id": "sc-genept",
+      "title": "Simple and effective embedding model for single-cell biology built from ChatGPT",
+      "category": "singlecell",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41551-024-01284-6",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs41551-024-01284-6%22&format=json&resultType=core&pageSize=5"
+      ]
+    },
+    {
+      "id": "sc-langcell",
+      "title": "LangCell: Language-Cell Pre-training for Cell Identity Understanding",
+      "category": "singlecell",
+      "evidence": "conference",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://proceedings.mlr.press/v235/zhao24u.html",
+        "https://raw.githubusercontent.com/mlresearch/v235/main/assets/zhao24u/zhao24u.pdf"
+      ]
+    },
+    {
+      "id": "sc-sccello",
+      "title": "Cell ontology guided transcriptome foundation model",
+      "category": "singlecell",
+      "evidence": "conference",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://proceedings.neurips.cc/paper_files/paper/2024/hash/0be40478ab6ee0006ee3b38b158bbc8f-Abstract-Conference.html",
+        "https://proceedings.neurips.cc/paper_files/paper/2024/file/0be40478ab6ee0006ee3b38b158bbc8f-Paper-Conference.pdf"
+      ]
+    },
+    {
+      "id": "sc-cellama",
+      "title": "CELLama: Foundation Model for Single Cell and Spatial Transcriptomics by Cell Embedding Leveraging Language Model Abilities",
+      "category": "singlecell",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1002/advs.202513210",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1002%2Fadvs.202513210%22&format=json&resultType=core&pageSize=5"
+      ]
+    },
+    {
+      "id": "sc-cellwhisperer",
+      "title": "Multimodal learning enables chat-based exploration of single-cell data",
+      "category": "singlecell",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41587-025-02857-9",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs41587-025-02857-9%22&format=json&resultType=core&pageSize=5",
+        "https://cellwhisperer.cemm.at/"
+      ]
+    },
+    {
+      "id": "sc-tahoe-x1",
+      "title": "Tahoe-x1: Scaling Perturbation-Trained Single-Cell Foundation Models to 3 Billion Parameters",
+      "category": "singlecell",
+      "evidence": "preprint",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1101/2025.10.23.683759",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1101%2F2025.10.23.683759%22&format=json&resultType=core&pageSize=5",
+        "https://huggingface.co/tahoebio/Tahoe-x1",
+        "https://www.tahoelabs.ai/news/tahoe-x1-blog"
+      ]
+    },
+    {
+      "id": "sc-tahoe100m",
+      "title": "Tahoe-100M: Mapping drug-induced molecular phenotypes at single-cell resolution",
+      "category": "singlecell",
+      "evidence": "journal",
+      "recordKind": "dataset",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1016/j.cell.2026.08.035",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Tahoe-100M%22+AND+SRC%3AMED&format=json&resultType=core&pageSize=10",
+        "https://www.tahoelabs.ai/news/open-sourcing-tahoe-100m"
+      ]
+    },
+    {
+      "id": "sc-scprint2",
+      "title": "scPRINT-2: Towards the next-generation of cell foundation models and benchmarks",
+      "category": "singlecell",
+      "evidence": "preprint",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.64898/2025.12.11.693702",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.64898%2F2025.12.11.693702%22&format=json&resultType=core&pageSize=5",
+        "https://www.jkobject.com/projects/scprint-2/",
+        "https://cantinilab.github.io/scPRINT-2/"
+      ]
+    },
+    {
+      "id": "sc-geneformer2",
+      "title": "Scaling and quantization of large-scale foundation model enables resource-efficient predictions in network biology",
+      "category": "singlecell",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s43588-026-00972-4",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs43588-026-00972-4%22&format=json&resultType=core&pageSize=5",
+        "https://huggingface.co/ctheodoris/Geneformer"
+      ]
+    },
+    {
+      "id": "sc-maxtoki",
+      "title": "Temporal AI model predicts drivers of cell state trajectories across human aging",
+      "category": "singlecell",
+      "evidence": "preprint",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.64898/2026.03.30.715396",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.64898%2F2026.03.30.715396%22&format=json&resultType=core&pageSize=5",
+        "https://github.com/NVIDIA/maxToki",
+        "https://www.theodorislab.gladstone.org/post/maxtoki",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13060336/fullTextXML"
+      ]
+    },
+    {
+      "id": "sc-txpert",
+      "title": "TxPert: using multiple knowledge graphs for prediction of transcriptomic perturbation effects",
+      "category": "singlecell",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41587-026-03113-4",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs41587-026-03113-4%22&format=json&resultType=core&pageSize=5"
+      ]
+    },
+    {
+      "id": "sc-celllm",
+      "title": "Large-Scale Cell Representation Learning via Divide-and-Conquer Contrastive Learning",
+      "category": "singlecell",
+      "evidence": "preprint",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://arxiv.org/abs/2306.04371"
+      ]
+    },
+    {
+      "id": "sc-scfoundry",
+      "title": "Accessible and reproducible deployment reveals the practical boundaries of single-cell foundation models",
+      "category": "singlecell",
+      "evidence": "preprint",
+      "recordKind": "benchmark",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.64898/2026.01.06.698060",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.64898%2F2026.01.06.698060%22&format=json&resultType=core&pageSize=5",
+        "https://svvord.github.io/scFoundry-docs/results/index.html",
+        "https://svvord.github.io/scFoundry-docs/about/citation.html",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12803055/fullTextXML"
+      ]
+    },
+    {
+      "id": "sc-linear-benchmark",
+      "title": "Deep-learning-based gene perturbation effect prediction does not yet outperform simple linear baselines",
+      "category": "singlecell",
+      "evidence": "journal",
+      "recordKind": "benchmark",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41592-025-02772-6",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs41592-025-02772-6%22&format=json&resultType=core&pageSize=5"
+      ]
+    },
+    {
+      "id": "sc-zero-shot-benchmark",
+      "title": "Zero-shot evaluation reveals limitations of single-cell foundation models",
+      "category": "singlecell",
+      "evidence": "journal",
+      "recordKind": "benchmark",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1186/s13059-025-03574-x",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1186%2Fs13059-025-03574-x%22&format=json&resultType=core&pageSize=5"
+      ]
+    },
+    {
+      "id": "sc-calibrated-benchmark",
+      "title": "Deep learning perturbation models can outperform baselines on calibrated metrics",
+      "category": "singlecell",
+      "evidence": "journal",
+      "recordKind": "benchmark",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41587-026-03307-w",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs41587-026-03307-w%22&format=json&resultType=core&pageSize=5"
+      ]
+    },
+    {
+      "id": "sc-foundation-benchmark",
+      "title": "Foundation Models Improve Perturbation Response Prediction",
+      "category": "singlecell",
+      "evidence": "preprint",
+      "recordKind": "benchmark",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.64898/2026.02.18.706454",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.64898%2F2026.02.18.706454%22&format=json&resultType=core&pageSize=5",
+        "https://github.com/genbio-ai/foundation-models-perturbation"
+      ]
+    },
+    {
+      "id": "sc-cinema-ot",
+      "title": "Causal identification of single-cell experimental perturbation effects with CINEMA-OT",
+      "category": "singlecell",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41592-023-02040-5",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs41592-023-02040-5%22&format=json&resultType=core&pageSize=5"
+      ]
+    },
+    {
+      "id": "sc-chemcpa",
+      "title": "Predicting Cellular Responses to Novel Drug Perturbations at a Single-Cell Resolution",
+      "category": "singlecell",
+      "evidence": "conference",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://proceedings.neurips.cc/paper_files/paper/2022/hash/aa933b5abc1be30baece1d230ec575a7-Abstract-Conference.html",
+        "https://proceedings.neurips.cc/paper_files/paper/2022/file/aa933b5abc1be30baece1d230ec575a7-Paper-Conference.pdf"
+      ]
+    },
+    {
+      "id": "sc-tgpt",
+      "title": "Generative pretraining from large-scale transcriptomes for single-cell deciphering",
+      "category": "singlecell",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1016/j.isci.2023.106536",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A37187700+AND+SRC%3AMED&format=json&resultType=core&pageSize=10"
+      ]
+    },
+    {
+      "id": "sc-x-cell",
+      "title": "X-Cell: Scaling Causal Perturbation Prediction Across Diverse Cellular Contexts via Diffusion Language Models",
+      "category": "singlecell",
+      "evidence": "preprint",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.64898/2026.03.18.712807",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.64898%2F2026.03.18.712807%22&format=json&resultType=core&pageSize=5",
+        "https://huggingface.co/Xaira-Therapeutics/X-Cell",
+        "https://www.cdn.xaira.com/papers/X_CELL_V1_0316_final.pdf"
+      ]
+    },
+    {
+      "id": "sc-perturbgen",
+      "title": "Predicting how perturbations reshape cellular trajectories with PerturbGen",
+      "category": "singlecell",
+      "evidence": "preprint",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.64898/2026.03.04.709254",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.64898%2F2026.03.04.709254%22&format=json&resultType=core&pageSize=5",
+        "https://perturbgen.cog.sanger.ac.uk/",
+        "https://www.paediatrics.ox.ac.uk/publication/2397119"
+      ]
+    },
+    {
+      "id": "sc-rhaister",
+      "title": "Back to basics: Observed statistics are sufficient to predict drug responses",
+      "category": "singlecell",
+      "evidence": "preprint",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.64898/2026.06.09.731197",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.64898%2F2026.06.09.731197%22&format=json&resultType=core&pageSize=5",
+        "https://huggingface.co/tahoebio/Rhaister"
+      ]
+    },
+    {
+      "id": "sc-scdiffusion",
+      "title": "scDiffusion: conditional generation of high-quality single-cell data using diffusion model",
+      "category": "singlecell",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1093/bioinformatics/btae518",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1093%2Fbioinformatics%2Fbtae518%22&format=json&resultType=core&pageSize=5",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11368386/fullTextXML"
+      ]
+    },
+    {
+      "id": "protein-proteingym",
+      "title": "ProteinGym: Large-Scale Benchmarks for Protein Fitness Prediction and Design",
+      "category": "protein",
+      "evidence": "conference",
+      "recordKind": "benchmark",
+      "decision": "added",
+      "sourceURLs": [
+        "https://proceedings.neurips.cc/paper_files/paper/2023/hash/cac723e5ff29f65e3fcbb0739ae91bee-Abstract-Datasets_and_Benchmarks.html"
+      ]
+    },
+    {
+      "id": "protein-esm3",
+      "title": "Simulating 500 million years of evolution with a language model.",
+      "category": "protein",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1126/science.ads0018"
+      ]
+    },
+    {
+      "id": "protein-esmc",
+      "title": "Language Modeling Materializes a World Model of Protein Biology",
+      "category": "protein",
+      "evidence": "preprint",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.64898/2026.06.03.729735",
+        "https://biohub.org/research/"
+      ]
+    },
+    {
+      "id": "protein-boltz2",
+      "title": "Boltz-2: Towards Accurate and Efficient Binding Affinity Prediction",
+      "category": "protein",
+      "evidence": "preprint",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1101/2025.06.14.659707",
+        "https://pubmed.ncbi.nlm.nih.gov/40667369/"
+      ]
+    },
+    {
+      "id": "protein-chai1",
+      "title": "Chai-1: Decoding the molecular interactions of life",
+      "category": "protein",
+      "evidence": "preprint",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1101/2024.10.10.615955",
+        "https://github.com/chaidiscovery/chai-lab"
+      ]
+    },
+    {
+      "id": "protein-neuralplexer",
+      "title": "State-specific protein–ligand complex structure prediction with a multiscale deep generative model",
+      "category": "protein",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s42256-024-00792-z",
+        "https://authors.library.caltech.edu/records/rhxkg-vj009"
+      ]
+    },
+    {
+      "id": "protein-protenix-v2",
+      "title": "Protenix-v2: Broadening the Reach of Structure Prediction and Biomolecular Design",
+      "category": "protein",
+      "evidence": "preprint",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.64898/2026.04.10.717613",
+        "https://github.com/bytedance/Protenix"
+      ]
+    },
+    {
+      "id": "protein-saprot-original",
+      "title": "SaProt: Protein Language Modeling with Structure-aware Vocabulary",
+      "category": "protein",
+      "evidence": "conference",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://proceedings.iclr.cc/paper_files/paper/2024/hash/1c42513b8895ab11fbbb5b7e8e6b6b02-Abstract-Conference.html"
+      ]
+    },
+    {
+      "id": "protein-prosst",
+      "title": "ProSST: Protein Language Modeling with Quantized Structure and Disentangled Attention",
+      "category": "protein",
+      "evidence": "conference",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://proceedings.neurips.cc/paper_files/paper/2024/hash/3ed57b293db0aab7cc30c44f45262348-Abstract-Conference.html"
+      ]
+    },
+    {
+      "id": "protein-xtrimopglm",
+      "title": "xTrimoPGLM: unified 100-billion-parameter pretrained transformer for deciphering the language of proteins.",
+      "category": "protein",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41592-025-02636-z"
+      ]
+    },
+    {
+      "id": "protein-proteinmpnn",
+      "title": "Robust deep learning-based protein sequence design using ProteinMPNN.",
+      "category": "protein",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1126/science.add2187"
+      ]
+    },
+    {
+      "id": "protein-rfdiffusion",
+      "title": "De novo design of protein structure and function with RFdiffusion.",
+      "category": "protein",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41586-023-06415-8"
+      ]
+    },
+    {
+      "id": "protein-instanovop",
+      "title": "InstaNovo-P: a de novo peptide sequencing model for phosphoproteomics.",
+      "category": "protein",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41467-026-75138-x"
+      ]
+    },
+    {
+      "id": "protein-flip2",
+      "title": "FLIP2: Expanding Protein Fitness Landscape Benchmarks for Real-World Machine Learning Applications",
+      "category": "protein",
+      "evidence": "conference",
+      "recordKind": "benchmark",
+      "decision": "added",
+      "sourceURLs": [
+        "https://proceedings.mlr.press/v306/didi26a.html",
+        "https://flip.protein.properties/"
+      ]
+    },
+    {
+      "id": "protein-protrek",
+      "title": "A trimodal protein language model enables advanced protein searches.",
+      "category": "protein",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41587-025-02836-0"
+      ]
+    },
+    {
+      "id": "gen-bend",
+      "title": "BEND: Benchmarking DNA Language Models on Biologically Meaningful Tasks",
+      "category": "genomics",
+      "evidence": "conference",
+      "recordKind": "benchmark",
+      "decision": "added",
+      "sourceURLs": [
+        "https://proceedings.iclr.cc/paper_files/paper/2024/hash/429e7b31625a8b7839f9e4d6e2aa9bb9-Abstract-Conference.html"
+      ]
+    },
+    {
+      "id": "gen-bend2",
+      "title": "BEND 2.0: Benchmarking the Capabilities Needed to Design DNA",
+      "category": "genomics",
+      "evidence": "preprint",
+      "recordKind": "benchmark",
+      "decision": "added",
+      "sourceURLs": [
+        "https://arxiv.org/abs/2611.03806"
+      ]
+    },
+    {
+      "id": "gen-dart-eval",
+      "title": "DART-Eval: A Comprehensive DNA Language Model Evaluation Benchmark on Regulatory DNA",
+      "category": "genomics",
+      "evidence": "conference",
+      "recordKind": "benchmark",
+      "decision": "added",
+      "sourceURLs": [
+        "https://papers.nips.cc/paper_files/paper/2024/hash/71998bfc3217ffe1cca1ee084dfadadd-Abstract-Datasets_and_Benchmarks_Track.html"
+      ]
+    },
+    {
+      "id": "gen-segmentnt",
+      "title": "Annotating the genome at single-nucleotide resolution with DNA foundation models.",
+      "category": "genomics",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41592-025-02881-2"
+      ]
+    },
+    {
+      "id": "gen-ntv3",
+      "title": "A foundational model for joint sequence-function multi-species modeling at scale for long-range genomic prediction",
+      "category": "genomics",
+      "evidence": "preprint",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://instadeep.com/wp-content/uploads/2025/12/NT_v3.pdf",
+        "https://instadeep.com/research/paper/a-foundational-model-for-joint-sequence-function-multi-species-modeling-at-scale-for-long-range-genomic-prediction/"
+      ]
+    },
+    {
+      "id": "gen-gpn-msa",
+      "title": "A DNA language model based on multispecies alignment predicts the effects of genome-wide variants.",
+      "category": "genomics",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41587-024-02511-w"
+      ]
+    },
+    {
+      "id": "gen-gpn-star",
+      "title": "Predicting genome-wide functional constraints with GPN-Star.",
+      "category": "genomics",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41586-026-11005-5",
+        "https://gpn.readthedocs.io/en/latest/models/"
+      ]
+    },
+    {
+      "id": "gen-get",
+      "title": "A foundation model of transcription across human cell types.",
+      "category": "genomics",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41586-024-08391-z"
+      ]
+    },
+    {
+      "id": "gen-puffin",
+      "title": "Sequence basis of transcription initiation in the human genome.",
+      "category": "genomics",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1126/science.adj0116"
+      ]
+    },
+    {
+      "id": "gen-splicetransformer",
+      "title": "SpliceTransformer predicts tissue-specific splicing linked to human diseases.",
+      "category": "genomics",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41467-024-53088-6"
+      ]
+    },
+    {
+      "id": "gen-deepsomatic",
+      "title": "Accurate somatic small variant discovery for multiple sequencing technologies with DeepSomatic.",
+      "category": "genomics",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41587-025-02839-x"
+      ]
+    },
+    {
+      "id": "gen-princeton-methylation",
+      "title": "A framework for genome-wide characterization of DNA methylation and variant effect prediction.",
+      "category": "genomics",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41588-026-02807-4"
+      ]
+    },
+    {
+      "id": "gen-seal",
+      "title": "Spatiotemporal AI-based modeling of gene regulation and variant effects in the developing human brain using Seal.",
+      "category": "genomics",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41593-026-02470-2"
+      ]
+    },
+    {
+      "id": "gen-dnaberts",
+      "title": "DNABERT-S: pioneering species differentiation with species-aware DNA embeddings.",
+      "category": "genomics",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1093/bioinformatics/btaf188"
+      ]
+    },
+    {
+      "id": "clinical-medpalm",
+      "title": "Large language models encode clinical knowledge.",
+      "category": "clinical",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41586-023-06291-2",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41586-023-06291-2&format=json&resultType=core&pageSize=3"
+      ]
+    },
+    {
+      "id": "clinical-medpalm2",
+      "title": "Toward expert-level medical question answering with large language models.",
+      "category": "clinical",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41591-024-03423-7",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Toward+expert-level+medical+question+answering%22&format=json&resultType=core&pageSize=3"
+      ]
+    },
+    {
+      "id": "clinical-amie-diagnostic",
+      "title": "Towards conversational diagnostic artificial intelligence.",
+      "category": "clinical",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41586-025-08866-7",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41586-025-08866-7&format=json&resultType=core&pageSize=3"
+      ]
+    },
+    {
+      "id": "clinical-amie-multimodal",
+      "title": "Advancing conversational diagnostic AI with multimodal reasoning.",
+      "category": "clinical",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41591-026-04371-0",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41591-026-04371-0&format=json&resultType=core&pageSize=3"
+      ]
+    },
+    {
+      "id": "clinical-amie-management",
+      "title": "Towards conversational artificial intelligence for disease management.",
+      "category": "clinical",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41586-026-10764-5",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41586-026-10764-5&format=json&resultType=core&pageSize=3"
+      ]
+    },
+    {
+      "id": "clinical-medgemma",
+      "title": "An open vision-language model for diverse medical applications.",
+      "category": "clinical",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41591-026-04626-w",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41591-026-04626-w&format=json&resultType=core&pageSize=3"
+      ]
+    },
+    {
+      "id": "clinical-survivehr",
+      "title": "SurvivEHR: a competing risks, time-to-event foundation model for multiple long-term conditions from primary care electronic health records.",
+      "category": "clinical",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41746-026-02709-z",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41746-026-02709-z&format=json&resultType=core&pageSize=3"
+      ]
+    },
+    {
+      "id": "clinical-medgemma15",
+      "title": "MedGemma 1.5 Technical Report",
+      "category": "clinical",
+      "evidence": "preprint",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://arxiv.org/abs/2604.05081",
+        "https://developers.google.com/health-ai-developer-foundations/medgemma/model-card"
+      ]
+    },
+    {
+      "id": "imaging-medsiglip",
+      "title": "MedSigLIP model card",
+      "category": "imaging",
+      "evidence": "resource",
+      "recordKind": "resource",
+      "decision": "added",
+      "sourceURLs": [
+        "https://developers.google.com/health-ai-developer-foundations/medsiglip/model-card"
+      ]
+    },
+    {
+      "id": "clinical-foresight",
+      "title": "Foresight-a generative pretrained transformer for modelling of patient timelines using electronic health records: a retrospective modelling study.",
+      "category": "clinical",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1016/s2589-7500(24)00025-6",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A38519155+AND+SRC%3AMED&format=json&resultType=core&pageSize=3"
+      ]
+    },
+    {
+      "id": "clinical-motor",
+      "title": "MOTOR: A Time-To-Event Foundation Model For Structured Medical Records",
+      "category": "clinical",
+      "evidence": "conference",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://proceedings.iclr.cc/paper_files/paper/2024/file/b36554b97da741b1c48c9de05c73993e-Paper-Conference.pdf"
+      ]
+    },
+    {
+      "id": "clinical-huatuogpt",
+      "title": "HuatuoGPT, Towards Taming Language Models To Be a Doctor",
+      "category": "clinical",
+      "evidence": "conference",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://aclanthology.org/2023.findings-emnlp.725/",
+        "https://aclanthology.org/2023.findings-emnlp.725.pdf"
+      ]
+    },
+    {
+      "id": "clinical-huatuogpt-o1",
+      "title": "Towards Medical Complex Reasoning with LLMs through Medical Verifiable Problems",
+      "category": "clinical",
+      "evidence": "conference",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://aclanthology.org/2025.findings-acl.751/",
+        "https://aclanthology.org/2025.findings-acl.751.pdf"
+      ]
+    },
+    {
+      "id": "clinical-huatuogpt-vision",
+      "title": "Towards Injecting Medical Visual Knowledge into Multimodal LLMs at Scale",
+      "category": "clinical",
+      "evidence": "conference",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://aclanthology.org/2024.emnlp-main.418/",
+        "https://aclanthology.org/2024.emnlp-main.418.pdf"
+      ]
+    },
+    {
+      "id": "clinical-medasr",
+      "title": "MedASR: An Open-Source Model for High-Accuracy Medical Dictation",
+      "category": "clinical",
+      "evidence": "preprint",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://arxiv.org/abs/2605.16555",
+        "https://developers.google.com/health-ai-developer-foundations/medasr/model-card"
+      ]
+    },
+    {
+      "id": "clinical-raven",
+      "title": "Scaling recurrence-aware foundation models for clinical records via next-visit prediction",
+      "category": "clinical",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://www.nature.com/articles/s41746-026-03386-8",
+        "https://www.nature.com/articles/s41746-026-03386-8?code=1&error=cookies_not_supported"
+      ]
+    },
+    {
+      "id": "clinical-gmai-perspective",
+      "title": "Foundation models for generalist medical artificial intelligence.",
+      "category": "clinical",
+      "evidence": "journal",
+      "recordKind": "perspective",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41586-023-05881-4",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs41586-023-05881-4%22&format=json&resultType=core&pageSize=3"
+      ]
+    },
+    {
+      "id": "tools-era",
+      "title": "An AI system to help scientists write expert-level empirical software.",
+      "category": "research-tools",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41586-026-10658-6",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs41586-026-10658-6%22&format=json&resultType=core&pageSize=3"
+      ]
+    },
+    {
+      "id": "tools-google-coscientist",
+      "title": "Accelerating scientific discovery with Co-Scientist.",
+      "category": "research-tools",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41586-026-10644-y",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs41586-026-10644-y%22&format=json&resultType=core&pageSize=3"
+      ]
+    },
+    {
+      "id": "tools-openscientist",
+      "title": "An open agentic AI co-scientist for clinical and biomedical discovery.",
+      "category": "research-tools",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41591-026-04808-6",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs41591-026-04808-6%22&format=json&resultType=core&pageSize=3"
+      ]
+    },
+    {
+      "id": "tools-coscientist-cmu",
+      "title": "Autonomous chemical research with large language models.",
+      "category": "research-tools",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41586-023-06792-0",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs41586-023-06792-0%22&format=json&resultType=core&pageSize=3"
+      ]
+    },
+    {
+      "id": "tools-chemcrow",
+      "title": "Augmenting large language models with chemistry tools.",
+      "category": "research-tools",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s42256-024-00832-8",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs42256-024-00832-8%22&format=json&resultType=core&pageSize=3"
+      ]
+    },
+    {
+      "id": "tools-labos",
+      "title": "LabOS: The AI-XR Co-Scientist That Sees and Works With Humans",
+      "category": "research-tools",
+      "evidence": "preprint",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://arxiv.org/abs/2510.14861",
+        "https://arxiv.org/abs/2510.14861v2"
+      ]
+    },
+    {
+      "id": "clinical-medhelm",
+      "title": "Holistic evaluation of large language models for medical tasks with MedHELM.",
+      "category": "clinical",
+      "evidence": "journal",
+      "recordKind": "benchmark",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41591-025-04151-2",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs41591-025-04151-2%22&format=json&resultType=core&pageSize=3"
+      ]
+    },
+    {
+      "id": "clinical-ehr-foundations-review",
+      "title": "The shaky foundations of large language models and foundation models for electronic health records.",
+      "category": "clinical",
+      "evidence": "journal",
+      "recordKind": "review",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41746-023-00879-8",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1038%2Fs41746-023-00879-8%22&format=json&resultType=core&pageSize=3"
+      ]
+    },
+    {
+      "id": "clinical-healthbench",
+      "title": "Introducing HealthBench",
+      "category": "clinical",
+      "evidence": "resource",
+      "recordKind": "benchmark",
+      "decision": "added",
+      "sourceURLs": [
+        "https://openai.com/index/healthbench/"
+      ]
+    },
+    {
+      "id": "clinical-healthbench-professional",
+      "title": "HealthBench Professional: Evaluating Large Language Models on Real Clinician Chats",
+      "category": "clinical",
+      "evidence": "resource",
+      "recordKind": "benchmark",
+      "decision": "added",
+      "sourceURLs": [
+        "https://cdn.openai.com/dd128428-0184-4e25-b155-3a7686c7d744/HealthBench-Professional.pdf"
+      ]
+    },
+    {
+      "id": "imaging-cellsam",
+      "title": "CellSAM: a foundation model for cell segmentation",
+      "category": "imaging",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41592-025-02879-w",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-025-02879-w&format=json&resultType=core&pageSize=100"
+      ]
+    },
+    {
+      "id": "imaging-cell-dino",
+      "title": "Cell-DINO: Self-supervised image-based embeddings for cell fluorescent microscopy",
+      "category": "imaging",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1371/journal.pcbi.1013828",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1371%2Fjournal.pcbi.1013828&format=json&resultType=core&pageSize=100"
+      ]
+    },
+    {
+      "id": "imaging-gpfm",
+      "title": "A generalizable pathology foundation model using a unified knowledge distillation pretraining framework",
+      "category": "imaging",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41551-025-01488-4",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41551-025-01488-4&format=json&resultType=core&pageSize=100"
+      ]
+    },
+    {
+      "id": "imaging-prism2",
+      "title": "End-to-end multimodal pathology foundation model with clinical dialogue",
+      "category": "imaging",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41591-026-04521-4",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41591-026-04521-4&format=json&resultType=core&pageSize=100"
+      ]
+    },
+    {
+      "id": "imaging-pathbench",
+      "title": "A benchmark study of vision and pathology foundation models for computational pathology",
+      "category": "imaging",
+      "evidence": "journal",
+      "recordKind": "benchmark",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41467-026-76004-6",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41467-026-76004-6&format=json&resultType=core&pageSize=100"
+      ]
+    },
+    {
+      "id": "imaging-pathology-robustness",
+      "title": "Towards robust foundation models for digital pathology",
+      "category": "imaging",
+      "evidence": "journal",
+      "recordKind": "benchmark",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41467-026-73923-2",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41467-026-73923-2&format=json&resultType=core&pageSize=100"
+      ]
+    },
+    {
+      "id": "imaging-clinical-pathology-benchmark",
+      "title": "A clinical benchmark of public self-supervised pathology foundation models",
+      "category": "imaging",
+      "evidence": "journal",
+      "recordKind": "benchmark",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41467-025-58796-1",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41467-025-58796-1&format=json&resultType=core&pageSize=100"
+      ]
+    },
+    {
+      "id": "imaging-intraoperative-fm",
+      "title": "A clinically oriented foundation model for intraoperative pathology",
+      "category": "imaging",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41591-026-04703-0",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41591-026-04703-0&format=json&resultType=core&pageSize=100"
+      ]
+    },
+    {
+      "id": "imaging-jump-genetic",
+      "title": "Morphological map of under- and overexpression of genes in human cells",
+      "category": "imaging",
+      "evidence": "journal",
+      "recordKind": "dataset",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41592-025-02753-9",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-025-02753-9&format=json&resultType=core&pageSize=100"
+      ]
+    },
+    {
+      "id": "imaging-jump-three-million",
+      "title": "Three million images and morphological profiles of cells treated with matched chemical and genetic perturbations",
+      "category": "imaging",
+      "evidence": "journal",
+      "recordKind": "dataset",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41592-024-02241-6",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-024-02241-6&format=json&resultType=core&pageSize=100"
+      ]
+    },
+    {
+      "id": "imaging-jump-chemical",
+      "title": "JUMP Cell Painting chemical dataset: Morphological map of 115,796 compounds in human cells",
+      "category": "imaging",
+      "evidence": "preprint",
+      "recordKind": "dataset",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1101/2023.03.23.534023",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22JUMP+Cell+Painting+chemical+dataset%22&format=json&resultType=core&pageSize=100"
+      ]
+    },
+    {
+      "id": "imaging-morphology-ssl-benchmark",
+      "title": "Advancing morphological profiling with self-supervised learning through comparative insights into representation learning of cellular perturbations",
+      "category": "imaging",
+      "evidence": "journal",
+      "recordKind": "benchmark",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41592-026-03270-z",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-026-03270-z&format=json&resultType=core&pageSize=100"
+      ]
+    },
+    {
+      "id": "imaging-dl4miceverywhere",
+      "title": "DL4MicEverywhere: deep learning for microscopy made flexible, shareable and reproducible",
+      "category": "imaging",
+      "evidence": "journal",
+      "recordKind": "software",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41592-024-02295-6",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3ADL4MicEverywhere&format=json&resultType=core&pageSize=100"
+      ]
+    },
+    {
+      "id": "imaging-bioimage-chatbot",
+      "title": "BioImage.IO Chatbot: a community-driven AI assistant for integrative computational bioimaging",
+      "category": "imaging",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41592-024-02370-y",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-024-02370-y&format=json&resultType=core&pageSize=100"
+      ]
+    },
+    {
+      "id": "imaging-cytoself",
+      "title": "Self-supervised deep learning encodes high-resolution features of protein subcellular localization",
+      "category": "imaging",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41592-022-01541-z",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Self-supervised+deep+learning+encodes+high-resolution+features+of+protein+subcellular+localization%22&format=json&resultType=core&pageSize=100"
+      ]
+    },
+    {
+      "id": "imaging-threads",
+      "title": "A multimodal foundation model for molecular and morphologic data in oncology",
+      "category": "imaging",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s43018-026-01252-w",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3ATHREADS+AND+AUTH%3AMahmood&format=json&resultType=core&pageSize=100"
+      ]
+    },
+    {
+      "id": "imaging-musk-exact",
+      "title": "A vision-language foundation model for precision oncology",
+      "category": "imaging",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41586-024-08378-w",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A39779851+AND+SRC%3AMED&format=json&resultType=core&pageSize=100"
+      ]
+    },
+    {
+      "id": "imaging-pathchat",
+      "title": "A multimodal generative AI copilot for human pathology",
+      "category": "imaging",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41586-024-07618-3",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41586-024-07618-3&format=json&resultType=core&pageSize=100"
+      ]
+    },
+    {
+      "id": "imaging-virchow2",
+      "title": "Virchow2: Scaling Self-Supervised Mixed Magnification Models in Pathology",
+      "category": "imaging",
+      "evidence": "preprint",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://arxiv.org/abs/2408.00738"
+      ]
+    },
+    {
+      "id": "imaging-phikon2",
+      "title": "Phikon-v2, A large and public feature extractor for biomarker prediction",
+      "category": "imaging",
+      "evidence": "preprint",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://arxiv.org/abs/2409.09173"
+      ]
+    },
+    {
+      "id": "imaging-hoptimus1",
+      "title": "H-Optimus-1: pathology foundation model release",
+      "category": "imaging",
+      "evidence": "resource",
+      "recordKind": "resource",
+      "decision": "added",
+      "sourceURLs": [
+        "https://www.bioptimus.com/news/bioptimus-launches-h-optimus-1"
+      ]
+    },
+    {
+      "id": "imaging-hest",
+      "title": "HEST-1k: A Dataset For Spatial Transcriptomics and Histology Image Analysis",
+      "category": "imaging",
+      "evidence": "conference",
+      "recordKind": "dataset",
+      "decision": "added",
+      "sourceURLs": [
+        "https://papers.neurips.cc/paper_files/paper/2024/hash/60a899cc31f763be0bde781a75e04458-Abstract-Datasets_and_Benchmarks_Track.html"
+      ]
+    },
+    {
+      "id": "imaging-kronos",
+      "title": "A Foundation Model for Spatial Proteomics",
+      "category": "imaging",
+      "evidence": "preprint",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://arxiv.org/abs/2506.03373"
+      ]
+    },
+    {
+      "id": "imaging-vortex",
+      "title": "AI-driven 3D Spatial Transcriptomics",
+      "category": "imaging",
+      "evidence": "preprint",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://arxiv.org/abs/2502.17761"
+      ]
+    },
+    {
+      "id": "imaging-stardist",
+      "title": "Cell Detection with Star-Convex Polygons",
+      "category": "imaging",
+      "evidence": "conference",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1007/978-3-030-00934-2_30",
+        "https://publications.mpi-cbg.de/itemConferencePaper.html?lid=7250"
+      ]
+    },
+    {
+      "id": "imaging-noise2void",
+      "title": "Noise2Void - Learning Denoising From Single Noisy Images",
+      "category": "imaging",
+      "evidence": "conference",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://openaccess.thecvf.com/content_CVPR_2019/html/Krull_Noise2Void_-_Learning_Denoising_From_Single_Noisy_Images_CVPR_2019_paper.html"
+      ]
+    },
+    {
+      "id": "drug-txgnn",
+      "title": "A foundation model for clinician-centered drug repurposing",
+      "category": "drug",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41591-024-03233-x",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41591-024-03233-x&format=json&resultType=core&pageSize=100"
+      ]
+    },
+    {
+      "id": "drug-rentosertib-phase2a",
+      "title": "A generative AI-discovered TNIK inhibitor for idiopathic pulmonary fibrosis: a randomized phase 2a trial",
+      "category": "drug",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41591-025-03743-2",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41591-025-03743-2&format=json&resultType=core&pageSize=100"
+      ]
+    },
+    {
+      "id": "drug-posebench",
+      "title": "Assessing the potential of deep learning for protein-ligand docking",
+      "category": "drug",
+      "evidence": "journal",
+      "recordKind": "benchmark",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s42256-025-01160-1",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs42256-025-01160-1&format=json&resultType=core&pageSize=100"
+      ]
+    },
+    {
+      "id": "drug-runs-n-poses",
+      "title": "Evaluating generalization in protein-ligand cofolding methods",
+      "category": "drug",
+      "evidence": "journal",
+      "recordKind": "benchmark",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41594-026-01797-5",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41594-026-01797-5&format=json&resultType=core&pageSize=100"
+      ]
+    },
+    {
+      "id": "drug-tdc2",
+      "title": "Signals in the Cells: Multimodal and Contextualized Machine Learning Foundations for Therapeutics",
+      "category": "drug",
+      "evidence": "preprint",
+      "recordKind": "resource",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1101/2024.06.12.598655",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1101%2F2024.06.12.598655&format=json&resultType=core&pageSize=100"
+      ]
+    },
+    {
+      "id": "drug-unimol-plus",
+      "title": "Data-driven quantum chemical property prediction leveraging 3D conformations with Uni-Mol+",
+      "category": "drug",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41467-024-51321-w",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%22Data-driven+quantum+chemical+property+prediction%22&format=json&resultType=core&pageSize=100"
+      ]
+    },
+    {
+      "id": "drug-nexttopdocker",
+      "title": "NextTopDocker: A Large-Scale Docking-Power Benchmark Reveals Limitations of Current End-to-End Machine-Learning Docking and the Strength of Hybrid Rescoring",
+      "category": "drug",
+      "evidence": "journal",
+      "recordKind": "benchmark",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1021/acs.jmedchem.6c01143",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1021%2Facs.jmedchem.6c01143&format=json&resultType=core&pageSize=100"
+      ]
+    },
+    {
+      "id": "drug-drugplayground",
+      "title": "DrugPlayGround: benchmarking large language models and embeddings for drug discovery",
+      "category": "drug",
+      "evidence": "journal",
+      "recordKind": "benchmark",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s44386-026-00089-8",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs44386-026-00089-8&format=json&resultType=core&pageSize=100"
+      ]
+    },
+    {
+      "id": "drug-benchmarking-platforms",
+      "title": "Strategies for robust, accurate, and generalizable benchmarking of drug discovery platforms",
+      "category": "drug",
+      "evidence": "journal",
+      "recordKind": "benchmark",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1093/bioinformatics/btaf604",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1093%2Fbioinformatics%2Fbtaf604&format=json&resultType=core&pageSize=100"
+      ]
+    },
+    {
+      "id": "drug-gem",
+      "title": "Geometry-enhanced molecular representation learning for property prediction",
+      "category": "drug",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s42256-021-00438-4",
+        "https://www.nature.com/articles/s42256-021-00438-4"
+      ]
+    },
+    {
+      "id": "drug-molformer",
+      "title": "Large-scale chemical language representations capture molecular structure and properties",
+      "category": "drug",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s42256-022-00580-7",
+        "https://www.nature.com/articles/s42256-022-00580-7"
+      ]
+    },
+    {
+      "id": "drug-grover",
+      "title": "Self-Supervised Graph Transformer on Large-Scale Molecular Data",
+      "category": "drug",
+      "evidence": "conference",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://papers.neurips.cc/paper_files/paper/2020/hash/94aef38441efa3380a3bed3faf1f9d5d-Abstract.html"
+      ]
+    },
+    {
+      "id": "drug-unimol2",
+      "title": "Exploring Molecular Pretraining Model at Scale",
+      "category": "drug",
+      "evidence": "conference",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://papers.neurips.cc/paper_files/paper/2024/hash/53923bb44655a7defb31c7744c01b62b-Abstract-Conference.html"
+      ]
+    },
+    {
+      "id": "drug-unimol-original",
+      "title": "Uni-Mol: A Universal 3D Molecular Representation Learning Framework",
+      "category": "drug",
+      "evidence": "conference",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://openreview.net/forum?id=6K2RM6wVqKu"
+      ]
+    },
+    {
+      "id": "drug-diffdock-l",
+      "title": "Deep Confident Steps to New Pockets: Strategies for Docking Generalization",
+      "category": "drug",
+      "evidence": "conference",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://proceedings.iclr.cc/paper_files/paper/2024/hash/db334db287337b2a365120b524300ef3-Abstract-Conference.html"
+      ]
+    },
+    {
+      "id": "drug-unimol-docking2",
+      "title": "Uni-Mol Docking V2: Towards Realistic and Accurate Binding Pose Prediction",
+      "category": "drug",
+      "evidence": "preprint",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://arxiv.org/abs/2405.11769"
+      ]
+    },
+    {
+      "id": "drug-plinder",
+      "title": "PLINDER: The protein-ligand interactions dataset and evaluation resource",
+      "category": "drug",
+      "evidence": "preprint",
+      "recordKind": "dataset",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1101/2024.07.17.603955",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1101%2F2024.07.17.603955&format=json&resultType=core&pageSize=100"
+      ]
+    },
+    {
+      "id": "drug-interformer",
+      "title": "Interformer: an interaction-aware model for protein-ligand docking and affinity prediction",
+      "category": "drug",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41467-024-54440-6",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41467-024-54440-6&format=json&resultType=core&pageSize=5"
+      ]
+    },
+    {
+      "id": "drug-surfdock",
+      "title": "SurfDock is a surface-informed diffusion generative model for reliable and accurate protein-ligand complex prediction",
+      "category": "drug",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41592-024-02516-y",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-024-02516-y&format=json&resultType=core&pageSize=5"
+      ]
+    },
+    {
+      "id": "drug-drugclip-science",
+      "title": "Deep contrastive learning enables genome-wide virtual screening",
+      "category": "drug",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1126/science.ads9530",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1126%2Fscience.ads9530&format=json&resultType=core&pageSize=5"
+      ]
+    }
+  ],
+  "publicationUpgrades": [
+    {
+      "id": "sc-stlearn",
+      "previousDOI": "10.1101/2020.05.31.125658",
+      "currentDOI": "10.1038/s41467-023-43120-6",
+      "oldCitationCount": 91,
+      "currentCitationCount": null,
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41467-023-43120-6",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41467-023-43120-6&format=json&resultType=core&pageSize=3",
+        "https://github.com/BiomedicalMachineLearning/stLearn/blob/master/README.md"
+      ],
+      "note": "旧版本计数只留历史，不迁移到正式版。"
+    },
+    {
+      "id": "protein-flip",
+      "previousDOI": "10.1101/2021.11.09.467890",
+      "currentDOI": "",
+      "oldCitationCount": 75,
+      "currentCitationCount": null,
+      "sourceURLs": [
+        "https://datasets-benchmarks-proceedings.neurips.cc/paper_files/paper/2021/hash/2b44928ae11fb9384c4cf38708677c48-Abstract-round2.html",
+        "https://datasets-benchmarks-proceedings.neurips.cc/paper_files/paper/2021/file/2b44928ae11fb9384c4cf38708677c48-Paper-round2.pdf"
+      ],
+      "note": "旧版本计数只留历史，不迁移到正式版。"
+    }
+  ]
+}

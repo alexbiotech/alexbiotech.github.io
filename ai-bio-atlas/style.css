@@ -17,3 +17,11 @@
 .concept-diagram{margin:0 0 24px;padding:17px 20px 15px;border:1px solid var(--line);border-radius:5px;background:#fff}.concept-heading{display:flex;justify-content:space-between;align-items:baseline;gap:20px;font-size:16px}.concept-heading>span{font-size:14px;color:var(--muted);white-space:nowrap}.concept-diagram svg{display:block;width:100%;max-height:170px;margin:8px auto 0}.concept-labels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;text-align:center;font-size:14px;line-height:1.5;color:var(--ink)}.concept-diagram figcaption{font-size:14px;color:var(--muted);margin-top:15px;line-height:1.6}.concept-heading strong{font-weight:550}.mechanism-steps small{font-size:14px}.mechanism-caption>div{flex-wrap:wrap;white-space:normal;justify-content:flex-end}@media(max-width:600px){.concept-diagram{padding:14px 10px}.concept-heading{display:block}.concept-heading strong{display:block;font-size:16px}.concept-heading>span{display:block;margin-top:4px}.concept-labels{gap:9px;font-size:14px}.concept-diagram svg{min-height:90px}.concept-diagram figcaption{font-size:14px}.mechanism-caption>div{justify-content:flex-start}}
 
 .record-kind{font-size:14px;color:var(--accent);font-weight:550}.card-top{flex-wrap:wrap}.detail-corrections{border-left:3px solid #8f7180;padding:16px 20px;margin:20px 0;background:#f7f4f5}.detail-corrections h3{font-size:17px}.detail-corrections p{font-size:16px;margin-top:6px}.detail-corrections ul{margin-bottom:0}.detail-corrections a{font-size:16px}
+
+.detail-versions{margin:24px 0;padding:20px;background:#f3f5f7;border-left:3px solid #7892a0}.detail-versions h3{font-size:18px}.detail-versions p,.detail-versions li{font-size:16px;overflow-wrap:anywhere}.detail-versions small{font-size:14px}.mechanism-tabs{flex-wrap:wrap}
+
+.update-strip{display:flex;gap:10px 22px;align-items:center;flex-wrap:wrap;margin:2px 0 24px;padding:15px 0;border-top:1px solid var(--line)}.update-strip>span{font-size:14px;color:var(--muted)}.update-strip button{font-size:16px}
+
+/* Keep category names intact as the corpus gains new domains. */
+.mechanism{scroll-margin-top:94px}.mechanism-tabs button{white-space:nowrap}
+@media(max-width:560px){.mechanism{scroll-margin-top:120px}.mechanism-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px}.mechanism-tabs button{padding-inline:8px}}
