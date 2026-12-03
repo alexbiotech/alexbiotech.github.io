@@ -24,8 +24,8 @@
     "originalExampleIdentityCount": 461
   },
   "sourceSnapshots": {
-    "cgt-atlas/therapies.json": "c9bcba18e6e410b35e55c9bb04e781c9b6230ec0d5ae4d082eb9aed7b9b69b86",
-    "cgt-atlas/approved-catalog.json": "33208f629bc673d22b023a058044b52a93aec1599f3496600409127b5657e1b1"
+    "cgt-atlas/therapies.json": "88269603321466760b5d2d72e303652006a395c33ddd3fe18f5e74cda49ff5bf",
+    "cgt-atlas/approved-catalog.json": "a941ccdfbe65df1e8dc13c0918a10d0c4379b6885b111fe803d1ca551f3228f9"
   },
   "scope": "按已列来源逐行交叉关联；这是有边界的资料集检查，不是全球所有疗法的清单。",
   "countingNotes": [
@@ -3332,7 +3332,9 @@
         }
       ],
       "sourceUrls": [
-        "https://www.tga.gov.au/sites/default/files/auspar-talimogene-laherparepvec-160531.pdf"
+        "https://www.tga.gov.au/sites/default/files/auspar-talimogene-laherparepvec-160531.pdf",
+        "https://www.tga.gov.au/resources/cancellations-by-sponsors/imlygic-talimogene-laherparepvec-one-million-pfuml-injection-solution-vial-cancelled-under-section-301c-act",
+        "https://www.tga.gov.au/resources/cancellations-by-sponsors/imlygic-talimogene-laherparepvec-one-hundred-million-pfuml-injection-solution-vial-cancelled-under-section-301c-act"
       ],
       "needsFollowUp": false
     }
@@ -16364,5 +16366,5 @@
     },
     "representedStructureCells": 116
   },
-  "crosswalkSha256": "0e866e191ec855bf3d39e5a3c6bd1df994aad9a705ff7cab467a4e81a0d92206"
+  "crosswalkSha256": "43717815fcb237cf557f0efe36c81f0d93884899abf65eb7acdd54f793f69f5a"
 }

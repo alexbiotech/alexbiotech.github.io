@@ -1,0 +1,210 @@
+{
+  "schemaVersion": "1.0",
+  "recordId": "REPLACE_EXACT_BASELINE_RECORD_ID",
+  "scope": "REPLACE_FROM_scope",
+  "sourceRecordCommit": "REPLACE_FULL_BASELINE_COMMIT_HASH",
+  "mechanismStatus": "REPLACE_FROM_mechanismStatus",
+  "diseaseContext": {
+    "text": "REPLACE_WITH_SOURCE_BOUNDED_EXPLANATION",
+    "evidenceLevel": "REPLACE_FROM_evidenceLevel",
+    "sourceIds": [
+      "REPLACE_SOURCE_ID_1"
+    ]
+  },
+  "targets": [
+    {
+      "name": "REPLACE_STANDARD_TARGET_OR_RESEARCH_OBJECT_NAME",
+      "kind": "REPLACE_FROM_targetKind",
+      "role": "REPLACE_FROM_targetRole",
+      "explanation": "REPLACE_WHY_THIS_OBJECT_MATTERS_WITHOUT_INVENTING_A_DISEASE_DRIVER",
+      "evidenceLevel": "REPLACE_FROM_evidenceLevel",
+      "sourceIds": [
+        "REPLACE_SOURCE_ID_1"
+      ]
+    }
+  ],
+  "intervention": {
+    "text": "REPLACE_WITH_SOURCE_BOUNDED_EXPLANATION",
+    "evidenceLevel": "REPLACE_FROM_evidenceLevel",
+    "sourceIds": [
+      "REPLACE_SOURCE_ID_1"
+    ]
+  },
+  "rationale": {
+    "text": "REPLACE_WITH_SOURCE_BOUNDED_EXPLANATION",
+    "evidenceLevel": "REPLACE_FROM_evidenceLevel",
+    "sourceIds": [
+      "REPLACE_SOURCE_ID_1"
+    ]
+  },
+  "graph": {
+    "nodes": [
+      {
+        "id": "REPLACE_NODE_1",
+        "kind": "REPLACE_FROM_nodeKind",
+        "label": "REPLACE_SHORT_LABEL_KEEP_STANDARD_ENGLISH_OR_ABBREVIATION",
+        "detail": "REPLACE_READABLE_EXPLANATION_OF_THIS_STEP",
+        "evidenceLevel": "REPLACE_FROM_evidenceLevel",
+        "sourceIds": [
+          "REPLACE_SOURCE_ID_1"
+        ]
+      },
+      {
+        "id": "REPLACE_NODE_2",
+        "kind": "REPLACE_FROM_nodeKind",
+        "label": "REPLACE_SHORT_LABEL_KEEP_STANDARD_ENGLISH_OR_ABBREVIATION",
+        "detail": "REPLACE_READABLE_EXPLANATION_OF_THIS_STEP",
+        "evidenceLevel": "REPLACE_FROM_evidenceLevel",
+        "sourceIds": [
+          "REPLACE_SOURCE_ID_1"
+        ]
+      },
+      {
+        "id": "REPLACE_NODE_3",
+        "kind": "REPLACE_FROM_nodeKind",
+        "label": "REPLACE_SHORT_LABEL_KEEP_STANDARD_ENGLISH_OR_ABBREVIATION",
+        "detail": "REPLACE_READABLE_EXPLANATION_OF_THIS_STEP",
+        "evidenceLevel": "REPLACE_FROM_evidenceLevel",
+        "sourceIds": [
+          "REPLACE_SOURCE_ID_1"
+        ]
+      },
+      {
+        "id": "REPLACE_NODE_4",
+        "kind": "REPLACE_FROM_nodeKind",
+        "label": "REPLACE_SHORT_LABEL_KEEP_STANDARD_ENGLISH_OR_ABBREVIATION",
+        "detail": "REPLACE_READABLE_EXPLANATION_OF_THIS_STEP",
+        "evidenceLevel": "REPLACE_FROM_evidenceLevel",
+        "sourceIds": [
+          "REPLACE_SOURCE_ID_1"
+        ]
+      },
+      {
+        "id": "REPLACE_NODE_5",
+        "kind": "REPLACE_FROM_nodeKind",
+        "label": "REPLACE_SHORT_LABEL_KEEP_STANDARD_ENGLISH_OR_ABBREVIATION",
+        "detail": "REPLACE_READABLE_EXPLANATION_OF_THIS_STEP",
+        "evidenceLevel": "REPLACE_FROM_evidenceLevel",
+        "sourceIds": [
+          "REPLACE_SOURCE_ID_1"
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "from": "REPLACE_NODE_1",
+        "to": "REPLACE_NODE_2",
+        "relation": "REPLACE_ACTUAL_RELATION_LABEL",
+        "logic": "REPLACE_FROM_edgeLogic",
+        "detail": "REPLACE_SOURCE_BOUNDED_EXPLANATION_OF_THIS_RELATION",
+        "evidenceLevel": "REPLACE_FROM_evidenceLevel",
+        "sourceIds": [
+          "REPLACE_SOURCE_ID_1"
+        ]
+      },
+      {
+        "from": "REPLACE_NODE_2",
+        "to": "REPLACE_NODE_3",
+        "relation": "REPLACE_ACTUAL_RELATION_LABEL",
+        "logic": "REPLACE_FROM_edgeLogic",
+        "detail": "REPLACE_SOURCE_BOUNDED_EXPLANATION_OF_THIS_RELATION",
+        "evidenceLevel": "REPLACE_FROM_evidenceLevel",
+        "sourceIds": [
+          "REPLACE_SOURCE_ID_1"
+        ]
+      },
+      {
+        "from": "REPLACE_NODE_3",
+        "to": "REPLACE_NODE_4",
+        "relation": "REPLACE_ACTUAL_RELATION_LABEL",
+        "logic": "REPLACE_FROM_edgeLogic",
+        "detail": "REPLACE_SOURCE_BOUNDED_EXPLANATION_OF_THIS_RELATION",
+        "evidenceLevel": "REPLACE_FROM_evidenceLevel",
+        "sourceIds": [
+          "REPLACE_SOURCE_ID_1"
+        ]
+      },
+      {
+        "from": "REPLACE_NODE_4",
+        "to": "REPLACE_NODE_5",
+        "relation": "REPLACE_ACTUAL_RELATION_LABEL",
+        "logic": "REPLACE_FROM_edgeLogic",
+        "detail": "REPLACE_SOURCE_BOUNDED_EXPLANATION_OF_THIS_RELATION",
+        "evidenceLevel": "REPLACE_FROM_evidenceLevel",
+        "sourceIds": [
+          "REPLACE_SOURCE_ID_1"
+        ]
+      }
+    ]
+  },
+  "successConditions": [
+    {
+      "text": "REPLACE_WITH_SOURCE_BOUNDED_EXPLANATION",
+      "evidenceLevel": "REPLACE_FROM_evidenceLevel",
+      "sourceIds": [
+        "REPLACE_SOURCE_ID_1"
+      ]
+    }
+  ],
+  "whatItDoesNotSolve": [
+    {
+      "text": "REPLACE_WITH_SOURCE_BOUNDED_EXPLANATION",
+      "evidenceLevel": "REPLACE_FROM_evidenceLevel",
+      "sourceIds": [
+        "REPLACE_SOURCE_ID_1"
+      ]
+    }
+  ],
+  "failureModes": [
+    {
+      "text": "REPLACE_WITH_SOURCE_BOUNDED_EXPLANATION",
+      "evidenceLevel": "REPLACE_FROM_evidenceLevel",
+      "sourceIds": [
+        "REPLACE_SOURCE_ID_1"
+      ]
+    }
+  ],
+  "evidenceBridge": {
+    "mechanistic": {
+      "text": "REPLACE_WITH_SOURCE_BOUNDED_EXPLANATION",
+      "evidenceLevel": "REPLACE_FROM_evidenceLevel",
+      "sourceIds": [
+        "REPLACE_SOURCE_ID_1"
+      ]
+    },
+    "clinical": {
+      "text": "REPLACE_WITH_SOURCE_BOUNDED_EXPLANATION",
+      "evidenceLevel": "REPLACE_FROM_evidenceLevel",
+      "sourceIds": [
+        "REPLACE_SOURCE_ID_1"
+      ]
+    },
+    "unproven": {
+      "text": "REPLACE_WITH_SOURCE_BOUNDED_EXPLANATION",
+      "evidenceLevel": "REPLACE_FROM_evidenceLevel",
+      "sourceIds": [
+        "REPLACE_SOURCE_ID_1"
+      ]
+    }
+  },
+  "terms": [
+    {
+      "term": "REPLACE_STANDARD_ENGLISH_TERM_OR_ABBREVIATION",
+      "expansion": "REPLACE_FULL_ENGLISH_EXPANSION_OR_SAME_STANDARD_TERM_IF_NOT_AN_ABBREVIATION",
+      "explanation": "REPLACE_READABLE_CHINESE_EXPLANATION_IN_THIS_CONTEXT"
+    }
+  ],
+  "references": [
+    {
+      "id": "REPLACE_SOURCE_ID_1",
+      "url": "REPLACE_PUBLIC_HTTPS_SOURCE_URL",
+      "title": "REPLACE_EXACT_SOURCE_TITLE",
+      "kind": "REPLACE_FROM_sourceKind",
+      "readScope": "REPLACE_FROM_readScope",
+      "checkedAt": "REPLACE_YYYY-MM-DD"
+    }
+  ],
+  "gapNotes": [
+    "REPLACE_SPECIFIC_UNRESOLVED_SOURCE_OR_SCOPE_GAP"
+  ]
+}

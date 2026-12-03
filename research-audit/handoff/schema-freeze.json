@@ -1,0 +1,10 @@
+{
+  "schemaVersion": "1.0",
+  "frozenAt": "2026-12-03T03:39:27.760620+00:00",
+  "files": {
+    "SCHEMA.md": "9e3f96e7e9bae51c0c412d0e89d195988a176893f51757ca02d43f2c6539b4ed",
+    "enums.json": "99698f875b4f24fd5079d61536e10480a52d12683d51d382ee45f74eb7dfdc0c",
+    "component-template.json": "0ac5c505a4cc6ddee456b5aae64f61de531041e18b36902de793f91794fe521d"
+  },
+  "baselineManifest": "baseline/manifest.json"
+}

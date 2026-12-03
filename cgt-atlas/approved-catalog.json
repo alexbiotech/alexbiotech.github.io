@@ -4203,7 +4203,7 @@
     "sourceRetrievedAt": "2026-12-03",
     "sourceUrl": "https://www.tga.gov.au/sites/default/files/auspar-talimogene-laherparepvec-160531.pdf",
     "sourceScope": "Selected TGA registration, AusPMD and AusPAR historical events; checked 2026-12-03; current ARTG inventory not exhaustively rechecked",
-    "statusNote": "依据指定 TGA 历史登记事件；决定日与登记日分别记录。2026-12-03 查阅，但未据这些历史页面确认全部现行适应证、ARTG 当前状态或商业供应。",
+    "statusNote": "保留 2015 年 TGA 历史登记。TGA 官方取消公告确认 ARTG 232296 与 232297 均于 2021-07-19 依第 30(1)(c) 条取消。本次不推断取消原因、其他地区许可或特殊获取渠道；登记与实际商业供应分别判断。",
     "approvalDate": "",
     "indication": "初次手术后仍有不可切除皮肤、皮下或淋巴结病灶的黑色素瘤历史适应证（此为事件当时范围，非完整现行标签）",
     "curatedRecordIds": [
@@ -4228,6 +4228,20 @@
         "url": "https://www.tga.gov.au/sites/default/files/auspar-talimogene-laherparepvec-160531.pdf"
       }
     ],
-    "listingStatusLabel": "TGA 历史登记（现行状态另核）"
+    "listingStatusLabel": "历史登记；所列两条 ARTG 记录已取消",
+    "statusDate": "2021-07-19",
+    "currentStatusSource": "https://www.tga.gov.au/resources/cancellations-by-sponsors/imlygic-talimogene-laherparepvec-one-million-pfuml-injection-solution-vial-cancelled-under-section-301c-act",
+    "cancellationRecords": [
+      {
+        "ARTG": "232296",
+        "effectiveDate": "2021-07-19",
+        "url": "https://www.tga.gov.au/resources/cancellations-by-sponsors/imlygic-talimogene-laherparepvec-one-million-pfuml-injection-solution-vial-cancelled-under-section-301c-act"
+      },
+      {
+        "ARTG": "232297",
+        "effectiveDate": "2021-07-19",
+        "url": "https://www.tga.gov.au/resources/cancellations-by-sponsors/imlygic-talimogene-laherparepvec-one-hundred-million-pfuml-injection-solution-vial-cancelled-under-section-301c-act"
+      }
+    ]
   }
 ]

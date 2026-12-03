@@ -1,0 +1,60 @@
+{
+  "asOf": "2026-12-03",
+  "stage": "User-requested time-boxed delivery; further work handed over",
+  "corpus": {
+    "aiBioRecords": 495,
+    "cgtCuratedRecords": 471,
+    "regionalProductRows": 179,
+    "registryRows": 7975,
+    "biomedNodes": 99,
+    "biomedReadingEntries": 510,
+    "biomedMirrors": 966
+  },
+  "newCgtMechanismComponents": 22,
+  "newCgtMechanismRecordIds": [
+    "neuro-approved-vyjuvek",
+    "neuro-approved-zevaskyn",
+    "neuro-approved-maci",
+    "systemic-casgevy",
+    "systemic-rp-l401",
+    "oncology-provenge",
+    "oncology-amtagvi",
+    "oncology-abecma",
+    "oncology-tecelra",
+    "neuro-approved-encelto",
+    "neuro-approved-fayuvi",
+    "neuro-approved-skysona",
+    "neuro-approved-luxturna",
+    "neuro-approved-otarmeni",
+    "immune-kresladi",
+    "immune-ryoncil",
+    "systemic-lantidra",
+    "immune-paper-10-1056-nejmoa2308917",
+    "immune-nct06799247",
+    "immune-paper-10-1038-s41467-026-76750-7",
+    "immune-tregzi",
+    "systemic-dtx401"
+  ],
+  "cgtMechanismComponentsStillToAuthor": 449,
+  "newComponentMedicalReview": "Independent review pending; do not inherit parent-card receipts",
+  "biomedMechanismStage": {
+    "components": 6,
+    "nodeComponents": 2,
+    "readingComponents": 4,
+    "remainingNodes": 97,
+    "remainingReadings": 506,
+    "route": "/biomedicine-rd-landscape/mechanisms/",
+    "independentMedicalReview": "pending"
+  },
+  "sourceBaseline": "baseline-manifest.json",
+  "schemaVersion": "1.0",
+  "remainingPriorities": [
+    "Specific CGT mechanisms and residual pathology",
+    "Non-CGT disease/target/intervention mechanisms",
+    "AI biological question, computational mechanism, input/output and validation gaps",
+    "Unresolved regional identities and registry classification",
+    "Independent healthcare review with exact input lineage",
+    "Source adjudication, accessible visual QA and exact deployed-byte checks"
+  ],
+  "apiHandoff": "Unsubmitted queues paused; accepted remote jobs may continue. Resume known IDs from private inventory, not duplicate POSTs."
+}

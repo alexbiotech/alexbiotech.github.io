@@ -1697,7 +1697,7 @@
     "modality": "msc",
     "stage": "historical",
     "phase": "",
-    "stageNote": "EMA目录显示Withdrawn：2018-03-23首次批准，2024-12-13欧盟上市许可撤回。不可标为当前欧盟已批准。 日本2021年曾获许可，官方产品页现列停销通知；欧洲许可撤回、日本停供与日本法律许可状态分别理解。",
+    "stageNote": "EMA目录显示Withdrawn：2018-03-23首次批准，2024-12-13欧盟上市许可撤回。不可标为当前欧盟已批准。 日本2021年曾获许可，官方产品页现列停销通知；欧洲许可撤回、日本停供计划与日本法律许可状态分别理解。",
     "sponsor": [
       "Takeda Pharma A/S"
     ],
@@ -3904,7 +3904,9 @@
         "status": "approved",
         "date": "2023-06-22",
         "indication": "至少 4 岁、可行走且确认 DMD 基因突变的患者",
-        "url": "https://www.fda.gov/vaccines-blood-biologics/tissue-tissue-products/elevidys"
+        "url": "https://www.fda.gov/vaccines-blood-biologics/tissue-tissue-products/elevidys",
+        "dateLabel": "美国首次批准日期（现行人群另述）",
+        "dateNote": "2023-06-22初次加速批准限4至5岁可行走患儿；2024-06-20将可行走人群扩大至≥4岁，2025-11-14移除不可行走用途。下面列现行人群，不表示其全部在首批日期获批。"
       },
       {
         "region": "EU",
@@ -3963,6 +3965,27 @@
         "kind": "regulator",
         "date": "",
         "note": "区分初始批准和适应证变更；本条仅采用对应产品、对应事件的日期。"
+      },
+      {
+        "title": "FDA ELEVIDYS首次加速批准函",
+        "url": "https://www.fda.gov/media/169715/download",
+        "kind": "regulator",
+        "date": "2023-06-22",
+        "note": "支持首次许可日期及当时4至5岁可行走患儿范围。"
+      },
+      {
+        "title": "FDA ELEVIDYS适应证扩展批准函",
+        "url": "https://www.fda.gov/media/179484/download?attachment=",
+        "kind": "regulator",
+        "date": "2024-06-20",
+        "note": "支持可行走人群年龄扩展；当时不可行走用途另获加速批准，后在2025年被移除。"
+      },
+      {
+        "title": "FDA ELEVIDYS安全标签补充批准函",
+        "url": "https://www.fda.gov/media/189632/download?attachment=",
+        "kind": "regulator",
+        "date": "2025-11-14",
+        "note": "支持现行适应证限定可行走患者及严重肝损伤警示；不是首次批准日。"
       }
     ],
     "featured": true,
@@ -5543,7 +5566,7 @@
     "modality": "tcr-t",
     "stage": "clinical",
     "phase": "",
-    "stageNote": "已发表人体单例研究，不代表已批准或普遍可获得的治疗。",
+    "stageNote": "已发表以单例为主的人体报告，另述另一名单患者研究的治疗经过；不构成统一方案的两人队列，也不代表已批准或普遍可获得。",
     "sponsor": [],
     "countries": [],
     "target": "KRAS G12D突变抗原及特定HLA",
@@ -5551,7 +5574,7 @@
     "input": "KRAS G12D突变、HLA-C*08:02匹配的转移性胰腺癌主报告病例；自体T细胞。不存在可套用的已批准产品标签。",
     "output": "论文报告该患者客观部分缓解并在6个月观察时持续；这是病例结果，不能推断生存获益。",
     "mechanism": "通过T细胞受体识别HLA呈递的抗原片段，触发针对肿瘤细胞的免疫效应。 本条识别目标：KRAS G12D突变抗原及特定HLA。",
-    "evidenceSummary": "1名主报告病例在6个月仍为部分缓解；72%是该患者肿瘤缩小幅度，不是人群有效率。无同期对照，不能证明生存获益；同篇另例的临床过程不同。",
+    "evidenceSummary": "1名主报告病例在6个月仍为部分缓解；72%是该患者靶病灶缩小幅度，不是人群有效率。无同期对照，不能证明生存获益；同篇另例的临床过程不同。",
     "pros": [
       "说明胞内驱动突变可作为免疫靶点",
       "提供实体瘤个体化细胞疗法思路"
@@ -6636,7 +6659,7 @@
         "agency": "FDA",
         "status": "approved",
         "date": "2017-12-19",
-        "indication": "确认双等位 RPE65 突变且仍有足够存活视网膜细胞的患者",
+        "indication": "经确认双等位RPE65变异相关视网膜营养不良，且由治疗医师判断具有存活视网膜细胞的患者。",
         "url": "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/luxturna"
       },
       {
@@ -6644,7 +6667,7 @@
         "agency": "EMA / European Commission",
         "status": "approved",
         "date": "2018-11-22",
-        "indication": "双等位 RPE65 突变、足够存活视网膜细胞的成人及儿童视网膜营养不良",
+        "indication": "成人或儿童因经确认双等位RPE65变异导致遗传性视网膜营养不良而视力丧失，且仍有足够存活视网膜细胞。",
         "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/luxturna"
       },
       {
@@ -6704,6 +6727,13 @@
         "kind": "regulator",
         "date": "2020-08-05",
         "note": "支持该次监管事件的日期、人群和状态；不是当前完整标签或实际供应的证明。"
+      },
+      {
+        "title": "FDA LUXTURNA处方说明书",
+        "url": "https://www.fda.gov/media/109906/download",
+        "kind": "regulator",
+        "date": "2022-05",
+        "note": "第1节支持疾病、基因及存活视网膜细胞要求；细胞存活由治疗医师判断。"
       }
     ],
     "featured": true,
@@ -16727,7 +16757,7 @@
         "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/maci",
         "kind": "regulator",
         "date": "",
-        "note": "直接核对产品现行适应证与所列地域事件；首次许可日期和后续扩展不混用。"
+        "note": "支持欧盟历史许可、2014年暂停及2018年未续期到期事件；不能解读为当前欧盟许可或现行适应证。"
       },
       {
         "title": "FDA MACI处方说明书",
@@ -20577,7 +20607,7 @@
         "agency": "FDA",
         "status": "approved",
         "date": "",
-        "indication": "成人，既往至少两线治疗，包含免疫调节药、蛋白酶体抑制剂及抗CD38单抗",
+        "indication": "成人复发或难治多发性骨髓瘤，既往至少两线治疗，包含免疫调节药、蛋白酶体抑制剂及抗CD38单克隆抗体。",
         "url": "https://www.fda.gov/vaccines-blood-biologics/abecma"
       },
       {
@@ -20630,6 +20660,13 @@
         "kind": "regulator",
         "date": "",
         "note": "区分初始批准和适应证变更；本条仅采用对应产品、对应事件的日期。"
+      },
+      {
+        "title": "FDA ABECMA处方说明书",
+        "url": "https://www.fda.gov/media/147055/download",
+        "kind": "regulator",
+        "date": "2025-11",
+        "note": "第1节支持美国疾病、复发或难治状态及既往治疗要求。"
       }
     ],
     "featured": false,
@@ -23571,12 +23608,12 @@
       {
         "region": "AU",
         "agency": "TGA",
-        "status": "approved",
-        "date": "2015-12-21",
-        "dateLabel": "ARTG登记事件日期",
-        "dateNote": "TGA批准决定日2015-12-18，ARTG列入日12月21日；记录该历史许可事件，不推断当前供应。",
-        "indication": "2015年登记：作为单药，用于初次手术后仍有不可切除皮肤、皮下或淋巴结病灶的黑色素瘤。",
-        "url": "https://www.tga.gov.au/sites/default/files/auspar-talimogene-laherparepvec-160531.pdf"
+        "status": "historical",
+        "date": "2021-07-19",
+        "dateLabel": "澳大利亚所列ARTG登记取消日期",
+        "dateNote": "ARTG 232296与232297于本日均被取消；2015-12-21列入ARTG、2015-12-18批准决定保留为历史。该取消不等于其他地区或全部特殊获取路径均不可用。",
+        "indication": "2015年澳大利亚历史许可：单药用于初次手术后仍有不可切除皮肤、皮下或淋巴结病灶的黑色素瘤。所列两项ARTG登记已于2021年取消，不能作为当前澳大利亚常规许可。",
+        "url": "https://www.tga.gov.au/resources/cancellations-by-sponsors/imlygic-talimogene-laherparepvec-one-million-pfuml-injection-solution-vial-cancelled-under-section-301c-act"
       }
     ],
     "trialIds": [],
@@ -23608,6 +23645,20 @@
         "kind": "regulator",
         "date": "2015-12-21",
         "note": "支持该次监管事件的日期、人群和状态；不是当前完整标签或实际供应的证明。"
+      },
+      {
+        "title": "TGA IMLYGIC: cancellation of ARTG 232296",
+        "url": "https://www.tga.gov.au/resources/cancellations-by-sponsors/imlygic-talimogene-laherparepvec-one-million-pfuml-injection-solution-vial-cancelled-under-section-301c-act",
+        "kind": "regulator",
+        "date": "2021-07-19",
+        "note": "支持对应ARTG登记的取消及生效日；范围限该登记。"
+      },
+      {
+        "title": "TGA IMLYGIC: cancellation of ARTG 232297",
+        "url": "https://www.tga.gov.au/resources/cancellations-by-sponsors/imlygic-talimogene-laherparepvec-one-hundred-million-pfuml-injection-solution-vial-cancelled-under-section-301c-act",
+        "kind": "regulator",
+        "date": "2021-07-19",
+        "note": "支持对应ARTG登记的取消及生效日；范围限该登记。"
       }
     ],
     "featured": false,

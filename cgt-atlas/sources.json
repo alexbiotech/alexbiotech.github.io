@@ -3602,7 +3602,7 @@
     "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/maci",
     "kind": "regulator",
     "date": "",
-    "note": "直接核对产品现行适应证与所列地域事件；首次许可日期和后续扩展不混用。"
+    "note": "支持欧盟历史许可、2014年暂停及2018年未续期到期事件；不能解读为当前欧盟许可或现行适应证。"
   },
   {
     "title": "EMA Provenge EPAR",
@@ -3724,6 +3724,20 @@
     "note": "支持各适应证及使用限制、产品黑框与其他安全警示。"
   },
   {
+    "title": "FDA LUXTURNA处方说明书",
+    "url": "https://www.fda.gov/media/109906/download",
+    "kind": "regulator",
+    "date": "2022-05",
+    "note": "第1节支持疾病、基因及存活视网膜细胞要求；细胞存活由治疗医师判断。"
+  },
+  {
+    "title": "FDA ABECMA处方说明书",
+    "url": "https://www.fda.gov/media/147055/download",
+    "kind": "regulator",
+    "date": "2025-11",
+    "note": "第1节支持美国疾病、复发或难治状态及既往治疗要求。"
+  },
+  {
     "title": "RETHYMIC Prescribing Information",
     "url": "https://www.fda.gov/media/152912/download?attachment",
     "kind": "regulator",
@@ -3773,6 +3787,13 @@
     "note": "支持GEM-3设计、局部创面终点和产品特异警示。"
   },
   {
+    "title": "FDA ELEVIDYS首次加速批准函",
+    "url": "https://www.fda.gov/media/169715/download",
+    "kind": "regulator",
+    "date": "2023-06-22",
+    "note": "支持首次许可日期及当时4至5岁可行走患儿范围。"
+  },
+  {
     "title": "LANTIDRA FDA说明书",
     "url": "https://www.fda.gov/media/169920/download?attachment=",
     "kind": "regulator",
@@ -3820,6 +3841,13 @@
     "kind": "regulator",
     "date": "",
     "note": "支持历史限定人群与产品风险；不表示当前可用。"
+  },
+  {
+    "title": "FDA ELEVIDYS适应证扩展批准函",
+    "url": "https://www.fda.gov/media/179484/download?attachment=",
+    "kind": "regulator",
+    "date": "2024-06-20",
+    "note": "支持可行走人群年龄扩展；当时不可行走用途另获加速批准，后在2025年被移除。"
   },
   {
     "title": "Package Insert - TECELRA",
@@ -3876,6 +3904,13 @@
     "kind": "regulator",
     "date": "2025-09-12",
     "note": "2025-09-12扩展儿童年龄范围；不是首次批准。"
+  },
+  {
+    "title": "FDA ELEVIDYS安全标签补充批准函",
+    "url": "https://www.fda.gov/media/189632/download?attachment=",
+    "kind": "regulator",
+    "date": "2025-11-14",
+    "note": "支持现行适应证限定可行走患者及严重肝损伤警示；不是首次批准日。"
   },
   {
     "title": "WASKYRA prescribing information",
@@ -4842,6 +4877,20 @@
     "kind": "regulator",
     "date": "2021-03-04",
     "note": "支持该次监管事件的日期、人群和状态；不是当前完整标签或实际供应的证明。"
+  },
+  {
+    "title": "TGA IMLYGIC: cancellation of ARTG 232297",
+    "url": "https://www.tga.gov.au/resources/cancellations-by-sponsors/imlygic-talimogene-laherparepvec-one-hundred-million-pfuml-injection-solution-vial-cancelled-under-section-301c-act",
+    "kind": "regulator",
+    "date": "2021-07-19",
+    "note": "支持对应ARTG登记的取消及生效日；范围限该登记。"
+  },
+  {
+    "title": "TGA IMLYGIC: cancellation of ARTG 232296",
+    "url": "https://www.tga.gov.au/resources/cancellations-by-sponsors/imlygic-talimogene-laherparepvec-one-million-pfuml-injection-solution-vial-cancelled-under-section-301c-act",
+    "kind": "regulator",
+    "date": "2021-07-19",
+    "note": "支持对应ARTG登记的取消及生效日；范围限该登记。"
   },
   {
     "title": "TGA CARVYKTI: ARTG登记事件日期",

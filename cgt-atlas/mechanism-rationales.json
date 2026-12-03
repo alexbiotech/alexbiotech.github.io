@@ -1,0 +1,5326 @@
+[
+  {
+    "schemaVersion": "1.0",
+    "recordId": "neuro-approved-vyjuvek",
+    "scope": "therapy",
+    "sourceRecordCommit": "397f1bb8f736d4831975255e3fd88247c5ed6228",
+    "mechanismStatus": "documented",
+    "references": [
+      {
+        "id": "label",
+        "url": "https://www.fda.gov/media/168350/download",
+        "title": "VYJUVEK — FDA prescribing information, sections 12 and 14",
+        "kind": "label",
+        "readScope": "label",
+        "checkedAt": "2026-12-03"
+      }
+    ],
+    "gapNotes": [
+      "本组件已按所列FDA说明书核对；本次新增机制文字尚未完成指定医疗模型独立复核，不能继承旧卡片的复核状态。"
+    ],
+    "diseaseContext": {
+      "text": "DEB与COL7A1变异相关，导致具有生物活性的Type VII collagen不足；连接epidermis与dermis的anchoring fibrils减少或缺失，皮肤更易受机械损伤而形成创面。",
+      "evidenceLevel": "established_biology",
+      "sourceIds": [
+        "label"
+      ]
+    },
+    "targets": [
+      {
+        "name": "COL7A1 / Type VII collagen (C7)",
+        "kind": "protein",
+        "role": "functional_deficit",
+        "explanation": "COL7A1编码C7；被补充的是皮肤层间连接所需的结构蛋白功能，而不是识别并杀伤某种致病细胞。",
+        "evidenceLevel": "established_biology",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    ],
+    "intervention": {
+      "text": "VYJUVEK在受治疗创面的细胞中提供COL7A1表达，使局部细胞产生Type VII collagen；它并未修复患者全身原有COL7A1变异。",
+      "evidenceLevel": "human_mechanistic",
+      "sourceIds": [
+        "label"
+      ]
+    },
+    "rationale": {
+      "text": "疾病的关键结构缺口是皮肤层间连接不牢。补充C7有机会形成anchoring fibrils，改善受治疗部位的连接，从而帮助创面愈合。局部功能补充与全身疾病治愈是不同层级的结论。",
+      "evidenceLevel": "human_mechanistic",
+      "sourceIds": [
+        "label"
+      ]
+    },
+    "graph": {
+      "nodes": [
+        {
+          "id": "disease",
+          "kind": "disease_state",
+          "label": "DEB：COL7A1变异",
+          "detail": "结构蛋白功能不足是这一皮肤脆弱表型的病理基础。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "deficit",
+          "kind": "target",
+          "label": "C7不足",
+          "detail": "C7是anchoring fibrils的重要结构成分。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "fragility",
+          "kind": "disease_state",
+          "label": "皮肤层间连接脆弱",
+          "detail": "连接受损使创面容易形成；这解释为何补充C7与疾病病理相关。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "therapy",
+          "kind": "intervention",
+          "label": "VYJUVEK",
+          "detail": "VYJUVEK在受治疗创面的细胞中提供COL7A1表达，使局部细胞产生Type VII collagen；它并未修复患者全身原有COL7A1变异。",
+          "evidenceLevel": "human_mechanistic",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "restore",
+          "kind": "proximal_effect",
+          "label": "局部C7 / anchoring fibrils",
+          "detail": "标签报告了受治皮肤中的C7及相关结构证据；并非每位患者每个时间点均相同。",
+          "evidenceLevel": "human_mechanistic",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "outcome",
+          "kind": "disease_effect",
+          "label": "受治疗创面的临床终点",
+          "detail": "在规定人群与随访下评价愈合或疼痛；不能外推到所有皮肤、黏膜或长期全身结局。",
+          "evidenceLevel": "clinical_outcome",
+          "sourceIds": [
+            "label"
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "disease",
+          "to": "deficit",
+          "relation": "导致功能不足",
+          "logic": "causal",
+          "detail": "COL7A1变异减少具有生物活性的C7。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "from": "deficit",
+          "to": "fragility",
+          "relation": "削弱连接",
+          "logic": "causal",
+          "detail": "anchoring fibrils不足削弱epidermis与dermis的连接。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "from": "therapy",
+          "to": "restore",
+          "relation": "补充局部功能",
+          "logic": "replacement",
+          "detail": "标签药效学支持局部蛋白或结构读出；不代表修复原有基因变异。",
+          "evidenceLevel": "human_mechanistic",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "from": "restore",
+          "to": "outcome",
+          "relation": "提供病理学依据",
+          "logic": "conditional",
+          "detail": "蛋白和结构恢复为创面改善提供机制解释；临床终点仍需独立试验支持，不能仅由标志物推定。",
+          "evidenceLevel": "human_mechanistic",
+          "sourceIds": [
+            "label"
+          ]
+        }
+      ]
+    },
+    "successConditions": [
+      {
+        "text": "疾病必须属于对应标签界定的COL7A1相关DEB范围；本机制解释不外推到其他致病基因导致的EB。",
+        "evidenceLevel": "established_biology",
+        "sourceIds": [
+          "label"
+        ]
+      },
+      {
+        "text": "局部细胞表达的C7需要形成具有功能的连接结构；检测到蛋白本身不足以保证每个创面持久闭合。",
+        "evidenceLevel": "human_mechanistic",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    ],
+    "whatItDoesNotSolve": [
+      {
+        "text": "治疗局部创面的证据不等于消除全身COL7A1变异，也不证明未治疗部位、黏膜及既有全身并发症均被纠正。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "label"
+        ]
+      },
+      {
+        "text": "没有与另一款COL7A1疗法的直接头对头比较，不能把不同试验的创面愈合比例当作疗效排名。",
+        "evidenceLevel": "clinical_outcome",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    ],
+    "failureModes": [
+      {
+        "text": "若局部结构恢复不足或创面再次受损，分子作用并不保证持久闭合；这属于机制边界，不是已测得的个人失败概率。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    ],
+    "evidenceBridge": {
+      "mechanistic": {
+        "text": "标签12.2报告初始6名患者研究中，在受治皮肤的dermal–epidermal junction观察到C7相关结构域线性沉积；这是局部药效学证据。",
+        "evidenceLevel": "human_mechanistic",
+        "sourceIds": [
+          "label"
+        ]
+      },
+      "clinical": {
+        "text": "GEM-3为31名患者的患者内配对创面随机、双盲研究；主要终点是规定连续访视确认的完全闭合。此结局属于受治疗创面，不是全身疾病缓解或终身无复发。",
+        "evidenceLevel": "clinical_outcome",
+        "sourceIds": [
+          "label"
+        ]
+      },
+      "unproven": {
+        "text": "这些资料没有证明全身疾病被根治，也没有建立两款产品之间的相对疗效。",
+        "evidenceLevel": "unknown",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    },
+    "terms": [
+      {
+        "term": "COL7A1",
+        "expansion": "collagen type VII alpha 1 chain gene",
+        "explanation": "编码Type VII collagen的基因。"
+      },
+      {
+        "term": "C7 / COL7",
+        "expansion": "Type VII collagen",
+        "explanation": "形成皮肤anchoring fibrils的结构蛋白；两种缩写在不同标签中使用。"
+      },
+      {
+        "term": "anchoring fibrils",
+        "expansion": "anchoring fibrils",
+        "explanation": "帮助epidermis与dermis保持连接的细纤维结构。"
+      },
+      {
+        "term": "DEB / RDEB",
+        "expansion": "dystrophic / recessive dystrophic epidermolysis bullosa",
+        "explanation": "DEB为COL7A1相关EB类型；RDEB为其中的隐性遗传类型，产品适用范围不能混同。"
+      }
+    ]
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordId": "neuro-approved-zevaskyn",
+    "scope": "therapy",
+    "sourceRecordCommit": "397f1bb8f736d4831975255e3fd88247c5ed6228",
+    "mechanismStatus": "documented",
+    "references": [
+      {
+        "id": "label",
+        "url": "https://www.fda.gov/media/186511/download",
+        "title": "ZEVASKYN — FDA prescribing information, sections 12 and 14",
+        "kind": "label",
+        "readScope": "label",
+        "checkedAt": "2026-12-03"
+      }
+    ],
+    "gapNotes": [
+      "本组件已按所列FDA说明书核对；本次新增机制文字尚未完成指定医疗模型独立复核，不能继承旧卡片的复核状态。"
+    ],
+    "diseaseContext": {
+      "text": "RDEB的两个COL7A1拷贝均发生变异，导致具有生物活性的Type VII collagen不足；连接epidermis与dermis的anchoring fibrils减少或缺失，皮肤更易受机械损伤而形成创面。",
+      "evidenceLevel": "established_biology",
+      "sourceIds": [
+        "label"
+      ]
+    },
+    "targets": [
+      {
+        "name": "COL7A1 / Type VII collagen (C7)",
+        "kind": "protein",
+        "role": "functional_deficit",
+        "explanation": "COL7A1编码C7；被补充的是皮肤层间连接所需的结构蛋白功能，而不是识别并杀伤某种致病细胞。",
+        "evidenceLevel": "established_biology",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    ],
+    "intervention": {
+      "text": "ZEVASKYN提供能表达COL7A1的自体表皮细胞片，在受治疗创面补充Type VII collagen。这是基因补充结合细胞治疗，不是把患者全身原有COL7A1变异修复。",
+      "evidenceLevel": "human_mechanistic",
+      "sourceIds": [
+        "label"
+      ]
+    },
+    "rationale": {
+      "text": "疾病的关键结构缺口是皮肤层间连接不牢。补充C7有机会形成anchoring fibrils，改善受治疗部位的连接，从而帮助创面愈合。局部功能补充与全身疾病治愈是不同层级的结论。",
+      "evidenceLevel": "human_mechanistic",
+      "sourceIds": [
+        "label"
+      ]
+    },
+    "graph": {
+      "nodes": [
+        {
+          "id": "disease",
+          "kind": "disease_state",
+          "label": "RDEB：COL7A1变异",
+          "detail": "结构蛋白功能不足是这一皮肤脆弱表型的病理基础。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "deficit",
+          "kind": "target",
+          "label": "C7不足",
+          "detail": "C7是anchoring fibrils的重要结构成分。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "fragility",
+          "kind": "disease_state",
+          "label": "皮肤层间连接脆弱",
+          "detail": "连接受损使创面容易形成；这解释为何补充C7与疾病病理相关。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "therapy",
+          "kind": "intervention",
+          "label": "ZEVASKYN",
+          "detail": "ZEVASKYN提供能表达COL7A1的自体表皮细胞片，在受治疗创面补充Type VII collagen。这是基因补充结合细胞治疗，不是把患者全身原有COL7A1变异修复。",
+          "evidenceLevel": "human_mechanistic",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "restore",
+          "kind": "proximal_effect",
+          "label": "局部C7 / anchoring fibrils",
+          "detail": "标签报告了受治皮肤中的C7及相关结构证据；并非每位患者每个时间点均相同。",
+          "evidenceLevel": "human_mechanistic",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "outcome",
+          "kind": "disease_effect",
+          "label": "受治疗创面的临床终点",
+          "detail": "在规定人群与随访下评价愈合或疼痛；不能外推到所有皮肤、黏膜或长期全身结局。",
+          "evidenceLevel": "clinical_outcome",
+          "sourceIds": [
+            "label"
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "disease",
+          "to": "deficit",
+          "relation": "导致功能不足",
+          "logic": "causal",
+          "detail": "COL7A1变异减少具有生物活性的C7。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "from": "deficit",
+          "to": "fragility",
+          "relation": "削弱连接",
+          "logic": "causal",
+          "detail": "anchoring fibrils不足削弱epidermis与dermis的连接。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "from": "therapy",
+          "to": "restore",
+          "relation": "补充局部功能",
+          "logic": "replacement",
+          "detail": "标签药效学支持局部蛋白或结构读出；不代表修复原有基因变异。",
+          "evidenceLevel": "human_mechanistic",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "from": "restore",
+          "to": "outcome",
+          "relation": "提供病理学依据",
+          "logic": "conditional",
+          "detail": "蛋白和结构恢复为创面改善提供机制解释；临床终点仍需独立试验支持，不能仅由标志物推定。",
+          "evidenceLevel": "human_mechanistic",
+          "sourceIds": [
+            "label"
+          ]
+        }
+      ]
+    },
+    "successConditions": [
+      {
+        "text": "疾病必须属于对应标签界定的COL7A1相关RDEB范围；本机制解释不外推到其他致病基因导致的EB。",
+        "evidenceLevel": "established_biology",
+        "sourceIds": [
+          "label"
+        ]
+      },
+      {
+        "text": "局部细胞表达的C7需要形成具有功能的连接结构；检测到蛋白本身不足以保证每个创面持久闭合。",
+        "evidenceLevel": "human_mechanistic",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    ],
+    "whatItDoesNotSolve": [
+      {
+        "text": "治疗局部创面的证据不等于消除全身COL7A1变异，也不证明未治疗部位、黏膜及既有全身并发症均被纠正。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "label"
+        ]
+      },
+      {
+        "text": "没有与另一款COL7A1疗法的直接头对头比较，不能把不同试验的创面愈合比例当作疗效排名。",
+        "evidenceLevel": "clinical_outcome",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    ],
+    "failureModes": [
+      {
+        "text": "若局部结构恢复不足或创面再次受损，分子作用并不保证持久闭合；这属于机制边界，不是已测得的个人失败概率。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "label"
+        ]
+      },
+      {
+        "text": "标签提示潜在插入性致癌风险；局部修复不能抵消这一独立风险，也不能将警示误写成已确定的致癌发生率。",
+        "evidenceLevel": "clinical_outcome",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    ],
+    "evidenceBridge": {
+      "mechanistic": {
+        "text": "标签12.2的小型研究观察到C7相关结构域及anchoring fibrils，阳性情况随患者和时间点变化；支持局部生物作用，不能据此保证终身修复。",
+        "evidenceLevel": "human_mechanistic",
+        "sourceIds": [
+          "label"
+        ]
+      },
+      "clinical": {
+        "text": "VIITAL为11名患者、86处创面的患者内随机对照研究。共同主要终点为6个月至少50%愈合及疼痛减轻；完全闭合另列为次要终点。86处创面不是86名患者。",
+        "evidenceLevel": "clinical_outcome",
+        "sourceIds": [
+          "label"
+        ]
+      },
+      "unproven": {
+        "text": "这些资料没有证明全身疾病被根治，也没有建立两款产品之间的相对疗效。",
+        "evidenceLevel": "unknown",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    },
+    "terms": [
+      {
+        "term": "COL7A1",
+        "expansion": "collagen type VII alpha 1 chain gene",
+        "explanation": "编码Type VII collagen的基因。"
+      },
+      {
+        "term": "C7 / COL7",
+        "expansion": "Type VII collagen",
+        "explanation": "形成皮肤anchoring fibrils的结构蛋白；两种缩写在不同标签中使用。"
+      },
+      {
+        "term": "anchoring fibrils",
+        "expansion": "anchoring fibrils",
+        "explanation": "帮助epidermis与dermis保持连接的细纤维结构。"
+      },
+      {
+        "term": "DEB / RDEB",
+        "expansion": "dystrophic / recessive dystrophic epidermolysis bullosa",
+        "explanation": "DEB为COL7A1相关EB类型；RDEB为其中的隐性遗传类型，产品适用范围不能混同。"
+      }
+    ]
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordId": "neuro-approved-maci",
+    "scope": "therapy",
+    "sourceRecordCommit": "397f1bb8f736d4831975255e3fd88247c5ed6228",
+    "mechanismStatus": "partially_understood",
+    "references": [
+      {
+        "id": "label",
+        "url": "https://www.fda.gov/media/101914/download",
+        "title": "MACI — FDA prescribing information, sections 12 and 14",
+        "kind": "label",
+        "readScope": "label",
+        "checkedAt": "2026-12-03"
+      }
+    ],
+    "gapNotes": [
+      "本组件已按所列FDA说明书核对；本次新增机制文字尚未完成指定医疗模型独立复核，不能继承旧卡片的复核状态。"
+    ],
+    "diseaseContext": {
+      "text": "MACI面向成人有症状的膝关节全层软骨缺损，可伴骨受累；局部软骨缺损与疼痛、功能受限有关，但这不是所有骨关节炎的统一病因。",
+      "evidenceLevel": "established_biology",
+      "sourceIds": [
+        "label"
+      ]
+    },
+    "targets": [
+      {
+        "name": "Articular cartilage defect",
+        "kind": "tissue_function",
+        "role": "replacement_function",
+        "explanation": "干预对象是局部关节软骨缺损及其功能，不是已经确立的单一分子靶点。",
+        "evidenceLevel": "established_biology",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    ],
+    "intervention": {
+      "text": "MACI由自体培养chondrocytes与porcine collagen membrane组成，用于符合标签条件的膝软骨缺损。FDA说明书明确指出尚未确立作用机制。",
+      "evidenceLevel": "method_report",
+      "sourceIds": [
+        "label"
+      ]
+    },
+    "rationale": {
+      "text": "细胞与支撑材料的组合为缺损修复提供了生物学思路，但不能把“预期形成修复组织”写成产品已证实的完整作用链。判断实际价值仍需看疼痛和功能等临床结局。",
+      "evidenceLevel": "hypothesis",
+      "sourceIds": [
+        "label"
+      ]
+    },
+    "graph": {
+      "nodes": [
+        {
+          "id": "defect",
+          "kind": "disease_state",
+          "label": "局部全层软骨缺损",
+          "detail": "适用对象是标签限定的膝关节缺损，不等于所有关节退变。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "product",
+          "kind": "intervention",
+          "label": "Autologous chondrocytes + membrane",
+          "detail": "组合提供细胞与局部支撑；产品组成已知，不代表精确作用机制已确立。",
+          "evidenceLevel": "method_report",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "repair",
+          "kind": "proximal_effect",
+          "label": "组织修复假设",
+          "detail": "拟通过局部生物学支持帮助缺损修复；标签未确立精确作用机制。",
+          "evidenceLevel": "hypothesis",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "clinical",
+          "kind": "disease_effect",
+          "label": "疼痛与功能",
+          "detail": "SUMMIT评价KOOS pain及sports/recreational function；临床获益证据与机制确定性分开。",
+          "evidenceLevel": "clinical_outcome",
+          "sourceIds": [
+            "label"
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "product",
+          "to": "repair",
+          "relation": "提供修复思路",
+          "logic": "hypothesis",
+          "detail": "这是设计依据，不能当作已确立的人体因果链。",
+          "evidenceLevel": "hypothesis",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "from": "repair",
+          "to": "clinical",
+          "relation": "可能支持功能改善",
+          "logic": "conditional",
+          "detail": "结构、疼痛与功能之间并非一一对应，临床结局须单独测量。",
+          "evidenceLevel": "hypothesis",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "from": "defect",
+          "to": "clinical",
+          "relation": "界定研究问题",
+          "logic": "association",
+          "detail": "病理背景确定需要评价的症状和功能；不是所有疼痛都可归因于软骨缺损。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        }
+      ]
+    },
+    "successConditions": [
+      {
+        "text": "适用范围和伴随关节问题必须与标签一致；标签要求评估并处理可能影响结果的关节状态，而非仅凭软骨影像决定可获益。",
+        "evidenceLevel": "established_biology",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    ],
+    "whatItDoesNotSolve": [
+      {
+        "text": "不能据此宣称再生了完全正常的整个关节，也不能将局部缺损证据推广到严重骨关节炎等标签禁忌或其他病因。",
+        "evidenceLevel": "established_biology",
+        "sourceIds": [
+          "label"
+        ]
+      },
+      {
+        "text": "临床疼痛和功能改善本身不证明某个具体细胞或分子过程是唯一作用机制。",
+        "evidenceLevel": "unknown",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    ],
+    "failureModes": [
+      {
+        "text": "关节炎症、感染、移植物并发症或其他未解决的关节问题可影响治疗结果；产品的局部修复目标不能覆盖所有机械和炎症原因。",
+        "evidenceLevel": "clinical_outcome",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    ],
+    "evidenceBridge": {
+      "mechanistic": {
+        "text": "FDA说明书12.1明确：未进行MACI临床药理研究，作用机制尚未确立。",
+        "evidenceLevel": "unknown",
+        "sourceIds": [
+          "label"
+        ]
+      },
+      "clinical": {
+        "text": "SUMMIT随机研究比较MACI与microfracture，以KOOS疼痛及运动/娱乐功能作为共同主要终点；延长随访与初始随机比较的证据结构应分开阅读。",
+        "evidenceLevel": "clinical_outcome",
+        "sourceIds": [
+          "label"
+        ]
+      },
+      "unproven": {
+        "text": "尚未确立完整人体作用链，也未证明可以恢复正常关节的全部结构和功能。",
+        "evidenceLevel": "unknown",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    },
+    "terms": [
+      {
+        "term": "Chondrocyte",
+        "expansion": "chondrocyte",
+        "explanation": "软骨细胞，在这里是产品的自体细胞成分。"
+      },
+      {
+        "term": "KOOS",
+        "expansion": "Knee injury and Osteoarthritis Outcome Score",
+        "explanation": "评价膝关节相关疼痛、症状和功能等维度的患者报告量表。"
+      },
+      {
+        "term": "Microfracture",
+        "expansion": "microfracture",
+        "explanation": "SUMMIT中的手术对照类别；比较须保留具体人群与随访背景。"
+      }
+    ]
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordId": "systemic-casgevy",
+    "scope": "therapy",
+    "sourceRecordCommit": "397f1bb8f736d4831975255e3fd88247c5ed6228",
+    "mechanismStatus": "documented",
+    "references": [
+      {
+        "id": "label",
+        "url": "https://www.fda.gov/media/174615/download?attachment",
+        "title": "Package Insert — CASGEVY (STN 125787)",
+        "kind": "label",
+        "readScope": "label",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "id": "scd",
+        "url": "https://medlineplus.gov/genetics/condition/sickle-cell-disease/",
+        "title": "Sickle cell disease: MedlinePlus Genetics",
+        "kind": "official_resource",
+        "readScope": "official_page",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "id": "tdt",
+        "url": "https://medlineplus.gov/genetics/condition/beta-thalassemia/",
+        "title": "Beta thalassemia: MedlinePlus Genetics",
+        "kind": "official_resource",
+        "readScope": "official_page",
+        "checkedAt": "2026-12-03"
+      }
+    ],
+    "gapNotes": [],
+    "diseaseContext": {
+      "text": "SCD中，异常HbS使红细胞发生镰变、溶血和血管阻塞；TDT中，β珠蛋白不足造成珠蛋白链失衡、无效造血与贫血。两者可共享HbF补偿，但病理和临床终点不同。",
+      "evidenceLevel": "established_biology",
+      "sourceIds": [
+        "scd",
+        "tdt"
+      ]
+    },
+    "targets": [
+      {
+        "name": "BCL11A",
+        "kind": "protein",
+        "role": "regulatory_modifier",
+        "explanation": "红系BCL11A抑制γ-globin表达。减弱这一调控可提高HbF；BCL11A不是本条SCD/TDT的致病变异。",
+        "evidenceLevel": "established_biology",
+        "sourceIds": [
+          "label"
+        ]
+      },
+      {
+        "name": "HbF / γ-globin",
+        "kind": "protein",
+        "role": "replacement_function",
+        "explanation": "提高胎儿血红蛋白提供补偿：SCD分支减弱HbS相关镰变，TDT分支补偿非α珠蛋白不足。",
+        "evidenceLevel": "established_biology",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    ],
+    "intervention": {
+      "text": "CASGEVY使用经过调控改变的自体造血干/祖细胞。植入后的红系后代降低BCL11A表达，增加γ-globin和HbF；它不是直接纠正HBB致病变异。",
+      "evidenceLevel": "human_mechanistic",
+      "sourceIds": [
+        "label"
+      ]
+    },
+    "rationale": {
+      "text": "这条路线利用仍可表达的胎儿血红蛋白来补偿成人血红蛋白问题。相同的HbF上升，在SCD中对应减少镰变，在TDT中对应改善珠蛋白平衡；不能把一类患者的结果当作另一类的证据。",
+      "evidenceLevel": "established_biology",
+      "sourceIds": [
+        "label"
+      ]
+    },
+    "successConditions": [
+      {
+        "text": "改变后的造血细胞须持续植入，并在足够多红细胞中形成有功能的HbF。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "label"
+        ]
+      },
+      {
+        "text": "必须分别评价SCD事件控制与TDT输血需求，而非仅看总血红蛋白数值。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    ],
+    "whatItDoesNotSolve": [
+      {
+        "text": "不直接替换HBB致病变异，也不能据HbF升高推断既有器官损伤完全可逆。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "label"
+        ]
+      },
+      {
+        "text": "不消除预处理、造血重建及长期克隆安全性问题。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    ],
+    "failureModes": [
+      {
+        "text": "植入或HbF表达不足时，可能残留镰变、贫血或输血需求。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "label"
+        ]
+      },
+      {
+        "text": "不同红细胞的HbF分布与长期稳定性，会影响同一平均数值的生物意义。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    ],
+    "evidenceBridge": {
+      "mechanistic": {
+        "text": "标签明确记载BCL11A降低、γ-globin/HbF增加及两种血红蛋白病的不同作用链。",
+        "evidenceLevel": "human_mechanistic",
+        "sourceIds": [
+          "label"
+        ]
+      },
+      "clinical": {
+        "text": "标签分别评价SCD血管阻塞相关结局和TDT输血独立。HbF是近端读出，不是两个适应证共同的临床终点或通用成功保证。",
+        "evidenceLevel": "clinical_outcome",
+        "sourceIds": [
+          "label"
+        ]
+      },
+      "unproven": {
+        "text": "本机制说明不建立所有年龄、基因型或终身随访中的同等获益，也不推导与其他产品的优劣。",
+        "evidenceLevel": "unknown",
+        "sourceIds": []
+      }
+    },
+    "terms": [
+      {
+        "term": "SCD",
+        "expansion": "Sickle cell disease",
+        "explanation": "镰状细胞病；本分支关注HbS相关镰变和血管阻塞。"
+      },
+      {
+        "term": "TDT",
+        "expansion": "Transfusion-dependent beta-thalassemia",
+        "explanation": "输血依赖型β地中海贫血；本分支关注无效造血与输血负担。"
+      },
+      {
+        "term": "HbF",
+        "expansion": "Fetal hemoglobin",
+        "explanation": "胎儿血红蛋白，含γ珠蛋白；在此作为补偿性功能。"
+      },
+      {
+        "term": "BCL11A",
+        "expansion": "B-cell lymphoma/leukemia 11A",
+        "explanation": "红系细胞中抑制γ珠蛋白表达的调控因子。"
+      },
+      {
+        "term": "HBB / HbS",
+        "expansion": "Hemoglobin subunit beta / Hemoglobin S",
+        "explanation": "HBB编码β珠蛋白；HbS是与镰变相关的异常血红蛋白。"
+      }
+    ],
+    "graph": {
+      "nodes": [
+        {
+          "id": "disease",
+          "kind": "disease_state",
+          "label": "SCD与TDT：两种病理",
+          "detail": "SCD中，异常HbS使红细胞发生镰变、溶血和血管阻塞；TDT中，β珠蛋白不足造成珠蛋白链失衡、无效造血与贫血。两者可共享HbF补偿，但病理和临床终点不同。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "scd",
+            "tdt"
+          ]
+        },
+        {
+          "id": "therapy",
+          "kind": "intervention",
+          "label": "CASGEVY造血细胞",
+          "detail": "CASGEVY使用经过调控改变的自体造血干/祖细胞。植入后的红系后代降低BCL11A表达，增加γ-globin和HbF；它不是直接纠正HBB致病变异。",
+          "evidenceLevel": "human_mechanistic",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "bcl",
+          "kind": "target",
+          "label": "红系BCL11A降低",
+          "detail": "减弱对γ-globin表达的抑制，不等于纠正HBB。",
+          "evidenceLevel": "human_mechanistic",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "hbf",
+          "kind": "proximal_effect",
+          "label": "γ-globin / HbF增加",
+          "detail": "形成能够补偿血红蛋白功能的红细胞。",
+          "evidenceLevel": "human_mechanistic",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "scd",
+          "kind": "disease_effect",
+          "label": "SCD：减少镰变相关病理",
+          "detail": "HbF补偿有助于减弱HbS相关镰变；疾病事件需独立评价。",
+          "evidenceLevel": "hypothesis",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "tdt",
+          "kind": "disease_effect",
+          "label": "TDT：改善珠蛋白平衡",
+          "detail": "γ珠蛋白补偿非α链不足，有望减轻无效造血和输血依赖。",
+          "evidenceLevel": "hypothesis",
+          "sourceIds": [
+            "label"
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "disease",
+          "to": "bcl",
+          "relation": "选择补偿性调控切入点",
+          "logic": "association",
+          "detail": "BCL11A是调控切入点，不是这两种病共同的致病基因。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "from": "therapy",
+          "to": "bcl",
+          "relation": "改变红系表达调控",
+          "logic": "conditional",
+          "detail": "作用依赖修饰细胞植入及形成红系后代。",
+          "evidenceLevel": "human_mechanistic",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "from": "bcl",
+          "to": "hbf",
+          "relation": "解除部分表达抑制",
+          "logic": "causal",
+          "detail": "红系BCL11A降低使γ-globin和HbF增加。",
+          "evidenceLevel": "human_mechanistic",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "from": "hbf",
+          "to": "scd",
+          "relation": "作用于HbS相关镰变",
+          "logic": "conditional",
+          "detail": "同一HbF补偿在SCD中针对镰变病理。",
+          "evidenceLevel": "hypothesis",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "from": "hbf",
+          "to": "tdt",
+          "relation": "补偿珠蛋白功能不足",
+          "logic": "replacement",
+          "detail": "同一HbF补偿在TDT中针对链比例失衡与无效造血。",
+          "evidenceLevel": "hypothesis",
+          "sourceIds": [
+            "label"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordId": "systemic-rp-l401",
+    "scope": "therapy",
+    "sourceRecordCommit": "397f1bb8f736d4831975255e3fd88247c5ed6228",
+    "mechanismStatus": "hypothesized",
+    "references": [
+      {
+        "id": "trial",
+        "url": "https://clinicaltrials.gov/study/NCT04525352",
+        "title": "ClinicalTrials.gov — NCT04525352: RP-L401",
+        "kind": "registry",
+        "readScope": "registry",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "id": "bio",
+        "url": "https://medlineplus.gov/genetics/gene/tcirg1/",
+        "title": "TCIRG1 gene: MedlinePlus Genetics",
+        "kind": "official_resource",
+        "readScope": "official_page",
+        "checkedAt": "2026-12-03"
+      }
+    ],
+    "gapNotes": [
+      "产品分子功能恢复及人体病理改善尚不能从所核登记独立确认。"
+    ],
+    "diseaseContext": {
+      "text": "TCIRG1相关婴儿恶性骨硬化病中，破骨细胞不能有效酸化并吸收旧骨。骨虽致密，却结构异常；异常骨累积可压缩骨髓空间，带来造血障碍。",
+      "evidenceLevel": "established_biology",
+      "sourceIds": [
+        "bio"
+      ]
+    },
+    "targets": [
+      {
+        "name": "TCIRG1 / 破骨细胞功能",
+        "kind": "gene",
+        "role": "functional_deficit",
+        "explanation": "TCIRG1所编码的蛋白亚基参与破骨细胞酸化。治疗意图是恢复骨吸收，不是继续增加骨量。",
+        "evidenceLevel": "established_biology",
+        "sourceIds": [
+          "bio"
+        ]
+      }
+    ],
+    "intervention": {
+      "text": "RP-L401研究在患者自体造血细胞中补充TCIRG1功能，期望由其形成的破骨细胞恢复更正常的骨吸收。",
+      "evidenceLevel": "hypothesis",
+      "sourceIds": [
+        "trial",
+        "bio"
+      ]
+    },
+    "rationale": {
+      "text": "破骨细胞具有造血来源，因此造血细胞治疗有机会影响骨重塑。它试图修复“旧骨移除”这一功能，再改善骨髓空间；这解释了血液细胞路线为何可能用于骨硬化病。",
+      "evidenceLevel": "hypothesis",
+      "sourceIds": [
+        "trial",
+        "bio"
+      ]
+    },
+    "successConditions": [
+      {
+        "text": "患者缺陷须属于本研究针对的TCIRG1相关范围，且细胞后代能够形成有功能的破骨细胞。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "trial",
+          "bio"
+        ]
+      },
+      {
+        "text": "仍有足够可逆的组织病理，功能改善才可能转化为临床获益。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "trial",
+          "bio"
+        ]
+      }
+    ],
+    "whatItDoesNotSolve": [
+      {
+        "text": "已经发生的视神经等不可逆损伤，未必会随骨重塑恢复而逆转。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "trial",
+          "bio"
+        ]
+      },
+      {
+        "text": "不能泛用于所有基因型或所有类型的骨硬化病。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "trial",
+          "bio"
+        ]
+      }
+    ],
+    "failureModes": [
+      {
+        "text": "功能性破骨细胞形成不足，可能使骨吸收与造血空间仍无法恢复。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "trial",
+          "bio"
+        ]
+      }
+    ],
+    "evidenceBridge": {
+      "mechanistic": {
+        "text": "TCIRG1与酸化/骨吸收的关系有基础生物学依据；把该功能经RP-L401恢复到患者体内，仍是产品研究问题。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "trial",
+          "bio"
+        ]
+      },
+      "clinical": {
+        "text": "NCT04525352登记早期人体安全性与可行性研究；登记中的治疗目标不是已确认的人体骨重塑、造血或神经获益。",
+        "evidenceLevel": "unknown",
+        "sourceIds": [
+          "trial"
+        ]
+      },
+      "unproven": {
+        "text": "本组件没有据登记推断该产品已改善人体骨重塑、逆转神经损伤或获得许可。",
+        "evidenceLevel": "unknown",
+        "sourceIds": []
+      }
+    },
+    "terms": [
+      {
+        "term": "TCIRG1",
+        "expansion": "T-cell immune regulator 1, ATPase H+ transporting V0 subunit a3",
+        "explanation": "参与破骨细胞酸化所需的蛋白亚基；此处与骨吸收障碍相关。"
+      },
+      {
+        "term": "Osteoclast",
+        "expansion": "Osteoclast",
+        "explanation": "破骨细胞，负责骨吸收，具有造血来源。"
+      },
+      {
+        "term": "HSC/HPC",
+        "expansion": "Hematopoietic stem/progenitor cell",
+        "explanation": "造血干/祖细胞；本研究利用其后代细胞的功能潜力。"
+      }
+    ],
+    "graph": {
+      "nodes": [
+        {
+          "id": "disease",
+          "kind": "disease_state",
+          "label": "旧骨难以正常移除",
+          "detail": "TCIRG1相关婴儿恶性骨硬化病中，破骨细胞不能有效酸化并吸收旧骨。骨虽致密，却结构异常；异常骨累积可压缩骨髓空间，带来造血障碍。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "bio"
+          ]
+        },
+        {
+          "id": "target",
+          "kind": "target",
+          "label": "TCIRG1酸化功能",
+          "detail": "TCIRG1所编码的蛋白亚基参与破骨细胞酸化。治疗意图是恢复骨吸收，不是继续增加骨量。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "bio"
+          ]
+        },
+        {
+          "id": "therapy",
+          "kind": "intervention",
+          "label": "RP-L401造血细胞",
+          "detail": "RP-L401研究在患者自体造血细胞中补充TCIRG1功能，期望由其形成的破骨细胞恢复更正常的骨吸收。",
+          "evidenceLevel": "hypothesis",
+          "sourceIds": [
+            "trial",
+            "bio"
+          ]
+        },
+        {
+          "id": "proximal",
+          "kind": "proximal_effect",
+          "label": "功能性破骨细胞",
+          "detail": "期望细胞后代具备足够酸化和骨吸收能力。",
+          "evidenceLevel": "hypothesis",
+          "sourceIds": [
+            "trial",
+            "bio"
+          ]
+        },
+        {
+          "id": "effect",
+          "kind": "disease_effect",
+          "label": "骨重塑与骨髓空间",
+          "detail": "若骨吸收恢复，异常骨累积与骨髓受压可能减轻。",
+          "evidenceLevel": "hypothesis",
+          "sourceIds": [
+            "trial",
+            "bio"
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "target",
+          "to": "disease",
+          "relation": "功能不足导致骨吸收障碍",
+          "logic": "causal",
+          "detail": "TCIRG1相关酸化不足使骨吸收受阻。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "bio"
+          ]
+        },
+        {
+          "from": "therapy",
+          "to": "target",
+          "relation": "补充功能",
+          "logic": "replacement",
+          "detail": "研究通过自体造血细胞补充该功能。",
+          "evidenceLevel": "hypothesis",
+          "sourceIds": [
+            "trial",
+            "bio"
+          ]
+        },
+        {
+          "from": "target",
+          "to": "proximal",
+          "relation": "需在细胞后代发挥作用",
+          "logic": "conditional",
+          "detail": "基因功能补充须转化为破骨细胞功能。",
+          "evidenceLevel": "hypothesis",
+          "sourceIds": [
+            "trial",
+            "bio"
+          ]
+        },
+        {
+          "from": "proximal",
+          "to": "effect",
+          "relation": "可能恢复骨重塑",
+          "logic": "hypothesis",
+          "detail": "细胞功能改善仍需足以改变骨组织病理。",
+          "evidenceLevel": "hypothesis",
+          "sourceIds": [
+            "trial",
+            "bio"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordId": "oncology-provenge",
+    "scope": "therapy",
+    "sourceRecordCommit": "397f1bb8f736d4831975255e3fd88247c5ed6228",
+    "mechanismStatus": "partially_understood",
+    "references": [
+      {
+        "id": "label",
+        "url": "https://www.fda.gov/media/78511/download?attachment",
+        "title": "Package Insert and Patient Information — PROVENGE",
+        "kind": "label",
+        "readScope": "label",
+        "checkedAt": "2026-12-03"
+      }
+    ],
+    "gapNotes": [
+      "FDA说明书明确精确机制未知；图中免疫反应至肿瘤控制为拟议联系。"
+    ],
+    "diseaseContext": {
+      "text": "本条用于转移性去势抵抗性前列腺癌。多数前列腺癌表达PAP，为免疫识别提供抗原背景；PAP表达不等于PAP驱动了肿瘤生长。",
+      "evidenceLevel": "established_biology",
+      "sourceIds": [
+        "label"
+      ]
+    },
+    "targets": [
+      {
+        "name": "PAP",
+        "kind": "antigen",
+        "role": "disease_marker",
+        "explanation": "前列腺酸性磷酸酶是本产品拟引导免疫反应的抗原，不是PSA，也不是直接针对雄激素信号的靶点。",
+        "evidenceLevel": "established_biology",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    ],
+    "intervention": {
+      "text": "PROVENGE是自体细胞免疫治疗，包含能够处理并呈递PAP相关抗原的抗原呈递细胞，旨在启动相应免疫反应。",
+      "evidenceLevel": "human_mechanistic",
+      "sourceIds": [
+        "label"
+      ]
+    },
+    "rationale": {
+      "text": "思路是让免疫系统更容易看见肿瘤相关PAP抗原，从而可能形成抗肿瘤反应。但标签明确：精确作用机制未知；细胞来源和免疫读出不能补成一条已证实的完整临床因果链。",
+      "evidenceLevel": "hypothesis",
+      "sourceIds": [
+        "label"
+      ]
+    },
+    "successConditions": [
+      {
+        "text": "呈递的抗原必须能引起与患者肿瘤有关的有效免疫反应。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "label"
+        ]
+      },
+      {
+        "text": "这种反应还须克服肿瘤环境等限制；仅观察到免疫活化不足以证明临床作用。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    ],
+    "whatItDoesNotSolve": [
+      {
+        "text": "不是直接抑制雄激素信号，也不能由PAP阳性推断所有患者均会获得同等获益。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "label"
+        ]
+      },
+      {
+        "text": "不能将抗体或T细胞免疫读出当作已验证的临床获益替代指标。",
+        "evidenceLevel": "human_mechanistic",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    ],
+    "failureModes": [
+      {
+        "text": "可测免疫反应可能未形成足够的肿瘤控制；标签未确定所测免疫反应的临床意义。",
+        "evidenceLevel": "human_mechanistic",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    ],
+    "evidenceBridge": {
+      "mechanistic": {
+        "text": "标签描述PAP相关抗原处理/呈递，部分受试者出现免疫读出；同时明确精确作用机制未知。",
+        "evidenceLevel": "human_mechanistic",
+        "sourceIds": [
+          "label"
+        ]
+      },
+      "clinical": {
+        "text": "人体随机对照研究评价临床结局。临床结果与免疫读出属于不同证据，不能把后者直接当作前者的原因或替代终点。",
+        "evidenceLevel": "clinical_outcome",
+        "sourceIds": [
+          "label"
+        ]
+      },
+      "unproven": {
+        "text": "所观察的抗体或T细胞读出如何具体介导个体临床获益，不能由本标签资料确定。",
+        "evidenceLevel": "unknown",
+        "sourceIds": []
+      }
+    },
+    "terms": [
+      {
+        "term": "PAP",
+        "expansion": "Prostatic acid phosphatase",
+        "explanation": "前列腺酸性磷酸酶，本产品相关抗原；不同于PSA。"
+      },
+      {
+        "term": "APC",
+        "expansion": "Antigen-presenting cell",
+        "explanation": "抗原呈递细胞，把处理后的抗原片段展示给T细胞。"
+      },
+      {
+        "term": "mCRPC",
+        "expansion": "Metastatic castration-resistant prostate cancer",
+        "explanation": "转移性去势抵抗性前列腺癌；不是所有前列腺癌的统称。"
+      }
+    ],
+    "graph": {
+      "nodes": [
+        {
+          "id": "disease",
+          "kind": "disease_state",
+          "label": "mCRPC肿瘤负荷",
+          "detail": "本条用于转移性去势抵抗性前列腺癌。多数前列腺癌表达PAP，为免疫识别提供抗原背景；PAP表达不等于PAP驱动了肿瘤生长。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "target",
+          "kind": "target",
+          "label": "PAP相关抗原",
+          "detail": "前列腺酸性磷酸酶是本产品拟引导免疫反应的抗原，不是PSA，也不是直接针对雄激素信号的靶点。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "therapy",
+          "kind": "intervention",
+          "label": "PROVENGE / APC",
+          "detail": "PROVENGE是自体细胞免疫治疗，包含能够处理并呈递PAP相关抗原的抗原呈递细胞，旨在启动相应免疫反应。",
+          "evidenceLevel": "human_mechanistic",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "proximal",
+          "kind": "proximal_effect",
+          "label": "PAP相关免疫反应",
+          "detail": "可观察到部分免疫反应，但其临床意义未确定。",
+          "evidenceLevel": "human_mechanistic",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "effect",
+          "kind": "disease_effect",
+          "label": "潜在抗肿瘤作用",
+          "detail": "完整的临床作用机制尚不明确。",
+          "evidenceLevel": "hypothesis",
+          "sourceIds": [
+            "label"
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "disease",
+          "to": "target",
+          "relation": "提供抗原背景",
+          "logic": "association",
+          "detail": "多数前列腺癌表达PAP，不证明其为致癌驱动。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "from": "therapy",
+          "to": "target",
+          "relation": "处理并呈递抗原",
+          "logic": "recognition",
+          "detail": "APC处理和呈递PAP相关抗原。",
+          "evidenceLevel": "human_mechanistic",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "from": "target",
+          "to": "proximal",
+          "relation": "旨在引起相应免疫反应",
+          "logic": "conditional",
+          "detail": "抗原呈递与已观察免疫读出相联系。",
+          "evidenceLevel": "human_mechanistic",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "from": "proximal",
+          "to": "effect",
+          "relation": "拟议作用联系",
+          "logic": "hypothesis",
+          "detail": "不能由免疫读出反推其已被证明介导临床获益。",
+          "evidenceLevel": "hypothesis",
+          "sourceIds": [
+            "label"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordId": "oncology-amtagvi",
+    "scope": "therapy",
+    "sourceRecordCommit": "397f1bb8f736d4831975255e3fd88247c5ed6228",
+    "mechanismStatus": "partially_understood",
+    "references": [
+      {
+        "id": "label",
+        "url": "https://www.fda.gov/media/176417/download?attachment",
+        "title": "Package Insert — AMTAGVI (lifileucel)",
+        "kind": "label",
+        "readScope": "label",
+        "checkedAt": "2026-12-03"
+      }
+    ],
+    "gapNotes": [
+      "具体作用机制按FDA标签保持未知；图中细胞效应与肿瘤控制的联系均为解释性假设。"
+    ],
+    "diseaseContext": {
+      "text": "本条是用于特定既往治疗后不可切除或转移性黑色素瘤的肿瘤来源自体T细胞治疗。肿瘤内存在T细胞，提示免疫细胞与病灶有接触，但不证明每个细胞均能有效识别肿瘤。",
+      "evidenceLevel": "established_biology",
+      "sourceIds": [
+        "label"
+      ]
+    },
+    "targets": [
+      {
+        "name": "肿瘤来源自体T细胞 / 具体识别对象未明确",
+        "kind": "cell_population",
+        "role": "recruited_effector",
+        "explanation": "制品的细胞来源可明确；个体制品识别哪些抗原以及怎样介导临床反应，不能从来源单独确定。",
+        "evidenceLevel": "unknown",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    ],
+    "intervention": {
+      "text": "AMTAGVI（lifileucel）提供来源于患者肿瘤的自体T细胞。标签直接说明其具体作用机制未知。",
+      "evidenceLevel": "human_mechanistic",
+      "sourceIds": [
+        "label"
+      ]
+    },
+    "rationale": {
+      "text": "采用肿瘤来源T细胞的思路，是增加可能参与肿瘤免疫反应的效应细胞；对lifileucel而言，这仍不足以证明完整作用链或识别抗原已经明确。",
+      "evidenceLevel": "hypothesis",
+      "sourceIds": [
+        "label"
+      ]
+    },
+    "successConditions": [
+      {
+        "text": "若拟议免疫作用成立，细胞需要在体内存活，并产生与患者肿瘤有关的有效反应。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "label"
+        ]
+      },
+      {
+        "text": "细胞来源与细胞数量不能代替功能性肿瘤识别的证据。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    ],
+    "whatItDoesNotSolve": [
+      {
+        "text": "不保证抗原异质的所有肿瘤细胞都会被识别，也不能从细胞输注推断已经克服肿瘤免疫抑制。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "label"
+        ]
+      },
+      {
+        "text": "不消除相关治疗方案的造血、感染及其他安全风险。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    ],
+    "failureModes": [
+      {
+        "text": "有细胞存活并不必然带来足够肿瘤控制；具体反应不足或复发原因不能由本机制示意确定。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    ],
+    "evidenceBridge": {
+      "mechanistic": {
+        "text": "标签可确定肿瘤来源自体T细胞制品身份，但明确“specific mechanism of action … is unknown”。",
+        "evidenceLevel": "human_mechanistic",
+        "sourceIds": [
+          "label"
+        ]
+      },
+      "clinical": {
+        "text": "标签以客观缓解及持续时间等人体肿瘤结局评价效果；出现缓解不等于具体分子或细胞作用链已完全解析。",
+        "evidenceLevel": "clinical_outcome",
+        "sourceIds": [
+          "label"
+        ]
+      },
+      "unproven": {
+        "text": "本资料不能确定每个制品的关键识别抗原，或完整解释个体缓解、耐药及复发。",
+        "evidenceLevel": "unknown",
+        "sourceIds": []
+      }
+    },
+    "terms": [
+      {
+        "term": "TIL",
+        "expansion": "Tumor-infiltrating lymphocytes",
+        "explanation": "肿瘤浸润淋巴细胞；这里保留肿瘤来源T细胞的含义，不据此假定所有细胞均肿瘤特异。"
+      },
+      {
+        "term": "Autologous",
+        "expansion": "Autologous",
+        "explanation": "自体，来源于患者自身；不是效果或安全性的保证。"
+      },
+      {
+        "term": "Lifileucel",
+        "expansion": "Lifileucel",
+        "explanation": "AMTAGVI的通用名，指具体产品而非所有TIL疗法。"
+      }
+    ],
+    "graph": {
+      "nodes": [
+        {
+          "id": "disease",
+          "kind": "disease_state",
+          "label": "黑色素瘤病灶与免疫细胞",
+          "detail": "本条是用于特定既往治疗后不可切除或转移性黑色素瘤的肿瘤来源自体T细胞治疗。肿瘤内存在T细胞，提示免疫细胞与病灶有接触，但不证明每个细胞均能有效识别肿瘤。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "therapy",
+          "kind": "intervention",
+          "label": "Lifileucel自体T细胞",
+          "detail": "AMTAGVI（lifileucel）提供来源于患者肿瘤的自体T细胞。标签直接说明其具体作用机制未知。",
+          "evidenceLevel": "human_mechanistic",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "proximal",
+          "kind": "proximal_effect",
+          "label": "可能的肿瘤相关T细胞效应",
+          "detail": "效应细胞有机会参与肿瘤免疫反应；本产品的具体作用机制未知。",
+          "evidenceLevel": "hypothesis",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "effect",
+          "kind": "disease_effect",
+          "label": "可能的肿瘤控制",
+          "detail": "人体肿瘤反应另有临床评价，不能用本示意替代机制证实。",
+          "evidenceLevel": "hypothesis",
+          "sourceIds": [
+            "label"
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "disease",
+          "to": "therapy",
+          "relation": "肿瘤来源的关联",
+          "logic": "association",
+          "detail": "制品来源于患者肿瘤，细胞来源不证明肿瘤特异性。",
+          "evidenceLevel": "human_mechanistic",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "from": "therapy",
+          "to": "proximal",
+          "relation": "拟参与免疫反应",
+          "logic": "hypothesis",
+          "detail": "不能将T细胞制品身份等同于已证实的具体效应。",
+          "evidenceLevel": "hypothesis",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "from": "proximal",
+          "to": "effect",
+          "relation": "拟议抗肿瘤联系",
+          "logic": "hypothesis",
+          "detail": "临床反应与该假设之间的完整机制联系尚未确定。",
+          "evidenceLevel": "hypothesis",
+          "sourceIds": [
+            "label"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordId": "oncology-abecma",
+    "scope": "therapy",
+    "sourceRecordCommit": "397f1bb8f736d4831975255e3fd88247c5ed6228",
+    "mechanismStatus": "documented",
+    "references": [
+      {
+        "id": "label",
+        "url": "https://www.fda.gov/media/147055/download?attachment",
+        "title": "Package Insert and Medication Guide — ABECMA",
+        "kind": "label",
+        "readScope": "label",
+        "checkedAt": "2026-12-03"
+      }
+    ],
+    "gapNotes": [],
+    "diseaseContext": {
+      "text": "多发性骨髓瘤涉及恶性浆细胞扩增。BCMA表达于正常及恶性浆细胞表面，为细胞识别提供入口；它并非只存在于肿瘤。",
+      "evidenceLevel": "established_biology",
+      "sourceIds": [
+        "label"
+      ]
+    },
+    "targets": [
+      {
+        "name": "BCMA",
+        "kind": "antigen",
+        "role": "cell_address",
+        "explanation": "B-cell maturation antigen是浆细胞相关表面标志。这里选择它是为识别BCMA表达细胞，不需要假定每个骨髓瘤都由BCMA异常驱动。",
+        "evidenceLevel": "established_biology",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    ],
+    "intervention": {
+      "text": "ABECMA（ide-cel）的CAR阳性自体T细胞识别BCMA，继而激活、增殖并产生细胞杀伤作用。",
+      "evidenceLevel": "human_mechanistic",
+      "sourceIds": [
+        "label"
+      ]
+    },
+    "rationale": {
+      "text": "恶性浆细胞提供可被识别的BCMA表面标志，因此定向T细胞有机会减少这一细胞群。正常浆细胞也可能受影响，这同时解释了靶向策略的用途与边界。",
+      "evidenceLevel": "established_biology",
+      "sourceIds": [
+        "label"
+      ]
+    },
+    "successConditions": [
+      {
+        "text": "肿瘤细胞需要保持可被识别的BCMA，且效应T细胞能到达、存活并发挥功能。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "label"
+        ]
+      },
+      {
+        "text": "肿瘤控制取决于靶点和细胞效应共同成立，不能只按抗原存在判断成功。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    ],
+    "whatItDoesNotSolve": [
+      {
+        "text": "不选择性区分所有正常与恶性浆细胞，也不保证BCMA低表达或丢失的细胞被清除。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "label"
+        ]
+      },
+      {
+        "text": "不能由早期肿瘤减少推断不会复发或无需长期随访。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    ],
+    "failureModes": [
+      {
+        "text": "BCMA表达降低、肿瘤异质性或效应细胞功能不足，都可能使部分肿瘤残留。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "label"
+        ]
+      },
+      {
+        "text": "正常浆细胞受累及免疫激活可产生独立安全问题，不能把它们视为疗效越强的证明。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    ],
+    "evidenceBridge": {
+      "mechanistic": {
+        "text": "标签明确BCMA识别、T细胞活化及对BCMA表达细胞的杀伤链；这一链包含正常浆细胞的潜在受累。",
+        "evidenceLevel": "human_mechanistic",
+        "sourceIds": [
+          "label"
+        ]
+      },
+      "clinical": {
+        "text": "人体研究评价骨髓瘤反应及其持续性等结局。不同研究的获益不能只由“同样靶向BCMA”互相移用。",
+        "evidenceLevel": "clinical_outcome",
+        "sourceIds": [
+          "label"
+        ]
+      },
+      "unproven": {
+        "text": "本机制不能预测个体必然缓解、长期持续或与其他BCMA疗法相比更优。",
+        "evidenceLevel": "unknown",
+        "sourceIds": []
+      }
+    },
+    "terms": [
+      {
+        "term": "BCMA",
+        "expansion": "B-cell maturation antigen; TNFRSF17",
+        "explanation": "B细胞成熟抗原，表达于浆细胞相关群体；本条作为细胞识别地址。"
+      },
+      {
+        "term": "CAR",
+        "expansion": "Chimeric antigen receptor",
+        "explanation": "嵌合抗原受体，使效应细胞识别特定表面标志。"
+      },
+      {
+        "term": "Ide-cel",
+        "expansion": "Idecabtagene vicleucel",
+        "explanation": "ABECMA的通用名缩写；不能代表全部BCMA CAR-T产品。"
+      }
+    ],
+    "graph": {
+      "nodes": [
+        {
+          "id": "disease",
+          "kind": "disease_state",
+          "label": "恶性浆细胞负荷",
+          "detail": "多发性骨髓瘤涉及恶性浆细胞扩增。BCMA表达于正常及恶性浆细胞表面，为细胞识别提供入口；它并非只存在于肿瘤。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "target",
+          "kind": "target",
+          "label": "表面BCMA",
+          "detail": "B-cell maturation antigen是浆细胞相关表面标志。这里选择它是为识别BCMA表达细胞，不需要假定每个骨髓瘤都由BCMA异常驱动。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "therapy",
+          "kind": "intervention",
+          "label": "ABECMA CAR-T",
+          "detail": "ABECMA（ide-cel）的CAR阳性自体T细胞识别BCMA，继而激活、增殖并产生细胞杀伤作用。",
+          "evidenceLevel": "human_mechanistic",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "proximal",
+          "kind": "proximal_effect",
+          "label": "识别后T细胞杀伤",
+          "detail": "抗原识别触发T细胞活化和BCMA表达细胞的杀伤。",
+          "evidenceLevel": "human_mechanistic",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "effect",
+          "kind": "disease_effect",
+          "label": "骨髓瘤负荷可能下降",
+          "detail": "若足够多恶性浆细胞被清除，才可能转化为持续肿瘤控制。",
+          "evidenceLevel": "hypothesis",
+          "sourceIds": [
+            "label"
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "disease",
+          "to": "target",
+          "relation": "具有相关表面标志",
+          "logic": "association",
+          "detail": "BCMA并非肿瘤专有，也不自动等同疾病驱动。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "from": "therapy",
+          "to": "target",
+          "relation": "CAR识别BCMA",
+          "logic": "recognition",
+          "detail": "通过表面抗原识别触发效应。",
+          "evidenceLevel": "human_mechanistic",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "from": "target",
+          "to": "proximal",
+          "relation": "结合后激活效应",
+          "logic": "conditional",
+          "detail": "需有可识别抗原和具功能的T细胞。",
+          "evidenceLevel": "human_mechanistic",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "from": "proximal",
+          "to": "effect",
+          "relation": "清除部分肿瘤细胞",
+          "logic": "conditional",
+          "detail": "近端杀伤与持久临床控制分别评价。",
+          "evidenceLevel": "hypothesis",
+          "sourceIds": [
+            "label"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordId": "oncology-tecelra",
+    "scope": "therapy",
+    "sourceRecordCommit": "397f1bb8f736d4831975255e3fd88247c5ed6228",
+    "mechanismStatus": "documented",
+    "references": [
+      {
+        "id": "label",
+        "url": "https://www.fda.gov/media/180565/download?attachment",
+        "title": "Package Insert — TECELRA (afamitresgene autoleucel)",
+        "kind": "label",
+        "readScope": "label",
+        "checkedAt": "2026-12-03"
+      }
+    ],
+    "gapNotes": [],
+    "diseaseContext": {
+      "text": "本条用于符合标签条件的滑膜肉瘤。MAGE-A4是细胞内癌睾抗原；肿瘤表达它并不意味着T细胞可以直接识别完整细胞内蛋白。",
+      "evidenceLevel": "established_biology",
+      "sourceIds": [
+        "label"
+      ]
+    },
+    "targets": [
+      {
+        "name": "MAGE-A4 peptide–HLA-A*02",
+        "kind": "peptide_HLA",
+        "role": "cell_address",
+        "explanation": "TCR实际识别的是MAGE-A4来源片段与HLA组成的复合物。必须同时满足标签规定的HLA-A*02亚型和MAGE-A4表达条件；不是所有A*02或所有MAGE-A4阳性肿瘤均适用。",
+        "evidenceLevel": "established_biology",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    ],
+    "intervention": {
+      "text": "TECELRA（afami-cel）的自体T细胞通过特定TCR识别MAGE-A4肽–HLA复合物，产生活化、增殖及相应肿瘤细胞杀伤。",
+      "evidenceLevel": "human_mechanistic",
+      "sourceIds": [
+        "label"
+      ]
+    },
+    "rationale": {
+      "text": "细胞内抗原可被加工成片段并呈递于细胞表面，因此TCR路线能利用CAR通常不能直接接触的识别对象。相应代价是HLA匹配和抗原呈递这一额外条件。",
+      "evidenceLevel": "established_biology",
+      "sourceIds": [
+        "label"
+      ]
+    },
+    "successConditions": [
+      {
+        "text": "患者须符合本产品规定的HLA亚型与MAGE-A4表达要求，肿瘤还需实际呈递可识别的复合物。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "label"
+        ]
+      },
+      {
+        "text": "效应细胞需要在肿瘤中保持功能；表达检测本身不保证持续反应。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    ],
+    "whatItDoesNotSolve": [
+      {
+        "text": "不适用于全部滑膜肉瘤患者，也不能把结果推广到任意MAGE-A4阳性的实体瘤。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "label"
+        ]
+      },
+      {
+        "text": "不保证抗原或HLA呈递不足的肿瘤细胞被清除。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    ],
+    "failureModes": [
+      {
+        "text": "抗原处理/呈递下降、HLA相关变化或效应细胞功能不足，都可能使识别链失效。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "label"
+        ]
+      },
+      {
+        "text": "TCR识别特异性与正常组织风险须独立评价，不能由癌睾抗原名称推断绝对肿瘤专一。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    ],
+    "evidenceBridge": {
+      "mechanistic": {
+        "text": "标签描述TCR—MAGE-A4肽—HLA复合物介导的T细胞活化与杀伤；HLA是识别条件，而非独立抗肿瘤药效。",
+        "evidenceLevel": "human_mechanistic",
+        "sourceIds": [
+          "label"
+        ]
+      },
+      "clinical": {
+        "text": "标签中的人体肿瘤反应证据限定于所列滑膜肉瘤人群；机制适配不能代替其他癌种或HLA背景的临床验证。",
+        "evidenceLevel": "clinical_outcome",
+        "sourceIds": [
+          "label"
+        ]
+      },
+      "unproven": {
+        "text": "仅有MAGE-A4表达不能证明个体符合用药条件、必然获益或不会发生逃逸。",
+        "evidenceLevel": "unknown",
+        "sourceIds": []
+      }
+    },
+    "terms": [
+      {
+        "term": "MAGE-A4",
+        "expansion": "Melanoma-associated antigen A4",
+        "explanation": "癌睾抗原家族成员，位于细胞内；名称不表示本产品适用于黑色素瘤。"
+      },
+      {
+        "term": "TCR",
+        "expansion": "T-cell receptor",
+        "explanation": "T细胞受体，识别抗原片段与HLA的复合物。"
+      },
+      {
+        "term": "HLA",
+        "expansion": "Human leukocyte antigen",
+        "explanation": "呈递抗原片段的分子；本产品仅适用于标签限定的亚型。"
+      },
+      {
+        "term": "Afami-cel",
+        "expansion": "Afamitresgene autoleucel",
+        "explanation": "TECELRA的通用名缩写。"
+      }
+    ],
+    "graph": {
+      "nodes": [
+        {
+          "id": "disease",
+          "kind": "disease_state",
+          "label": "MAGE-A4相关滑膜肉瘤",
+          "detail": "本条用于符合标签条件的滑膜肉瘤。MAGE-A4是细胞内癌睾抗原；肿瘤表达它并不意味着T细胞可以直接识别完整细胞内蛋白。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "target",
+          "kind": "target",
+          "label": "细胞内MAGE-A4",
+          "detail": "提供候选抗原片段，不是直接暴露的CAR识别表位。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "hla",
+          "kind": "target",
+          "label": "匹配的肽–HLA复合物",
+          "detail": "TCR实际识别的是MAGE-A4来源片段与HLA组成的复合物。必须同时满足标签规定的HLA-A*02亚型和MAGE-A4表达条件；不是所有A*02或所有MAGE-A4阳性肿瘤均适用。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "therapy",
+          "kind": "intervention",
+          "label": "TECELRA / TCR-T",
+          "detail": "TECELRA（afami-cel）的自体T细胞通过特定TCR识别MAGE-A4肽–HLA复合物，产生活化、增殖及相应肿瘤细胞杀伤。",
+          "evidenceLevel": "human_mechanistic",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "proximal",
+          "kind": "proximal_effect",
+          "label": "T细胞活化与杀伤",
+          "detail": "识别成功可触发对呈递相应复合物细胞的效应。",
+          "evidenceLevel": "human_mechanistic",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "effect",
+          "kind": "disease_effect",
+          "label": "肿瘤负荷可能下降",
+          "detail": "足够的细胞识别与杀伤才可能形成持续临床控制。",
+          "evidenceLevel": "hypothesis",
+          "sourceIds": [
+            "label"
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "disease",
+          "to": "target",
+          "relation": "表达相关抗原",
+          "logic": "association",
+          "detail": "表达为识别提供前提，不证明MAGE-A4是致癌驱动。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "from": "target",
+          "to": "hla",
+          "relation": "加工并呈递",
+          "logic": "conditional",
+          "detail": "需要匹配HLA及可用抗原呈递过程。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "from": "therapy",
+          "to": "hla",
+          "relation": "TCR识别复合物",
+          "logic": "recognition",
+          "detail": "不是直接识别游离或完整MAGE-A4蛋白。",
+          "evidenceLevel": "human_mechanistic",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "from": "hla",
+          "to": "proximal",
+          "relation": "匹配后触发效应",
+          "logic": "conditional",
+          "detail": "需抗原呈递与效应细胞功能共同成立。",
+          "evidenceLevel": "human_mechanistic",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "from": "proximal",
+          "to": "effect",
+          "relation": "减少可识别肿瘤细胞",
+          "logic": "conditional",
+          "detail": "不能由机制解释推断每个患者的临床结局。",
+          "evidenceLevel": "hypothesis",
+          "sourceIds": [
+            "label"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordId": "neuro-approved-encelto",
+    "scope": "therapy",
+    "sourceRecordCommit": "397f1bb8f736d4831975255e3fd88247c5ed6228",
+    "mechanismStatus": "partially_understood",
+    "diseaseContext": {
+      "text": "MacTel type 2 可伴随黄斑感光细胞退变。ENCELTO 的研究关注成人患者尚存感光细胞的继续丢失，而非补回已经消失的细胞。",
+      "evidenceLevel": "established_biology",
+      "sourceIds": [
+        "fda-label"
+      ]
+    },
+    "targets": [
+      {
+        "name": "CNTF 相关神经营养信号",
+        "kind": "pathway",
+        "role": "physiological_regulator",
+        "explanation": "CNTF 是调节细胞存活的信号。它在这里是神经保护干预所利用的生理信号，不应当写成 MacTel 的唯一致病驱动。",
+        "evidenceLevel": "established_biology",
+        "sourceIds": [
+          "fda-label"
+        ]
+      },
+      {
+        "name": "Müller glia",
+        "kind": "cell_population",
+        "role": "regulatory_modifier",
+        "explanation": "说明书认为外源 CNTF 可能首先作用于 Müller glia，再经下游级联促进感光细胞存活；该作用链尚未完全阐明。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "fda-label"
+        ]
+      }
+    ],
+    "intervention": {
+      "text": "封装细胞持续分泌 recombinant human CNTF，向视网膜提供神经营养信号。植入的细胞充当因子来源，不是替换感光细胞。",
+      "evidenceLevel": "method_report",
+      "sourceIds": [
+        "fda-label"
+      ]
+    },
+    "rationale": {
+      "text": "如果剩余的视网膜支持系统仍能响应 CNTF，调节 Müller glia 及其下游信号可能减慢感光细胞丢失。这是神经保护思路；说明书明确机制未完全阐明。",
+      "evidenceLevel": "hypothesis",
+      "sourceIds": [
+        "fda-label"
+      ]
+    },
+    "graph": {
+      "nodes": [
+        {
+          "id": "disease",
+          "kind": "disease_state",
+          "label": "MacTel 2：感光细胞退变",
+          "detail": "目标病理是黄斑感光细胞持续丢失。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "fda-label"
+          ]
+        },
+        {
+          "id": "therapy",
+          "kind": "intervention",
+          "label": "ENCELTO：细胞分泌 CNTF",
+          "detail": "封装细胞作为持续的 CNTF 来源。",
+          "evidenceLevel": "method_report",
+          "sourceIds": [
+            "fda-label"
+          ]
+        },
+        {
+          "id": "glia",
+          "kind": "target",
+          "label": "Müller glia 与下游信号",
+          "detail": "说明书提出 Müller glia 是外源 CNTF 最初作用对象。",
+          "evidenceLevel": "hypothesis",
+          "sourceIds": [
+            "fda-label"
+          ]
+        },
+        {
+          "id": "survival",
+          "kind": "proximal_effect",
+          "label": "促进剩余感光细胞存活",
+          "detail": "下游级联可能产生神经保护作用；并非产生新的感光细胞。",
+          "evidenceLevel": "hypothesis",
+          "sourceIds": [
+            "fda-label"
+          ]
+        },
+        {
+          "id": "outcome",
+          "kind": "disease_effect",
+          "label": "减慢 EZ 丢失",
+          "detail": "随机研究观察到结构性 EZ 丢失减慢，不能把这个终点换写成视力全面恢复。",
+          "evidenceLevel": "clinical_outcome",
+          "sourceIds": [
+            "fda-label"
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "disease",
+          "to": "survival",
+          "relation": "对应待保护功能",
+          "logic": "association",
+          "detail": "治疗试图保留仍然存在的感光细胞，而不是逆转所有 MacTel 病理。",
+          "evidenceLevel": "hypothesis",
+          "sourceIds": [
+            "fda-label"
+          ]
+        },
+        {
+          "from": "therapy",
+          "to": "glia",
+          "relation": "可能首先作用",
+          "logic": "hypothesis",
+          "detail": "CNTF 对 Müller glia 的起始作用属于说明书所述机制假说。",
+          "evidenceLevel": "hypothesis",
+          "sourceIds": [
+            "fda-label"
+          ]
+        },
+        {
+          "from": "glia",
+          "to": "survival",
+          "relation": "可能触发保护级联",
+          "logic": "hypothesis",
+          "detail": "完整下游机制仍不清楚。",
+          "evidenceLevel": "hypothesis",
+          "sourceIds": [
+            "fda-label"
+          ]
+        },
+        {
+          "from": "survival",
+          "to": "outcome",
+          "relation": "有条件地减少结构丢失",
+          "logic": "conditional",
+          "detail": "神经保护可以解释结构性终点，但人体终点并未直接验证每个中间环节。",
+          "evidenceLevel": "hypothesis",
+          "sourceIds": [
+            "fda-label"
+          ]
+        }
+      ]
+    },
+    "successConditions": [
+      {
+        "text": "研究人群是成人 MacTel type 2；关键研究排除了 neovascular MacTel，不能直接把结果外推到该亚型。",
+        "evidenceLevel": "clinical_outcome",
+        "sourceIds": [
+          "fda-label"
+        ]
+      },
+      {
+        "text": "机制需要仍有可被保护的感光细胞；已丢失的细胞不会因神经营养信号本身重新出现。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "fda-label"
+        ]
+      }
+    ],
+    "whatItDoesNotSolve": [
+      {
+        "text": "主要证据是 OCT 上 EZ 丢失速率变化；并不等同于所有视觉功能改善或恢复正常视力。",
+        "evidenceLevel": "clinical_outcome",
+        "sourceIds": [
+          "fda-label"
+        ]
+      }
+    ],
+    "failureModes": [
+      {
+        "text": "若剩余细胞或其支持信号不足，神经保护可能难以转化为有意义的功能改善；这是机制上的适用边界，而非已证实的个体预测规则。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "fda-label"
+        ]
+      },
+      {
+        "text": "两项研究的结构性主要终点均有差异，但微视野敏感性次要终点仅一项达到统计学显著，提示结构保护与功能读出不必同步。",
+        "evidenceLevel": "clinical_outcome",
+        "sourceIds": [
+          "fda-label"
+        ]
+      }
+    ],
+    "evidenceBridge": {
+      "mechanistic": {
+        "text": "FDA 说明书 12.1 明确 CNTF 分泌，并将 Müller glia—感光细胞存活级联描述为尚未完全理解的机制。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "fda-label"
+        ]
+      },
+      "clinical": {
+        "text": "两项随机、多中心、sham-controlled 研究均显示 24 个月 EZ 丢失速率较对照低。微视野敏感性次要终点结果不一致，不能把结构终点概括为各项视功能均改善。",
+        "evidenceLevel": "clinical_outcome",
+        "sourceIds": [
+          "fda-label"
+        ]
+      },
+      "unproven": {
+        "text": "完整的人体作用级联、哪些患者能获得更明显的功能获益，以及结构保护能否持续转化为长期视觉获益，不能仅凭 CNTF 表达或当前 EZ 终点确定。",
+        "evidenceLevel": "unknown",
+        "sourceIds": [
+          "fda-label"
+        ]
+      }
+    },
+    "terms": [
+      {
+        "term": "CNTF",
+        "expansion": "ciliary neurotrophic factor",
+        "explanation": "参与神经细胞存活调节的信号蛋白。"
+      },
+      {
+        "term": "Müller glia",
+        "expansion": "Müller glia",
+        "explanation": "贯穿视网膜的支持性胶质细胞；此处是提出的起始作用对象。"
+      },
+      {
+        "term": "EZ",
+        "expansion": "ellipsoid zone",
+        "explanation": "OCT 中与感光细胞结构相关的带状信号；丢失面积是本研究的重要结构读出。"
+      },
+      {
+        "term": "sham-controlled",
+        "expansion": "sham-controlled",
+        "explanation": "采用模拟操作对照，减少操作与观察预期对比较的影响。"
+      }
+    ],
+    "references": [
+      {
+        "id": "fda-label",
+        "url": "https://www.fda.gov/media/185726/download",
+        "title": "Package Insert — ENCELTO",
+        "kind": "label",
+        "readScope": "label",
+        "checkedAt": "2026-12-03"
+      }
+    ],
+    "gapNotes": [
+      "本组件只解释 FDA 标签支持的成人 MacTel type 2 机制与研究边界，不推断其他视网膜疾病疗效。"
+    ]
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordId": "neuro-approved-fayuvi",
+    "scope": "therapy",
+    "sourceRecordCommit": "397f1bb8f736d4831975255e3fd88247c5ed6228",
+    "mechanismStatus": "documented",
+    "diseaseContext": {
+      "text": "MPS IIIA（Sanfilippo syndrome type A）涉及 SGSH 功能缺陷，溶酶体 sulfamidase 活性不足，使 heparan sulfate 的降解受阻，并伴随进行性神经系统损害。",
+      "evidenceLevel": "established_biology",
+      "sourceIds": [
+        "fda-label"
+      ]
+    },
+    "targets": [
+      {
+        "name": "SGSH / sulfamidase",
+        "kind": "gene",
+        "role": "functional_deficit",
+        "explanation": "SGSH 编码 sulfamidase。干预要补足的是这一酶功能，AAV 是递送载体，不是致病靶点。",
+        "evidenceLevel": "established_biology",
+        "sourceIds": [
+          "fda-label"
+        ]
+      },
+      {
+        "name": "Heparan sulfate（HS）降解",
+        "kind": "pathway",
+        "role": "replacement_function",
+        "explanation": "恢复受阻的溶酶体底物降解环节，是减少储积负担的近端目标。",
+        "evidenceLevel": "established_biology",
+        "sourceIds": [
+          "fda-label"
+        ]
+      }
+    ],
+    "intervention": {
+      "text": "FAYUVI 提供功能性 SGSH 基因拷贝，促使细胞产生 sulfamidase。这是 gene addition，不是把患者原有突变改回正常的 gene editing。",
+      "evidenceLevel": "method_report",
+      "sourceIds": [
+        "fda-label"
+      ]
+    },
+    "rationale": {
+      "text": "补充 sulfamidase 可恢复 HS 降解中的缺失环节，因此有望减轻持续储积对神经系统的影响。降低底物负担与恢复已经丧失的神经发育能力是不同问题。",
+      "evidenceLevel": "established_biology",
+      "sourceIds": [
+        "fda-label"
+      ]
+    },
+    "graph": {
+      "nodes": [
+        {
+          "id": "disease",
+          "kind": "disease_state",
+          "label": "SGSH 缺陷与 HS 储积",
+          "detail": "酶功能不足使 HS 的溶酶体降解受阻。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "fda-label"
+          ]
+        },
+        {
+          "id": "therapy",
+          "kind": "intervention",
+          "label": "补充功能性 SGSH",
+          "detail": "递送功能基因拷贝，建立额外酶来源。",
+          "evidenceLevel": "method_report",
+          "sourceIds": [
+            "fda-label"
+          ]
+        },
+        {
+          "id": "enzyme",
+          "kind": "proximal_effect",
+          "label": "产生 sulfamidase",
+          "detail": "功能基因的表达补足缺失的酶活性。",
+          "evidenceLevel": "method_report",
+          "sourceIds": [
+            "fda-label"
+          ]
+        },
+        {
+          "id": "substrate",
+          "kind": "proximal_effect",
+          "label": "恢复 HS 降解环节",
+          "detail": "酶作用于相应的溶酶体底物降解过程。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "fda-label"
+          ]
+        },
+        {
+          "id": "function",
+          "kind": "disease_effect",
+          "label": "支持发育功能维持",
+          "detail": "减少持续损害有望保留或支持发育功能，取决于治疗时仍有的功能储备。",
+          "evidenceLevel": "hypothesis",
+          "sourceIds": [
+            "fda-label"
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "disease",
+          "to": "enzyme",
+          "relation": "对应缺失酶功能",
+          "logic": "association",
+          "detail": "酶功能缺陷明确了需要补足的环节。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "fda-label"
+          ]
+        },
+        {
+          "from": "therapy",
+          "to": "enzyme",
+          "relation": "提供酶来源",
+          "logic": "replacement",
+          "detail": "新增功能基因可表达 sulfamidase。",
+          "evidenceLevel": "method_report",
+          "sourceIds": [
+            "fda-label"
+          ]
+        },
+        {
+          "from": "enzyme",
+          "to": "substrate",
+          "relation": "参与底物降解",
+          "logic": "causal",
+          "detail": "sulfamidase 是 HS 降解所需的酶。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "fda-label"
+          ]
+        },
+        {
+          "from": "substrate",
+          "to": "function",
+          "relation": "有条件地减少后续损害",
+          "logic": "conditional",
+          "detail": "纠正代谢环节并不保证已发生的神经损伤或发育落后可以逆转。",
+          "evidenceLevel": "hypothesis",
+          "sourceIds": [
+            "fda-label"
+          ]
+        }
+      ]
+    },
+    "successConditions": [
+      {
+        "text": "标签所载疗效分析集中于较早期儿童及保留一定发育功能的人群；这些入组与分析条件限制了对晚期患者的外推。",
+        "evidenceLevel": "clinical_outcome",
+        "sourceIds": [
+          "fda-label"
+        ]
+      },
+      {
+        "text": "功能基因需要形成足够而持久的有效酶来源；表达本身不是长期临床获益的充分证明。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "fda-label"
+        ]
+      }
+    ],
+    "whatItDoesNotSolve": [
+      {
+        "text": "基因补充不会直接修复原始 SGSH 突变，也不等于重建已丧失的神经元或保证认知功能正常化。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "fda-label"
+        ]
+      }
+    ],
+    "failureModes": [
+      {
+        "text": "若不可逆神经损伤已占主要部分，纠正底物代谢仍可能不能恢复已失去的能力；这是病理阶段相关的机制边界。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "fda-label"
+        ]
+      }
+    ],
+    "evidenceBridge": {
+      "mechanistic": {
+        "text": "FDA 标签 12.1 将机制明确为功能性 SGSH 表达、sulfamidase 产生及溶酶体 HS 降解；这是功能补充机制。",
+        "evidenceLevel": "method_report",
+        "sourceIds": [
+          "fda-label"
+        ]
+      },
+      "clinical": {
+        "text": "开放、单臂研究及随访用外部自然病史队列比较儿童 Bayley-III 认知 raw score 的变化，报告治疗组变化较有利；不是同期随机对照，组间可比性与选择因素仍需考虑。",
+        "evidenceLevel": "clinical_outcome",
+        "sourceIds": [
+          "fda-label"
+        ]
+      },
+      "unproven": {
+        "text": "外部对照结果不能证明所有病程阶段均能逆转神经损害；酶功能恢复与终身认知、行为及独立生活结局之间仍存在证据距离。",
+        "evidenceLevel": "unknown",
+        "sourceIds": [
+          "fda-label"
+        ]
+      }
+    },
+    "terms": [
+      {
+        "term": "SGSH",
+        "expansion": "N-sulfoglucosamine sulfohydrolase",
+        "explanation": "编码 sulfamidase 的基因。"
+      },
+      {
+        "term": "HS",
+        "expansion": "heparan sulfate",
+        "explanation": "需要在溶酶体中逐步降解的糖胺聚糖底物。"
+      },
+      {
+        "term": "gene addition",
+        "expansion": "gene addition",
+        "explanation": "增加可表达的功能基因拷贝，不表示编辑了原有突变。"
+      },
+      {
+        "term": "raw score",
+        "expansion": "raw score",
+        "explanation": "量表上完成项目的原始得分；不能直接等同于按年龄校正后的正常发育水平。"
+      }
+    ],
+    "references": [
+      {
+        "id": "fda-label",
+        "url": "https://www.fda.gov/media/194920/download",
+        "title": "Package Insert — FAYUVI",
+        "kind": "label",
+        "readScope": "label",
+        "checkedAt": "2026-12-03"
+      }
+    ],
+    "gapNotes": [
+      "人体获益比较采用外部自然病史对照；本组件不把该设计升级为随机证据。"
+    ]
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordId": "neuro-approved-skysona",
+    "scope": "therapy",
+    "sourceRecordCommit": "397f1bb8f736d4831975255e3fd88247c5ed6228",
+    "mechanismStatus": "partially_understood",
+    "diseaseContext": {
+      "text": "早期活动性 cerebral adrenoleukodystrophy（CALD）涉及 ABCD1 / ALDP 功能缺陷、极长链脂肪酸代谢异常，以及脑内炎症和脱髓鞘。代谢缺陷与后续神经损害之间的治疗可逆性并不相同。",
+      "evidenceLevel": "established_biology",
+      "sourceIds": [
+        "fda-label"
+      ]
+    },
+    "targets": [
+      {
+        "name": "ABCD1 / ALDP",
+        "kind": "gene",
+        "role": "functional_deficit",
+        "explanation": "ABCD1 编码 ALDP。补足的是与 VLCFA 代谢相关的蛋白功能；不能把 ALDP 写成分泌型溶酶体酶。",
+        "evidenceLevel": "established_biology",
+        "sourceIds": [
+          "fda-label"
+        ]
+      },
+      {
+        "name": "自体 HSC 及其后代细胞",
+        "kind": "cell_population",
+        "role": "effector_population",
+        "explanation": "经基因补充的 HSC 及其分化后代构成功能 ALDP 的细胞来源，并不是替换脑神经元。",
+        "evidenceLevel": "established_biology",
+        "sourceIds": [
+          "fda-label"
+        ]
+      }
+    ],
+    "intervention": {
+      "text": "SKYSONA 向患者自体 HSC 增加功能性 ABCD1 拷贝。HSC 植入并形成包括单核细胞在内的后代，使这些细胞产生 ALDP；属于 ex vivo gene addition。",
+      "evidenceLevel": "method_report",
+      "sourceIds": [
+        "fda-label"
+      ]
+    },
+    "rationale": {
+      "text": "持续的 ALDP 来源可以参与局部 VLCFA 处理，因而被认为可能减慢进一步的炎症和脱髓鞘。标签将这一后续保护作用写作 believed，而不是已完全证实的人体因果链。",
+      "evidenceLevel": "hypothesis",
+      "sourceIds": [
+        "fda-label"
+      ]
+    },
+    "graph": {
+      "nodes": [
+        {
+          "id": "disease",
+          "kind": "disease_state",
+          "label": "CALD：代谢异常与脱髓鞘",
+          "detail": "ABCD1 功能缺陷与脑内进行性损害相关。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "fda-label"
+          ]
+        },
+        {
+          "id": "therapy",
+          "kind": "intervention",
+          "label": "HSC 的 ABCD1 基因补充",
+          "detail": "建立可产生 ALDP 的自体造血细胞来源。",
+          "evidenceLevel": "method_report",
+          "sourceIds": [
+            "fda-label"
+          ]
+        },
+        {
+          "id": "protein",
+          "kind": "proximal_effect",
+          "label": "后代细胞表达 ALDP",
+          "detail": "人体研究在 CD14+ 细胞中检测到 ALDP，支持功能基因的表达。",
+          "evidenceLevel": "human_mechanistic",
+          "sourceIds": [
+            "fda-label"
+          ]
+        },
+        {
+          "id": "metabolism",
+          "kind": "proximal_effect",
+          "label": "参与局部 VLCFA 处理",
+          "detail": "ALDP 功能参与极长链脂肪酸的局部降解过程。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "fda-label"
+          ]
+        },
+        {
+          "id": "protection",
+          "kind": "disease_effect",
+          "label": "可能减慢炎症与脱髓鞘",
+          "detail": "代谢纠正被认为可能减少进一步神经损害；不是修复已丧失的神经功能。",
+          "evidenceLevel": "hypothesis",
+          "sourceIds": [
+            "fda-label"
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "disease",
+          "to": "protein",
+          "relation": "对应缺失功能",
+          "logic": "association",
+          "detail": "ABCD1 / ALDP 缺陷明确了细胞需要补足的功能。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "fda-label"
+          ]
+        },
+        {
+          "from": "therapy",
+          "to": "protein",
+          "relation": "形成表达 ALDP 的后代",
+          "logic": "replacement",
+          "detail": "标签报告人体 CD14+ 细胞 ALDP 表达，支持该近端环节。",
+          "evidenceLevel": "human_mechanistic",
+          "sourceIds": [
+            "fda-label"
+          ]
+        },
+        {
+          "from": "protein",
+          "to": "metabolism",
+          "relation": "参与脂肪酸代谢",
+          "logic": "causal",
+          "detail": "ALDP 是相关代谢功能的一部分，不是直接消除全部炎症的开关。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "fda-label"
+          ]
+        },
+        {
+          "from": "metabolism",
+          "to": "protection",
+          "relation": "被认为可减慢后续损害",
+          "logic": "hypothesis",
+          "detail": "说明书将进一步炎症和脱髓鞘的减慢或预防描述为推定机制。",
+          "evidenceLevel": "hypothesis",
+          "sourceIds": [
+            "fda-label"
+          ]
+        }
+      ]
+    },
+    "successConditions": [
+      {
+        "text": "研究和适应证限定早期活动性 CALD、神经功能受损较轻的人群；不能把这条机制解释为所有 ALD 阶段均适用。",
+        "evidenceLevel": "clinical_outcome",
+        "sourceIds": [
+          "fda-label"
+        ]
+      },
+      {
+        "text": "必须形成持续发挥作用的细胞来源；外周血表达并不自动证明脑内保护充分或永久。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "fda-label"
+        ]
+      }
+    ],
+    "whatItDoesNotSolve": [
+      {
+        "text": "补充 ABCD1 不会直接重建已经丢失的神经元、髓鞘结构或既有功能；它也不等于治疗所有 ALD 表型。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "fda-label"
+        ]
+      },
+      {
+        "text": "ALDP 表达与临床净获益必须分开看：FDA 标签同时警示严重血液恶性肿瘤风险及长期效果持久性不清楚。",
+        "evidenceLevel": "clinical_outcome",
+        "sourceIds": [
+          "fda-label"
+        ]
+      }
+    ],
+    "failureModes": [
+      {
+        "text": "严重或持续的脑内损伤可能超过代谢纠正能够保护的范围；这是病程相关的机制边界。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "fda-label"
+        ]
+      },
+      {
+        "text": "标签已报告血液恶性肿瘤，包括 MDS 与 AML。即使出现预期 ALDP 表达，治疗风险仍可改变整体临床结果。",
+        "evidenceLevel": "clinical_outcome",
+        "sourceIds": [
+          "fda-label"
+        ]
+      }
+    ],
+    "evidenceBridge": {
+      "mechanistic": {
+        "text": "标签 12.2 报告人体 CD14+ 细胞的 ALDP 表达；这验证了部分近端环节。局部代谢改善如何转化为脑内保护仍需与表达证据区分。",
+        "evidenceLevel": "human_mechanistic",
+        "sourceIds": [
+          "fda-label"
+        ]
+      },
+      "clinical": {
+        "text": "开放单臂研究中的事后富集分析，与自然病史患者比较后观察到进展至重大功能障碍或死亡较慢。该比较不是随机对照，标签指出长期随访和部分亚组证据不足。",
+        "evidenceLevel": "clinical_outcome",
+        "sourceIds": [
+          "fda-label"
+        ]
+      },
+      "unproven": {
+        "text": "外周细胞 ALDP 表达不能单独确定脑内效应、长期无重大功能障碍生存或晚期患者的可逆性。",
+        "evidenceLevel": "unknown",
+        "sourceIds": [
+          "fda-label"
+        ]
+      }
+    },
+    "terms": [
+      {
+        "term": "ABCD1",
+        "expansion": "ATP binding cassette subfamily D member 1",
+        "explanation": "编码 ALDP 的基因。"
+      },
+      {
+        "term": "ALDP",
+        "expansion": "adrenoleukodystrophy protein",
+        "explanation": "与极长链脂肪酸代谢相关的蛋白；不应误写为可分泌的溶酶体酶。"
+      },
+      {
+        "term": "VLCFA",
+        "expansion": "very long chain fatty acid",
+        "explanation": "极长链脂肪酸；此处涉及需要改善的代谢环节。"
+      },
+      {
+        "term": "HSC",
+        "expansion": "hematopoietic stem cell",
+        "explanation": "造血干细胞，可产生持续的多种造血细胞后代。"
+      },
+      {
+        "term": "MFD",
+        "expansion": "major functional disability",
+        "explanation": "研究定义的重大功能障碍结局，不能由蛋白表达读数直接替代。"
+      }
+    ],
+    "references": [
+      {
+        "id": "fda-label",
+        "url": "https://www.fda.gov/media/161640/download?attachment=",
+        "title": "Package Insert — SKYSONA",
+        "kind": "label",
+        "readScope": "label",
+        "checkedAt": "2026-12-03"
+      }
+    ],
+    "gapNotes": [
+      "本组件按已读取 FDA 标签区分人体表达、外部比较临床结局与推定神经保护，不作跨阶段疗效外推。"
+    ]
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordId": "neuro-approved-luxturna",
+    "scope": "therapy",
+    "sourceRecordCommit": "397f1bb8f736d4831975255e3fd88247c5ed6228",
+    "mechanismStatus": "documented",
+    "diseaseContext": {
+      "text": "双等位基因 RPE65 变异可使相应酶活性降低或缺失，阻断 visual cycle 中生成感光所需 chromophore 的环节，造成遗传性视网膜营养不良相关视觉障碍。",
+      "evidenceLevel": "established_biology",
+      "sourceIds": [
+        "fda-label"
+      ]
+    },
+    "targets": [
+      {
+        "name": "RPE65",
+        "kind": "gene",
+        "role": "functional_deficit",
+        "explanation": "RPE65 的酶功能参与视黄类物质转换；治疗针对的是明确遗传背景下的功能缺失，而不是所有视网膜变性。",
+        "evidenceLevel": "established_biology",
+        "sourceIds": [
+          "fda-label"
+        ]
+      },
+      {
+        "name": "Retinal pigment epithelium（RPE）",
+        "kind": "cell_population",
+        "role": "effector_population",
+        "explanation": "RPE 细胞是功能 RPE65 的表达来源，支持相邻感光系统的 visual cycle。",
+        "evidenceLevel": "established_biology",
+        "sourceIds": [
+          "fda-label"
+        ]
+      }
+    ],
+    "intervention": {
+      "text": "LUXTURNA 为视网膜细胞提供正常 RPE65 基因拷贝，使 RPE 细胞产生功能性酶。这是 gene addition，不是修改原有突变，也不是植入新的感光细胞。",
+      "evidenceLevel": "method_report",
+      "sourceIds": [
+        "fda-label"
+      ]
+    },
+    "rationale": {
+      "text": "恢复 RPE65 所参与的 retinoid 转换，可补回 visual cycle 缺失的一步，为剩余感光细胞提供形成光信号所需的 chromophore。因此可能改善功能视觉，但前提是仍有可发挥作用的视网膜细胞。",
+      "evidenceLevel": "established_biology",
+      "sourceIds": [
+        "fda-label"
+      ]
+    },
+    "graph": {
+      "nodes": [
+        {
+          "id": "disease",
+          "kind": "disease_state",
+          "label": "RPE65 缺陷：visual cycle 受阻",
+          "detail": "相关酶活性缺失使视觉循环不能正常运行。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "fda-label"
+          ]
+        },
+        {
+          "id": "therapy",
+          "kind": "intervention",
+          "label": "提供正常 RPE65 拷贝",
+          "detail": "在细胞中建立功能蛋白来源。",
+          "evidenceLevel": "method_report",
+          "sourceIds": [
+            "fda-label"
+          ]
+        },
+        {
+          "id": "enzyme",
+          "kind": "proximal_effect",
+          "label": "RPE 产生功能 RPE65",
+          "detail": "基因补充的近端目标是恢复缺失的酶功能。",
+          "evidenceLevel": "method_report",
+          "sourceIds": [
+            "fda-label"
+          ]
+        },
+        {
+          "id": "cycle",
+          "kind": "proximal_effect",
+          "label": "支持 chromophore 再生",
+          "detail": "RPE65 参与形成 11-cis-retinal 所需的视觉循环步骤。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "fda-label"
+          ]
+        },
+        {
+          "id": "vision",
+          "kind": "disease_effect",
+          "label": "改善特定功能视觉",
+          "detail": "在合适遗传背景且仍有活细胞时，感光功能改善可转化为弱光条件下的定向行走等功能变化。",
+          "evidenceLevel": "clinical_outcome",
+          "sourceIds": [
+            "fda-label"
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "disease",
+          "to": "enzyme",
+          "relation": "定位缺失酶功能",
+          "logic": "association",
+          "detail": "RPE65 缺陷说明需要补足的生化环节。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "fda-label"
+          ]
+        },
+        {
+          "from": "therapy",
+          "to": "enzyme",
+          "relation": "建立功能酶来源",
+          "logic": "replacement",
+          "detail": "正常基因拷贝使细胞有潜力产生功能 RPE65。",
+          "evidenceLevel": "method_report",
+          "sourceIds": [
+            "fda-label"
+          ]
+        },
+        {
+          "from": "enzyme",
+          "to": "cycle",
+          "relation": "参与 retinoid 转换",
+          "logic": "causal",
+          "detail": "该酶将 all-trans-retinol 转为 11-cis-retinol，后者进一步形成视觉 chromophore。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "fda-label"
+          ]
+        },
+        {
+          "from": "cycle",
+          "to": "vision",
+          "relation": "依赖剩余视网膜功能",
+          "logic": "conditional",
+          "detail": "恢复循环步骤能够支持感光，但无法保证已退化组织被重建或所有视觉指标均改善。",
+          "evidenceLevel": "hypothesis",
+          "sourceIds": [
+            "fda-label"
+          ]
+        }
+      ]
+    },
+    "successConditions": [
+      {
+        "text": "FDA 标签限定经确认的双等位基因 RPE65 变异相关视网膜疾病，并要求有足够存活的视网膜细胞。",
+        "evidenceLevel": "method_report",
+        "sourceIds": [
+          "fda-label"
+        ]
+      },
+      {
+        "text": "视觉循环恢复需要仍能利用该功能的视网膜系统；严重结构丢失不能仅靠补酶解决。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "fda-label"
+        ]
+      }
+    ],
+    "whatItDoesNotSolve": [
+      {
+        "text": "不是对全部遗传性视网膜疾病的通用疗法，也不是感光细胞替换。随机研究中功能视觉及光敏感性结果不能换写为视力表读数全面恢复。",
+        "evidenceLevel": "clinical_outcome",
+        "sourceIds": [
+          "fda-label"
+        ]
+      }
+    ],
+    "failureModes": [
+      {
+        "text": "如果致病缺口不是 RPE65，或可利用该功能的细胞已严重丢失，补充该基因可能无法纠正主要功能障碍。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "fda-label"
+        ]
+      }
+    ],
+    "evidenceBridge": {
+      "mechanistic": {
+        "text": "标签 12.1–12.2 说明基因补充、RPE65 产生和 visual cycle 恢复的机制；这是特定酶缺失的功能补充。",
+        "evidenceLevel": "method_report",
+        "sourceIds": [
+          "fda-label"
+        ]
+      },
+      "clinical": {
+        "text": "开放、随机对照研究以一年时 multi-luminance mobility testing（MLMT）变化为主要疗效依据；光敏感性改善，而一年视力变化组间差异未达到统计学显著。不同视觉终点不能互换。",
+        "evidenceLevel": "clinical_outcome",
+        "sourceIds": [
+          "fda-label"
+        ]
+      },
+      "unproven": {
+        "text": "现有结果不证明失去的视网膜组织重新生成，也不能仅凭早期功能改善保证终身阻止退变。",
+        "evidenceLevel": "unknown",
+        "sourceIds": [
+          "fda-label"
+        ]
+      }
+    },
+    "terms": [
+      {
+        "term": "RPE",
+        "expansion": "retinal pigment epithelium",
+        "explanation": "视网膜色素上皮，是本机制中功能 RPE65 的重要来源。"
+      },
+      {
+        "term": "RPE65",
+        "expansion": "retinoid isomerohydrolase RPE65",
+        "explanation": "视觉循环中参与视黄类物质转换的酶。"
+      },
+      {
+        "term": "chromophore",
+        "expansion": "chromophore",
+        "explanation": "在视觉蛋白中参与吸收光的分子部分；此处涉及 11-cis-retinal。"
+      },
+      {
+        "term": "MLMT",
+        "expansion": "multi-luminance mobility testing",
+        "explanation": "测量在不同照明条件下完成路线的功能视觉测试，不等于视力表检查。"
+      }
+    ],
+    "references": [
+      {
+        "id": "fda-label",
+        "url": "https://www.fda.gov/media/109906/download?attachment",
+        "title": "Package Insert — LUXTURNA",
+        "kind": "label",
+        "readScope": "label",
+        "checkedAt": "2026-12-03"
+      }
+    ],
+    "gapNotes": [
+      "未把视觉循环的明确生化作用升级为所有视觉结局或终身效果已获证明。"
+    ]
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordId": "neuro-approved-otarmeni",
+    "scope": "therapy",
+    "sourceRecordCommit": "397f1bb8f736d4831975255e3fd88247c5ed6228",
+    "mechanismStatus": "documented",
+    "diseaseContext": {
+      "text": "双等位基因 OTOF 变异相关听力损失涉及 otoferlin 功能缺陷，内毛细胞向听神经传递信号的环节受损。这里的治疗逻辑是恢复突触传递，不是普遍再生毛细胞。",
+      "evidenceLevel": "established_biology",
+      "sourceIds": [
+        "fda-label"
+      ]
+    },
+    "targets": [
+      {
+        "name": "OTOF / otoferlin",
+        "kind": "gene",
+        "role": "functional_deficit",
+        "explanation": "OTOF 编码 otoferlin。干预补足与内毛细胞突触传递有关的功能，不把递送载体当成疾病靶点。",
+        "evidenceLevel": "established_biology",
+        "sourceIds": [
+          "fda-label"
+        ]
+      },
+      {
+        "name": "Inner hair cell（IHC）",
+        "kind": "cell_population",
+        "role": "effector_population",
+        "explanation": "内毛细胞是主要表达 OTOF 的目标细胞；其仍然存在并能连接下游听觉系统，是该功能补充思路的前提。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "fda-label"
+        ]
+      }
+    ],
+    "intervention": {
+      "text": "OTARMENI 向耳内细胞提供 OTOF 表达来源，主要在内毛细胞形成功能性 otoferlin。这是基因补充，不是把原有 OTOF 变异编辑回正常。",
+      "evidenceLevel": "method_report",
+      "sourceIds": [
+        "fda-label"
+      ]
+    },
+    "rationale": {
+      "text": "若内毛细胞及下游听觉通路仍有可利用的功能，补足 otoferlin 可恢复声音信息传向听神经的关键环节。动物突触传递、人体听阈改善和语言发育属于不同层级的结果。",
+      "evidenceLevel": "hypothesis",
+      "sourceIds": [
+        "fda-label"
+      ]
+    },
+    "graph": {
+      "nodes": [
+        {
+          "id": "disease",
+          "kind": "disease_state",
+          "label": "OTOF 缺陷：信号传递障碍",
+          "detail": "遗传缺陷使内毛细胞相关突触传递功能受损。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "fda-label"
+          ]
+        },
+        {
+          "id": "therapy",
+          "kind": "intervention",
+          "label": "提供 OTOF 表达来源",
+          "detail": "功能性基因补充旨在产生 otoferlin。",
+          "evidenceLevel": "method_report",
+          "sourceIds": [
+            "fda-label"
+          ]
+        },
+        {
+          "id": "protein",
+          "kind": "proximal_effect",
+          "label": "内毛细胞产生 otoferlin",
+          "detail": "说明书描述主要在 IHC 中的表达，并以动物研究支持该机制。",
+          "evidenceLevel": "preclinical",
+          "sourceIds": [
+            "fda-label"
+          ]
+        },
+        {
+          "id": "synapse",
+          "kind": "proximal_effect",
+          "label": "恢复向听神经传递",
+          "detail": "小鼠研究显示突触传递恢复；不能当作人体突触功能已直接测定。",
+          "evidenceLevel": "preclinical",
+          "sourceIds": [
+            "fda-label"
+          ]
+        },
+        {
+          "id": "hearing",
+          "kind": "disease_effect",
+          "label": "人体听觉敏感性改善",
+          "detail": "临床研究报告 PTA 与 ABR 等听力读出；它们不自动证明语言能力或所有日常听觉功能恢复。",
+          "evidenceLevel": "clinical_outcome",
+          "sourceIds": [
+            "fda-label"
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "from": "disease",
+          "to": "protein",
+          "relation": "定位需要补足的功能",
+          "logic": "association",
+          "detail": "OTOF 遗传背景使 otoferlin 成为明确的功能缺口。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "fda-label"
+          ]
+        },
+        {
+          "from": "therapy",
+          "to": "protein",
+          "relation": "形成 otoferlin 来源",
+          "logic": "replacement",
+          "detail": "表达来源及主要细胞定位由标签所述动物机制支持。",
+          "evidenceLevel": "preclinical",
+          "sourceIds": [
+            "fda-label"
+          ]
+        },
+        {
+          "from": "protein",
+          "to": "synapse",
+          "relation": "恢复突触传递",
+          "logic": "causal",
+          "detail": "说明书明确这一恢复在小鼠动物研究中观察到。",
+          "evidenceLevel": "preclinical",
+          "sourceIds": [
+            "fda-label"
+          ]
+        },
+        {
+          "from": "synapse",
+          "to": "hearing",
+          "relation": "可能转化为听力改善",
+          "logic": "conditional",
+          "detail": "人体听力读出支持功能变化，但不能据此直接验证全部突触环节或语言发育结果。",
+          "evidenceLevel": "hypothesis",
+          "sourceIds": [
+            "fda-label"
+          ]
+        }
+      ]
+    },
+    "successConditions": [
+      {
+        "text": "标签限定分子确认的双等位基因 OTOF 变异、保留外毛细胞功能，且同耳没有既往人工耳蜗植入；这不是所有感音神经性听力损失的通用治疗。",
+        "evidenceLevel": "method_report",
+        "sourceIds": [
+          "fda-label"
+        ]
+      },
+      {
+        "text": "内毛细胞与下游通路须有可被功能补充利用的基础；该条件不是仅凭检测到转基因表达就能确认。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "fda-label"
+        ]
+      }
+    ],
+    "whatItDoesNotSolve": [
+      {
+        "text": "补充 OTOF 不等于再生全部毛细胞。听阈达到研究标准也不等于正常听力、语言发育追赶或摆脱所有辅助需求。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "fda-label"
+        ]
+      }
+    ],
+    "failureModes": [
+      {
+        "text": "并非所有受试者达到主要听力终点，标签记载有未获预期效果后接受人工耳蜗的病例；分子机制正确不保证每位患者响应。",
+        "evidenceLevel": "clinical_outcome",
+        "sourceIds": [
+          "fda-label"
+        ]
+      },
+      {
+        "text": "如主要障碍来自其他基因、下游神经损害或不可逆的结构缺失，补足 otoferlin 可能无法解决主要病因；这是机制外推边界。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "fda-label"
+        ]
+      }
+    ],
+    "evidenceBridge": {
+      "mechanistic": {
+        "text": "FDA 标签 12.1 的突触传递恢复证据明确来自小鼠，且 12.2 写明没有 OTARMENI 的 pharmacodynamics 数据；不能据此声称人体突触机制已直接验证。",
+        "evidenceLevel": "preclinical",
+        "sourceIds": [
+          "fda-label"
+        ]
+      },
+      "clinical": {
+        "text": "DB-OTO-001 为进行中的多中心单臂研究，以 24 周 PTA 听觉敏感性为主要读出，另观察 ABR。标签的加速批准基于听觉敏感性改善，进一步临床获益仍需确认性研究验证。",
+        "evidenceLevel": "clinical_outcome",
+        "sourceIds": [
+          "fda-label"
+        ]
+      },
+      "unproven": {
+        "text": "单臂听阈改善不能确定与其他干预的比较效果，也不能单独证明长期语言、学习或社会功能获益。",
+        "evidenceLevel": "unknown",
+        "sourceIds": [
+          "fda-label"
+        ]
+      }
+    },
+    "terms": [
+      {
+        "term": "OTOF",
+        "expansion": "otoferlin gene",
+        "explanation": "编码 otoferlin 的基因。"
+      },
+      {
+        "term": "otoferlin",
+        "expansion": "otoferlin",
+        "explanation": "参与内毛细胞向听神经传递信号的蛋白。"
+      },
+      {
+        "term": "IHC",
+        "expansion": "inner hair cell",
+        "explanation": "耳蜗内毛细胞；本机制的主要功能补充对象。"
+      },
+      {
+        "term": "PTA",
+        "expansion": "pure tone audiometry",
+        "explanation": "纯音听力测试，用于评估不同频率的听觉敏感性。"
+      },
+      {
+        "term": "ABR",
+        "expansion": "auditory brainstem response",
+        "explanation": "听觉脑干反应，用于观察声音刺激相关的神经反应。"
+      }
+    ],
+    "references": [
+      {
+        "id": "fda-label",
+        "url": "https://www.fda.gov/media/192098/download?attachment",
+        "title": "Package Insert — OTARMENI",
+        "kind": "label",
+        "readScope": "label",
+        "checkedAt": "2026-12-03"
+      }
+    ],
+    "gapNotes": [
+      "机制中动物与人体证据分开标注；本组件未将听阈、语言发育及日常听觉功能合并为一个获益结论。"
+    ]
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordId": "immune-kresladi",
+    "scope": "therapy",
+    "sourceRecordCommit": "397f1bb8f736d4831975255e3fd88247c5ed6228",
+    "mechanismStatus": "documented",
+    "references": [
+      {
+        "id": "label",
+        "url": "https://www.fda.gov/media/191722/download?attachment",
+        "title": "Package Insert - KRESLADI",
+        "kind": "label",
+        "readScope": "label",
+        "checkedAt": "2026-12-03"
+      }
+    ],
+    "gapNotes": [],
+    "diseaseContext": {
+      "text": "重度LAD-I（leukocyte adhesion deficiency type I）中，ITGB2双等位变异使CD18相关白细胞黏附功能不足；白细胞即使存在，也难以有效离开血流到达感染部位。FDA人群限定为没有可用HLA匹配同胞供者的重度患儿。",
+      "evidenceLevel": "established_biology",
+      "sourceIds": [
+        "label"
+      ]
+    },
+    "targets": [
+      {
+        "name": "ITGB2 / CD18",
+        "kind": "gene",
+        "role": "functional_deficit",
+        "explanation": "ITGB2编码CD18；这里缺的是白细胞黏附功能。产品提供基因功能，不是用CD18作为杀伤细胞的识别地址。",
+        "evidenceLevel": "established_biology",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    ],
+    "intervention": {
+      "text": "使用带有功能性ITGB2的患者自体造血干细胞，期望其造血后代能表达功能性CD18。递送工具与缺失的黏附功能不是同一层概念。",
+      "evidenceLevel": "method_report",
+      "sourceIds": [
+        "label"
+      ]
+    },
+    "rationale": {
+      "text": "LAD-I的关键问题是白细胞到不了需要它们的组织。让长期造血来源产生具备CD18功能的白细胞，才可能把免疫细胞数量转化为有效防御；这解释了为什么处理造血干细胞与此病相关。CD18/CD11a表达提高是近端证据，不能直接代替严重感染减少或长期生存获益。",
+      "evidenceLevel": "hypothesis",
+      "sourceIds": [
+        "label"
+      ]
+    },
+    "graph": {
+      "nodes": [
+        {
+          "id": "disease",
+          "kind": "disease_state",
+          "label": "LAD-I防御缺口",
+          "detail": "严重感染风险与白细胞黏附/迁移障碍有关。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "function",
+          "kind": "target",
+          "label": "ITGB2 / CD18",
+          "detail": "CD18参与黏附复合物，使白细胞能与血管内皮相互作用并进入组织。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "therapy",
+          "kind": "intervention",
+          "label": "KRESLADI",
+          "detail": "自体造血细胞承担功能补充；不把载体当成疾病靶点。",
+          "evidenceLevel": "method_report",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "cells",
+          "kind": "proximal_effect",
+          "label": "具有功能的白细胞",
+          "detail": "造血后代CD18/CD11a表面表达是标签所用近端评价。",
+          "evidenceLevel": "human_mechanistic",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "outcome",
+          "kind": "disease_effect",
+          "label": "感染与长期健康",
+          "detail": "期望改善防御；需要感染、住院及生存等患者结局支持。",
+          "evidenceLevel": "hypothesis",
+          "sourceIds": [
+            "label"
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "to": "disease",
+          "relation": "缺失时削弱组织防御",
+          "logic": "causal",
+          "detail": "联系指向LAD-I的已知功能缺陷，而非所有感染的共同病因。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ],
+          "from": "function"
+        },
+        {
+          "to": "cells",
+          "relation": "产生表达CD18的造血后代",
+          "logic": "replacement",
+          "detail": "需要移植细胞形成有效、持久的造血来源。",
+          "evidenceLevel": "hypothesis",
+          "sourceIds": [
+            "label"
+          ],
+          "from": "therapy"
+        },
+        {
+          "to": "cells",
+          "relation": "提供黏附功能",
+          "logic": "causal",
+          "detail": "CD18相关黏附功能与白细胞数量是不同指标。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ],
+          "from": "function"
+        },
+        {
+          "to": "outcome",
+          "relation": "可能改善感染防御",
+          "logic": "conditional",
+          "detail": "表面表达恢复只有转化为有效功能，才有望改善临床结局。",
+          "evidenceLevel": "hypothesis",
+          "sourceIds": [
+            "label"
+          ],
+          "from": "cells"
+        }
+      ]
+    },
+    "successConditions": [
+      {
+        "text": "需要足够的造血植入与具有功能的白细胞后代；仅检测到基因或表面蛋白不等于所有防御功能已经正常。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    ],
+    "whatItDoesNotSolve": [
+      {
+        "text": "不能据CD18/CD11a表达直接确认既有感染、器官损伤或长期风险已经消失。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    ],
+    "failureModes": [
+      {
+        "text": "若造血植入不足、功能恢复不充分或长期出现严重不良效应，预期的防御收益可能无法维持；这是评价条件，不是声称所有受治者发生了这些情况。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    ],
+    "evidenceBridge": {
+      "mechanistic": {
+        "text": "标签说明ITGB2补充、CD18表达及白细胞黏附之间的联系。",
+        "evidenceLevel": "established_biology",
+        "sourceIds": [
+          "label"
+        ]
+      },
+      "clinical": {
+        "text": "FDA加速批准依据中性粒细胞CD18/CD11a表面表达增加；维持批准可能取决于临床获益确认。",
+        "evidenceLevel": "human_mechanistic",
+        "sourceIds": [
+          "label"
+        ]
+      },
+      "unproven": {
+        "text": "表达这一替代终点能否充分代表长期感染控制与生存获益，仍须由临床证据确认。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    },
+    "terms": [
+      {
+        "term": "LAD-I",
+        "expansion": "Leukocyte adhesion deficiency type I",
+        "explanation": "I型白细胞黏附缺陷；关键是免疫细胞进入组织的能力。"
+      },
+      {
+        "term": "ITGB2 / CD18",
+        "expansion": "Integrin subunit beta 2 / CD18",
+        "explanation": "基因及其蛋白产物，支持白细胞黏附。"
+      },
+      {
+        "term": "HSC",
+        "expansion": "Hematopoietic stem cell",
+        "explanation": "可形成多类血细胞的造血干细胞。"
+      },
+      {
+        "term": "surrogate endpoint",
+        "expansion": "Surrogate endpoint",
+        "explanation": "替代终点；生物标志物变化不自动等于患者获益。"
+      }
+    ]
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordId": "immune-ryoncil",
+    "scope": "therapy",
+    "sourceRecordCommit": "397f1bb8f736d4831975255e3fd88247c5ed6228",
+    "mechanismStatus": "partially_understood",
+    "references": [
+      {
+        "id": "label",
+        "url": "https://www.fda.gov/media/184603/download?attachment",
+        "title": "Package Insert - RYONCIL",
+        "kind": "label",
+        "readScope": "label",
+        "checkedAt": "2026-12-03"
+      }
+    ],
+    "gapNotes": [],
+    "diseaseContext": {
+      "text": "急性GvHD中，移植物中的供者T细胞对受者组织产生同种异体免疫反应，可导致全身炎症及器官损伤。RYONCIL的美国范围是≥2月龄儿科激素难治性急性GvHD。",
+      "evidenceLevel": "established_biology",
+      "sourceIds": [
+        "label"
+      ]
+    },
+    "targets": [
+      {
+        "name": "Alloreactive donor T cells",
+        "kind": "cell_population",
+        "role": "disease_driver",
+        "explanation": "同种异体反应性供者T细胞参与病理过程；这不是已经确认的RYONCIL单一分子靶点。",
+        "evidenceLevel": "established_biology",
+        "sourceIds": [
+          "label"
+        ]
+      },
+      {
+        "name": "MSC",
+        "kind": "cell_population",
+        "role": "effector_population",
+        "explanation": "产品中的间充质基质细胞是拟发挥调节作用的细胞；不能把MSC本身写成疾病致病靶点。",
+        "evidenceLevel": "method_report",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    ],
+    "intervention": {
+      "text": "给予异体骨髓来源MSC产品，研究及标签依据指向可能的免疫调节；FDA明确其确切作用机制尚不清楚。",
+      "evidenceLevel": "method_report",
+      "sourceIds": [
+        "label"
+      ]
+    },
+    "rationale": {
+      "text": "此病的异常免疫反应来自供者免疫细胞。若MSC能在患者体内减轻这种过度激活，就可能减少持续组织损伤；体外抑制T细胞活化为这一思路提供依据。但体外现象不能说明是哪种分泌物或细胞接触决定了患者反应，也不能把所有MSC产品视为相同。",
+      "evidenceLevel": "hypothesis",
+      "sourceIds": [
+        "label"
+      ]
+    },
+    "graph": {
+      "nodes": [
+        {
+          "id": "disease",
+          "kind": "disease_state",
+          "label": "供者—受者免疫冲突",
+          "detail": "供者T细胞的同种异体反应参与急性GvHD。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "target",
+          "kind": "target",
+          "label": "活化的供者T细胞",
+          "detail": "参与炎症与组织损伤，不是已证实的单一药物靶点。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "therapy",
+          "kind": "intervention",
+          "label": "RYONCIL / MSC",
+          "detail": "具体骨髓来源细胞产品；其人体内确切机制未知。",
+          "evidenceLevel": "method_report",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "proximal",
+          "kind": "proximal_effect",
+          "label": "可能减轻免疫激活",
+          "detail": "体外实验观察到MSC抑制T细胞活化；人体中的贡献需区分。",
+          "evidenceLevel": "preclinical",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "outcome",
+          "kind": "disease_effect",
+          "label": "器官反应与疾病控制",
+          "detail": "观察皮肤、肠道或肝等器官反应，不能由细胞标志物直接推定。",
+          "evidenceLevel": "clinical_outcome",
+          "sourceIds": [
+            "label"
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "to": "target",
+          "relation": "包含同种异体反应",
+          "logic": "association",
+          "detail": "该群细胞参与病理，但不是唯一影响器官损伤的因素。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ],
+          "from": "disease"
+        },
+        {
+          "to": "proximal",
+          "relation": "拟产生免疫调节",
+          "logic": "hypothesis",
+          "detail": "体外抑制现象不能直接证明人体中完整作用链。",
+          "evidenceLevel": "hypothesis",
+          "sourceIds": [
+            "label"
+          ],
+          "from": "therapy"
+        },
+        {
+          "to": "proximal",
+          "relation": "活化是拟改变的过程",
+          "logic": "association",
+          "detail": "不声称产品特异识别并清除全部供者T细胞。",
+          "evidenceLevel": "hypothesis",
+          "sourceIds": [
+            "label"
+          ],
+          "from": "target"
+        },
+        {
+          "to": "outcome",
+          "relation": "能否减轻器官损伤",
+          "logic": "hypothesis",
+          "detail": "临床反应观察不单独证明某条MSC机制导致了反应。",
+          "evidenceLevel": "hypothesis",
+          "sourceIds": [
+            "label"
+          ],
+          "from": "proximal"
+        }
+      ]
+    },
+    "successConditions": [
+      {
+        "text": "需要在保留必要抗感染免疫的同时控制有害免疫反应；作用强度和持续性必须与疾病背景相适应。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    ],
+    "whatItDoesNotSolve": [
+      {
+        "text": "不直接证明已受损组织完成修复，也不消除感染或移植后其他并发症；不能外推到成人、慢性GvHD或其他来源MSC。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    ],
+    "failureModes": [
+      {
+        "text": "若器官损伤主要受持续免疫攻击以外的过程驱动，或免疫调节不足以改变病程，近端作用可能不转化为临床反应。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    ],
+    "evidenceBridge": {
+      "mechanistic": {
+        "text": "标签的机制部分以体外T细胞抑制支持免疫调节假说，并明确机制不清。",
+        "evidenceLevel": "preclinical",
+        "sourceIds": [
+          "label"
+        ]
+      },
+      "clinical": {
+        "text": "标签单臂研究54人受治，第28天总体缓解38人；没有同期随机对照，不能从此分母确定作用机制。",
+        "evidenceLevel": "clinical_outcome",
+        "sourceIds": [
+          "label"
+        ]
+      },
+      "unproven": {
+        "text": "人体内哪类MSC活动贡献了反应，以及它如何影响长期净获益，不能由体外实验或单臂缓解率独立确定。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    },
+    "terms": [
+      {
+        "term": "GvHD",
+        "expansion": "Graft-versus-host disease",
+        "explanation": "移植物抗宿主病：供者免疫细胞攻击受者组织，方向不同于受者排斥移植物。"
+      },
+      {
+        "term": "MSC",
+        "expansion": "Mesenchymal stromal cells",
+        "explanation": "间充质基质细胞；产品来源及作用不自动互换。"
+      },
+      {
+        "term": "immunomodulation",
+        "expansion": "Immunomodulation",
+        "explanation": "免疫调节，意指改变免疫反应，不能自动等同选择性消除致病因素。"
+      }
+    ]
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordId": "systemic-lantidra",
+    "scope": "therapy",
+    "sourceRecordCommit": "397f1bb8f736d4831975255e3fd88247c5ed6228",
+    "mechanismStatus": "partially_understood",
+    "references": [
+      {
+        "id": "label",
+        "url": "https://www.fda.gov/media/169920/download?attachment",
+        "title": "Package Insert - LANTIDRA",
+        "kind": "label",
+        "readScope": "label",
+        "checkedAt": "2026-12-03"
+      }
+    ],
+    "gapNotes": [],
+    "diseaseContext": {
+      "text": "本条针对成人1型糖尿病中的严格人群：强化管理与教育后仍反复严重低血糖，因而不能接近目标HbA1c。问题不只是某次血糖高，而是稳定调节葡萄糖的能力不足。",
+      "evidenceLevel": "method_report",
+      "sourceIds": [
+        "label"
+      ]
+    },
+    "targets": [
+      {
+        "name": "Glucose-responsive insulin secretion",
+        "kind": "tissue_function",
+        "role": "replacement_function",
+        "explanation": "要补充的是胰岛β细胞随血糖变化分泌胰岛素的功能，不是杀伤一个表面抗原阳性细胞群。",
+        "evidenceLevel": "established_biology",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    ],
+    "intervention": {
+      "text": "供者胰岛作为细胞替代来源；标签认为主要作用来自移植β细胞分泌胰岛素，同时需要免疫抑制以保护移植物。",
+      "evidenceLevel": "method_report",
+      "sourceIds": [
+        "label"
+      ]
+    },
+    "rationale": {
+      "text": "胰岛能感知血糖并释放调节血糖的激素。对于本条反复严重低血糖的人群，补充具有响应性的胰岛功能有望改善调节，而不只是增加一次外源胰岛素。这个思路并不消除原有免疫问题：移植物是否存活、能否持续提供足够功能及免疫抑制代价，都决定净收益。",
+      "evidenceLevel": "hypothesis",
+      "sourceIds": [
+        "label"
+      ]
+    },
+    "graph": {
+      "nodes": [
+        {
+          "id": "disease",
+          "kind": "disease_state",
+          "label": "血糖调节失衡",
+          "detail": "成人1型糖尿病伴反复严重低血糖，常规强化管理仍不能达到目标。",
+          "evidenceLevel": "method_report",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "function",
+          "kind": "target",
+          "label": "响应性胰岛素分泌",
+          "detail": "这是要替代的组织功能，不是单个分子杀伤靶点。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "therapy",
+          "kind": "intervention",
+          "label": "供者胰岛 / LANTIDRA",
+          "detail": "提供可分泌激素的胰岛细胞，需与免疫抑制背景一起理解。",
+          "evidenceLevel": "method_report",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "proximal",
+          "kind": "proximal_effect",
+          "label": "移植物分泌功能",
+          "detail": "检测到分泌功能与完全不需外源胰岛素是不同指标。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "outcome",
+          "kind": "disease_effect",
+          "label": "低血糖与血糖控制",
+          "detail": "临床评价同时关注严重低血糖、HbA1c及外源胰岛素需求。",
+          "evidenceLevel": "clinical_outcome",
+          "sourceIds": [
+            "label"
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "to": "function",
+          "relation": "存在功能替代需求",
+          "logic": "association",
+          "detail": "仅限符合标签的人群，不由所有糖尿病诊断推定适用。",
+          "evidenceLevel": "method_report",
+          "sourceIds": [
+            "label"
+          ],
+          "from": "disease"
+        },
+        {
+          "to": "proximal",
+          "relation": "提供分泌细胞",
+          "logic": "replacement",
+          "detail": "标签将移植β细胞分泌胰岛素列为被认为的主要作用。",
+          "evidenceLevel": "hypothesis",
+          "sourceIds": [
+            "label"
+          ],
+          "from": "therapy"
+        },
+        {
+          "to": "proximal",
+          "relation": "对应功能读出",
+          "logic": "association",
+          "detail": "分泌信号用于判断功能存在，不能自动充当临床获益。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ],
+          "from": "function"
+        },
+        {
+          "to": "outcome",
+          "relation": "可能改善调节",
+          "logic": "conditional",
+          "detail": "需要足够而持久的功能，并结合伴随管理及风险评价。",
+          "evidenceLevel": "hypothesis",
+          "sourceIds": [
+            "label"
+          ],
+          "from": "proximal"
+        }
+      ]
+    },
+    "successConditions": [
+      {
+        "text": "移植胰岛需存活并提供足够的葡萄糖响应性分泌；患者还须能接受标签要求的免疫抑制。",
+        "evidenceLevel": "method_report",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    ],
+    "whatItDoesNotSolve": [
+      {
+        "text": "不直接修复患者原有胰岛，也不免除移植物排斥及免疫抑制带来的感染和恶性肿瘤风险；不能把曾达到胰岛素独立等同永久治愈。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    ],
+    "failureModes": [
+      {
+        "text": "移植物功能下降或失去免疫保护时，分泌能力与血糖控制可能不能维持；功能标志物存在也未必足以避免严重低血糖。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    ],
+    "evidenceBridge": {
+      "mechanistic": {
+        "text": "标签认为主要作用来自移植β细胞分泌胰岛素，胰岛内其他细胞的激素调节与单一胰岛素读出应区分。",
+        "evidenceLevel": "established_biology",
+        "sourceIds": [
+          "label"
+        ]
+      },
+      "clinical": {
+        "text": "两项单臂研究共30人，25人曾达到胰岛素独立，5人未达到；持续时间不同，且不是与现代强化管理的随机比较。",
+        "evidenceLevel": "clinical_outcome",
+        "sourceIds": [
+          "label"
+        ]
+      },
+      "unproven": {
+        "text": "个体长期净获益不能只用胰岛素独立回答；严重低血糖、持续血糖控制及免疫抑制负担必须共同评价。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    },
+    "terms": [
+      {
+        "term": "pancreatic islets",
+        "expansion": "Pancreatic islets",
+        "explanation": "胰岛，由多类分泌代谢激素的细胞组成。"
+      },
+      {
+        "term": "β-cell",
+        "expansion": "Pancreatic beta cell",
+        "explanation": "胰岛中负责分泌胰岛素的细胞。"
+      },
+      {
+        "term": "HbA1c",
+        "expansion": "Glycated hemoglobin A1c",
+        "explanation": "糖化血红蛋白，反映一段时间的血糖暴露，不替代严重低血糖终点。"
+      },
+      {
+        "term": "insulin independence",
+        "expansion": "Insulin independence",
+        "explanation": "达到研究定义的无需外源胰岛素状态；不承诺永久维持。"
+      }
+    ]
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordId": "immune-paper-10-1056-nejmoa2308917",
+    "scope": "research_study",
+    "sourceRecordCommit": "397f1bb8f736d4831975255e3fd88247c5ed6228",
+    "mechanismStatus": "partially_understood",
+    "references": [
+      {
+        "id": "paper",
+        "url": "https://doi.org/10.1056/NEJMoa2308917",
+        "title": "CD19 CAR T-Cell Therapy in Autoimmune Disease — A Case Series with Follow-up",
+        "kind": "paper",
+        "readScope": "abstract",
+        "checkedAt": "2026-12-03"
+      }
+    ],
+    "gapNotes": [],
+    "diseaseContext": {
+      "text": "此病例系列纳入难治性系统性红斑狼疮（SLE）、特发性炎性肌病（IIM）与系统性硬化症（SSc）。三种疾病的病理并不相同；研究检验较深B细胞清除是否可伴随持续的疾病控制。",
+      "evidenceLevel": "clinical_outcome",
+      "sourceIds": [
+        "paper"
+      ]
+    },
+    "targets": [
+      {
+        "name": "CD19",
+        "kind": "antigen",
+        "role": "cell_address",
+        "explanation": "B细胞的识别地址；CD19不是这三种自身免疫病共同的单一致病驱动。",
+        "evidenceLevel": "method_report",
+        "sourceIds": [
+          "paper"
+        ]
+      }
+    ],
+    "intervention": {
+      "text": "CD19导向CAR-T识别并清除CD19阳性B细胞，改变参与自身免疫的B细胞群。",
+      "evidenceLevel": "method_report",
+      "sourceIds": [
+        "paper"
+      ]
+    },
+    "rationale": {
+      "text": "若持续的自身免疫活动依赖可被清除的B细胞，减少这一细胞来源可能使病情缓解。系列中的B细胞缺失与临床改善支持进一步检验，但不证明免疫系统被永久重置，也不能把全部患者改善归因于同一条B细胞机制。",
+      "evidenceLevel": "hypothesis",
+      "sourceIds": [
+        "paper"
+      ]
+    },
+    "graph": {
+      "nodes": [
+        {
+          "id": "d",
+          "kind": "disease_state",
+          "label": "难治性自身免疫活动",
+          "detail": "SLE、IIM与SSc使用各自疾病指标，不能混为同一个疗效终点。",
+          "evidenceLevel": "clinical_outcome",
+          "sourceIds": [
+            "paper"
+          ]
+        },
+        {
+          "id": "t",
+          "kind": "target",
+          "label": "CD19阳性B细胞",
+          "detail": "CD19是识别地址；并不等同所有产生自身抗体的细胞。",
+          "evidenceLevel": "method_report",
+          "sourceIds": [
+            "paper"
+          ]
+        },
+        {
+          "id": "i",
+          "kind": "intervention",
+          "label": "CD19 CAR-T",
+          "detail": "研究中针对B细胞群的细胞治疗。",
+          "evidenceLevel": "method_report",
+          "sourceIds": [
+            "paper"
+          ]
+        },
+        {
+          "id": "p",
+          "kind": "proximal_effect",
+          "label": "B细胞缺失",
+          "detail": "系列中观察到B细胞缺失；细胞数量变化不是全部免疫功能的测量。",
+          "evidenceLevel": "human_mechanistic",
+          "sourceIds": [
+            "paper"
+          ]
+        },
+        {
+          "id": "o",
+          "kind": "disease_effect",
+          "label": "疾病活动改善",
+          "detail": "分别观察缓解、肌炎反应与硬化症活动变化。",
+          "evidenceLevel": "clinical_outcome",
+          "sourceIds": [
+            "paper"
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "to": "t",
+          "relation": "按CD19识别",
+          "logic": "recognition",
+          "detail": "细胞地址不等于病因。",
+          "evidenceLevel": "method_report",
+          "sourceIds": [
+            "paper"
+          ],
+          "from": "i"
+        },
+        {
+          "to": "p",
+          "relation": "伴随B细胞清除",
+          "logic": "causal",
+          "detail": "近端细胞变化可测，但不代表全部自反应克隆消失。",
+          "evidenceLevel": "human_mechanistic",
+          "sourceIds": [
+            "paper"
+          ],
+          "from": "i"
+        },
+        {
+          "to": "o",
+          "relation": "可能解除持续免疫活动",
+          "logic": "hypothesis",
+          "detail": "病例系列支持关联，不能独立排除联合治疗及选择因素。",
+          "evidenceLevel": "hypothesis",
+          "sourceIds": [
+            "paper"
+          ],
+          "from": "p"
+        },
+        {
+          "to": "o",
+          "relation": "按各疾病评价变化",
+          "logic": "association",
+          "detail": "同属病例系列不意味着使用相同判据。",
+          "evidenceLevel": "clinical_outcome",
+          "sourceIds": [
+            "paper"
+          ],
+          "from": "d"
+        }
+      ]
+    },
+    "successConditions": [
+      {
+        "text": "病理过程需要对所清除B细胞群具有足够依赖，细胞清除才可能转化为疾病改善。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "paper"
+        ]
+      }
+    ],
+    "whatItDoesNotSolve": [
+      {
+        "text": "不证明既有纤维化或所有器官损伤可逆；也未证明所有自身抗体来源及自身反应性细胞都已清除。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "paper"
+        ]
+      }
+    ],
+    "failureModes": [
+      {
+        "text": "未被覆盖的病理过程或免疫活动重现可能限制持续性；这里是机制评价边界，不能当作此系列已经观测到的复发率。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "paper"
+        ]
+      }
+    ],
+    "evidenceBridge": {
+      "mechanistic": {
+        "text": "研究观察到B细胞缺失，平均持续112±47天；这支持近端作用，并未完整刻画免疫重建的因果链。",
+        "evidenceLevel": "human_mechanistic",
+        "sourceIds": [
+          "paper"
+        ]
+      },
+      "clinical": {
+        "text": "15人中SLE 8人、IIM 3人、SSc 4人，中位随访15个月。报告各疾病的临床改善，但没有随机同期对照。",
+        "evidenceLevel": "clinical_outcome",
+        "sourceIds": [
+          "paper"
+        ]
+      },
+      "unproven": {
+        "text": "谁能持久受益、是否优于其他治疗，以及是否真正建立免疫耐受，不能由该病例系列确定。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "paper"
+        ]
+      }
+    },
+    "terms": [
+      {
+        "term": "CD19",
+        "expansion": "Cluster of differentiation 19",
+        "explanation": "B细胞表面识别标志，当前角色是细胞地址。"
+      },
+      {
+        "term": "CAR-T",
+        "expansion": "Chimeric antigen receptor T cell",
+        "explanation": "具有嵌合抗原受体的T细胞；此记录面向CD19。"
+      },
+      {
+        "term": "B-cell aplasia",
+        "expansion": "B-cell aplasia",
+        "explanation": "可检测B细胞显著缺失，不等于所有免疫病理被消除。"
+      }
+    ]
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordId": "immune-nct06799247",
+    "scope": "research_study",
+    "sourceRecordCommit": "397f1bb8f736d4831975255e3fd88247c5ed6228",
+    "mechanismStatus": "hypothesized",
+    "references": [
+      {
+        "id": "registry",
+        "url": "https://clinicaltrials.gov/study/NCT06799247",
+        "title": "Investigating an mRNA CAR T-cell Therapy, Known as Descartes-08, as a Potential Approach to Treat Myasthenia Gravis",
+        "kind": "registry",
+        "readScope": "registry",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "id": "mg",
+        "url": "https://medlineplus.gov/genetics/condition/myasthenia-gravis/",
+        "title": "Myasthenia gravis: MedlinePlus Genetics",
+        "kind": "official_resource",
+        "readScope": "official_page",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "id": "bcma",
+        "url": "https://www.fda.gov/media/147055/download",
+        "title": "Package Insert - ABECMA, section 12.1 (BCMA expression biology only)",
+        "kind": "label",
+        "readScope": "label",
+        "checkedAt": "2026-12-03"
+      }
+    ],
+    "gapNotes": [
+      "本组件读取AURORA登记与官方疾病/BCMA生物学来源；未把早期其他研究结果移植为AURORA结果。"
+    ],
+    "diseaseContext": {
+      "text": "AURORA研究限定成人抗AChR抗体阳性全身型重症肌无力。自身抗体干扰神经肌肉接头信号，肌无力不是单纯缺少肌肉细胞。",
+      "evidenceLevel": "established_biology",
+      "sourceIds": [
+        "mg",
+        "registry"
+      ]
+    },
+    "targets": [
+      {
+        "name": "BCMA",
+        "kind": "antigen",
+        "role": "cell_address",
+        "explanation": "正常及恶性浆细胞可表达BCMA。这里用这一细胞地址指向抗体分泌细胞，而非直接攻击神经肌肉接头的AChR。BCMA生物学来源不提供Descartes-08疗效证据。",
+        "evidenceLevel": "established_biology",
+        "sourceIds": [
+          "bcma"
+        ]
+      },
+      {
+        "name": "AChR-directed autoantibodies",
+        "kind": "protein",
+        "role": "disease_driver",
+        "explanation": "抗AChR自身抗体与入组疾病相关；它们不是Descartes-08登记所述直接识别的抗原。",
+        "evidenceLevel": "established_biology",
+        "sourceIds": [
+          "mg",
+          "registry"
+        ]
+      }
+    ],
+    "intervention": {
+      "text": "登记描述Descartes-08为BCMA导向的自体mRNA CAR-T，并以随机、安慰剂对照研究评价临床作用。",
+      "evidenceLevel": "method_report",
+      "sourceIds": [
+        "registry"
+      ]
+    },
+    "rationale": {
+      "text": "若减少产生致病抗体的细胞能够降低抗体介导的神经肌肉接头损伤，就可能改善日常活动。BCMA表达不能保证每个相关抗体来源都被覆盖；这一链条在本登记中是待检验机制，不是已公布的研究结果。",
+      "evidenceLevel": "hypothesis",
+      "sourceIds": [
+        "registry",
+        "bcma",
+        "mg"
+      ]
+    },
+    "graph": {
+      "nodes": [
+        {
+          "id": "d",
+          "kind": "disease_state",
+          "label": "抗AChR阳性gMG",
+          "detail": "抗体相关神经肌肉传递障碍。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "mg",
+            "registry"
+          ]
+        },
+        {
+          "id": "t",
+          "kind": "target",
+          "label": "BCMA细胞地址",
+          "detail": "BCMA与AChR是不同对象：前者定位细胞，后者是自身免疫攻击对象。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "bcma",
+            "mg"
+          ]
+        },
+        {
+          "id": "i",
+          "kind": "intervention",
+          "label": "Descartes-08",
+          "detail": "登记中的BCMA导向mRNA CAR-T。",
+          "evidenceLevel": "method_report",
+          "sourceIds": [
+            "registry"
+          ]
+        },
+        {
+          "id": "p",
+          "kind": "proximal_effect",
+          "label": "拟减少相关抗体来源",
+          "detail": "是否充分改变致病抗体来源及持续时间需要实际机制数据。",
+          "evidenceLevel": "hypothesis",
+          "sourceIds": [
+            "registry",
+            "bcma"
+          ]
+        },
+        {
+          "id": "o",
+          "kind": "disease_effect",
+          "label": "MG-ADL反应",
+          "detail": "登记设定患者日常生活能力终点；未公布结果不应填成已改善。",
+          "evidenceLevel": "method_report",
+          "sourceIds": [
+            "registry"
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "to": "t",
+          "relation": "按BCMA识别",
+          "logic": "recognition",
+          "detail": "登记说明抗原方向，不证明每类抗体分泌细胞均可清除。",
+          "evidenceLevel": "method_report",
+          "sourceIds": [
+            "registry"
+          ],
+          "from": "i"
+        },
+        {
+          "to": "p",
+          "relation": "拟覆盖抗体分泌细胞",
+          "logic": "hypothesis",
+          "detail": "需验证患者体内实际细胞覆盖与抗体变化。",
+          "evidenceLevel": "hypothesis",
+          "sourceIds": [
+            "bcma",
+            "registry"
+          ],
+          "from": "t"
+        },
+        {
+          "to": "o",
+          "relation": "可能减少抗体介导损伤",
+          "logic": "hypothesis",
+          "detail": "从细胞变化到症状改善仍需研究验证。",
+          "evidenceLevel": "hypothesis",
+          "sourceIds": [
+            "mg",
+            "registry"
+          ],
+          "from": "p"
+        },
+        {
+          "to": "o",
+          "relation": "按活动能力评价",
+          "logic": "association",
+          "detail": "MG-ADL是临床终点，不是抗体浓度的同义词。",
+          "evidenceLevel": "method_report",
+          "sourceIds": [
+            "registry"
+          ],
+          "from": "d"
+        }
+      ]
+    },
+    "successConditions": [
+      {
+        "text": "致病抗体来源必须被足够覆盖，而且神经肌肉接头功能仍有恢复空间。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "mg",
+          "bcma",
+          "registry"
+        ]
+      }
+    ],
+    "whatItDoesNotSolve": [
+      {
+        "text": "不能外推为MuSK抗体阳性MG、先天性肌无力综合征或全部神经肌肉疾病的治疗证据。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "mg",
+          "registry"
+        ]
+      }
+    ],
+    "failureModes": [
+      {
+        "text": "若BCMA覆盖不足或致病免疫活动恢复，近端细胞效应可能不足以产生持续症状改善。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "registry",
+          "bcma"
+        ]
+      }
+    ],
+    "evidenceBridge": {
+      "mechanistic": {
+        "text": "BCMA在浆细胞上的表达为选择抗体来源细胞提供生物学依据；没有用其他BCMA产品的人体疗效代替本研究机制数据。",
+        "evidenceLevel": "established_biology",
+        "sourceIds": [
+          "bcma"
+        ]
+      },
+      "clinical": {
+        "text": "所读登记没有公开结果模块；其MG-ADL反应终点是计划评价，不是已获得的疗效。",
+        "evidenceLevel": "method_report",
+        "sourceIds": [
+          "registry"
+        ]
+      },
+      "unproven": {
+        "text": "本记录尚不能确定抗体变化、临床反应及长期风险之间的因果关系。",
+        "evidenceLevel": "unknown",
+        "sourceIds": []
+      }
+    },
+    "terms": [
+      {
+        "term": "BCMA",
+        "expansion": "B-cell maturation antigen",
+        "explanation": "B细胞成熟抗原，当前作为浆细胞相关识别地址。"
+      },
+      {
+        "term": "AChR",
+        "expansion": "Acetylcholine receptor",
+        "explanation": "乙酰胆碱受体，参与神经到肌肉的信号传递。"
+      },
+      {
+        "term": "MG-ADL",
+        "expansion": "Myasthenia Gravis Activities of Daily Living",
+        "explanation": "重症肌无力日常生活活动量表。"
+      },
+      {
+        "term": "mRNA",
+        "expansion": "Messenger ribonucleic acid",
+        "explanation": "信使RNA；这里描述研究产品类型，不是疾病靶点。"
+      }
+    ]
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordId": "immune-paper-10-1038-s41467-026-76750-7",
+    "scope": "research_study",
+    "sourceRecordCommit": "397f1bb8f736d4831975255e3fd88247c5ed6228",
+    "mechanismStatus": "hypothesized",
+    "references": [
+      {
+        "id": "paper",
+        "url": "https://doi.org/10.1038/s41467-026-76750-7",
+        "title": "Bispecific chimeric autoantibody receptor T cells eliminate acetylcholine receptor-specific B cells in myasthenia gravis models",
+        "kind": "paper",
+        "readScope": "abstract",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "id": "mg",
+        "url": "https://medlineplus.gov/genetics/condition/myasthenia-gravis/",
+        "title": "Myasthenia gravis: MedlinePlus Genetics",
+        "kind": "official_resource",
+        "readScope": "official_page",
+        "checkedAt": "2026-12-03"
+      }
+    ],
+    "gapNotes": [],
+    "diseaseContext": {
+      "text": "研究针对AChR自身抗体相关重症肌无力：希望处理产生这类抗体的特定B细胞，而非广泛清除所有B细胞。",
+      "evidenceLevel": "preclinical",
+      "sourceIds": [
+        "paper"
+      ]
+    },
+    "targets": [
+      {
+        "name": "AChR-reactive B-cell receptor (BCR)",
+        "kind": "protein",
+        "role": "cell_address",
+        "explanation": "AChR反应性B细胞表面的抗原受体是选择性识别对象；不是把正常肌肉上的AChR作为待杀伤靶点。",
+        "evidenceLevel": "preclinical",
+        "sourceIds": [
+          "paper"
+        ]
+      }
+    ],
+    "intervention": {
+      "text": "CAAR-T利用自身抗原与相应BCR的识别关系，选择AChR反应性B细胞。此处仅解释选择逻辑，不提供受体构建方法。",
+      "evidenceLevel": "preclinical",
+      "sourceIds": [
+        "paper"
+      ]
+    },
+    "rationale": {
+      "text": "致病抗体具有特定抗原识别性，这可能提供比CD19或BCMA更窄的选择窗口。研究在模型中检验能否按这种识别性减少致病B细胞与抗体；选择性更窄也可能漏掉没有相应表面BCR的抗体来源。",
+      "evidenceLevel": "hypothesis",
+      "sourceIds": [
+        "paper"
+      ]
+    },
+    "graph": {
+      "nodes": [
+        {
+          "id": "d",
+          "kind": "disease_state",
+          "label": "AChR自身抗体病理",
+          "detail": "异常抗体干扰神经肌肉接头传递。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "mg"
+          ]
+        },
+        {
+          "id": "t",
+          "kind": "target",
+          "label": "AChR反应性BCR",
+          "detail": "按自身抗体特异性定位B细胞，不按所有B细胞共享标志定位。",
+          "evidenceLevel": "preclinical",
+          "sourceIds": [
+            "paper"
+          ]
+        },
+        {
+          "id": "i",
+          "kind": "intervention",
+          "label": "AChR CAAR-T",
+          "detail": "在实验模型中选择相关B细胞。",
+          "evidenceLevel": "preclinical",
+          "sourceIds": [
+            "paper"
+          ]
+        },
+        {
+          "id": "p",
+          "kind": "proximal_effect",
+          "label": "模型内B细胞与抗体减少",
+          "detail": "摘要报告异种移植小鼠内靶B细胞系减少，以及血液/神经肌肉接头抗体下降。",
+          "evidenceLevel": "preclinical",
+          "sourceIds": [
+            "paper"
+          ]
+        },
+        {
+          "id": "o",
+          "kind": "disease_effect",
+          "label": "人体获益尚未确立",
+          "detail": "模型读出不能直接表述为患者肌力恢复或缓解。",
+          "evidenceLevel": "unknown",
+          "sourceIds": []
+        }
+      ],
+      "edges": [
+        {
+          "to": "t",
+          "relation": "按BCR特异性识别",
+          "logic": "recognition",
+          "detail": "识别的是自身反应性B细胞的受体特异性。",
+          "evidenceLevel": "preclinical",
+          "sourceIds": [
+            "paper"
+          ],
+          "from": "i"
+        },
+        {
+          "to": "p",
+          "relation": "模型中减少相关B细胞",
+          "logic": "causal",
+          "detail": "读出来自特定实验模型，非临床队列。",
+          "evidenceLevel": "preclinical",
+          "sourceIds": [
+            "paper"
+          ],
+          "from": "i"
+        },
+        {
+          "to": "o",
+          "relation": "是否转化仍待检验",
+          "logic": "hypothesis",
+          "detail": "需证明患者相关抗体来源覆盖及功能收益。",
+          "evidenceLevel": "hypothesis",
+          "sourceIds": [
+            "paper"
+          ],
+          "from": "p"
+        },
+        {
+          "to": "t",
+          "relation": "共享AChR反应性线索",
+          "logic": "association",
+          "detail": "自身抗体的特异性提供选择线索，不表示正常AChR是细胞治疗的杀伤对象。",
+          "evidenceLevel": "hypothesis",
+          "sourceIds": [
+            "paper",
+            "mg"
+          ],
+          "from": "d"
+        }
+      ]
+    },
+    "successConditions": [
+      {
+        "text": "需要患者相关致病B细胞保留可被识别的表面受体，且模型中的选择性在人体中仍成立。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "paper"
+        ]
+      }
+    ],
+    "whatItDoesNotSolve": [
+      {
+        "text": "不证明覆盖所有长寿命抗体来源，也不证明修复已经发生的神经肌肉接头损伤。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "paper",
+          "mg"
+        ]
+      }
+    ],
+    "failureModes": [
+      {
+        "text": "抗体来源缺乏可识别BCR、抗原特异性不匹配或人体环境不同，都可能使模型效应无法复现。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "paper"
+        ]
+      }
+    ],
+    "evidenceBridge": {
+      "mechanistic": {
+        "text": "摘要提供模型内特异B细胞减少与抗体减少证据。",
+        "evidenceLevel": "preclinical",
+        "sourceIds": [
+          "paper"
+        ]
+      },
+      "clinical": {
+        "text": "本论文组件仅有临床前模型证据，没有人体治疗结局。",
+        "evidenceLevel": "not_applicable",
+        "sourceIds": []
+      },
+      "unproven": {
+        "text": "选择性、抗体来源覆盖及人体长期临床收益仍未由该模型研究建立。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "paper"
+        ]
+      }
+    },
+    "terms": [
+      {
+        "term": "CAAR-T",
+        "expansion": "Chimeric autoantibody receptor T cell",
+        "explanation": "利用自身抗原—自身反应性受体关系选择B细胞的概念。"
+      },
+      {
+        "term": "BCR",
+        "expansion": "B-cell receptor",
+        "explanation": "B细胞抗原受体，其识别特异性可区别不同B细胞克隆。"
+      },
+      {
+        "term": "AChR",
+        "expansion": "Acetylcholine receptor",
+        "explanation": "这里是自身抗体识别的抗原，不是拟杀伤正常肌肉的标记。"
+      }
+    ]
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordId": "immune-tregzi",
+    "scope": "therapy",
+    "sourceRecordCommit": "397f1bb8f736d4831975255e3fd88247c5ed6228",
+    "mechanismStatus": "partially_understood",
+    "references": [
+      {
+        "id": "label",
+        "url": "https://www.fda.gov/media/193421/download?attachment",
+        "title": "Package Insert - TREGZI",
+        "kind": "label",
+        "readScope": "label",
+        "checkedAt": "2026-12-03"
+      }
+    ],
+    "gapNotes": [],
+    "diseaseContext": {
+      "text": "接受HLA匹配异体造血干细胞移植的成人血液恶性肿瘤患者，既需要恢复造血与免疫，又面临供者免疫细胞攻击受者组织的GvHD风险。",
+      "evidenceLevel": "established_biology",
+      "sourceIds": [
+        "label"
+      ]
+    },
+    "targets": [
+      {
+        "name": "Alloreactive conventional T cells",
+        "kind": "cell_population",
+        "role": "disease_driver",
+        "explanation": "同种异体反应可导致GvHD；并非要消除所有常规T细胞功能。",
+        "evidenceLevel": "established_biology",
+        "sourceIds": [
+          "label"
+        ]
+      },
+      {
+        "name": "Treg / HSPC / Tcon",
+        "kind": "cell_population",
+        "role": "effector_population",
+        "explanation": "三个组成承担不同任务：免疫调节、造血重建和免疫重建；不能把产品简化为单一Treg注入。",
+        "evidenceLevel": "method_report",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    ],
+    "intervention": {
+      "text": "TREGZI包含调节性T细胞、常规T细胞和造血干/祖细胞，围绕异体移植的重建与免疫平衡发挥作用。FDA明确Treg的确切作用机制尚未完全理解。",
+      "evidenceLevel": "method_report",
+      "sourceIds": [
+        "label"
+      ]
+    },
+    "rationale": {
+      "text": "异体移植需要供者细胞重建血液系统，但有害的同种异体免疫反应会损伤受者。Treg拟限制过度反应，同时保留必要的免疫功能；HSPC提供造血来源。这个分工解释治疗背景，不能证明每位患者获益都由某一个Treg通路造成。",
+      "evidenceLevel": "hypothesis",
+      "sourceIds": [
+        "label"
+      ]
+    },
+    "graph": {
+      "nodes": [
+        {
+          "id": "d",
+          "kind": "disease_state",
+          "label": "移植后免疫冲突",
+          "detail": "造血重建需求与GvHD风险同时存在。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "i",
+          "kind": "intervention",
+          "label": "TREGZI多细胞组成",
+          "detail": "Treg、Tcon与HSPC承担不同功能。",
+          "evidenceLevel": "method_report",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "p",
+          "kind": "proximal_effect",
+          "label": "拟调节Tcon活化",
+          "detail": "非临床研究支持Treg抑制Tcon活化与增殖；人体确切机制未完全理解。",
+          "evidenceLevel": "preclinical",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "h",
+          "kind": "proximal_effect",
+          "label": "造血与免疫重建",
+          "detail": "HSPC植入产生血细胞；Tcon参与免疫重建。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "o",
+          "kind": "disease_effect",
+          "label": "控制GvHD并维持功能",
+          "detail": "需要临床评价GvHD、免疫恢复、感染与肿瘤控制的净效果。",
+          "evidenceLevel": "hypothesis",
+          "sourceIds": [
+            "label"
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "to": "p",
+          "relation": "Treg拟抑制过度活化",
+          "logic": "hypothesis",
+          "detail": "非临床依据不等于已确认所有人体作用通路。",
+          "evidenceLevel": "hypothesis",
+          "sourceIds": [
+            "label"
+          ],
+          "from": "i"
+        },
+        {
+          "to": "h",
+          "relation": "供给造血与免疫细胞",
+          "logic": "replacement",
+          "detail": "HSPC与Tcon作用不能混为Treg的单独效应。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ],
+          "from": "i"
+        },
+        {
+          "to": "o",
+          "relation": "可能减少免疫损伤",
+          "logic": "hypothesis",
+          "detail": "应保留必要抗感染及抗肿瘤作用，不能只追求免疫抑制。",
+          "evidenceLevel": "hypothesis",
+          "sourceIds": [
+            "label"
+          ],
+          "from": "p"
+        },
+        {
+          "to": "o",
+          "relation": "提供重建基础",
+          "logic": "conditional",
+          "detail": "血细胞恢复不自动等于无感染、无GvHD或无复发。",
+          "evidenceLevel": "hypothesis",
+          "sourceIds": [
+            "label"
+          ],
+          "from": "h"
+        },
+        {
+          "to": "p",
+          "relation": "拟调节的病理过程",
+          "logic": "association",
+          "detail": "同种异体免疫活化是拟改变过程，非已确认单一药物靶点。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ],
+          "from": "d"
+        }
+      ]
+    },
+    "successConditions": [
+      {
+        "text": "需要有效造血植入与免疫重建，同时避免有害免疫反应主导病程。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    ],
+    "whatItDoesNotSolve": [
+      {
+        "text": "不能把对GvHD的改善解释为移植后感染、肿瘤复发或器官损伤风险消失。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    ],
+    "failureModes": [
+      {
+        "text": "免疫调节与保护功能失衡、植入不充分或残留恶性疾病，都可能限制患者净获益。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    ],
+    "evidenceBridge": {
+      "mechanistic": {
+        "text": "标签将非临床Tcon抑制列为依据，并明确Treg机制尚未完全理解。",
+        "evidenceLevel": "preclinical",
+        "sourceIds": [
+          "label"
+        ]
+      },
+      "clinical": {
+        "text": "标签中的临床评价属于整个细胞产品及移植治疗背景，不能拆成Treg单一通路的因果效应。",
+        "evidenceLevel": "clinical_outcome",
+        "sourceIds": [
+          "label"
+        ]
+      },
+      "unproven": {
+        "text": "各细胞组成在个体长期获益中的独立贡献与完整人体作用链尚未被标签确立。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    },
+    "terms": [
+      {
+        "term": "Treg",
+        "expansion": "Regulatory T cell",
+        "explanation": "调节性T细胞，参与限制免疫反应。"
+      },
+      {
+        "term": "Tcon",
+        "expansion": "Conventional T cell",
+        "explanation": "常规T细胞，可参与免疫保护也可介导GvHD。"
+      },
+      {
+        "term": "HSPC",
+        "expansion": "Hematopoietic stem and progenitor cell",
+        "explanation": "造血干/祖细胞，提供血细胞重建来源。"
+      },
+      {
+        "term": "GvHD",
+        "expansion": "Graft-versus-host disease",
+        "explanation": "移植物抗宿主病，供者免疫反应损伤受者组织。"
+      }
+    ]
+  },
+  {
+    "schemaVersion": "1.0",
+    "recordId": "systemic-dtx401",
+    "scope": "therapy",
+    "sourceRecordCommit": "397f1bb8f736d4831975255e3fd88247c5ed6228",
+    "mechanismStatus": "documented",
+    "references": [
+      {
+        "id": "label",
+        "url": "https://www.fda.gov/media/194364/download?attachment",
+        "title": "Package Insert - GENGLYCOS",
+        "kind": "label",
+        "readScope": "label",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "id": "biology",
+        "url": "https://medlineplus.gov/genetics/condition/glycogen-storage-disease-type-i/",
+        "title": "Glycogen storage disease type I: MedlinePlus Genetics",
+        "kind": "official_resource",
+        "readScope": "official_page",
+        "checkedAt": "2026-12-03"
+      }
+    ],
+    "gapNotes": [],
+    "diseaseContext": {
+      "text": "糖原贮积病Ia型（GSDIa）由G6PC1（标签沿用G6PC）功能不足引起，影响葡萄糖-6-磷酸转化为葡萄糖，造成血糖维持困难及代谢积累。此机制不同于SLC37A4相关Ib型。",
+      "evidenceLevel": "established_biology",
+      "sourceIds": [
+        "biology"
+      ]
+    },
+    "targets": [
+      {
+        "name": "G6PC / G6PC1 → G6Pase",
+        "kind": "gene",
+        "role": "functional_deficit",
+        "explanation": "需要恢复的是葡萄糖-6-磷酸酶功能；不是以基因或肝细胞为杀伤对象。",
+        "evidenceLevel": "established_biology",
+        "sourceIds": [
+          "label",
+          "biology"
+        ]
+      },
+      {
+        "name": "Hepatic glucose production",
+        "kind": "tissue_function",
+        "role": "replacement_function",
+        "explanation": "在肝细胞中补充功能，以改善自身释放葡萄糖的能力。",
+        "evidenceLevel": "established_biology",
+        "sourceIds": [
+          "label",
+          "biology"
+        ]
+      }
+    ],
+    "intervention": {
+      "text": "GENGLYCOS向肝细胞提供功能性G6PC，使其产生有功能的G6Pase。AAV8是递送载体，不是疾病靶点。",
+      "evidenceLevel": "method_report",
+      "sourceIds": [
+        "label"
+      ]
+    },
+    "rationale": {
+      "text": "如果肝细胞能更有效地完成葡萄糖释放的末端反应，对外源缓释碳水补给的依赖可能下降。这是功能补充与GSDIa相匹配的理由；肝内功能恢复并不自动解决肾脏受累或既有器官损伤。",
+      "evidenceLevel": "hypothesis",
+      "sourceIds": [
+        "label",
+        "biology"
+      ]
+    },
+    "graph": {
+      "nodes": [
+        {
+          "id": "d",
+          "kind": "disease_state",
+          "label": "GSDIa代谢缺陷",
+          "detail": "葡萄糖释放受限，并有糖原/脂肪积累；不能泛化到全部糖原病。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "biology"
+          ]
+        },
+        {
+          "id": "t",
+          "kind": "target",
+          "label": "G6PC / G6Pase功能",
+          "detail": "缺失的代谢功能是作用对象。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label",
+            "biology"
+          ]
+        },
+        {
+          "id": "i",
+          "kind": "intervention",
+          "label": "肝细胞功能补充",
+          "detail": "GENGLYCOS提供G6PC功能；载体与功能目标分开。",
+          "evidenceLevel": "method_report",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "p",
+          "kind": "proximal_effect",
+          "label": "具功能的G6Pase",
+          "detail": "标签说明肝细胞中产生功能性酶；酶存在与长期获益仍是不同层次。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label"
+          ]
+        },
+        {
+          "id": "o",
+          "kind": "disease_effect",
+          "label": "减少每日玉米淀粉需求",
+          "detail": "FDA范围是≥8岁GSDIa患者，作为营养管理辅助手段减少每日摄入需求。",
+          "evidenceLevel": "clinical_outcome",
+          "sourceIds": [
+            "label"
+          ]
+        }
+      ],
+      "edges": [
+        {
+          "to": "d",
+          "relation": "缺失导致代谢障碍",
+          "logic": "causal",
+          "detail": "GSDIa的特定缺陷，不替代Ib型的转运蛋白机制。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "biology"
+          ],
+          "from": "t"
+        },
+        {
+          "to": "p",
+          "relation": "补充酶功能",
+          "logic": "replacement",
+          "detail": "没有把载体存在当成成功恢复功能的同义词。",
+          "evidenceLevel": "method_report",
+          "sourceIds": [
+            "label"
+          ],
+          "from": "i"
+        },
+        {
+          "to": "o",
+          "relation": "可能减少外源补给依赖",
+          "logic": "conditional",
+          "detail": "需足够功能及持续性；标签仍要求营养管理。",
+          "evidenceLevel": "hypothesis",
+          "sourceIds": [
+            "label"
+          ],
+          "from": "p"
+        },
+        {
+          "to": "p",
+          "relation": "恢复对应缺失功能",
+          "logic": "replacement",
+          "detail": "功能补充不等于纠正体内所有细胞的原始变异。",
+          "evidenceLevel": "established_biology",
+          "sourceIds": [
+            "label",
+            "biology"
+          ],
+          "from": "t"
+        }
+      ]
+    },
+    "successConditions": [
+      {
+        "text": "功能补充须达到足够程度并维持，才能稳定支持代谢需求；近端表达不保证长期获益。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "label"
+        ]
+      }
+    ],
+    "whatItDoesNotSolve": [
+      {
+        "text": "不等于停止营养管理或治疗Ib型；肝靶向补充不能据此宣称已纠正肾脏病变及既有肝脏损伤。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "label",
+          "biology"
+        ]
+      }
+    ],
+    "failureModes": [
+      {
+        "text": "功能不足或随时间下降、残余器官病变以及治疗风险都可能使代谢改善不足以代表长期净获益。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "label",
+          "biology"
+        ]
+      }
+    ],
+    "evidenceBridge": {
+      "mechanistic": {
+        "text": "标签说明G6PC补充与功能性G6Pase生成；官方疾病资料说明其对应GSDIa代谢缺陷。",
+        "evidenceLevel": "established_biology",
+        "sourceIds": [
+          "label",
+          "biology"
+        ]
+      },
+      "clinical": {
+        "text": "美国加速批准以每日玉米淀粉摄入减少为依据，并限定作为营养管理辅助手段；维持批准可能取决于临床获益确认。",
+        "evidenceLevel": "clinical_outcome",
+        "sourceIds": [
+          "label"
+        ]
+      },
+      "unproven": {
+        "text": "摄入减少不能单独确证终生低血糖控制、肝肾并发症减少或长期生存获益。",
+        "evidenceLevel": "hypothesis",
+        "sourceIds": [
+          "label",
+          "biology"
+        ]
+      }
+    },
+    "terms": [
+      {
+        "term": "GSDIa",
+        "expansion": "Glycogen storage disease type Ia",
+        "explanation": "糖原贮积病Ia型，区别于转运蛋白缺陷的Ib型。"
+      },
+      {
+        "term": "G6PC / G6PC1",
+        "expansion": "Glucose-6-phosphatase catalytic subunit 1",
+        "explanation": "编码关键酶催化功能的基因；G6PC为标签用名。"
+      },
+      {
+        "term": "G6Pase",
+        "expansion": "Glucose-6-phosphatase",
+        "explanation": "葡萄糖-6-磷酸酶，参与从葡萄糖-6-磷酸释放葡萄糖。"
+      },
+      {
+        "term": "AAV8",
+        "expansion": "Adeno-associated virus serotype 8",
+        "explanation": "本记录中的递送载体，不能误列为治疗靶点。"
+      }
+    ]
+  }
+]

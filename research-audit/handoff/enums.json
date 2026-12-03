@@ -1,0 +1,99 @@
+{
+  "schemaVersion": "1.0",
+  "scope": [
+    "therapy",
+    "biomedical_modality",
+    "disease",
+    "biological_mechanism",
+    "research_tool",
+    "research_study",
+    "diagnostic_monitoring"
+  ],
+  "mechanismStatus": [
+    "documented",
+    "partially_understood",
+    "hypothesized",
+    "undisclosed",
+    "not_applicable"
+  ],
+  "evidenceLevel": [
+    "established_biology",
+    "preclinical",
+    "human_mechanistic",
+    "clinical_outcome",
+    "method_report",
+    "hypothesis",
+    "unknown",
+    "not_applicable"
+  ],
+  "targetKind": [
+    "gene",
+    "protein",
+    "antigen",
+    "peptide_HLA",
+    "cell_population",
+    "tissue_function",
+    "pathway",
+    "microbiome",
+    "research_object",
+    "unknown",
+    "physiological_measurement",
+    "neural_circuit"
+  ],
+  "targetRole": [
+    "disease_driver",
+    "disease_marker",
+    "cell_address",
+    "functional_deficit",
+    "effector_population",
+    "replacement_function",
+    "delivery_receptor",
+    "research_object",
+    "not_established",
+    "measurement_object",
+    "decision_marker",
+    "regulatory_modifier",
+    "therapeutic_dependency",
+    "physiological_regulator",
+    "recruited_effector"
+  ],
+  "nodeKind": [
+    "disease_state",
+    "target",
+    "intervention",
+    "proximal_effect",
+    "disease_effect",
+    "biological_question",
+    "data",
+    "model_operation",
+    "output",
+    "validation_gap",
+    "measurement",
+    "decision_support"
+  ],
+  "edgeLogic": [
+    "causal",
+    "recognition",
+    "replacement",
+    "association",
+    "conditional",
+    "hypothesis"
+  ],
+  "sourceKind": [
+    "label",
+    "regulator",
+    "paper",
+    "registry",
+    "official_resource",
+    "review"
+  ],
+  "readScope": [
+    "full_text",
+    "label",
+    "abstract",
+    "registry",
+    "official_page",
+    "metadata_only",
+    "unavailable"
+  ]
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "file": "cgt.json",
+    "gitSource": "397f1bb:cgt-atlas/therapies.json",
+    "sha256": "c9bcba18e6e410b35e55c9bb04e781c9b6230ec0d5ae4d082eb9aed7b9b69b86",
+    "sourceCommit": "397f1bb8f736d4831975255e3fd88247c5ed6228"
+  },
+  {
+    "file": "aibio.json",
+    "gitSource": "397f1bb:ai-bio-atlas/data.json",
+    "sha256": "0e38f33e21f78c975d3d4b6e1ec324342e19b431663069cdc2ee0cf3c51b5721",
+    "sourceCommit": "397f1bb8f736d4831975255e3fd88247c5ed6228"
+  },
+  {
+    "file": "biomed-nodes.json",
+    "gitSource": "a7a9490:src/data/nodes.json",
+    "sha256": "dbdb5127a6b7a674b8cd7ef3b0f52830529b0399f5c7411bd5b33285a653e751",
+    "sourceCommit": "a7a9490cc394de35a8903f813857623767a8bac2"
+  },
+  {
+    "file": "biomed-depth.json",
+    "gitSource": "a7a9490:src/data/depth.json",
+    "sha256": "3440a25204b003f99ebe32086a164d734a1938cf3803b24d1501375d4a890a7f",
+    "sourceCommit": "a7a9490cc394de35a8903f813857623767a8bac2"
+  }
+]
