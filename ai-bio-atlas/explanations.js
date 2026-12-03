@@ -34,7 +34,10 @@ window.ATLAS_EXPLANATIONS = {
     "link-prediction": "检验独立药物、靶点或关系对，核对已有关系是否泄漏到测试集。预测关系需要独立实测支持，不能直接当作已建立的作用机制。",
     "resource": "核对资料来源、版本、覆盖范围、标注或测量条件，以及与训练和测试数据的重叠；资源收录或基准得分本身不等于新的实验或临床验证。",
     "generation-benchmark": "分别检查有效性、新颖性、分布覆盖与任务评分；生成基准得分不等于可合成性或实测生物活性。",
-    "challenge": "核对赛事统一输入、允许的外部数据、评测单位及简单基线。排行榜结果限于所报告任务和划分，不等同于普遍外推或生物学因果结论。"
+    "challenge": "核对赛事统一输入、允许的外部数据、评测单位及简单基线。排行榜结果限于所报告任务和划分，不等同于普遍外推或生物学因果结论。",
+    "software-deployment": "分别检查处理吞吐、计算与数据传输条件，以及已有分析模型对目标图像的准确性。部署扩展性不等于分割准确性提高；论文当时的成本不是当前报价。",
+    "review-evidence": "这是综述：请沿引用回到原始研究，核对各案例的任务、数据和证据层次。不同论文的结果不能被当作这篇综述新做的统一对照实验。",
+    "retrospective-and-experimental": "分别阅读既有数据的回顾性比较与新实验案例，核对独立评价与更正版结果。特定蛋白和任务的有效性不能外推为任意蛋白的通用效果。"
   },
   "profiles": {
     "protein-alphafold-2": {
@@ -418,6 +421,48 @@ window.ATLAS_EXPLANATIONS = {
       "sources": [
         "https://doi.org/10.1016/j.patter.2023.100817"
       ]
+    },
+    "imaging-deepcell-kiosk": {
+      "kind": "software",
+      "representation": "提供部署和扩展已有图像分析模型的软件流程；Kubernetes 组织计算任务，不是细胞分割模型的内部表征。",
+      "validation": "software-deployment",
+      "sources": [
+        "https://doi.org/10.1038/s41592-020-01023-0",
+        "https://www.nature.com/articles/s41592-021-01059-w"
+      ]
+    },
+    "protein-ml-directed-evolution-review2019": {
+      "kind": "review",
+      "representation": "按概念、文献和案例组织机器学习与蛋白功能预测思路；综述本身不对应一个新的统一模型架构。",
+      "validation": "review-evidence",
+      "sources": [
+        "https://doi.org/10.1038/s41592-019-0496-6"
+      ]
+    },
+    "protein-ml-assisted-evolution2019": {
+      "kind": "research",
+      "representation": "比较基于已有实测标签的监督学习预测，并结合具体实验案例；不同数据评估与实验证据需分别解释。",
+      "validation": "retrospective-and-experimental",
+      "sources": [
+        "https://doi.org/10.1073/pnas.1901979116",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6955331/"
+      ]
+    }
+  },
+  "brainstormByRecordKind": {
+    "review": {
+      "question": "这篇综述中的哪些判断仍需要回到原始研究核对，哪些结论可能已受后续证据改变？",
+      "comparator": "按实际任务、数据来源和发表时间并列原始研究；分别标出综述判断、原文结果和更正记录。",
+      "metric": "记录可追溯的证据覆盖与可比性，不把跨论文的不同指标汇总成性能排名。",
+      "failure": "若原始证据只支持特定任务或数据，则不能维持更宽的概括；缺少可比原文时，应把结论保留为待证问题。",
+      "gap": "综述的文献范围、引用原文版本、后续更正，以及后来研究是否改变适用边界。"
+    },
+    "software": {
+      "question": "部署软件能否在目标数据条件下改善处理效率，同时保持已有分析模型的结果一致性？",
+      "comparator": "在相同分析模型和任务下比较部署方式，单独检查数据传输、资源条件与模型输出；不把吞吐增益解释成准确率提高。",
+      "metric": "分别记录处理效率、资源消耗、结果一致性及模型适用性；历史费用与当前运行条件分开。",
+      "failure": "若效率收益依赖特定集群条件，或输出一致性不能保持，则不能支持普遍的部署收益。",
+      "gap": "目标图像与既有模型的适配性、数据移动开销、软件版本和任务条件。"
     }
   }
 };

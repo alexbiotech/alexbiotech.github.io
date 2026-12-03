@@ -15817,5 +15817,185 @@
     "verifiedAt": "2026-12-02",
     "citationSource": "Europe PMC",
     "citationSnapshotDate": "2026-12-02"
+  },
+  {
+    "id": "imaging-deepcell-kiosk",
+    "title": "DeepCell Kiosk: scaling deep learning-enabled cellular image analysis with Kubernetes.",
+    "shortTitle": "DeepCell Kiosk",
+    "year": 2021,
+    "category": "imaging",
+    "institutions": [
+      "Caltech",
+      "Stanford University",
+      "Cloud Posse"
+    ],
+    "countries": [
+      "US"
+    ],
+    "venue": "Nature Methods",
+    "doi": "10.1038/s41592-020-01023-0",
+    "url": "https://doi.org/10.1038/s41592-020-01023-0",
+    "sourceUrl": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-020-01023-0&format=json&resultType=core&pageSize=5",
+    "evidence": "journal",
+    "summary": "把已有细胞图像分析模型部署到可弹性扩展的云端集群，研究重点是大规模处理的速度与成本。论文展示了细胞核识别，以及分割与追踪模型的组合。",
+    "input": "显微图像或活细胞影像序列，以及已有图像分析模型",
+    "output": "分割标签图；组合追踪流程还可输出追踪推断的细胞轨迹与谱系关系",
+    "pros": [
+      "按分析需求分配计算资源，适合图像量增长时扩展处理",
+      "可组合分割与追踪模型，连接静态图像分析和时间序列分析"
+    ],
+    "cons": [
+      "吞吐受数据传输与集群条件限制，文中成本不能当作今日报价",
+      "评估提醒：部署提速不等于模型准确性提高，仍需检查模型对目标图像是否适用"
+    ],
+    "methods": [
+      "Kubernetes",
+      "Cloud computing",
+      "Deep-learning inference"
+    ],
+    "tasks": [
+      "大规模细胞图像分析",
+      "模型部署与扩展"
+    ],
+    "citations": null,
+    "featured": false,
+    "verification": "primary",
+    "verifiedAt": "2026-12-03",
+    "publicationDate": "2021-01-04",
+    "recordKind": "software",
+    "corrections": [
+      {
+        "title": "Publisher Correction: DeepCell Kiosk",
+        "doi": "10.1038/s41592-021-01059-w",
+        "url": "https://www.nature.com/articles/s41592-021-01059-w",
+        "publishedDate": "2021-01-13",
+        "note": "更正图 1a 的图层顺序与图 1b 的带宽单位；本站未采用旧图或旧数值。"
+      }
+    ],
+    "affiliationProvenance": {
+      "basis": "发表时作者单位；现有 canonical Caltech 对应原文 California Institute of Technology",
+      "originalAffiliations": [
+        "Cloud Posse, LLC, Pasadena, CA, USA.",
+        "Department of Cancer Biology, Stanford University, Stanford, CA, USA.",
+        "Department of Chemical and Systems Biology, Stanford University, Stanford, CA, USA.",
+        "Department of Computing and Mathematical Sciences, California Institute of Technology, Pasadena, CA, USA.",
+        "Division of Biology and Bioengineering, California Institute of Technology, Pasadena, CA, USA."
+      ],
+      "sourceUrl": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-020-01023-0&format=json&resultType=core&pageSize=5"
+    }
+  },
+  {
+    "id": "protein-ml-directed-evolution-review2019",
+    "title": "Machine-learning-guided directed evolution for protein engineering.",
+    "shortTitle": "ML 引导定向进化综述（2019）",
+    "year": 2019,
+    "category": "protein",
+    "institutions": [
+      "Caltech"
+    ],
+    "countries": [
+      "US"
+    ],
+    "venue": "Nature Methods",
+    "doi": "10.1038/s41592-019-0496-6",
+    "url": "https://doi.org/10.1038/s41592-019-0496-6",
+    "sourceUrl": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-019-0496-6&format=json&resultType=core&pageSize=5",
+    "evidence": "journal",
+    "summary": "这篇综述梳理机器学习如何描述蛋白质特征与功能的关系，并讨论相关研究及两个案例。它提供概念和文献框架，不是一个新模型的独立实验验证。",
+    "input": "文献中的蛋白变体特征、已测功能及相关建模问题",
+    "output": "对序列—功能预测思路、应用案例与研究机会的综述",
+    "pros": [
+      "把蛋白工程问题与监督学习概念连接，便于跨学科阅读",
+      "结合案例讨论预测与实测功能的关系，便于比较论文证据"
+    ],
+    "cons": [
+      "属于综述，不能把所引案例视为本篇新做的统一对照实验",
+      "评估提醒：覆盖截至2019年的研究，不能代表后来蛋白基础模型的能力与局限"
+    ],
+    "methods": [
+      "Supervised learning",
+      "Sequence–function modeling",
+      "Literature review"
+    ],
+    "tasks": [
+      "蛋白机器学习概念梳理",
+      "技术路线比较"
+    ],
+    "citations": null,
+    "featured": false,
+    "verification": "primary",
+    "verifiedAt": "2026-12-03",
+    "publicationDate": "2019-07-15",
+    "recordKind": "review",
+    "corrections": [],
+    "affiliationProvenance": {
+      "basis": "发表时作者单位；现有 canonical Caltech 对应原文 California Institute of Technology",
+      "originalAffiliations": [
+        "Division of Chemistry and Chemical Engineering, California Institute of Technology, Pasadena, CA, USA."
+      ],
+      "sourceUrl": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-019-0496-6&format=json&resultType=core&pageSize=5"
+    }
+  },
+  {
+    "id": "protein-ml-assisted-evolution2019",
+    "title": "Machine learning-assisted directed protein evolution with combinatorial libraries.",
+    "shortTitle": "ML 辅助蛋白进化（2019）",
+    "year": 2019,
+    "category": "protein",
+    "institutions": [
+      "Caltech"
+    ],
+    "countries": [
+      "US"
+    ],
+    "venue": "PNAS",
+    "doi": "10.1073/pnas.1901979116",
+    "url": "https://doi.org/10.1073/pnas.1901979116",
+    "sourceUrl": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1073%2Fpnas.1901979116&format=json&resultType=core&pageSize=5",
+    "evidence": "journal",
+    "summary": "研究机器学习能否从已有实测蛋白变体中学习功能差异，帮助识别值得进一步验证的候选。证据包括既有结合功能数据的回顾性比较，以及酶催化选择性的实验案例。",
+    "input": "已有蛋白变体的特征与对应实测功能",
+    "output": "功能预测及候选比较，并与实测结果对照",
+    "pros": [
+      "同时提供既有数据评估与实验案例，能区分两类证据",
+      "关注多个变化共同影响功能的情形，补充逐个变化的比较视角"
+    ],
+    "cons": [
+      "评估提醒：结论受特定蛋白、数据与任务范围限制，不能推定适用于任意蛋白",
+      "图4、表2和补充表S4有后续更正；结果比较应采用更正版"
+    ],
+    "methods": [
+      "Supervised learning",
+      "Sequence–function modeling"
+    ],
+    "tasks": [
+      "蛋白功能预测",
+      "预测与实验结果比较"
+    ],
+    "citations": null,
+    "featured": false,
+    "verification": "primary",
+    "verifiedAt": "2026-12-03",
+    "publicationDate": "2019-04-12",
+    "recordKind": "research",
+    "corrections": [
+      {
+        "title": "Correction for Wu et al. (PNAS)",
+        "doi": "10.1073/pnas.1921770117",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6955331/",
+        "publishedDate": "2019-12-30",
+        "issueYear": 2020,
+        "note": "更正图 4、表 2 和补充表 S4；本站不复刻旧版表格或具体变体数值。"
+      }
+    ],
+    "affiliationProvenance": {
+      "basis": "发表时作者单位；现有 canonical Caltech 对应原文 California Institute of Technology",
+      "originalAffiliations": [
+        "Division of Biology and Bioengineering, California Institute of Technology, Pasadena, CA 91125.",
+        "Division of Chemistry and Chemical Engineering, California Institute of Technology, Pasadena, CA 91125.",
+        "Division of Chemistry and Chemical Engineering, California Institute of Technology, Pasadena, CA 91125;"
+      ],
+      "sourceUrl": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1073%2Fpnas.1901979116&format=json&resultType=core&pageSize=5"
+    }
   }
 ]

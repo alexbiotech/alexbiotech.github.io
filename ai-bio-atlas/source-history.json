@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "scope": "来源定位修订；不代表新增全文复核",
+  "scope": "来源定位与新增资料记录；各条保留原始出处及修订范围，不代表全部文献已全文复核",
   "records": [
     {
       "id": "gen-alphagenome",
@@ -2919,6 +2919,63 @@
       "sourceSnapshotHashes": [
         "74bf551f93749a9a6344fad795c4a09c66108d194ac8d7f697f9d6a6f8f8e2ac"
       ]
+    },
+    {
+      "id": "imaging-deepcell-kiosk",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-020-01023-0&format=json&resultType=core&pageSize=5",
+      "reason": "基于原始论文或综述补录；机构按发表时作者单位，Caltech 为 canonical 名称。相关更正附在原记录，不另计研究数。",
+      "recordKind": "software",
+      "sourceURLs": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8759612/",
+        "https://www.nature.com/articles/s41592-021-01059-w",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-020-01023-0&format=json&resultType=core&pageSize=5"
+      ],
+      "correctionURLs": [
+        "https://www.nature.com/articles/s41592-021-01059-w"
+      ],
+      "sourceSnapshotHashes": [
+        "c5ae81f1c04fd497ff7a0dfd1ee3fa63b2651b6bf15e8957a08318ca307d84ce",
+        "47a1f290fb7459a74fd9aec9be488f2f9033b7c6e6bbad50ddf033d0e02631ee"
+      ],
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "protein-ml-directed-evolution-review2019",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-019-0496-6&format=json&resultType=core&pageSize=5",
+      "reason": "基于原始论文或综述补录；机构按发表时作者单位，Caltech 为 canonical 名称。相关更正附在原记录，不另计研究数。",
+      "recordKind": "review",
+      "sourceURLs": [
+        "https://www.nature.com/articles/s41592-019-0496-6",
+        "https://authors.library.caltech.edu/records/q4kvd-j2b75",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-019-0496-6&format=json&resultType=core&pageSize=5"
+      ],
+      "correctionURLs": [],
+      "sourceSnapshotHashes": [
+        "242b766f22de5894237c3e92c4f353ce9c0152acc48b2ae48568190228a6d79c"
+      ],
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "protein-ml-assisted-evolution2019",
+      "changeType": "new_record",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1073%2Fpnas.1901979116&format=json&resultType=core&pageSize=5",
+      "reason": "基于原始论文或综述补录；机构按发表时作者单位，Caltech 为 canonical 名称。相关更正附在原记录，不另计研究数。",
+      "recordKind": "research",
+      "sourceURLs": [
+        "https://pubmed.ncbi.nlm.nih.gov/30979809/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6955331/",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1073%2Fpnas.1901979116&format=json&resultType=core&pageSize=5"
+      ],
+      "correctionURLs": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6955331/"
+      ],
+      "sourceSnapshotHashes": [
+        "ac88e46058a5d9e646c8446460b2d7dae2ff9b77646e0244e903b3ce1e900553",
+        "b82cb6a62ba91a6b30ee624c703f039d905a4b708ad409ca69ea18e629ba9217"
+      ],
+      "addedAt": "2026-12-03"
     }
   ]
 }
