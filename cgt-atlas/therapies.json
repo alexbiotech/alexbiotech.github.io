@@ -579,6 +579,8 @@
       "Krystal Biotech, Inc."
     ],
     "countries": [
+      "EU",
+      "JP",
       "US"
     ],
     "target": "COL7A1 / VII 型胶原",
@@ -619,6 +621,16 @@
         "date": "2025-04-23",
         "indication": "出生起 COL7A1 突变相关营养不良型 EB 创面",
         "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vyjuvek"
+      },
+      {
+        "region": "JP",
+        "agency": "MHLW / PMDA",
+        "status": "approved",
+        "date": "2025-07-24",
+        "dateLabel": "日本首次许可日期（当前标签范围另列）",
+        "dateNote": "日期为日本首次许可；适应证取本次读取的日本标签，可能包含后续扩展，不表示所有范围在首次日同时获批。 NIHS汇总表列2025-10-21，与PMDA主管清单2025-07-24不符；未将10月日期强行解释成其他事件。",
+        "indication": "日本标签：确诊营养不良型大疱性表皮松解症；不外推为所有大疱性表皮松解症亚型。",
+        "url": "https://www.pmda.go.jp/PmdaSearch/saiseiDetail/GeneralList/4900700X1026"
       }
     ],
     "trialIds": [
@@ -652,11 +664,27 @@
         "kind": "regulator",
         "date": "",
         "note": "支持GEM-3设计、局部创面终点和产品特异警示。"
+      },
+      {
+        "title": "PMDA日本产品标签：VYJUVEK",
+        "url": "https://www.pmda.go.jp/PmdaSearch/saiseiDetail/ResultDataSetPDF/252544_4900700X1026_1_01_02",
+        "kind": "regulator",
+        "date": "",
+        "note": "本次读取的日本标签支持适应证限制；首次批准日由主管批准清单另核。"
+      },
+      {
+        "title": "PMDA历年再生医疗等产品批准清单",
+        "url": "https://www.pmda.go.jp/files/000283257.pdf",
+        "kind": "regulator",
+        "date": "",
+        "note": "区分初始批准和适应证变更；本条仅采用对应产品、对应事件的日期。"
       }
     ],
     "featured": true,
     "verification": "primary-source",
-    "updatedAt": "2026-12-02"
+    "updatedAt": "2026-12-03",
+    "sourceCheckedAt": "2026-12-03",
+    "evidenceAsOf": "2026-12-02"
   },
   {
     "id": "neuro-approved-zevaskyn",
@@ -1649,11 +1677,14 @@
     "modality": "msc",
     "stage": "historical",
     "phase": "",
-    "stageNote": "EMA目录显示Withdrawn：2018-03-23首次批准，2024-12-13欧盟上市许可撤回。不可标为当前欧盟已批准。",
+    "stageNote": "EMA目录显示Withdrawn：2018-03-23首次批准，2024-12-13欧盟上市许可撤回。不可标为当前欧盟已批准。 日本2021年曾获许可，官方产品页现列停销通知；欧洲许可撤回、日本停供与日本法律许可状态分别理解。",
     "sponsor": [
       "Takeda Pharma A/S"
     ],
-    "countries": [],
+    "countries": [
+      "EU",
+      "JP"
+    ],
     "target": "肛周瘘相关局部炎症",
     "summary": "原欧盟标签用于成人、肠腔克罗恩病无活动或轻度活动、且至少一种常规或生物治疗反应不足的复杂肛周瘘；欧盟许可已撤回。 脂肪来源异体MSC拟通过局部免疫调节影响瘘管相关炎症；机制假说不等于已确认的临床获益。",
     "input": "原标签规定的克罗恩病复杂肛周瘘人群与异体脂肪MSC。",
@@ -1684,6 +1715,16 @@
         "date": "2024-12-13",
         "indication": "原欧盟标签用于成人、肠腔克罗恩病无活动或轻度活动、且至少一种常规或生物治疗反应不足的复杂肛周瘘；欧盟许可已撤回。",
         "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/alofisel"
+      },
+      {
+        "region": "JP",
+        "agency": "MHLW / PMDA",
+        "status": "historical",
+        "date": "2021-09-27",
+        "dateLabel": "日本首次许可日期（当前标签范围另列）",
+        "dateNote": "本日为日本初始许可历史事件；现行许可法律状态与停销完成日须另核，不由欧洲撤回自动推定。",
+        "indication": "日本历史许可：非活动期或轻度活动期克罗恩病相关复杂肛周瘘，至少一种既有药物治疗效果不足。官方产品页已列日本停销通知；不能据标签仍在线推定可供应，也不能把停销直接当作许可撤销。",
+        "url": "https://www.pmda.go.jp/PmdaSearch/saiseiDetail/GeneralList/4900408X1028"
       }
     ],
     "trialIds": [],
@@ -1701,6 +1742,27 @@
         "kind": "regulator",
         "date": "",
         "note": "支持确认性试验阴性、无新安全信号及撤回的获益风险背景；不作为首次许可日期。"
+      },
+      {
+        "title": "PMDA日本产品标签：Alofisel",
+        "url": "https://www.pmda.go.jp/PmdaSearch/saiseiDetail/ResultDataSetPDF/400256_4900408X1028_1_01_03",
+        "kind": "regulator",
+        "date": "",
+        "note": "本次读取的日本标签支持适应证限制；首次批准日由主管批准清单另核。"
+      },
+      {
+        "title": "PMDA历年再生医疗等产品批准清单",
+        "url": "https://www.pmda.go.jp/files/000283257.pdf",
+        "kind": "regulator",
+        "date": "",
+        "note": "区分初始批准和适应证变更；本条仅采用对应产品、对应事件的日期。"
+      },
+      {
+        "title": "Takeda日本官方产品页：停销通知入口",
+        "url": "https://www.takedamed.com/medicine/detail?medicine_id=566",
+        "kind": "sponsor",
+        "date": "",
+        "note": "公开页面列出日本停销通知；全文当前需登录，未据搜索摘要指定完成停销日或法律撤销日。"
       }
     ],
     "featured": true,
@@ -3790,6 +3852,8 @@
       "Sarapeta Therapeutics, Inc."
     ],
     "countries": [
+      "EU",
+      "JP",
       "US"
     ],
     "target": "微型肌营养不良蛋白",
@@ -3831,6 +3895,16 @@
         "dateNote": "本事件与其他地区批准分开记录，不能由该日期推定全球状态。",
         "indication": "EMA于2025-07-24提出拒绝DMD上市许可意见，当前目录为Refused；不构成欧盟批准。",
         "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/elevidys"
+      },
+      {
+        "region": "JP",
+        "agency": "MHLW / PMDA",
+        "status": "conditional",
+        "date": "2025-05-13",
+        "dateLabel": "日本首次许可日期（当前标签范围另列）",
+        "dateNote": "日期为日本首次许可；适应证取本次读取的日本标签，可能包含后续扩展，不表示所有范围在首次日同时获批。",
+        "indication": "日本附条件、限期许可：确诊DMD、可行走、3岁至不足8岁，且抗AAVrh74抗体阴性。日本人群门槛不能用美国年龄或步行条件替换。",
+        "url": "https://www.pmda.go.jp/PmdaSearch/saiseiDetail/GeneralList/4900411X1020"
       }
     ],
     "trialIds": [],
@@ -3855,6 +3929,20 @@
         "kind": "regulator",
         "date": "",
         "note": "直接核对产品现行适应证与所列地域事件；首次许可日期和后续扩展不混用。"
+      },
+      {
+        "title": "PMDA日本产品标签：ELEVIDYS",
+        "url": "https://www.pmda.go.jp/PmdaSearch/saiseiDetail/ResultDataSetPDF/450045_4900411X1020_A_01_04",
+        "kind": "regulator",
+        "date": "",
+        "note": "本次读取的日本标签支持适应证限制；首次批准日由主管批准清单另核。"
+      },
+      {
+        "title": "PMDA历年再生医疗等产品批准清单",
+        "url": "https://www.pmda.go.jp/files/000283257.pdf",
+        "kind": "regulator",
+        "date": "",
+        "note": "区分初始批准和适应证变更；本条仅采用对应产品、对应事件的日期。"
       }
     ],
     "featured": true,
@@ -3955,7 +4043,9 @@
     "id": "neuro-approved-itvisma",
     "name": "ITVISMA",
     "aliases": [
-      "onasemnogene abeparvovec-brve"
+      "ZOLGENSMA Intrathecal（日本品牌）",
+      "onasemnogene abeparvovec-brve",
+      "ゾルゲンスマ髄注"
     ],
     "area": "neurology",
     "diseases": [
@@ -3972,6 +4062,8 @@
       "Novartis Gene Therapies, Inc."
     ],
     "countries": [
+      "EU",
+      "JP",
       "US"
     ],
     "target": "SMN1 / SMN 蛋白",
@@ -4012,6 +4104,16 @@
         "date": "2026-06-30",
         "indication": "至少2岁，SMN1双等位突变的5q SMA",
         "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/itvisma"
+      },
+      {
+        "region": "JP",
+        "agency": "MHLW / PMDA",
+        "status": "approved",
+        "date": "2026-04-03",
+        "dateLabel": "日本鞘内产品首次批准日期",
+        "dateNote": "PMDA申报资料的外国使用情况附ITVISMA标签，Novartis公告也对应美国2025年11月许可；按同一鞘内产品并入，不与静脉ZOLGENSMA合并。",
+        "indication": "日本鞘内产品：2岁及以上，SMN1双等位缺失或变异的SMA且抗AAV9抗体阴性；成人应结合既往治疗及其他选择单独评估。",
+        "url": "https://www.pmda.go.jp/regenerative_medicines/2026/R20260420001/300242000_30800FZX00004_B100_1.pdf"
       }
     ],
     "trialIds": [],
@@ -4029,11 +4131,34 @@
         "kind": "regulator",
         "date": "",
         "note": "核验欧盟当前状态和区域标签差异；同成分地区品牌合并展示。"
+      },
+      {
+        "title": "PMDA日本鞘内onasemnogene申报资料（含外国使用情况与日本标签）",
+        "url": "https://www.pmda.go.jp/regenerative_medicines/2026/R20260420001/300242000_30800FZX00004_B100_1.pdf",
+        "kind": "regulator",
+        "date": "",
+        "note": "支持日本鞘内产品与ITVISMA的跨地区身份关系及申请标签范围；不是静脉产品。"
+      },
+      {
+        "title": "PMDA历年再生医疗等产品批准清单",
+        "url": "https://www.pmda.go.jp/files/000283257.pdf",
+        "kind": "regulator",
+        "date": "",
+        "note": "列2026-04-03日本鞘内产品批准。"
+      },
+      {
+        "title": "Novartis日本鞘内ZOLGENSMA批准公告",
+        "url": "https://www.novartis.com/jp-ja/news/media-releases/prkk20260403",
+        "kind": "sponsor",
+        "date": "2026-04-03",
+        "note": "对应日本年龄/抗体条件，并说明美国2025年11月许可。"
       }
     ],
     "featured": true,
     "verification": "primary-source",
-    "updatedAt": "2026-12-02"
+    "updatedAt": "2026-12-03",
+    "sourceCheckedAt": "2026-12-03",
+    "evidenceAsOf": "2026-12-02"
   },
   {
     "id": "neuro-approved-kebilidi-upstaza",
@@ -4701,6 +4826,8 @@
       "Novartis Gene Therapies, Inc."
     ],
     "countries": [
+      "EU",
+      "JP",
       "US"
     ],
     "target": "SMN1 / SMN 蛋白",
@@ -4743,6 +4870,16 @@
         "dateNote": "适应证为当前EPAR范围，可能包含首次许可后的扩展；该日期不表示每项适应证同日获批。",
         "indication": "5q型SMA且SMN1双等位突变：临床诊断为1型，或SMN2拷贝数不超过3；不能套用美国单一年龄范围。",
         "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zolgensma"
+      },
+      {
+        "region": "JP",
+        "agency": "MHLW / PMDA",
+        "status": "approved",
+        "date": "2020-03-19",
+        "dateLabel": "日本首次许可日期（当前标签范围另列）",
+        "dateNote": "日期为日本首次许可；适应证取本次读取的日本标签，可能包含后续扩展，不表示所有范围在首次日同时获批。",
+        "indication": "日本静脉产品：2岁以下，SMN1双等位缺失或变异的SMA，且抗AAV9抗体阴性；晚期疾病的获益和风险需单独判断。不能与2岁以上鞘内产品合并。",
+        "url": "https://www.pmda.go.jp/PmdaSearch/saiseiDetail/GeneralList/4900404X1020"
       }
     ],
     "trialIds": [],
@@ -4767,6 +4904,20 @@
         "kind": "regulator",
         "date": "",
         "note": "直接核对产品现行适应证与所列地域事件；首次许可日期和后续扩展不混用。"
+      },
+      {
+        "title": "PMDA日本产品标签：ZOLGENSMA",
+        "url": "https://www.pmda.go.jp/PmdaSearch/saiseiDetail/ResultDataSetPDF/300242_4900404X1020_A_01_11",
+        "kind": "regulator",
+        "date": "",
+        "note": "本次读取的日本标签支持适应证限制；首次批准日由主管批准清单另核。"
+      },
+      {
+        "title": "PMDA历年再生医疗等产品批准清单",
+        "url": "https://www.pmda.go.jp/files/000283257.pdf",
+        "kind": "regulator",
+        "date": "",
+        "note": "区分初始批准和适应证变更；本条仅采用对应产品、对应事件的日期。"
       }
     ],
     "featured": true,
@@ -4796,6 +4947,8 @@
       "Ferring Pharmaceuticals"
     ],
     "countries": [
+      "EU",
+      "JP",
       "US"
     ],
     "target": "局部干扰素相关抗肿瘤反应",
@@ -4838,6 +4991,16 @@
         "dateNote": "适应证为当前EPAR范围，可能包含首次许可后的扩展；该日期不表示每项适应证同日获批。",
         "indication": "作为单药用于成人BCG无应答非肌层浸润性膀胱癌，伴原位癌，可伴或不伴乳头状肿瘤。",
         "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/adstiladrin"
+      },
+      {
+        "region": "JP",
+        "agency": "MHLW / PMDA",
+        "status": "approved",
+        "date": "2026-05-08",
+        "dateLabel": "日本首次许可日期（当前标签范围另列）",
+        "dateNote": "日期为日本首次许可；适应证取本次读取的日本标签，可能包含后续扩展，不表示所有范围在首次日同时获批。",
+        "indication": "日本标签：BCG膀胱内治疗后持续或复发、伴原位癌的高危非肌层浸润性膀胱癌，并且不适合重新开展BCG膀胱内治疗。不能因局部治疗而错失膀胱切除机会。",
+        "url": "https://www.pmda.go.jp/PmdaSearch/saiseiDetail/GeneralList/4900702X1025"
       }
     ],
     "trialIds": [],
@@ -4862,6 +5025,20 @@
         "kind": "regulator",
         "date": "",
         "note": "直接核对产品现行适应证与所列地域事件；首次许可日期和后续扩展不混用。"
+      },
+      {
+        "title": "PMDA日本产品标签：Adstiladrin（nadofaragene）",
+        "url": "https://www.pmda.go.jp/PmdaSearch/saiseiDetail/ResultDataSetPDF/670666_4900702X1025_A_01_01",
+        "kind": "regulator",
+        "date": "",
+        "note": "本次读取的日本标签支持适应证限制；首次批准日由主管批准清单另核。"
+      },
+      {
+        "title": "PMDA历年再生医疗等产品批准清单",
+        "url": "https://www.pmda.go.jp/files/000283257.pdf",
+        "kind": "regulator",
+        "date": "",
+        "note": "区分初始批准和适应证变更；本条仅采用对应产品、对应事件的日期。"
       }
     ],
     "featured": true,
@@ -4995,9 +5172,11 @@
       "Janssen Biotech"
     ],
     "countries": [
-      "US",
+      "BR",
       "CN",
-      "BR"
+      "EU",
+      "JP",
+      "US"
     ],
     "target": "BCMA",
     "summary": "BCMA CAR-T已进入特定较早线次的复发骨髓瘤治疗；美国、欧盟与中国适用线次并不相同。当前评估还应关注延迟性神经毒性及标签新增的免疫效应细胞相关小肠结肠炎。",
@@ -5055,6 +5234,16 @@
         "date": "2022-03-30",
         "indication": "批准信覆盖成人复发或难治性多发性骨髓瘤，既往接受蛋白酶体抑制剂、免疫调节药和抗CD38抗体；有上市后证据承诺。本卡未核验所有后续适应证扩展",
         "url": "https://www.gov.br/anvisa/pt-br/assuntos/sangue/terapias-avancadas/ensaios-clinicos-autorizados/cartas-de-aprovacao/CartadeAprovaoCarvykti.pdf/@@display-file/file"
+      },
+      {
+        "region": "JP",
+        "agency": "MHLW / PMDA",
+        "status": "approved",
+        "date": "2022-09-26",
+        "dateLabel": "日本首次许可日期（当前标签范围另列）",
+        "dateNote": "日期为日本首次许可；适应证取本次读取的日本标签，可能包含后续扩展，不表示所有范围在首次日同时获批。",
+        "indication": "日本现行标签：复发/难治多发性骨髓瘤，既往无BCMA CAR-T；至少一线前治包含免疫调节药及蛋白酶体抑制剂，且对来那度胺难治。2026-07-17为适应证变更事件，首次许可仍为2022-09-26。",
+        "url": "https://www.pmda.go.jp/PmdaSearch/saiseiDetail/GeneralList/4900X0000171"
       }
     ],
     "trialIds": [],
@@ -5100,11 +5289,27 @@
         "kind": "regulator",
         "date": "2026-09-18",
         "note": "2026年更新的当前注册清单，区分有效注册与已注销。"
+      },
+      {
+        "title": "PMDA日本产品标签：Carvykti（cilta-cel）",
+        "url": "https://www.pmda.go.jp/PmdaSearch/saiseiDetail/ResultDataSetPDF/800155_4900X0000171_A_01_10",
+        "kind": "regulator",
+        "date": "",
+        "note": "本次读取的日本标签支持适应证限制；首次批准日由主管批准清单另核。"
+      },
+      {
+        "title": "PMDA历年再生医疗等产品批准清单",
+        "url": "https://www.pmda.go.jp/files/000283257.pdf",
+        "kind": "regulator",
+        "date": "",
+        "note": "区分初始批准和适应证变更；本条仅采用对应产品、对应事件的日期。"
       }
     ],
     "featured": true,
     "verification": "primary-source",
-    "updatedAt": "2026-12-02"
+    "updatedAt": "2026-12-03",
+    "sourceCheckedAt": "2026-12-03",
+    "evidenceAsOf": "2026-12-02"
   },
   {
     "id": "oncology-delytact",
@@ -5341,9 +5546,10 @@
       "Novartis Pharmaceuticals"
     ],
     "countries": [
-      "US",
+      "BR",
       "EU",
-      "BR"
+      "JP",
+      "US"
     ],
     "target": "CD19",
     "summary": "CD19 CAR-T覆盖年轻B-ALL及特定成人淋巴瘤。年龄、复发次数和淋巴瘤组织学共同限定标签，不能将一类血液肿瘤的疗效泛化到另一类。",
@@ -5397,9 +5603,21 @@
         "region": "BR",
         "agency": "Anvisa",
         "status": "approved",
-        "date": "",
-        "indication": "巴西首批许可覆盖≤25岁难治、移植后复发或第二次及以后复发B-ALL；成人至少两线后复发难治DLBCL。2023-09-19扩展至成人至少两线后复发难治滤泡性淋巴瘤。",
-        "url": "https://www.gov.br/anvisa/pt-br/assuntos/sangue/terapias-avancadas/ensaios-clinicos-autorizados/cartas-de-aprovacao/carta-de-aprovacao-kymriah.pdf/@@display-file/file"
+        "date": "2022-02-23",
+        "indication": "巴西首次许可：≤25岁B-ALL，难治、移植后复发或第二次及以后复发；成人DLBCL经至少两线全身治疗后复发/难治。2023-09-19扩展至成人经至少两线治疗后复发/难治滤泡性淋巴瘤。",
+        "url": "https://www.gov.br/anvisa/pt-br/assuntos/sangue/terapias-avancadas/ensaios-clinicos-autorizados/relatorios-de-monitoramento/rm-kymriah2025/@@display-file/file",
+        "dateLabel": "巴西首次批准日期",
+        "dateNote": "成人滤泡性淋巴瘤为2023-09-19扩展，不与首次两项适应证日期混用。"
+      },
+      {
+        "region": "JP",
+        "agency": "MHLW / PMDA",
+        "status": "approved",
+        "date": "2019-03-26",
+        "dateLabel": "日本首次许可日期（当前标签范围另列）",
+        "dateNote": "日期为日本首次许可；适应证取本次读取的日本标签，可能包含后续扩展，不表示所有范围在首次日同时获批。",
+        "indication": "日本标签：≤25岁复发/难治CD19阳性B-ALL，须满足既往化疗或异体移植限定；复发/难治DLBCL，须满足既往化疗及不适合自体移植或移植后复发限定；复发/难治滤泡性淋巴瘤，须满足既往全身治疗限定。三项均要求无既往CD19 CAR-T治疗。完整线次条件见日本标签，不套用美国或欧盟措辞。",
+        "url": "https://www.pmda.go.jp/PmdaSearch/saiseiDetail/GeneralList/4900402X1020"
       }
     ],
     "trialIds": [],
@@ -5445,6 +5663,20 @@
         "kind": "regulator",
         "date": "",
         "note": "第8页支持首批人群及2023-09-19滤泡性淋巴瘤扩展。"
+      },
+      {
+        "title": "PMDA日本产品标签：Kymriah（tisa-cel）",
+        "url": "https://www.pmda.go.jp/PmdaSearch/saiseiDetail/ResultDataSetPDF/300242_4900402X1020_A_02_09",
+        "kind": "regulator",
+        "date": "",
+        "note": "本次读取的日本标签支持适应证限制；首次批准日由主管批准清单另核。"
+      },
+      {
+        "title": "PMDA历年再生医疗等产品批准清单",
+        "url": "https://www.pmda.go.jp/files/000283257.pdf",
+        "kind": "regulator",
+        "date": "",
+        "note": "区分初始批准和适应证变更；本条仅采用对应产品、对应事件的日期。"
       }
     ],
     "featured": true,
@@ -6281,6 +6513,8 @@
       "Spark Therapeutics, Inc."
     ],
     "countries": [
+      "EU",
+      "JP",
       "US"
     ],
     "target": "RPE65 视觉循环",
@@ -6320,6 +6554,16 @@
         "date": "2018-11-22",
         "indication": "双等位 RPE65 突变、足够存活视网膜细胞的成人及儿童视网膜营养不良",
         "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/luxturna"
+      },
+      {
+        "region": "JP",
+        "agency": "MHLW / PMDA",
+        "status": "approved",
+        "date": "2023-06-26",
+        "dateLabel": "日本首次许可日期（当前标签范围另列）",
+        "dateNote": "日期为日本首次许可；适应证取本次读取的日本标签，可能包含后续扩展，不表示所有范围在首次日同时获批。",
+        "indication": "日本标签：RPE65双等位基因变异导致的遗传性视网膜营养不良，并确认保留足够存活的视网膜细胞。",
+        "url": "https://www.pmda.go.jp/PmdaSearch/saiseiDetail/GeneralList/4900410X1025"
       }
     ],
     "trialIds": [],
@@ -6337,11 +6581,27 @@
         "kind": "regulator",
         "date": "",
         "note": "核验欧盟当前状态和区域标签差异；同成分地区品牌合并展示。"
+      },
+      {
+        "title": "PMDA日本产品标签：LUXTURNA",
+        "url": "https://www.pmda.go.jp/PmdaSearch/saiseiDetail/ResultDataSetPDF/300242_4900410X1025_A_01_03",
+        "kind": "regulator",
+        "date": "",
+        "note": "本次读取的日本标签支持适应证限制；首次批准日由主管批准清单另核。"
+      },
+      {
+        "title": "PMDA历年再生医疗等产品批准清单",
+        "url": "https://www.pmda.go.jp/files/000283257.pdf",
+        "kind": "regulator",
+        "date": "",
+        "note": "区分初始批准和适应证变更；本条仅采用对应产品、对应事件的日期。"
       }
     ],
     "featured": true,
     "verification": "primary-source",
-    "updatedAt": "2026-12-02"
+    "updatedAt": "2026-12-03",
+    "sourceCheckedAt": "2026-12-03",
+    "evidenceAsOf": "2026-12-02"
   },
   {
     "id": "neuro-clin-ocu400-1",
@@ -9253,7 +9513,7 @@
     "modality": "hsc-gene",
     "stage": "clinical",
     "phase": "Phase 2",
-    "stageNote": "NCT04248439的II期登记仍为随访/研究中、不再招募（更新2025-12-22）。公司2025年停止新的内部投资并披露撤回美国申请；欧盟申请2025-08-11撤回。申请撤回不是已获许可后撤销，也不抹去临床随访。",
+    "stageNote": "NCT04248439的II期登记标示进行中但不再招募（更新2025-12-22）；实际随访进展未另行核实。公司2025年停止新的内部投资并披露撤回美国申请；欧盟申请2025-08-11撤回。申请撤回不是已获许可后撤销，也不抹去临床随访。",
     "sponsor": [
       "Rocket Pharmaceuticals Inc."
     ],
@@ -9265,7 +9525,7 @@
     "input": "范可尼贫血A型；患者自体造血干细胞",
     "output": "目标／评价指标：修复细胞持续造血与骨髓功能",
     "mechanism": "恢复患者造血干细胞的DNA修复功能，利用修复细胞的造血优势研究骨髓衰竭改善。",
-    "evidenceSummary": "2024年Lancet报告西班牙FANCOLEN-1及长期随访：八名可评估患者中五人达到预定植入终点，未采用细胞毒性预处理。它支持FANCA修复细胞的体内选择优势；仍需更大样本及长期肿瘤监测。 EMA另对上市申请的质量、安全评价与结果可靠性提出未解决疑问；这些监管结论不能由早期论文替代。",
+    "evidenceSummary": "2024年Lancet报告西班牙FANCOLEN-1及长期随访：八名可评估患者中五人达到预定植入终点，未采用细胞毒性预处理。它支持FANCA功能补充后的细胞的体内选择优势；仍需更大样本及长期肿瘤监测。 EMA另对上市申请的质量、安全评价与结果可靠性提出未解决疑问；这些监管结论不能由早期论文替代。",
     "pros": [
       "直接针对遗传缺陷",
       "具有细胞选择优势的生物学基础"
@@ -16306,7 +16566,7 @@
     "summary": "MACI用于成人膝关节全层软骨缺损的列明人群。自体培养软骨细胞与胶原膜支撑材料结合，支持缺损区域组织修复。",
     "input": "成人有症状单发或多发全层膝软骨缺损，可伴骨受累；使用相应获批细胞或基因治疗产品。",
     "output": "目标是改善软骨缺损相关疼痛与功能；具体获益以获批证据和产品研究为准，不表示每名患者均有相同结果。",
-    "mechanism": "自体培养软骨细胞与胶原膜支撑材料结合，支持缺损区域组织修复。",
+    "mechanism": "自体培养软骨细胞与胶原膜组成用于成人膝软骨缺损修复的产品；FDA说明书指出确切作用机制尚未确立，不能把修复目标当作已证实的机制。",
     "evidenceSummary": "官方产品目录/监管标签核验产品、适应证及批准状态。本条未量化跨研究疗效；附条件或加速批准与常规批准的证据成熟度不同。",
     "pros": [
       "将自体细胞与可定位支撑材料结合",
@@ -16359,6 +16619,13 @@
         "kind": "regulator",
         "date": "",
         "note": "直接核对产品现行适应证与所列地域事件；首次许可日期和后续扩展不混用。"
+      },
+      {
+        "title": "FDA MACI处方说明书",
+        "url": "https://www.fda.gov/media/101914/download",
+        "kind": "regulator",
+        "date": "",
+        "note": "第12.1节明确作用机制尚未确立；支持细胞和支撑材料组成及标签用途。"
       }
     ],
     "featured": false,
@@ -20168,6 +20435,8 @@
       "Celgene / Bristol Myers Squibb"
     ],
     "countries": [
+      "EU",
+      "JP",
       "US"
     ],
     "target": "BCMA",
@@ -20211,6 +20480,16 @@
         "dateNote": "适应证为当前EPAR范围，可能包含首次许可后的扩展；该日期不表示每项适应证同日获批。",
         "indication": "成人复发且难治多发性骨髓瘤，至少两种既往治疗，包含免疫调节药、蛋白酶体抑制剂及抗CD38抗体，且末次治疗后进展。",
         "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/abecma"
+      },
+      {
+        "region": "JP",
+        "agency": "MHLW / PMDA",
+        "status": "approved",
+        "date": "2022-01-20",
+        "dateLabel": "日本首次许可日期（当前标签范围另列）",
+        "dateNote": "日期为日本首次许可；适应证取本次读取的日本标签，可能包含后续扩展，不表示所有范围在首次日同时获批。 NIHS汇总表列2021-12-06，与PMDA主管清单首次2022-01-20不符；2023-12-06另为扩展。",
+        "indication": "日本2026年1月标签：复发/难治多发性骨髓瘤，既往无BCMA CAR-T；至少两线前治包含免疫调节药、蛋白酶体抑制剂及抗CD38抗体，且最近治疗后进展或复发。",
+        "url": "https://www.pmda.go.jp/PmdaSearch/saiseiDetail/GeneralList/4900409X1022"
       }
     ],
     "trialIds": [],
@@ -20228,6 +20507,20 @@
         "kind": "regulator",
         "date": "",
         "note": "直接核对产品现行适应证与所列地域事件；首次许可日期和后续扩展不混用。"
+      },
+      {
+        "title": "PMDA日本产品标签：Abecma（ide-cel）",
+        "url": "https://www.pmda.go.jp/PmdaSearch/saiseiDetail/ResultDataSetPDF/670605_4900409X1022_A_01_09",
+        "kind": "regulator",
+        "date": "",
+        "note": "本次读取的日本标签支持适应证限制；首次批准日由主管批准清单另核。"
+      },
+      {
+        "title": "PMDA历年再生医疗等产品批准清单",
+        "url": "https://www.pmda.go.jp/files/000283257.pdf",
+        "kind": "regulator",
+        "date": "",
+        "note": "区分初始批准和适应证变更；本条仅采用对应产品、对应事件的日期。"
       }
     ],
     "featured": false,
@@ -20763,6 +21056,8 @@
       "Juno Therapeutics / Bristol Myers Squibb"
     ],
     "countries": [
+      "EU",
+      "JP",
       "US"
     ],
     "target": "CD19",
@@ -20806,6 +21101,16 @@
         "dateNote": "适应证为当前EPAR范围，可能包含首次许可后的扩展；该日期不表示每项适应证同日获批。",
         "indication": "成人：DLBCL、HGBCL、PMBCL或3B级滤泡性淋巴瘤一线难治或12个月内复发；DLBCL、PMBCL或FL3B至少两线后复发或难治；滤泡性淋巴瘤至少两线后；套细胞淋巴瘤至少两线且包括BTK抑制剂后。",
         "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/breyanzi"
+      },
+      {
+        "region": "JP",
+        "agency": "MHLW / PMDA",
+        "status": "approved",
+        "date": "2021-03-22",
+        "dateLabel": "日本首次许可日期（当前标签范围另列）",
+        "dateNote": "日期为日本首次许可；适应证取本次读取的日本标签，可能包含后续扩展，不表示所有范围在首次日同时获批。",
+        "indication": "日本2026年4月标签：复发/难治大B细胞淋巴瘤（DLBCL、原发纵隔型、由低度恶性非霍奇金淋巴瘤转化及高级别型）、滤泡性淋巴瘤、套细胞淋巴瘤及边缘区淋巴瘤。前治史按相应组织学的日本研究范围判断。",
+        "url": "https://www.pmda.go.jp/PmdaSearch/saiseiDetail/GeneralList/4900406X1029"
       }
     ],
     "trialIds": [],
@@ -20823,6 +21128,20 @@
         "kind": "regulator",
         "date": "",
         "note": "直接核对产品现行适应证与所列地域事件；首次许可日期和后续扩展不混用。"
+      },
+      {
+        "title": "PMDA日本产品标签：Breyanzi（liso-cel）",
+        "url": "https://www.pmda.go.jp/PmdaSearch/saiseiDetail/ResultDataSetPDF/670605_4900406X1029_A_02_09",
+        "kind": "regulator",
+        "date": "",
+        "note": "本次读取的日本标签支持适应证限制；首次批准日由主管批准清单另核。"
+      },
+      {
+        "title": "PMDA历年再生医疗等产品批准清单",
+        "url": "https://www.pmda.go.jp/files/000283257.pdf",
+        "kind": "regulator",
+        "date": "",
+        "note": "区分初始批准和适应证变更；本条仅采用对应产品、对应事件的日期。"
       }
     ],
     "featured": false,
@@ -25004,9 +25323,11 @@
       "复星凯瑞（上海）生物科技有限公司"
     ],
     "countries": [
-      "US",
       "BR",
-      "CN"
+      "CN",
+      "EU",
+      "JP",
+      "US"
     ],
     "target": "CD19",
     "summary": "用于特定复发难治大B细胞淋巴瘤及滤泡性淋巴瘤。美国标签包含一线难治或短期复发大B细胞淋巴瘤，因此比较研究时应分开二线与后线场景。",
@@ -25071,6 +25392,16 @@
         "date": "",
         "indication": "成人，一线免疫化疗无效或完成一线后12个月内复发的大B细胞淋巴瘤；该较早线次适应证为附条件批准",
         "url": "https://yjj.sh.gov.cn/ypjgyw/20210623/c99a0f481b4d47208ceb1b190f93f0a0.html"
+      },
+      {
+        "region": "JP",
+        "agency": "MHLW / PMDA",
+        "status": "approved",
+        "date": "2021-01-22",
+        "dateLabel": "日本首次许可日期（当前标签范围另列）",
+        "dateNote": "日期为日本首次许可；适应证取本次读取的日本标签，可能包含后续扩展，不表示所有范围在首次日同时获批。",
+        "indication": "日本现行标签：复发/难治大B细胞淋巴瘤，包括DLBCL、原发纵隔大B细胞淋巴瘤、转化型滤泡性淋巴瘤及高级别B细胞淋巴瘤；既往未接受CD19 CAR-T。组织学及前治史结合日本标签所列研究核对。",
+        "url": "https://www.pmda.go.jp/PmdaSearch/saiseiDetail/GeneralList/4900405X1024"
       }
     ],
     "trialIds": [],
@@ -25116,11 +25447,27 @@
         "kind": "official",
         "date": "",
         "note": "有效期2026—2027的目录核对中国现行两个标签人群及较早线次的附条件性质；不是把商保目录当成批准决定。"
+      },
+      {
+        "title": "PMDA日本产品标签：Yescarta（axi-cel）",
+        "url": "https://www.pmda.go.jp/PmdaSearch/saiseiDetail/ResultDataSetPDF/230867_4900405X1024_A_02_08",
+        "kind": "regulator",
+        "date": "",
+        "note": "本次读取的日本标签支持适应证限制；首次批准日由主管批准清单另核。"
+      },
+      {
+        "title": "PMDA历年再生医疗等产品批准清单",
+        "url": "https://www.pmda.go.jp/files/000283257.pdf",
+        "kind": "regulator",
+        "date": "",
+        "note": "区分初始批准和适应证变更；本条仅采用对应产品、对应事件的日期。"
       }
     ],
     "featured": false,
     "verification": "primary-source",
-    "updatedAt": "2026-12-02"
+    "updatedAt": "2026-12-03",
+    "sourceCheckedAt": "2026-12-03",
+    "evidenceAsOf": "2026-12-02"
   },
   {
     "id": "oncology-nct04020575",
@@ -28613,8 +28960,8 @@
     "area": "musculoskeletal",
     "modality": "tissue-engineering",
     "target": "自体软骨细胞修复",
-    "input": "骨骼成熟的膝软骨缺损患者；自体软骨细胞",
-    "output": "膝关节症状和功能评分",
+    "input": "拟申报用于成人及生长板已闭合青少年的局限性有症状全层膝软骨缺损，ICRS III或IV级、缺损面积不超过12平方厘米；不等同于所有试验的具体入组范围。",
+    "output": "历史关键研究主要观察24个月KOOS患者报告评分的响应；这是症状与功能终点，不是已证明软骨再生或治愈。",
     "mechanism": "自体软骨细胞拟在缺损部位形成修复组织。",
     "stageNote": "2025-11-11公司在复审完成前撤回欧盟申请，此前初审建议拒绝。",
     "pros": [
@@ -28634,25 +28981,31 @@
     ],
     "diseaseEn": [],
     "stage": "historical",
-    "phase": "",
+    "phase": "历史单臂 Phase 3",
     "sponsor": [
       "TETEC Tissue Engineering Technologies AG"
     ],
-    "countries": [],
+    "countries": [
+      "EU"
+    ],
     "summary": "自体软骨细胞拟在缺损部位形成修复组织。 2025-11-11公司在复审完成前撤回欧盟申请，此前初审建议拒绝。",
-    "evidenceSummary": "主要研究无同期对照，无法排除手术和康复对评分改善的贡献；EMA亦提出质量资料疑问。",
+    "evidenceSummary": "单臂III期关键研究缺少同期随机对照；另有外部参考不能消除手术、康复和选择偏差。EMA同时提出药品质量与验证问题，两类不足不应混为已证明无效或已确认污染。",
     "comparators": [],
     "regulatory": [
       {
         "region": "EU",
         "agency": "EMA",
-        "status": "withdrawn",
+        "status": "historical",
         "date": "2025-11-11",
-        "indication": "骨骼成熟的膝软骨缺损患者；自体软骨细胞。2025-11-11公司在复审完成前撤回欧盟申请，此前初审建议拒绝。",
-        "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/jelrix"
+        "indication": "拟申报用于成人及生长板已闭合青少年的局限性有症状全层膝软骨缺损，ICRS III或IV级、缺损面积不超过12平方厘米；不等同于所有试验的具体入组范围。",
+        "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/jelrix",
+        "dateLabel": "欧盟初始上市申请撤回日期",
+        "dateNote": "撤回的是尚未获许可的申请，不是撤销一项既有欧盟上市许可。"
       }
     ],
-    "trialIds": [],
+    "trialIds": [
+      "NCT03319797"
+    ],
     "sources": [
       {
         "title": "EMA Jelrix EPAR",
@@ -28660,6 +29013,20 @@
         "kind": "regulator",
         "date": "",
         "note": "支持本卡限定的产品身份、监管事件及人群；网页更新时间不是许可日期。"
+      },
+      {
+        "title": "EMA Jelrix撤回评估报告",
+        "url": "https://www.ema.europa.eu/en/documents/withdrawal-report/withdrawal-assessment-report-jelrix_en.pdf",
+        "kind": "regulator",
+        "date": "",
+        "note": "支持拟申报适应证、关键单臂研究和质量/临床证据缺口。"
+      },
+      {
+        "title": "Prospective, Multicenter, Single-arm Phase III Clinical Trial to Evaluate the Efficacy and Safety of NOVOCART® Inject Plus in the Treatment of Cartilage Defects of the Knee",
+        "url": "https://clinicaltrials.gov/study/NCT03319797",
+        "kind": "registry",
+        "date": "2024-08-14",
+        "note": "支持历史研究身份、分期与对照设计；不把分期当当前开发状态。"
       }
     ],
     "featured": false,
@@ -28674,8 +29041,8 @@
     "area": "hematology",
     "modality": "other-cell",
     "target": "供者T细胞与免疫重建",
-    "input": "成人高危血液恶性肿瘤；半相合造血干细胞移植背景",
-    "output": "移植后免疫重建及临床结局",
+    "input": "成人高危血液恶性肿瘤患者接受半相合造血干细胞移植时的辅助治疗；不是独立抗肿瘤治疗。",
+    "output": "历史标签：TK007中30名实际接受Zalmoxis者，23人达到方案定义的免疫重建；不是全部移植人群分母，也不等于证实生存获益。",
     "mechanism": "以基因修饰供者T细胞支持移植后的免疫恢复。",
     "stageNote": "首次欧盟附条件许可2016-08-18；2019-10-09因持证方商业退出请求撤回。",
     "pros": [
@@ -28687,7 +29054,8 @@
       "商业撤回本身不证明安全性失败"
     ],
     "safety": [
-      "评估提醒：供者T细胞与移植背景可能涉及移植物抗宿主病等风险，需结合历史标签。"
+      "历史TK007的30名治疗者中，10人发生急性GvHD（含3级和4级各1人），另有1例广泛慢性GvHD。",
+      "这些是小样本历史研究的观察，不能套用到所有现代移植方案；商业撤回与具体毒性因果不同。"
     ],
     "aliases": [
       "nalotimagene carmaleucel"
@@ -28697,13 +29065,15 @@
     ],
     "diseaseEn": [],
     "stage": "historical",
-    "phase": "",
+    "phase": "历史 Phase 1/2（TK007）；Phase 3（TK008）",
     "sponsor": [
       "MolMed SpA"
     ],
-    "countries": [],
+    "countries": [
+      "EU"
+    ],
     "summary": "以基因修饰供者T细胞支持移植后的免疫恢复。 首次欧盟附条件许可2016-08-18；2019-10-09因持证方商业退出请求撤回。",
-    "evidenceSummary": "EMA明确区分附条件许可、后续年度续期及商业原因撤回；当前欧盟许可无效。",
+    "evidenceSummary": "TK007为非随机研究；TK008为随机III期、主要评价无病生存，登记已终止。外部比较、免疫重建与随机临床终点分别解释；欧盟2019年因商业原因撤回不自动证明安全性失败。",
     "comparators": [],
     "regulatory": [
       {
@@ -28711,11 +29081,14 @@
         "agency": "EMA",
         "status": "withdrawn",
         "date": "2019-10-09",
-        "indication": "成人高危血液恶性肿瘤；半相合造血干细胞移植背景。首次欧盟附条件许可2016-08-18；2019-10-09因持证方商业退出请求撤回。",
+        "indication": "成人高危血液恶性肿瘤患者接受半相合造血干细胞移植时的辅助治疗；不是独立抗肿瘤治疗。",
         "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zalmoxis"
       }
     ],
-    "trialIds": [],
+    "trialIds": [
+      "NCT00423124",
+      "NCT00914628"
+    ],
     "sources": [
       {
         "title": "EMA Zalmoxis EPAR",
@@ -28723,6 +29096,27 @@
         "kind": "regulator",
         "date": "",
         "note": "支持本卡限定的产品身份、监管事件及人群；网页更新时间不是许可日期。"
+      },
+      {
+        "title": "EMA Zalmoxis历史产品信息",
+        "url": "https://www.ema.europa.eu/en/documents/product-information/zalmoxis-epar-product-information_en.pdf",
+        "kind": "regulator",
+        "date": "",
+        "note": "支持历史辅助治疗范围、免疫重建终点和GvHD事件。"
+      },
+      {
+        "title": "A Phase I-II Study: Infusion of Donor Lymphocytes Transduced With the Suicide Gene HSV TK, After Transplantation of Allogeneic T-depleted Stem Cells From a Haploidentical Donor in Patients With Haematological Malignancies",
+        "url": "https://clinicaltrials.gov/study/NCT00423124",
+        "kind": "registry",
+        "date": "2014-05-30",
+        "note": "支持历史研究身份、分期与对照设计；不把分期当当前开发状态。"
+      },
+      {
+        "title": "TK008: Randomized Phase III Trial of Haploidentical HCT With or Without an Add Back Strategy of HSV-Tk Donor Lymphocytes in Patients With High Risk Acute Leukemia",
+        "url": "https://clinicaltrials.gov/study/NCT00914628",
+        "kind": "registry",
+        "date": "2021-06-22",
+        "note": "支持历史研究身份、分期与对照设计；不把分期当当前开发状态。"
       }
     ],
     "featured": false,
@@ -28737,8 +29131,8 @@
     "area": "musculoskeletal",
     "modality": "tissue-engineering",
     "target": "自体软骨细胞与关节修复",
-    "input": "原标签限定的症状性软骨缺损患者；自体软骨细胞",
-    "output": "软骨缺损修复及膝关节功能",
+    "input": "历史欧盟标签：成人膝股骨髁单发有症状的软骨缺损，ICRS III或IV级；主要试验证据来自1至5平方厘米病灶，后者是证据范围。",
+    "output": "与微骨折术随机比较，分别评价12个月组织学修复及12至18个月KOOS症状功能变化；结构与患者报告终点不可互换。",
     "mechanism": "利用患者自身软骨细胞参与局部组织修复。",
     "stageNote": "2009-10-05首次获欧盟许可；2016-07-29撤回决定于2016-11-30生效。",
     "pros": [
@@ -28750,21 +29144,24 @@
       "历史许可不能证明优于其他修复方法"
     ],
     "safety": [
-      "评估提醒：关节症状、手术事件和细胞产品事件需按历史临床资料分别判断。"
+      "历史标签列软骨肥厚、移植物分层或脱离等产品相关风险；关节肿胀、纤维化及活动受限可与手术背景相关。",
+      "关节痛等事件需结合产品、手术和康复共同解释；不由商业撤回推断特定毒性。"
     ],
     "aliases": [],
     "diseases": [
-      "症状性膝软骨缺损"
+      "成人膝股骨髁单发有症状软骨缺损"
     ],
     "diseaseEn": [],
     "stage": "historical",
-    "phase": "",
+    "phase": "历史 Phase 3 随机对照及延长随访",
     "sponsor": [
       "TiGenix N.V."
     ],
-    "countries": [],
+    "countries": [
+      "EU"
+    ],
     "summary": "利用患者自身软骨细胞参与局部组织修复。 2009-10-05首次获欧盟许可；2016-07-29撤回决定于2016-11-30生效。",
-    "evidenceSummary": "EMA注明持证方因商业原因永久停止营销；不能把撤回生效日、决定日与首次许可日混为一谈。",
+    "evidenceSummary": "历史关键研究为III期随机对照微骨折术，不代表长期患者功能一定更优。监管史中首次许可、撤回决定和生效日期分别记录；商业退出不是特定安全事件的证明。",
     "comparators": [],
     "regulatory": [
       {
@@ -28772,11 +29169,13 @@
         "agency": "EMA",
         "status": "withdrawn",
         "date": "2016-11-30",
-        "indication": "原标签限定的症状性软骨缺损患者；自体软骨细胞。2009-10-05首次获欧盟许可；2016-07-29撤回决定于2016-11-30生效。",
+        "indication": "历史欧盟标签：成人膝股骨髁单发有症状的软骨缺损，ICRS III或IV级；主要试验证据来自1至5平方厘米病灶，后者是证据范围。",
         "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/chondrocelect"
       }
     ],
-    "trialIds": [],
+    "trialIds": [
+      "NCT00414700"
+    ],
     "sources": [
       {
         "title": "EMA ChondroCelect EPAR",
@@ -28784,6 +29183,20 @@
         "kind": "regulator",
         "date": "",
         "note": "支持本卡限定的产品身份、监管事件及人群；网页更新时间不是许可日期。"
+      },
+      {
+        "title": "EMA ChondroCelect历史产品信息",
+        "url": "https://www.ema.europa.eu/en/documents/product-information/chondrocelect-epar-product-information_en.pdf",
+        "kind": "regulator",
+        "date": "",
+        "note": "支持历史适应证、随机研究设计和具体风险。"
+      },
+      {
+        "title": "Prospective Multicenter Randomized Controlled Trial of ChondroCelect® (Via Autologous Chondrocyte Implantation) vs Microfracture (as Procedure) in the Repair of Symptomatic Cartilaginous Defects of the Femoral Condyles",
+        "url": "https://clinicaltrials.gov/study/NCT00414700",
+        "kind": "registry",
+        "date": "2011-09-26",
+        "note": "支持历史研究身份、分期与对照设计；不把分期当当前开发状态。"
       }
     ],
     "featured": false,
@@ -28798,10 +29211,10 @@
     "area": "cardiovascular",
     "modality": "in-vivo-gene",
     "target": "缺血组织与血管修复",
-    "input": "慢性动脉闭塞相关溃疡，包括动脉硬化性闭塞症和Buerger病",
+    "input": "日本历史人群：标准药物治疗效果不足且难以实施血运重建的慢性动脉闭塞症患者，用于改善溃疡；包括动脉硬化性闭塞症及Buerger病。",
     "output": "溃疡改善及长期临床结局",
-    "mechanism": "以HGF相关血管生物学作用支持缺血组织修复，是其治疗性基因表达思路。",
-    "stageNote": "2019-03-26获日本附条件、限期许可；NIHS记载2024年6月到期并停止销售，未给具体日。",
+    "mechanism": "治疗性基因表达拟通过HGF相关作用促进血管生成；这不等于已证实长期保肢或生存获益。",
+    "stageNote": "2019-03-26获日本附条件、限期许可；2024-06-27再申请撤回，原许可同日失效。停止销售与许可事件分别理解。",
     "pros": [
       "覆盖缺血性疾病基因治疗经验",
       "说明限期许可与确证证据的区别"
@@ -28821,22 +29234,26 @@
     ],
     "diseaseEn": [],
     "stage": "historical",
-    "phase": "",
-    "sponsor": [],
+    "phase": "历史日本 Phase 3；另有上市后观察性调查",
+    "sponsor": [
+      "AnGes, Inc.（日本历史持证方／再申请方）"
+    ],
     "countries": [
       "JP"
     ],
-    "summary": "以HGF相关血管生物学作用支持缺血组织修复，是其治疗性基因表达思路。 2019-03-26获日本附条件、限期许可；NIHS记载2024年6月到期并停止销售，未给具体日。",
-    "evidenceSummary": "官方表支持历史许可与到期状态；不得将附条件许可解释为2026年仍可供应或长期获益已确定。",
+    "summary": "曾针对难以血运重建且药物效果不足的慢性动脉闭塞性溃疡。日本附条件许可于2024-06-27失效；上市后调查未重现初始试验结果。",
+    "evidenceSummary": "厚生劳动省2024-07-19审议摘要指出，非盲上市后调查未重现国内双盲III期结果；这与初始附条件许可中的“推定有效”判断及最终许可失效是不同事实。不能由短期溃疡变化推断长期保肢或生存。",
     "comparators": [],
     "regulatory": [
       {
         "region": "JP",
-        "agency": "NIHS / PMDA",
-        "status": "withdrawn",
-        "date": "",
-        "indication": "慢性动脉闭塞相关溃疡，包括动脉硬化性闭塞症和Buerger病。2019-03-26获日本附条件、限期许可；NIHS记载2024年6月到期并停止销售，未给具体日。",
-        "url": "https://www.nihs.go.jp/cbtp/home/en/materials.html"
+        "agency": "MHLW（许可机关）；PMDA（审评）",
+        "status": "historical",
+        "date": "2024-06-27",
+        "dateLabel": "日本原许可失效日期",
+        "dateNote": "同日撤回的是再申请，导致原附条件限期许可失效；不是已获许可的自愿撤回，也不自动等同确切停销日。",
+        "indication": "日本历史人群：标准药物治疗效果不足且难以实施血运重建的慢性动脉闭塞症患者，用于改善溃疡；包括动脉硬化性闭塞症及Buerger病。",
+        "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc8636&dataType=1&pageNo=1"
       }
     ],
     "trialIds": [],
@@ -28854,6 +29271,20 @@
         "kind": "regulator",
         "date": "2024-07-19",
         "note": "支持HGF相关基因治疗身份及再申请背景；不收录操作细节。"
+      },
+      {
+        "title": "厚生劳动省：再申请撤回与许可失效通知",
+        "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00tc8636&dataType=1&pageNo=1",
+        "kind": "regulator",
+        "date": "2024-06-27",
+        "note": "支持2024-06-27再申请撤回、原许可同日失效及历史主体。"
+      },
+      {
+        "title": "厚生劳动省：COLLATEGene审议概要",
+        "url": "https://www.mhlw.go.jp/content/11121000/001277660.pdf",
+        "kind": "regulator",
+        "date": "2024-07-19",
+        "note": "支持历史限定适应证、首次批准与上市后未重现结果的监管结论。"
       }
     ],
     "featured": false,
@@ -28868,10 +29299,10 @@
     "area": "oncology",
     "modality": "oncolytic",
     "target": "食管癌局部治疗",
-    "input": "日本官方表列不能接受根治切除或放化疗的食管癌人群",
-    "output": "局部反应、疾病控制与安全性；目录本身不提供比较性疗效",
+    "input": "既不适合根治性切除、也不适合化放疗的食管癌患者；日本标签要求与放射治疗联合。",
+    "output": "日本单臂II期研究36人：中央判定24周内局部完全缓解15/36（41.7%）；18个月内为18/36（50.0%），属于不同观察窗。没有同期随机对照，不能证明优于放疗或延长生存。",
     "mechanism": "溶瘤治疗旨在作用于肿瘤局部；全身疾病控制和生存仍需独立临床证据。",
-    "stageNote": "NIHS日本官方表列2026-08-12批准及上述适应证；详细标签另待正确药品来源。",
+    "stageNote": "日本厚生劳动省于2026-06-08批准，PMDA批准清单确认；2026-08-12是最适使用指南通知日，不能作为首次批准日。",
     "pros": [
       "补齐日本官方许可身份",
       "把监管事实与临床有效性分开"
@@ -28881,42 +29312,70 @@
       "不能从目录推定生存获益或具体联用条件"
     ],
     "safety": [
-      "禁忌与特有风险待正确标签；不能沿用另一溶瘤产品或错链药品的说明书。"
+      "日本标签将对成分有过敏史列为禁忌；重要风险包括淋巴细胞减少、食管炎伴溃疡或穿孔及纵隔炎。",
+      "应在具备相应经验和救治条件的机构使用；免疫抑制药等可能减弱作用。风险需结合放疗背景判断，不能沿用另一溶瘤产品的发生率。"
     ],
     "aliases": [
-      "suratadenoturev"
+      "suratadenoturev",
+      "スラタデノツレブ",
+      "テロメライシン"
     ],
     "diseases": [
       "不能接受根治切除或放化疗的食管癌"
     ],
     "diseaseEn": [],
     "stage": "approved",
-    "phase": "",
-    "sponsor": [],
+    "phase": "日本批准依据含单臂 Phase 2",
+    "sponsor": [
+      "Oncolys BioPharma Inc."
+    ],
     "countries": [
       "JP"
     ],
-    "summary": "溶瘤治疗旨在作用于肿瘤局部；全身疾病控制和生存仍需独立临床证据。 NIHS日本官方表列2026-08-12批准及上述适应证；详细标签另待正确药品来源。",
-    "evidenceSummary": "NIHS支持产品、日期与适应证；原行PMDA外链实际指向ADSTILADRIN，不能用错药说明书推断本品标签细节。",
+    "summary": "溶瘤治疗用于特定食管癌局部治疗，并与放射治疗联合。日本于2026-06-08批准；局部缓解不能替代比较性生存获益。",
+    "evidenceSummary": "PMDA正确产品标签核对了适应证、放疗联用和单臂临床结果。NIHS原表的8月12日及其ADSTILADRIN外链有误，已用主管监管记录更正；其他抗肿瘤药与本品联用的有效性和安全性未确立。",
     "comparators": [],
     "regulatory": [
       {
         "region": "JP",
-        "agency": "NIHS / PMDA",
+        "agency": "MHLW / PMDA",
         "status": "approved",
-        "date": "2026-08-12",
-        "indication": "日本官方表列不能接受根治切除或放化疗的食管癌人群。NIHS日本官方表列2026-08-12批准及上述适应证；详细标签另待正确药品来源。",
-        "url": "https://www.nihs.go.jp/cbtp/home/en/materials.html"
+        "date": "2026-06-08",
+        "dateLabel": "日本首次批准日期",
+        "dateNote": "8月12日为最适使用指南通知日期；原NIHS表将其列为批准日，与PMDA批准清单不符。",
+        "indication": "既不适合根治性切除、也不适合化放疗的食管癌患者；日本标签要求与放射治疗联合。",
+        "url": "https://www.pmda.go.jp/PmdaSearch/rdDetail/saisei/4900414X1023_A_01"
       }
     ],
     "trialIds": [],
     "sources": [
       {
-        "title": "NIHS日本再生医疗产品表",
-        "url": "https://www.nihs.go.jp/cbtp/home/en/materials.html",
+        "title": "PMDA Telomelysin产品页",
+        "url": "https://www.pmda.go.jp/PmdaSearch/rdDetail/saisei/4900414X1023_A_01",
         "kind": "regulator",
         "date": "",
-        "note": "支持本卡限定的产品身份、监管事件及人群；网页更新时间不是许可日期。"
+        "note": "正确产品身份和标签入口；不沿用NIHS的错药链接。"
+      },
+      {
+        "title": "PMDA Telomelysin说明书第2版",
+        "url": "https://www.pmda.go.jp/PmdaSearch/saiseiDetail/ResultDataSetPDF/181704_4900414X1023_A_01_01",
+        "kind": "regulator",
+        "date": "",
+        "note": "支持日本适应证、联用范围、临床终点与特有风险。"
+      },
+      {
+        "title": "PMDA再生医疗等产品批准清单",
+        "url": "https://www.pmda.go.jp/files/000283257.pdf",
+        "kind": "regulator",
+        "date": "",
+        "note": "第3页列2026-06-08批准；取代NIHS汇总表的冲突日期。"
+      },
+      {
+        "title": "厚生劳动省最适使用指南通知",
+        "url": "https://www.pmda.go.jp/files/000282132.pdf",
+        "kind": "regulator",
+        "date": "2026-08-12",
+        "note": "支持8月12日是指南通知日，非首次批准日。"
       }
     ],
     "featured": false,
@@ -28928,7 +29387,11 @@
   {
     "id": "coverage-nct06500273",
     "name": "Cema-cel / ALLO-501A：MRD阳性缓解后巩固",
-    "aliases": [],
+    "aliases": [
+      "cemacabtagene ansegedleucel",
+      "cema-cel",
+      "ALLO-501A"
+    ],
     "area": "oncology",
     "diseases": [
       "大B细胞淋巴瘤"
@@ -28946,10 +29409,10 @@
     "countries": [],
     "target": "CD19阳性B细胞",
     "summary": "异体CAR-T识别CD19阳性细胞；本研究考察一线治疗后仍有微小残留病灶的巩固治疗问题。 与既有ALLO-501不是同一产品；不能移用其既往结果。",
-    "input": "大B细胞淋巴瘤；具体人群限制以所述登记为准。",
-    "output": "拟评价：无事件生存、残留病灶与安全性。",
+    "input": "成人大B细胞淋巴瘤，完成一线标准治疗且未接受额外治疗线；PET/CT为完全缓解或适合观察的部分缓解，但指定MRD检测仍阳性。不能把“缓解”只理解为完全缓解。",
+    "output": "随机开放研究的主要终点为独立审查的无事件生存；MRD清除是另一类生物标志物结果，不能替代复发或生存结论。",
     "mechanism": "异体CAR-T识别CD19阳性细胞；本研究考察一线治疗后仍有微小残留病灶的巩固治疗问题。",
-    "evidenceSummary": "已核对NCT06500273干预、人群与研究设计。本条以登记说明研究问题，不把注册存在或分期当作已证实疗效。与既有ALLO-501不是同一产品；不能移用其既往结果。",
+    "evidenceSummary": "现行登记随机比较cema-cel研究方案与常规观察，无事件生存是主要问题；不是与安慰剂或另一CAR-T比较。本卡聚焦登记设计，未将申办方早期生物标志物披露当作独立确认的长期获益。",
     "pros": [
       "聚焦CD19阳性B细胞",
       "明确跟踪无事件生存"
@@ -28983,14 +29446,16 @@
   },
   {
     "id": "coverage-nct03967223",
-    "name": "Lete-cel：抗原阳性实体瘤研究",
+    "name": "Lete-cel：滑膜肉瘤及黏液样／圆细胞脂肪肉瘤研究",
     "aliases": [],
     "area": "oncology",
     "diseases": [
-      "NY-ESO-1或LAGE-1a阳性实体瘤"
+      "晚期滑膜肉瘤",
+      "黏液样／圆细胞脂肪肉瘤"
     ],
     "diseaseEn": [
-      "Neoplasms"
+      "Synovial Sarcoma",
+      "Myxoid/Round Cell Liposarcoma"
     ],
     "modality": "tcr-t",
     "stage": "clinical",
@@ -29001,11 +29466,11 @@
     ],
     "countries": [],
     "target": "特定HLA呈递的肿瘤抗原",
-    "summary": "自体TCR-T通过抗原呈递识别肿瘤相关目标，入组依赖研究规定的HLA与抗原条件。 实体瘤分队列结果不能相互外推。",
-    "input": "NY-ESO-1或LAGE-1a阳性实体瘤；具体人群限制以所述登记为准。",
-    "output": "拟评价：安全性、客观缓解和缓解持续性。",
+    "summary": "NY-ESO-1定向TCR-T在特定HLA及两种肉瘤人群中的II期研究；不同子研究的线别、组织学和分母分别解释。",
+    "input": "至少10岁、NY-ESO-1表达阳性，且符合HLA-A*02:01、*02:05或*02:06条件的滑膜肉瘤或黏液样／圆细胞脂肪肉瘤。两项子研究的既往治疗线别不同；不是泛指所有抗原阳性实体瘤。",
+    "output": "两项非随机子研究分别观察客观缓解，判定方式按各子研究预设；不能把队列间缓解差异当作头对头比较。",
     "mechanism": "自体TCR-T通过抗原呈递识别肿瘤相关目标，入组依赖研究规定的HLA与抗原条件。",
-    "evidenceSummary": "已核对NCT03967223干预、人群与研究设计。本条以登记说明研究问题，不把注册存在或分期当作已证实疗效。实体瘤分队列结果不能相互外推。",
+    "evidenceSummary": "直接读取的NCT03967223快照确认当前子研究人群，而母方案宽泛标题不能代替具体入组条件。本卡聚焦登记设计；已发表或会议公布的各子队列结果不合并为一个通用缓解率。",
     "pros": [
       "聚焦特定HLA呈递的肿瘤抗原",
       "明确跟踪安全性"
@@ -29043,13 +29508,14 @@
     "aliases": [],
     "area": "oncology",
     "diseases": [
-      "晚期黑色素瘤、肺癌及头颈部肿瘤"
+      "晚期黑色素瘤",
+      "非小细胞肺癌",
+      "头颈部鳞状细胞癌"
     ],
     "diseaseEn": [
-      "Advanced Solid Tumor",
       "Melanoma",
-      "Lung Neoplasms",
-      "Head and Neck Neoplasms"
+      "Non-Small Cell Lung Cancer",
+      "Head and Neck Squamous Cell Carcinoma"
     ],
     "modality": "til",
     "stage": "clinical",
@@ -29061,10 +29527,10 @@
     "countries": [],
     "target": "肿瘤浸润淋巴细胞的效应",
     "summary": "使用基因修饰的自体肿瘤浸润淋巴细胞，研究其肿瘤免疫效应及临床表现。 该登记支持KSQ-001EX，不支持把IOV-4001视为其别名。",
-    "input": "晚期黑色素瘤、肺癌及头颈部肿瘤；具体人群限制以所述登记为准。",
+    "input": "18至70岁，既往相应标准治疗后进展的选定晚期黑色素瘤、非小细胞肺癌或头颈部鳞状细胞癌，须满足研究要求的可取材及可测量病灶；不能外推为所有肺癌或头颈部肿瘤。",
     "output": "拟评价：安全性、可行性和抗肿瘤反应。",
     "mechanism": "使用基因修饰的自体肿瘤浸润淋巴细胞，研究其肿瘤免疫效应及临床表现。",
-    "evidenceSummary": "已核对NCT06237881干预、人群与研究设计。本条以登记说明研究问题，不把注册存在或分期当作已证实疗效。该登记支持KSQ-001EX，不支持把IOV-4001视为其别名。",
+    "evidenceSummary": "NCT06237881为非随机单组I/II期，当前卡以登记设计为范围，主要评估安全性；不同癌种及预处理队列不能相互充当随机对照。KSQ-001EX不是IOV-4001的别名，不借用其结果。",
     "pros": [
       "聚焦肿瘤浸润淋巴细胞的效应",
       "明确跟踪安全性"
@@ -29110,27 +29576,27 @@
     "modality": "treg",
     "stage": "clinical",
     "phase": "Phase 1",
-    "stageNote": "仅按NCT06566261：Phase 1，进行中但不招募（登记更新2025-07-03）。这不是项目全球最高阶段或全部地区状态。",
+    "stageNote": "最后直接核对的NCT06566261登记：I期，进行中但不招募，更新2025-07-03。旧登记不证明截至2026-12-02仍实际运行；当前随访或正式终止状态未另确认。",
     "sponsor": [
       "Abata Therapeutics"
     ],
     "countries": [],
     "target": "神经炎症与免疫调节",
     "summary": "以调节性T细胞的免疫调节功能为基础，探索进展型多发性硬化中的安全性。 机制上的免疫抑制不等于已证明可修复神经损伤。",
-    "input": "进展型多发性硬化；具体人群限制以所述登记为准。",
-    "output": "拟评价：安全性与探索性疾病活动指标。",
+    "input": "成人进展型多发性硬化，残疾进展独立于复发活动，并满足特定HLA匹配及MRI中枢炎症证据等登记条件；不是全部进展型多发性硬化患者。",
+    "output": "登记确认的主要终点为治疗后28天观察窗内不良事件及耐受性；本次未核得具名的次要疾病活动终点。",
     "mechanism": "以调节性T细胞的免疫调节功能为基础，探索进展型多发性硬化中的安全性。",
-    "evidenceSummary": "已核对NCT06566261干预、人群与研究设计。本条以登记说明研究问题，不把注册存在或分期当作已证实疗效。机制上的免疫抑制不等于已证明可修复神经损伤。",
+    "evidenceSummary": "直接登记快照支持历史I期设计和主要安全性终点；本次没有将MRI入组条件误作已确认疗效终点，也未核得可评价人体获益的数据。",
     "pros": [
-      "聚焦神经炎症与免疫调节",
-      "明确跟踪安全性与探索性疾病活动指标"
+      "针对进展相关神经免疫问题",
+      "明确以早期安全性为主要评价"
     ],
     "cons": [
       "机制上的免疫抑制不等于已证明可修复神经损伤。",
       "评估提醒：没有对应结果论文时，不能据登记计算效应大小或安全事件率。"
     ],
     "safety": [
-      "评估提醒：本登记的安全性目标不等于已证明安全；需要对应结果及长期随访来判断产品特有风险。"
+      "人体产品特有风险及发生率需公开结果确认；计划随访日期和入组目标不能当作已完成数据。"
     ],
     "comparators": [],
     "regulatory": [],
@@ -30689,6 +31155,771 @@
     ],
     "featured": false,
     "verification": "metadata-abstract",
+    "updatedAt": "2026-12-03",
+    "sourceCheckedAt": "2026-12-03",
+    "evidenceAsOf": "2026-12-02"
+  },
+  {
+    "id": "coverage2-nct06917742",
+    "name": "CPTX2309 / ABBV-619：自身免疫病体内CAR-T研究",
+    "aliases": [
+      "CPTX2309",
+      "ABBV-619"
+    ],
+    "area": "immune",
+    "diseases": [
+      "类风湿关节炎",
+      "系统性红斑狼疮"
+    ],
+    "diseaseEn": [],
+    "modality": "car-t",
+    "stage": "clinical",
+    "phase": "Phase 1",
+    "stageNote": "2025-06-19原始论文证据；NCT06917742登记为Phase 1，招募中（更新2026-07-16）。本条阶段限定于所引研究，不表示上市许可或全球全部项目状态。",
+    "sponsor": [
+      "Capstan Therapeutics"
+    ],
+    "countries": [],
+    "target": "CD19阳性B细胞",
+    "summary": "研究在体内形成针对CD19的T细胞效应；不需要将患者制备细胞过程作为本条的机制流程。 B细胞减少不等于疾病持续缓解",
+    "input": "健康成人与中重度类风湿关节炎或系统性红斑狼疮成人；不同队列分别解释。",
+    "output": "NCT06917742为开放早期安全性研究，观察不良事件、实验室变化、免疫反应及B细胞相关指标；本条未取得可用于估计临床获益的本试验结果。",
+    "mechanism": "研究在体内形成针对CD19的T细胞效应；不需要将患者制备细胞过程作为本条的机制流程。",
+    "evidenceSummary": "NCT06917742为开放早期安全性研究，观察不良事件、实验室变化、免疫反应及B细胞相关指标；本条未取得可用于估计临床获益的本试验结果。",
+    "pros": [
+      "将体内形成效应细胞用于免疫病研究",
+      "将健康人与疾病队列安全性分别评价"
+    ],
+    "cons": [
+      "B细胞减少不等于疾病持续缓解",
+      "相关2025年论文是平台动物与细胞证据，不能替代本登记的人体结果。"
+    ],
+    "safety": [
+      "评估提醒：免疫细胞改变、抗体水平和炎症相关不良事件需人体随访；不以体内生成方式推定比离体CAR-T更安全。"
+    ],
+    "comparators": [],
+    "regulatory": [],
+    "trialIds": [
+      "NCT06917742"
+    ],
+    "sources": [
+      {
+        "title": "In vivo CAR T cell generation to treat cancer and autoimmune disease.",
+        "url": "https://doi.org/10.1126/science.ads8473",
+        "kind": "paper",
+        "date": "2025-06-19",
+        "note": "原始论文元数据与摘要支持所述模型、人群与结果；不推定全部后续项目状态。"
+      },
+      {
+        "title": "A First-in-Human, Phase 1, Open-Label, Single and Multiple Ascending Dose Study to Evaluate the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of CPTX2309 by Intravenous Administration in Healthy Volunteers and Subjects With Moderate to Severe Rheumatoid Arthritis (RA) or Systemic Lupus Erythematosus (SLE)",
+        "url": "https://clinicaltrials.gov/study/NCT06917742",
+        "kind": "registry",
+        "date": "2026-07-16",
+        "note": "支持该具体试验的身份、人群、设计和登记状态；不是项目全球最新阶段或疗效证明。"
+      },
+      {
+        "title": "AbbVie完成Capstan收购公告",
+        "url": "https://news.abbvie.com/2025-08-19-AbbVie-Completes-Acquisition-of-Capstan-Therapeutics",
+        "kind": "sponsor",
+        "date": "2025-08-19",
+        "note": "支持CPTX2309产品身份与CD19体内CAR-T方向，不作为疗效结果。"
+      },
+      {
+        "title": "AbbVie 2026年三季度SEC申报",
+        "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000037/abbv-20260930.htm",
+        "kind": "sponsor",
+        "date": "",
+        "note": "明确CPTX2309与ABBV-619为同一项目别名。"
+      }
+    ],
+    "featured": false,
+    "verification": "primary-source",
+    "updatedAt": "2026-12-03",
+    "sourceCheckedAt": "2026-12-03",
+    "evidenceAsOf": "2026-12-02"
+  },
+  {
+    "id": "coverage2-nct06539338",
+    "name": "INT2104：B细胞恶性肿瘤体内细胞治疗研究",
+    "aliases": [],
+    "area": "oncology",
+    "diseases": [
+      "复发或难治B细胞恶性肿瘤"
+    ],
+    "diseaseEn": [],
+    "modality": "in-vivo-gene",
+    "stage": "clinical",
+    "phase": "Phase 1",
+    "stageNote": "2025-06-27原始论文证据；NCT06539338登记为Phase 1，进行中、不招募（更新2026-11-23）。本条阶段限定于所引研究，不表示上市许可或全球全部项目状态。",
+    "sponsor": [
+      "Kite, A Gilead Company"
+    ],
+    "countries": [],
+    "target": "CD20阳性B细胞",
+    "summary": "拟在体内产生针对CD20的T细胞及NK细胞效应；动物研究与人体临床证据分开。 动物B细胞减少不能证明肿瘤控制或持久获益",
+    "input": "既往治疗后复发或难治B细胞恶性肿瘤成人；本登记的具体病种限制为准。",
+    "output": "NCT06539338主要观察安全性、炎症相关事件及神经毒性；2025年原始论文的B细胞减少来自小鼠与非人灵长类模型，不能当作人体缓解率。",
+    "mechanism": "拟在体内产生针对CD20的T细胞及NK细胞效应；动物研究与人体临床证据分开。",
+    "evidenceSummary": "NCT06539338主要观察安全性、炎症相关事件及神经毒性；2025年原始论文的B细胞减少来自小鼠与非人灵长类模型，不能当作人体缓解率。",
+    "pros": [
+      "同一项目衔接动物与早期人体研究",
+      "同时关注T细胞与NK细胞效应"
+    ],
+    "cons": [
+      "动物B细胞减少不能证明肿瘤控制或持久获益",
+      "登记进行中不等于已完成疗效验证。"
+    ],
+    "safety": [
+      "评估提醒：登记明确观察细胞因子释放综合征、神经毒性和长期不良事件；不能从动物未见事件推定人体风险为零。"
+    ],
+    "comparators": [],
+    "regulatory": [],
+    "trialIds": [
+      "NCT06539338"
+    ],
+    "sources": [
+      {
+        "title": "Targeted in vivo delivery of genetic medicines utilizing an engineered lentiviral vector platform results in CAR T and NK cell generation.",
+        "url": "https://doi.org/10.1016/j.ymthe.2025.06.036",
+        "kind": "paper",
+        "date": "2025-06-27",
+        "note": "原始论文元数据与摘要支持所述模型、人群与结果；不推定全部后续项目状态。"
+      },
+      {
+        "title": "A Two-Part Open Label Phase 1 Multicentre Study Evaluating the Safety of INT2104 Infusion in Female and Male Participants Aged 18 Years of Age and Older With Refractory/Relapsing B-Cell Malignancies",
+        "url": "https://clinicaltrials.gov/study/NCT06539338",
+        "kind": "registry",
+        "date": "2026-11-23",
+        "note": "支持该具体试验的身份、人群、设计和登记状态；不是项目全球最新阶段或疗效证明。"
+      }
+    ],
+    "featured": false,
+    "verification": "primary-source",
+    "updatedAt": "2026-12-03",
+    "sourceCheckedAt": "2026-12-03",
+    "evidenceAsOf": "2026-12-02"
+  },
+  {
+    "id": "coverage2-nct06218914",
+    "name": "KRAS G12D TCR-T主方案：NT-112、AZD0240",
+    "aliases": [],
+    "area": "oncology",
+    "diseases": [
+      "KRAS G12D相关晚期实体瘤"
+    ],
+    "diseaseEn": [],
+    "modality": "tcr-t",
+    "stage": "clinical",
+    "phase": "Phase 1",
+    "stageNote": "NCT06218914登记为Phase 1，进行中、不招募（更新2026-11-13）。本条阶段限定于所引研究，不表示上市许可或全球全部项目状态。",
+    "sponsor": [
+      "AstraZeneca"
+    ],
+    "countries": [],
+    "target": "KRAS突变与特定HLA呈递",
+    "summary": "TCR-T拟识别特定HLA呈递的KRAS突变相关片段。该登记并列两个干预名，不据此认定其全部制品细节可互换。 HLA和突变条件限制适用人群",
+    "input": "不可切除、晚期或转移性实体瘤成人；须符合主方案规定的KRAS与HLA条件，各疾病队列不能互换。",
+    "output": "NCT06218914为开放I期主方案，登记列NT-112与AZD0240实验干预，主要评估安全性，探索抗肿瘤反应；未据登记给出获益发生率。",
+    "mechanism": "TCR-T拟识别特定HLA呈递的KRAS突变相关片段。该登记并列两个干预名，不据此认定其全部制品细节可互换。",
+    "evidenceSummary": "NCT06218914为开放I期主方案，登记列NT-112与AZD0240实验干预，主要评估安全性，探索抗肿瘤反应；未据登记给出获益发生率。",
+    "pros": [
+      "针对常见驱动突变相关抗原",
+      "主方案明确人群与安全性问题"
+    ],
+    "cons": [
+      "HLA和突变条件限制适用人群",
+      "本登记不支持把AFNT-211当作别名或移用其结果。"
+    ],
+    "safety": [
+      "评估提醒：需区分炎症相关事件、神经毒性与正常组织反应；本条没有可可靠估计发生率的人体结果。"
+    ],
+    "comparators": [],
+    "regulatory": [],
+    "trialIds": [
+      "NCT06218914"
+    ],
+    "sources": [
+      {
+        "title": "Open-label, Phase 1, Multi-Center Master Protocol to Evaluate the Safety and Preliminary Anti-Tumor Activity of TCR-engineered T Cells Recognizing KRAS Mutations in Adult Subjects With Unresectable, Advanced, and/or Metastatic Solid Tumors",
+        "url": "https://clinicaltrials.gov/study/NCT06218914",
+        "kind": "registry",
+        "date": "2026-11-13",
+        "note": "支持该具体试验的身份、人群、设计和登记状态；不是项目全球最新阶段或疗效证明。"
+      }
+    ],
+    "featured": false,
+    "verification": "primary-source",
+    "updatedAt": "2026-12-03",
+    "sourceCheckedAt": "2026-12-03",
+    "evidenceAsOf": "2026-12-02"
+  },
+  {
+    "id": "coverage2-10-1126-science-adv7378",
+    "name": "CD70 HIT细胞：异质实体瘤识别研究",
+    "aliases": [],
+    "area": "oncology",
+    "diseases": [
+      "CD70表达异质的实体瘤模型"
+    ],
+    "diseaseEn": [],
+    "modality": "other-cell",
+    "stage": "preclinical",
+    "phase": "",
+    "stageNote": "2026-02-26原始论文证据。本条阶段限定于所引研究，不表示上市许可或全球全部项目状态。",
+    "sponsor": [],
+    "countries": [],
+    "target": "CD70表面表达与肿瘤异质性",
+    "summary": "HIT细胞路线研究HLA非依赖的表面目标识别；不能与依赖肽–HLA呈递的传统TCR-T混为同一机制。 模型结果不等于人体获益",
+    "input": "CD70表达从高到低不均的肿瘤细胞与患者来源异种移植小鼠肿瘤模型；不是患者治疗结果。",
+    "output": "2026年原始研究在模型中观察到对CD70异质性肿瘤的抗肿瘤活性；常规检测呈阴性不等于完全没有目标表达。尚不能据此推定临床可接受的治疗窗。",
+    "mechanism": "HIT细胞路线研究HLA非依赖的表面目标识别；不能与依赖肽–HLA呈递的传统TCR-T混为同一机制。",
+    "evidenceSummary": "2026年原始研究在模型中观察到对CD70异质性肿瘤的抗肿瘤活性；常规检测呈阴性不等于完全没有目标表达。尚不能据此推定临床可接受的治疗窗。",
+    "pros": [
+      "直接研究抗原异质性这一失败因素",
+      "比较检测边界与实际生物学表达"
+    ],
+    "cons": [
+      "模型结果不等于人体获益",
+      "扩大可识别范围也要求重新审视正常组织风险。"
+    ],
+    "safety": [
+      "评估提醒：CD70在部分正常免疫细胞也可表达，人体免疫后果和肿瘤外作用需要独立评价。"
+    ],
+    "comparators": [],
+    "regulatory": [],
+    "trialIds": [],
+    "sources": [
+      {
+        "title": "Sensitive CAR T cells redefine targetable CD70 expression in solid tumors.",
+        "url": "https://doi.org/10.1126/science.adv7378",
+        "kind": "paper",
+        "date": "2026-02-26",
+        "note": "原始论文元数据与摘要支持所述模型、人群与结果；不推定全部后续项目状态。"
+      }
+    ],
+    "featured": false,
+    "verification": "metadata-abstract",
+    "updatedAt": "2026-12-03",
+    "sourceCheckedAt": "2026-12-03",
+    "evidenceAsOf": "2026-12-02"
+  },
+  {
+    "id": "coverage2-10-1182-blood-2013-03-490565",
+    "name": "MAGE-A3 a3a TCR-T：交叉识别心脏毒性历史研究",
+    "aliases": [],
+    "area": "oncology",
+    "diseases": [
+      "多发性骨髓瘤",
+      "黑色素瘤"
+    ],
+    "diseaseEn": [],
+    "modality": "tcr-t",
+    "stage": "historical",
+    "phase": "",
+    "stageNote": "2013-06-14原始论文证据。本条阶段限定于所引研究，不表示上市许可或全球全部项目状态。",
+    "sponsor": [],
+    "countries": [],
+    "target": "肿瘤抗原识别与正常组织交叉反应",
+    "summary": "该研究显示，拟针对肿瘤抗原的T细胞识别仍可能与正常组织发生意外交叉反应。 不能据两例估算所有TCR-T的风险率",
+    "input": "原始开放研究的骨髓瘤和黑色素瘤患者；限定特定HLA识别背景。",
+    "output": "2013年报告最初两名治疗患者均发生心源性休克并死亡。后续研究指向对心肌相关蛋白titin的交叉识别，先前临床前研究未预测该风险。",
+    "mechanism": "该研究显示，拟针对肿瘤抗原的T细胞识别仍可能与正常组织发生意外交叉反应。",
+    "evidenceSummary": "2013年报告最初两名治疗患者均发生心源性休克并死亡。后续研究指向对心肌相关蛋白titin的交叉识别，先前临床前研究未预测该风险。",
+    "pros": [
+      "提供真实人体严重安全性教训",
+      "揭示临床前阴性结果的预测局限"
+    ],
+    "cons": [
+      "不能据两例估算所有TCR-T的风险率",
+      "与MAGE-A3/12相关神经毒性研究不同，不合并事件。"
+    ],
+    "safety": [
+      "已观察致死性心脏损伤；此卡为历史安全证据，不支持继续沿用该研究治疗。"
+    ],
+    "comparators": [],
+    "regulatory": [],
+    "trialIds": [],
+    "sources": [
+      {
+        "title": "Cardiovascular toxicity and titin cross-reactivity of affinity-enhanced T cells in myeloma and melanoma.",
+        "url": "https://doi.org/10.1182/blood-2013-03-490565",
+        "kind": "paper",
+        "date": "2013-06-14",
+        "note": "原始论文元数据与摘要支持所述模型、人群与结果；不推定全部后续项目状态。"
+      }
+    ],
+    "featured": false,
+    "verification": "metadata-abstract",
+    "updatedAt": "2026-12-03",
+    "sourceCheckedAt": "2026-12-03",
+    "evidenceAsOf": "2026-12-02"
+  },
+  {
+    "id": "coverage2-nct03907852",
+    "name": "Gavo-cel / TC-210：间皮素阳性实体瘤研究",
+    "aliases": [
+      "gavocabtagene autoleucel",
+      "gavo-cel",
+      "TC-210"
+    ],
+    "area": "oncology",
+    "diseases": [
+      "间皮素表达的难治实体瘤"
+    ],
+    "diseaseEn": [],
+    "modality": "other-cell",
+    "stage": "clinical",
+    "phase": "Phase 1/Phase 2",
+    "stageNote": "2023-07-27原始论文证据；NCT03907852登记为Phase 1/Phase 2，进行中、不招募（更新2025-08-27）。本条阶段限定于所引研究，不表示上市许可或全球全部项目状态。",
+    "sponsor": [
+      "TCR2 Therapeutics"
+    ],
+    "countries": [],
+    "target": "间皮素表面识别与T细胞效应",
+    "summary": "gavo-cel通过肿瘤表面间皮素识别利用T细胞效应；属于TRuC路线，不等同于识别肽–HLA的传统TCR-T。 早期小样本且无随机对照",
+    "input": "原始I期队列中的难治间皮素表达实体瘤；与登记后续联合队列分别解释。",
+    "output": "2023年I期报告32人接受治疗，30人可评价：总缓解20%、确认缓解13%，疾病控制77%。为非随机早期队列，不能与标准治疗或其他细胞治疗直接排名。",
+    "mechanism": "gavo-cel通过肿瘤表面间皮素识别利用T细胞效应；属于TRuC路线，不等同于识别肽–HLA的传统TCR-T。",
+    "evidenceSummary": "2023年I期报告32人接受治疗，30人可评价：总缓解20%、确认缓解13%，疾病控制77%。为非随机早期队列，不能与标准治疗或其他细胞治疗直接排名。",
+    "pros": [
+      "同时报告抗肿瘤活动与治疗窗",
+      "有论文和可追踪登记对应"
+    ],
+    "cons": [
+      "早期小样本且无随机对照",
+      "论文认为治疗窗可能较窄。"
+    ],
+    "safety": [
+      "研究观察到严重肺炎、细胞因子释放综合征，并发生致死性支气管肺泡出血；不同研究队列的风险分母不能混用。"
+    ],
+    "comparators": [],
+    "regulatory": [],
+    "trialIds": [
+      "NCT03907852"
+    ],
+    "sources": [
+      {
+        "title": "Mesothelin-targeting T cell receptor fusion construct cell therapy in refractory solid tumors: phase 1/2 trial interim results.",
+        "url": "https://doi.org/10.1038/s41591-023-02452-y",
+        "kind": "paper",
+        "date": "2023-07-27",
+        "note": "原始论文元数据与摘要支持所述模型、人群与结果；不推定全部后续项目状态。"
+      },
+      {
+        "title": "A Phase 1/2 Single Arm Open-Label Clinical Trial of Gavocabtagene Autoleucel (Gavo-cel) in Patients With Advanced Mesothelin-Expressing Cancer",
+        "url": "https://clinicaltrials.gov/study/NCT03907852",
+        "kind": "registry",
+        "date": "2025-08-27",
+        "note": "支持该具体试验的身份、人群、设计和登记状态；不是项目全球最新阶段或疗效证明。"
+      }
+    ],
+    "featured": false,
+    "verification": "primary-source",
+    "updatedAt": "2026-12-03",
+    "sourceCheckedAt": "2026-12-03",
+    "evidenceAsOf": "2026-12-02"
+  },
+  {
+    "id": "coverage2-nct04806464",
+    "name": "VG161：难治肝细胞癌早期临床研究",
+    "aliases": [],
+    "area": "oncology",
+    "diseases": [
+      "难治性肝细胞癌"
+    ],
+    "diseaseEn": [],
+    "modality": "oncolytic",
+    "stage": "clinical",
+    "phase": "Phase 1",
+    "stageNote": "2025-03-19原始论文证据；NCT04806464登记为Phase 1，状态未及时更新（更新2024-09-19）。本条阶段限定于所引研究，不表示上市许可或全球全部项目状态。",
+    "sponsor": [
+      "CNBG-Virogin Biotech (Shanghai) Ltd."
+    ],
+    "countries": [],
+    "target": "局部肿瘤作用与免疫相关反应",
+    "summary": "溶瘤治疗研究局部肿瘤作用及可能的免疫相关反应；本卡只述临床结果，不展示病毒构建或实施细节。 I期探索不能确证比较性获益",
+    "input": "2025年多中心I期原始报告的晚期肝癌患者；不能外推为所有肝癌或所有实体瘤。",
+    "output": "原始I期报告探索安全性、肿瘤反应及免疫相关变化；摘要报告未观察到剂量限制性毒性，但没有据此证明长期安全或比较性生存获益。NCT04806464当前显示状态未及时更新。",
+    "mechanism": "溶瘤治疗研究局部肿瘤作用及可能的免疫相关反应；本卡只述临床结果，不展示病毒构建或实施细节。",
+    "evidenceSummary": "原始I期报告探索安全性、肿瘤反应及免疫相关变化；摘要报告未观察到剂量限制性毒性，但没有据此证明长期安全或比较性生存获益。NCT04806464当前显示状态未及时更新。",
+    "pros": [
+      "研究标准治疗后难治肝癌",
+      "将探索性生物标志物与临床反应联系"
+    ],
+    "cons": [
+      "I期探索不能确证比较性获益",
+      "预测模型来自研究数据，外部适用性需独立验证。"
+    ],
+    "safety": [
+      "未观察到剂量限制性毒性不等于无严重或迟发风险；肝功能、感染相关风险与合并治疗背景需要分别审阅。"
+    ],
+    "comparators": [],
+    "regulatory": [],
+    "trialIds": [
+      "NCT04806464"
+    ],
+    "sources": [
+      {
+        "title": "Oncolytic virus VG161 in refractory hepatocellular carcinoma.",
+        "url": "https://doi.org/10.1038/s41586-025-08717-5",
+        "kind": "paper",
+        "date": "2025-03-19",
+        "note": "原始论文元数据与摘要支持所述模型、人群与结果；不推定全部后续项目状态。"
+      },
+      {
+        "title": "A Dose Ascending, Open Phase I Clinical Study to Evaluate the Safety, Tolerability , Pharmacokinetics Characteristics and Preliminary Effectiveness of VG161 in Subjects with Advanced Primary Liver Cancer",
+        "url": "https://clinicaltrials.gov/study/NCT04806464",
+        "kind": "registry",
+        "date": "2024-09-19",
+        "note": "支持该具体试验的身份、人群、设计和登记状态；不是项目全球最新阶段或疗效证明。"
+      }
+    ],
+    "featured": false,
+    "verification": "primary-source",
+    "updatedAt": "2026-12-03",
+    "sourceCheckedAt": "2026-12-03",
+    "evidenceAsOf": "2026-12-02"
+  },
+  {
+    "id": "coverage2-nct07446322",
+    "name": "Pelareorep：RAS突变MSS结直肠癌随机联合研究",
+    "aliases": [],
+    "area": "oncology",
+    "diseases": [
+      "RAS突变、微卫星稳定的转移性结直肠癌"
+    ],
+    "diseaseEn": [],
+    "modality": "oncolytic",
+    "stage": "clinical",
+    "phase": "Phase 2",
+    "stageNote": "NCT07446322登记为Phase 2，招募中（更新2026-11-05）。本条阶段限定于所引研究，不表示上市许可或全球全部项目状态。",
+    "sponsor": [
+      "Oncolytics Biotech"
+    ],
+    "countries": [],
+    "target": "溶瘤相关作用在联合治疗中的额外贡献",
+    "summary": "溶瘤治疗作为既有系统治疗的研究性附加成分；随机对照用于辨别其额外贡献。 早期反应不能替代生存及生活质量",
+    "input": "转移性RAS突变、微卫星稳定结直肠癌的二线治疗人群；登记所列联合治疗背景。",
+    "output": "NCT07446322随机比较FOLFIRI＋贝伐珠单抗加用或不加用pelareorep，主要观察第8周客观缓解。登记没有结果模块，不能声称增加疗效或已证明安全。",
+    "mechanism": "溶瘤治疗作为既有系统治疗的研究性附加成分；随机对照用于辨别其额外贡献。",
+    "evidenceSummary": "NCT07446322随机比较FOLFIRI＋贝伐珠单抗加用或不加用pelareorep，主要观察第8周客观缓解。登记没有结果模块，不能声称增加疗效或已证明安全。",
+    "pros": [
+      "用随机对照区分联合成分贡献",
+      "明确限定RAS与微卫星状态"
+    ],
+    "cons": [
+      "早期反应不能替代生存及生活质量",
+      "尚无本登记结果，不能移用其他癌种的联合反应率。"
+    ],
+    "safety": [
+      "评估提醒：联合治疗中的不良事件需区分化疗、抗体与溶瘤成分，不能由登记设计推断风险大小。"
+    ],
+    "comparators": [],
+    "regulatory": [],
+    "trialIds": [
+      "NCT07446322"
+    ],
+    "sources": [
+      {
+        "title": "An Open-Label, Randomized, Multicentre, Phase 2 Study of FOLFIRI + Bevacizumab + Pelareorep vs. FOLFIRI + Bevacizumab for the Second-Line Treatment of Metastatic, RAS-mutated, Microsatellite-Stable (MSS) Colorectal Cancer",
+        "url": "https://clinicaltrials.gov/study/NCT07446322",
+        "kind": "registry",
+        "date": "2026-11-05",
+        "note": "支持该具体试验的身份、人群、设计和登记状态；不是项目全球最新阶段或疗效证明。"
+      }
+    ],
+    "featured": false,
+    "verification": "primary-source",
+    "updatedAt": "2026-12-03",
+    "sourceCheckedAt": "2026-12-03",
+    "evidenceAsOf": "2026-12-02"
+  },
+  {
+    "id": "coverage2-10-1126-science-ado7082",
+    "name": "CHARM：降低脑内PrP表达的动物研究",
+    "aliases": [],
+    "area": "neurology",
+    "diseases": [
+      "朊蛋白相关神经退行性疾病研究"
+    ],
+    "diseaseEn": [],
+    "modality": "in-vivo-gene",
+    "stage": "preclinical",
+    "phase": "",
+    "stageNote": "2024-06-28原始论文证据。本条阶段限定于所引研究，不表示上市许可或全球全部项目状态。",
+    "sponsor": [],
+    "countries": [],
+    "target": "PRNP表达调节",
+    "summary": "通过表观遗传调节降低相关基因表达，区别于改写DNA序列；本卡只讨论治疗目标与证据层级。 动物表达终点不能替代疾病结局",
+    "input": "小鼠脑组织与基因表达模型；原始证据不是人类治疗试验。",
+    "output": "2024年研究观察到小鼠脑内PrP表达降低；本卡不将表达下降等同于已证实延缓患者疾病、恢复神经功能或临床安全。",
+    "mechanism": "通过表观遗传调节降低相关基因表达，区别于改写DNA序列；本卡只讨论治疗目标与证据层级。",
+    "evidenceSummary": "2024年研究观察到小鼠脑内PrP表达降低；本卡不将表达下降等同于已证实延缓患者疾病、恢复神经功能或临床安全。",
+    "pros": [
+      "针对疾病相关蛋白表达这一可测量目标",
+      "将表达调节与DNA序列改变区分"
+    ],
+    "cons": [
+      "动物表达终点不能替代疾病结局",
+      "长期脑功能和人体递送适用性仍需独立证据。"
+    ],
+    "safety": [
+      "评估提醒：长期降低正常PrP表达的神经系统后果、非目标影响及持久性必须另行评价。"
+    ],
+    "comparators": [],
+    "regulatory": [],
+    "trialIds": [],
+    "sources": [
+      {
+        "title": "Brainwide silencing of prion protein by AAV-mediated delivery of an engineered compact epigenetic editor.",
+        "url": "https://doi.org/10.1126/science.ado7082",
+        "kind": "paper",
+        "date": "2024-06-28",
+        "note": "原始论文元数据与摘要支持所述模型、人群与结果；不推定全部后续项目状态。"
+      }
+    ],
+    "featured": false,
+    "verification": "metadata-abstract",
+    "updatedAt": "2026-12-03",
+    "sourceCheckedAt": "2026-12-03",
+    "evidenceAsOf": "2026-12-02"
+  },
+  {
+    "id": "coverage2-10-1038-s41587-025-02838-y",
+    "name": "EpiReg-T：PCSK9表观调节的灵长类研究",
+    "aliases": [],
+    "area": "cardiovascular",
+    "diseases": [
+      "高胆固醇血症相关动物模型"
+    ],
+    "diseaseEn": [],
+    "modality": "in-vivo-gene",
+    "stage": "preclinical",
+    "phase": "",
+    "stageNote": "2025-10-01原始论文证据。本条阶段限定于所引研究，不表示上市许可或全球全部项目状态。",
+    "sponsor": [],
+    "countries": [],
+    "target": "PCSK9表达与LDL胆固醇",
+    "summary": "表观遗传调节研究降低PCSK9表达，不以改变原有DNA序列为目标；与另一篇PCSK9沉默研究是不同明确路线。 未确证人体临床获益或风险率",
+    "input": "小鼠、非人灵长类及人来源细胞模型；不是接受治疗的患者队列。",
+    "output": "2025年原始研究在非人灵长类观察到PCSK9表达抑制及LDL胆固醇降低，随访达343天。模型内的分子和血脂结果不能证明人体心血管事件减少。",
+    "mechanism": "表观遗传调节研究降低PCSK9表达，不以改变原有DNA序列为目标；与另一篇PCSK9沉默研究是不同明确路线。",
+    "evidenceSummary": "2025年原始研究在非人灵长类观察到PCSK9表达抑制及LDL胆固醇降低，随访达343天。模型内的分子和血脂结果不能证明人体心血管事件减少。",
+    "pros": [
+      "包括非人灵长类长期观察",
+      "同时考察分子与血脂指标"
+    ],
+    "cons": [
+      "未确证人体临床获益或风险率",
+      "有限模型中的非目标检测不能排除罕见或长期风险。"
+    ],
+    "safety": [
+      "评估提醒：表达调节的可持续性、非目标影响、肝脏及免疫风险需人体研究验证。"
+    ],
+    "comparators": [],
+    "regulatory": [],
+    "trialIds": [],
+    "sources": [
+      {
+        "title": "Design of optimized epigenetic regulators for durable gene silencing with application to PCSK9 in nonhuman primates.",
+        "url": "https://doi.org/10.1038/s41587-025-02838-y",
+        "kind": "paper",
+        "date": "2025-10-01",
+        "note": "原始论文元数据与摘要支持所述模型、人群与结果；不推定全部后续项目状态。"
+      }
+    ],
+    "featured": false,
+    "verification": "metadata-abstract",
+    "updatedAt": "2026-12-03",
+    "sourceCheckedAt": "2026-12-03",
+    "evidenceAsOf": "2026-12-02"
+  },
+  {
+    "id": "coverage2-nct04819841",
+    "name": "Nula-cel / GPH101：镰状细胞病基因纠正研究",
+    "aliases": [
+      "nulabeglogene autogedtemcel",
+      "nula-cel",
+      "GPH101"
+    ],
+    "area": "hematology",
+    "diseases": [
+      "重症镰状细胞病"
+    ],
+    "diseaseEn": [],
+    "modality": "gene-editing",
+    "stage": "clinical",
+    "phase": "Phase 1/Phase 2",
+    "stageNote": "NCT04819841登记为Phase 1/Phase 2，招募中（更新2026-07-02）。本条阶段限定于所引研究，不表示上市许可或全球全部项目状态。",
+    "sponsor": [
+      "Kamau Therapeutics"
+    ],
+    "countries": [],
+    "target": "异常血红蛋白相关遗传信息",
+    "summary": "研究纠正与镰状血红蛋白相关的遗传信息，期望使后续血细胞产生正常功能；其终点需与CASGEVY的不同机制及证据分开。 当前开放单臂登记不提供比较性获益",
+    "input": "重症镰状细胞病患者的自体造血干细胞；限NCT04819841规定人群。",
+    "output": "当前登记是Kamau Therapeutics申办的单臂I/II期，主要观察造血植入、治疗相关死亡、总生存与不良事件；计划入组数不能当作已治疗或已获益人数。",
+    "mechanism": "研究纠正与镰状血红蛋白相关的遗传信息，期望使后续血细胞产生正常功能；其终点需与CASGEVY的不同机制及证据分开。",
+    "evidenceSummary": "当前登记是Kamau Therapeutics申办的单臂I/II期，主要观察造血植入、治疗相关死亡、总生存与不良事件；计划入组数不能当作已治疗或已获益人数。",
+    "pros": [
+      "直接研究疾病相关基因纠正",
+      "明确把造血恢复和临床安全列为主要问题"
+    ],
+    "cons": [
+      "当前开放单臂登记不提供比较性获益",
+      "历史GPH101开发变化不等于当前Kamau试验已终止。"
+    ],
+    "safety": [
+      "Graphite在2023年披露首名受试者严重不良事件并认为可能与治疗相关，随后暂停该阶段开发；这一历史信号不能因当前登记恢复招募而忽略。",
+      "评估提醒：造血植入、感染、清髓相关风险与编辑特异长期风险分别评价；不能由疾病机制推定已治愈。"
+    ],
+    "comparators": [],
+    "regulatory": [],
+    "trialIds": [
+      "NCT04819841"
+    ],
+    "sources": [
+      {
+        "title": "A Phase I/II Study of Nula-cel in Autologous CD34+ Hematopoietic Stem Cells to Convert HbS to HbA for Treating Severe Sickle Cell Disease",
+        "url": "https://clinicaltrials.gov/study/NCT04819841",
+        "kind": "registry",
+        "date": "2026-07-02",
+        "note": "支持该具体试验的身份、人群、设计和登记状态；不是项目全球最新阶段或疗效证明。"
+      },
+      {
+        "title": "Graphite Bio 2023年首例安全事件与研究暂停公告（SEC）",
+        "url": "https://www.sec.gov/Archives/edgar/data/1815776/000095017023000228/grph-ex99_1.htm",
+        "kind": "sponsor",
+        "date": "2023-01-05",
+        "note": "支持nula-cel与GPH101别名及历史首例严重安全事件；不替代当前Kamau登记状态。"
+      }
+    ],
+    "featured": false,
+    "verification": "primary-source",
+    "updatedAt": "2026-12-03",
+    "sourceCheckedAt": "2026-12-03",
+    "evidenceAsOf": "2026-12-02"
+  },
+  {
+    "id": "coverage2-nct06900049",
+    "name": "LE051：DMD的RNA介导外显子跳跃研究",
+    "aliases": [
+      "LE051"
+    ],
+    "area": "neurology",
+    "diseases": [
+      "适合外显子51跳跃的杜氏肌营养不良"
+    ],
+    "diseaseEn": [],
+    "modality": "in-vivo-gene",
+    "stage": "clinical",
+    "phase": "Early Phase 1",
+    "stageNote": "2026-06-10原始论文证据；NCT06900049登记为Early Phase 1，招募中（更新2025-04-02）。本条阶段限定于所引研究，不表示上市许可或全球全部项目状态。",
+    "sponsor": [
+      "Shanghai Jiao Tong University School of Medicine"
+    ],
+    "countries": [],
+    "target": "RNA加工与肌营养不良蛋白表达",
+    "summary": "通过RNA层面的加工调节研究恢复部分肌营养不良蛋白表达，区别于改变基因组DNA序列。 3人早期信号不能确证疗效或罕见安全性",
+    "input": "NCT06900049限定4至8岁男性DMD，基因检测确认适合外显子51跳跃；2026年论文另报告3名早期治疗患者。",
+    "output": "2026年Cell原始论文同时报告灵长类模型与3名患者的肌营养不良蛋白表达及功能变化。人体样本极小、无随机同期对照，不能证明持久临床获益或对全部DMD变异有效；也不把论文3人当作登记全部结果。",
+    "mechanism": "通过RNA层面的加工调节研究恢复部分肌营养不良蛋白表达，区别于改变基因组DNA序列。",
+    "evidenceSummary": "2026年Cell原始论文同时报告灵长类模型与3名患者的肌营养不良蛋白表达及功能变化。人体样本极小、无随机同期对照，不能证明持久临床获益或对全部DMD变异有效；也不把论文3人当作登记全部结果。",
+    "pros": [
+      "同一研究提供模型及初步人体证据",
+      "同时记录蛋白表达与运动/心肺功能"
+    ],
+    "cons": [
+      "3人早期信号不能确证疗效或罕见安全性",
+      "适用突变范围受限，不能推广到所有DMD。"
+    ],
+    "safety": [
+      "原论文摘要报告早期耐受性观察；极小样本不能排除肝脏、免疫或长期风险，需受控研究及持续随访。"
+    ],
+    "comparators": [],
+    "regulatory": [],
+    "trialIds": [
+      "NCT06900049"
+    ],
+    "sources": [
+      {
+        "title": "Long-term reversal of Duchenne muscular dystrophy via circular arRNA-guided exon skipping in monkeys and humans.",
+        "url": "https://doi.org/10.1016/j.cell.2026.05.030",
+        "kind": "paper",
+        "date": "2026-06-10",
+        "note": "原始论文元数据与摘要支持所述模型、人群与结果；不推定全部后续项目状态。"
+      },
+      {
+        "title": "Evaluation of the Safety, Tolerability, and Efficacy of a Single Intravenous Injection of LE051 in Patients With Duchenne Muscular Dystrophy (DMD)",
+        "url": "https://clinicaltrials.gov/study/NCT06900049",
+        "kind": "registry",
+        "date": "2025-04-02",
+        "note": "支持该具体试验的身份、人群、设计和登记状态；不是项目全球最新阶段或疗效证明。"
+      },
+      {
+        "title": "原论文作者实验室保存的Cell全文",
+        "url": "https://weilab.pku.edu.cn/docs/2026-09/5075515c2b6c4517a2d4d6ae4d090192.pdf",
+        "kind": "paper",
+        "date": "2026-06-10",
+        "note": "原始论文确认LE051产品名与3名早期人体研究；公开卡不摘录构建或实验方法。"
+      }
+    ],
+    "featured": false,
+    "verification": "primary-source",
+    "updatedAt": "2026-12-03",
+    "sourceCheckedAt": "2026-12-03",
+    "evidenceAsOf": "2026-12-02"
+  },
+  {
+    "id": "coverage2-nct06695026",
+    "name": "RZ-001：肝细胞癌联合治疗研究",
+    "aliases": [],
+    "area": "oncology",
+    "diseases": [
+      "hTERT阳性肝细胞癌"
+    ],
+    "diseaseEn": [],
+    "modality": "in-vivo-gene",
+    "stage": "clinical",
+    "phase": "Phase 1/Phase 2",
+    "stageNote": "NCT06695026登记为Phase 1/Phase 2，招募中（更新2025-07-29）。本条阶段限定于所引研究，不表示上市许可或全球全部项目状态。",
+    "sponsor": [
+      "Rznomics, Inc."
+    ],
+    "countries": [],
+    "target": "肿瘤RNA相关治疗作用",
+    "summary": "研究性基因递送的RNA调节路线用于肿瘤治疗；不等同于改写基因组DNA，联合成分的贡献需分别验证。 开放联合研究难分离每种成分的贡献",
+    "input": "NCT06695026的hTERT阳性肝细胞癌患者；不能用此登记覆盖胶质母细胞瘤。",
+    "output": "I/II期开放研究评估RZ-001联合其他治疗的安全性、局部病灶反应及总缓解。登记的实验队列不构成已证明优于标准方案的证据，本条未核得该试验的疗效结果。",
+    "mechanism": "研究性基因递送的RNA调节路线用于肿瘤治疗；不等同于改写基因组DNA，联合成分的贡献需分别验证。",
+    "evidenceSummary": "I/II期开放研究评估RZ-001联合其他治疗的安全性、局部病灶反应及总缓解。登记的实验队列不构成已证明优于标准方案的证据，本条未核得该试验的疗效结果。",
+    "pros": [
+      "特定分子人群与临床问题明确",
+      "登记可追踪安全性和反应终点"
+    ],
+    "cons": [
+      "开放联合研究难分离每种成分的贡献",
+      "肝癌登记不能支持另一疾病的疗效或状态。"
+    ],
+    "safety": [
+      "评估提醒：需区分局部治疗、免疫治疗及抗血管相关成分的不良事件；登记尚不能提供可靠风险率。"
+    ],
+    "comparators": [],
+    "regulatory": [],
+    "trialIds": [
+      "NCT06695026"
+    ],
+    "sources": [
+      {
+        "title": "A Phase 1b/2a, Open-label, Multicenter, Randomized, Dose Escalation Study Evaluating the Safety, Tolerability and Efficacy of RZ-001 in Combination With Valganciclovir and Atezolizumab/Bevacizumab in Subjects With Hepatocellular Carcinoma",
+        "url": "https://clinicaltrials.gov/study/NCT06695026",
+        "kind": "registry",
+        "date": "2025-07-29",
+        "note": "支持该具体试验的身份、人群、设计和登记状态；不是项目全球最新阶段或疗效证明。"
+      }
+    ],
+    "featured": false,
+    "verification": "primary-source",
     "updatedAt": "2026-12-03",
     "sourceCheckedAt": "2026-12-03",
     "evidenceAsOf": "2026-12-02"

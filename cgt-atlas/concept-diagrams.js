@@ -413,7 +413,7 @@ function conceptSvg(spec){
  if(spec.family.startsWith('recognition')){
   const isTcr=spec.family==='recognition-tcr',isTil=spec.family==='recognition-til',isNk=spec.family==='recognition-nk';
   const antigen=isTcr?`<path d="M175 146Q192 175 209 146" class="bio-receptor"/><path d="M183 138L192 132L201 138L192 145Z" class="bio-antigen"/>${label(194,108,'HLA＋片段')}`:isTil?`<circle cx="180" cy="137" r="6" class="bio-antigen"/><rect x="179" y="159" width="12" height="12" class="bio-antigen"/><path d="M176 186l8-9 8 9Z" class="bio-antigen"/>${label(191,108,'识别关系示意')}`:`<rect x="174" y="146" width="23" height="17" rx="5" class="bio-antigen"/>${label(192,108,isNk?'识别信号':'表面抗原')}`;
-  drawing=node('target',cell(105,160,72)+label(105,191,'靶细胞')+antigen);
+  drawing=node('target',cell(105,160,72)+label(105,191,isTil?'肿瘤细胞':'靶细胞')+antigen);
   const binding=isTil?`<path d="M199 138L278 126M199 165L274 162M199 185L278 198" class="bio-binding"/>`:isNk?`<path d="M204 152L276 135M204 166L276 184" class="bio-binding"/>`:`<path d="M205 153H251" class="bio-binding"/>`;
   const receptor=isTil?`<path d="M303 135l-24-9-10-10m10 10-8 13M300 162h-25l-10-12m10 12-10 12M304 189l-25 9-10-9m10 9-9 12" class="bio-receptor"/>`:`<path d="M303 161H277L256 138M277 161L256 184" class="bio-receptor"/>`;
   drawing+=node('recognition',`<rect x="200" y="113" width="105" height="99" rx="8" class="bio-hit"/>${binding}${receptor}${label(252,228,isTcr?'TCR':isTil?'群体识别':isNk?'方式依产品':'CAR')}`);

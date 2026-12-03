@@ -17,15 +17,15 @@
   },
   "coverage.json": {
     "bytes": 1519,
-    "sha256": "c2ba51bfd554f7ff4c964df9b5c7e4fcbc41c66e1b4fb0c9048ec3d4f716c2aa"
+    "sha256": "1f1aeae11bad0c67f54a9d5d30ae7f0580c717e4b8fdadc126ff564538035532"
   },
   "therapies.json": {
-    "bytes": 1260059,
-    "sha256": "8a6fdf5ad10ee0a187fa744bb7667c6ac903999501511b166bb1a9608a110ea6"
+    "bytes": 1325464,
+    "sha256": "59c0499dc5105591589c18157742b51ad58e3e777245c4ef33e45e8b06226a23"
   },
   "approved-catalog.json": {
-    "bytes": 109071,
-    "sha256": "3330ec218f755daeff1edc941e888ce79ee3a238e4ab2def7f1f7282d4d86116"
+    "bytes": 110640,
+    "sha256": "ad2348e2574714545aae65b5c72c3df7b9f73aa02a196f91b3de0084e873cf79"
   },
   "regulatory-coverage.json": {
     "bytes": 312,
@@ -41,30 +41,46 @@
   },
   "release.json": {
     "bytes": 401,
-    "sha256": "4fa6e02bca3835a47c5c9240791a263eee91943312ef6c4331368f8de8c5eef1"
+    "sha256": "c5602c43383b418d6c79a16ad7d167c35de19ca8c6ff9fb33c6b717fb154647c"
   },
   "index.html": {
-    "bytes": 19673,
-    "sha256": "890833aa0a79fdb56a5640c4795bc28175e0374edb21b9da52733cb87e59443b"
+    "bytes": 20087,
+    "sha256": "4f904316e8c71a1e85d366d7bd0730ec754cf882440d247c46efdc29457e6aec"
   },
   "sources.json": {
-    "bytes": 213960,
-    "sha256": "68eb0150b66cfc896b2d03993ac17f7d9f0717b9994b4a872f1c8eaaf30ca213"
+    "bytes": 231345,
+    "sha256": "9d46599e6af2828cc4b1f562607e65d377f3b54243a457edc9754e7f7f0d2611"
   },
   "mechanisms.js": {
-    "bytes": 10445,
-    "sha256": "8baf39fda00e004d54535abbf22588cfc817d1142c72e6078d208ba4dd514d46"
+    "bytes": 10455,
+    "sha256": "249f0f9592fdd3919fc9624d54ef8b4d40bb4c5109c944736e52a28fcd6b242b"
   },
   "explanation-sources.json": {
     "bytes": 3269,
     "sha256": "88e41b45a058e4e4e9eb6e1c3cef7bff40b7f4232a5a362909107fb7c8ea96b2"
   },
   "concept-diagrams.js": {
-    "bytes": 27925,
-    "sha256": "fb09c653b4109792a24177f7330eff17dc803711b92ccb25d041d0fca1e27854"
+    "bytes": 27946,
+    "sha256": "aa76cd4d9f943a096b274b8c8504c5ace4749c5bcf8a2dd43e8ef4a90f9b5c9a"
   },
   "registry-classification.md": {
     "bytes": 7528,
     "sha256": "c1fbdf30cceff7dd7af6f40b05e39b9587b7bb5e8f415c231e33f6c2470db2b2"
+  },
+  "coverage-audit.json": {
+    "bytes": 622343,
+    "sha256": "00697ace86c2e58fd1fb1ac67638606e13bfa80bc11f91cf750d33cd2638e6fe"
+  },
+  "coverage.html": {
+    "bytes": 107951,
+    "sha256": "79d784a7ff40de0ee58705f9b2d294c97ae34effab91e24c1074429b190383d2"
+  },
+  "coverage.css": {
+    "bytes": 4444,
+    "sha256": "6f31bb4abb301d24895b373c0c9c2f7c82ab979ae38be847a09742c0487648ce"
+  },
+  "coverage.js": {
+    "bytes": 865,
+    "sha256": "e2a075d00e8bf6d35ea0f4ad59f2aba8c0bae371d790036ec950371a38d909f7"
   }
 }

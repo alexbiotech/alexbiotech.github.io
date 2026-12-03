@@ -1,11 +1,11 @@
 {
   "snapshot": "2026-12-02",
-  "curatedRecords": 458,
+  "curatedRecords": 471,
   "clinicalRegistryStudies": 7975,
   "systematicRegistryStudies": 7784,
   "linkedSupplementStudies": 191,
   "regulatorSourceRecords": 139,
-  "curatedSourceURLs": 647,
+  "curatedSourceURLs": 696,
   "curatedAreas": 14,
   "curatedModalities": 15,
   "curatedGeographies": 37,
