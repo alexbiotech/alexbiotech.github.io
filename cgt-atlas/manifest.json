@@ -45,7 +45,7 @@
   },
   "index.html": {
     "bytes": 19594,
-    "sha256": "f370198f09dbc7299c2705abd3f325a4640f7d47991d05336bafba182bf8701e"
+    "sha256": "04a2088de37e63548f9ae13b453e374175007c81c037915f833230ec46bf4b2c"
   },
   "sources.json": {
     "bytes": 193989,
@@ -60,8 +60,8 @@
     "sha256": "a19deea434b2f624f0154513cf5fdffa3919ce77b9eb6708087d47855f4b9252"
   },
   "concept-diagrams.js": {
-    "bytes": 26856,
-    "sha256": "dac06acfa02f9b70b7f9b8054bf57febf4ee58a64c26c71406b22e4e84385836"
+    "bytes": 27515,
+    "sha256": "785cbffba526582bb942abe4860a329b4d758214beac5e33e2626714a81e7e02"
   },
   "registry-classification.md": {
     "bytes": 6190,

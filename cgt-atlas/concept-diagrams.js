@@ -397,10 +397,18 @@ conceptDiagrams["car-t"].sources=[{"title": "FDA KYMRIAH说明书，第12.1节",
 function conceptSvg(spec){
  const sid=spec.id, arrow=`bio-arrow-${sid}`,cap=`bio-cap-${sid}`;
  const label=(x,y,text,cls='')=>`<text x="${x}" y="${y}" text-anchor="middle" class="${cls}">${esc(text)}</text>`;
- const node=(id,body)=>{const n=spec.nodes.find(n=>n.id===id);return `<g class="bio-node" role="button" tabindex="0" data-concept-node="${id}" aria-label="${esc(n.label+'：'+n.subLabel)}" aria-pressed="false">${body}<title>${esc(n.description)}</title></g>`;};
+ // Sparse strokes need a local hit surface; keep it behind its own glyphs and away from other nodes.
+ const hitAreas={
+  'gene-function':{function:[275,112,130,120]},
+  editing:{input:[25,105,130,105],process:[233,105,131,125]},
+  'local-tumor':{process:[173,85,132,160]},
+  presentation:{process:[188,105,82,130]},
+  other:{input:[47,50,225,108],process:[34,197,252,95]}
+ };
+ const node=(id,body)=>{const n=spec.nodes.find(n=>n.id===id),h=hitAreas[spec.family]?.[id],hit=h?`<rect x="${h[0]}" y="${h[1]}" width="${h[2]}" height="${h[3]}" class="bio-hit"/>`:'';return `<g class="bio-node" role="button" tabindex="0" data-concept-node="${id}" aria-label="${esc(n.label+'：'+n.subLabel)}" aria-pressed="false">${hit}${body}<title>${esc(n.description)}</title></g>`;};
  const cell=(x,y,r=49,extra='')=>`<circle cx="${x}" cy="${y}" r="${r}" class="bio-cell"/><circle cx="${x-10}" cy="${y-12}" r="${r*.3}" class="bio-nucleus"/>${extra}`;
  const link=(d,ids,type='arrow')=>`<path d="${d}" class="bio-link ${type==='dashed'?'bio-dashed':''}" data-concept-link="${ids}" marker-end="url(#${type==='inhibit'?cap:arrow})"/>`;
- const bottom=()=>`<path d="M386 222V266H247" class="bio-link bio-dashed" marker-end="url(#${arrow})"/>${label(164,274,'临床联系需要独立证据','bio-clinical-label')}`;
+ const bottom=()=>{const y=spec.family==='gene-function'?294:266;return `<path d="M386 222V${y}H247" class="bio-link bio-dashed" marker-end="url(#${arrow})"/>${label(164,y+8,'临床联系需要独立证据','bio-clinical-label')}`;};
  let drawing='';
  if(spec.family.startsWith('recognition')){
   const isTcr=spec.family==='recognition-tcr',isTil=spec.family==='recognition-til',isNk=spec.family==='recognition-nk';
@@ -433,9 +441,9 @@ function conceptSvg(spec){
   drawing+=node('function',`<path d="M363 112h70v74h-70z" class="bio-function"/><path d="M374 161l12-14 13 7 22-25" class="bio-signal"/>${label(398,223,'功能整合')}`)+link('M327 149H357','process function','dashed');
  }else if(spec.family==='gene-function'){
   drawing=node('input',`<path d="M34 96q93-77 165 3v118q-97 56-165-9Z" class="bio-tissue"/>${label(116,263,'目标组织中的细胞')}`);
-  drawing+=node('process',`<ellipse cx="115" cy="152" rx="49" ry="54" class="bio-nucleus"/><path d="M89 127q50 18 0 47M139 127q-50 18 0 47" class="bio-gene"/><path d="M99 139h30m-31 19h30" class="bio-gene"/>${label(115,216,'相关基因功能','bio-secondary')}`);
+  drawing+=node('process',`<ellipse cx="165" cy="152" rx="29" ry="54" class="bio-nucleus"/><path d="M149 127q32 18 0 47M181 127q-32 18 0 47" class="bio-gene"/><path d="M155 139h20m-20 19h20" class="bio-gene"/>${label(144,216,'相关基因功能','bio-secondary')}`);
   drawing+=node('function',`<path d="M297 134l21-14 19 18-10 20-23-1Z" class="bio-protein"/><path d="M346 157l21-14 19 18-10 20-23-1Z" class="bio-protein"/>${label(337,221,'相关蛋白／细胞功能')}`);
-  drawing+=link('M169 152H286','process function')+label(228,128,'表达／恢复／调节','bio-link-label')+bottom();
+  drawing+=link('M203 152H286','process function')+`<text x="245" y="115" text-anchor="middle" class="bio-link-label"><tspan x="245">表达／恢复</tspan><tspan x="245" dy="15">／调节</tspan></text>`+bottom();
  }else if(spec.family==='editing'){
   const dna=(x,y,changed)=>`<path d="M${x} ${y}h115m-115 34h115" class="bio-gene"/>${[0,1,2,3,4,5].map((n)=>`<path d="M${x+n*21} ${y}v34" class="${changed&&n===3?'bio-changed':'bio-gene'}"/>`).join('')}`;
   drawing=node('input',dna(32,119,false)+label(88,195,'相关遗传信息'));
