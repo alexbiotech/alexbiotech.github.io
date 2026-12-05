@@ -27,7 +27,7 @@
   <link rel="alternate" type="application/rss+xml" title="宁辉 · 文章" href="https://alexbiotech.github.io/zh/feed.xml">
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="../assets/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../assets/site.css?v=17">
+  <link rel="stylesheet" href="../assets/site.css?v=18">
   <script src="../assets/interactions.js?v=2" defer></script>
 </head>
 <body>
@@ -35,7 +35,7 @@
   <div class="site-shell">
     <header class="masthead">
       <a href="./" class="identity" aria-current="page">宁辉</a>
-      <nav aria-label="栏目与语言"><a href="principles/">悟道</a><a href="ai/" class="domain-nav">AI</a><a href="biotechnology/" class="domain-nav">生物科技</a><a href="blog/" class="domain-nav">文章</a><a href="people/" class="domain-nav">人物</a><a href="about/" class="domain-nav">关于</a><a class="language-switch" href="../" lang="en-US" hreflang="en-US" aria-label="Switch to English">English</a></nav>
+      <nav aria-label="栏目与语言"><a href="/zh/projects/" class="domain-nav">项目</a><a href="principles/">悟道</a><a href="ai/" class="domain-nav">AI</a><a href="biotechnology/" class="domain-nav">生物科技</a><a href="blog/" class="domain-nav">文章</a><a href="people/" class="domain-nav">人物</a><a href="about/" class="domain-nav">关于</a><a class="language-switch" href="../" lang="en-US" hreflang="en-US" aria-label="Switch to English">English</a></nav>
     </header>
     <main id="main" tabindex="-1" class="home">
         <section class="principle-overview" aria-label="悟道">
@@ -59,23 +59,34 @@
               </a>
               <p>想做能感知细胞状态的治疗系统：该起效时起效，该停的时候也能停下。</p>
             </section></div>
-        <section class="home-projects" aria-labelledby="h-projects">
-          <h2 id="h-projects">正在做的项目</h2>
-          <div class="project-cards">
-            <article class="project-card" data-spotlight>
-              <h3><a href="https://alexbiotech.github.io/mRNAx/" target="_blank" rel="noopener noreferrer" lang="en">mRNAx<span class="ext-arrow" aria-hidden="true">↗</span></a></h3>
-              <p>和 AI 一起设计、折叠和核验 RNA 序列，之后直接导出成 GenBank 或 FASTA。</p>
-            </article>
-            <article class="project-card" data-spotlight>
-              <h3><a href="https://alexbiotech.github.io/biomedicine-rd-landscape/" target="_blank" rel="noopener noreferrer">生物医药研发图景<span class="ext-arrow" aria-hidden="true">↗</span></a></h3>
-              <p>一张可交互的研发地图，串起 14 项基础生物机制、22 个技术平台和 38 种药物形态。</p>
-            </article>
-            <article class="project-card" data-spotlight>
-              <h3><a href="https://alexbiotech.github.io/synbio-column/">合成生物学前沿人物专栏<span class="ext-arrow" aria-hidden="true">→</span></a></h3>
-              <p>两季 24 期长文，梳理合成生物学与生物科技代表学者的工程路线，附原创机理图与图卡。</p>
-            </article>
-          </div>
-        </section>
+        <section class="home-projects" aria-labelledby="h-projects" id="projects">
+  <div class="project-section-heading"><h2 id="h-projects">项目与研究工具</h2><a href="/zh/projects/">查看全部项目</a></div>
+  <div class="project-cards"><article class="project-card" id="project-ai-bio-atlas" data-spotlight>
+  <div class="project-meta"><span>AI × 生命科学</span></div>
+  <h3><a href="/ai-bio-atlas/">AI × Bio 研究资料库</a></h3>
+  <p>从蛋白质、基因组到细胞、药物与成像，查找研究，比较方法的输入、输出、优势与局限。</p>
+</article><article class="project-card" id="project-cgt-atlas" data-spotlight>
+  <div class="project-meta"><span>细胞与基因治疗</span></div>
+  <h3><a href="/cgt-atlas/">CGT · 细胞与基因治疗</a></h3>
+  <p>按疾病、技术、证据阶段和地区探索疗法，查看机制图解、临床试验与监管来源。</p>
+</article><article class="project-card" id="project-landscape" data-spotlight>
+  <div class="project-meta"><span>研发全景</span></div>
+  <h3><a href="https://alexbiotech.github.io/biomedicine-rd-landscape/">生物医药研发图谱</a></h3>
+  <p>把生物学机制、技术平台和药物形态放在同一张交互地图里，理解不同研发路线之间的关系。</p>
+</article><article class="project-card" id="project-mrnax" data-spotlight>
+  <div class="project-meta"><span>RNA 设计</span></div>
+  <h3><a href="https://alexbiotech.github.io/mRNAx/">mRNAx · RNA 设计</a></h3>
+  <p>查看 RNA 候选序列和计算结果，追溯来源，并导出 GenBank 或 FASTA 序列文件。</p>
+</article><article class="project-card" id="project-pioneers" data-spotlight>
+  <div class="project-meta"><span>人物与思想</span></div>
+  <h3><a href="https://alexbiotech.github.io/synbio-column/">合成生物学前沿人物专栏</a></h3>
+  <p>从代表学者的科学问题和工程路线出发，结合文章、机理图与图卡理解生物技术。</p>
+</article><article class="project-card" id="project-methods" data-spotlight>
+  <div class="project-meta"><span>实验方法</span><span class="project-access">仅本人可访问</span></div>
+  <h3><a href="https://cellular-methods-atlas-huining.peacefulbluff9.chatgpt.site">互作图谱 · 实验技术馆</a></h3>
+  <p>从分子识别到细胞功能，通过原理动画、技术比较和原始文献理解实验方法。</p><p class="project-access-note">需使用获授权的 ChatGPT 账号打开。</p>
+</article></div>
+</section>
         <section class="home-bio" aria-label="关于宁辉" data-spotlight>
           <div class="bio-col">
             <p>清华大学博士（2026）</p>

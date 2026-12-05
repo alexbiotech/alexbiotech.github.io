@@ -27,7 +27,7 @@
   <link rel="alternate" type="application/rss+xml" title="Hui Ning · Writing" href="https://alexbiotech.github.io/feed.xml">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/site.css?v=17">
+  <link rel="stylesheet" href="assets/site.css?v=18">
   <script src="assets/interactions.js?v=2" defer></script>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"Person","name":"Hui Ning","alternateName":"宁辉","url":"https://alexbiotech.github.io/","email":"mailto:nh21@tsinghua.org.cn","jobTitle":"Postdoctoral Fellow (incoming)","affiliation":{"@type":"Organization","name":"School of Biomedical Sciences, LKS Faculty of Medicine, The University of Hong Kong"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Tsinghua University"},"knowsAbout":["Synthetic biology","RNA therapeutics","Circular RNA","Immune regulation","AI for biology"],"sameAs":["https://scholar.google.com/citations?user=Jzg5EIkAAAAJ","https://orcid.org/0000-0002-6909-4282","https://x.com/Alex_BioMed","https://x.com/AI4BioTech","https://www.xiaohongshu.com/user/profile/5e4e966a000000000100bffe"]}
@@ -38,7 +38,7 @@
   <div class="site-shell">
     <header class="masthead">
       <a href="./" class="identity" aria-current="page">Hui Ning</a>
-      <nav aria-label="Pages and language"><a href="principles/">Principles</a><a href="ai/" class="domain-nav">AI</a><a href="biotechnology/" class="domain-nav">Biotech</a><a href="blog/" class="domain-nav">Writing</a><a href="people/" class="domain-nav">People</a><a href="about/" class="domain-nav">About</a><a class="language-switch" href="zh/" lang="zh-CN" hreflang="zh-CN" aria-label="切换到中文">中文</a></nav>
+      <nav aria-label="Pages and language"><a href="/projects/" class="domain-nav">Projects</a><a href="principles/">Principles</a><a href="ai/" class="domain-nav">AI</a><a href="biotechnology/" class="domain-nav">Biotech</a><a href="blog/" class="domain-nav">Writing</a><a href="people/" class="domain-nav">People</a><a href="about/" class="domain-nav">About</a><a class="language-switch" href="zh/" lang="zh-CN" hreflang="zh-CN" aria-label="切换到中文">中文</a></nav>
     </header>
     <main id="main" tabindex="-1" class="home">
         <section class="principle-overview" aria-label="Principles">
@@ -62,23 +62,34 @@
               </a>
               <p>Can a therapy sense what a cell is doing, act when needed, and switch off in time?</p>
             </section></div>
-        <section class="home-projects" aria-labelledby="h-projects">
-          <h2 id="h-projects">Projects</h2>
-          <div class="project-cards">
-            <article class="project-card" data-spotlight>
-              <h3><a href="https://alexbiotech.github.io/mRNAx/" target="_blank" rel="noopener noreferrer">mRNAx<span class="ext-arrow" aria-hidden="true">↗</span></a></h3>
-              <p>Design, fold, and verify RNA sequences with AI agents, then export cleanly to GenBank or FASTA.</p>
-            </article>
-            <article class="project-card" data-spotlight>
-              <h3><a href="https://alexbiotech.github.io/biomedicine-rd-landscape/" target="_blank" rel="noopener noreferrer">Biomedicine R&amp;D Landscape<span class="ext-arrow" aria-hidden="true">↗</span></a></h3>
-              <p>An interactive map linking 14 core biology mechanisms, 22 biotech platforms, and 38 drug modalities.</p>
-            </article>
-            <article class="project-card" data-spotlight>
-              <h3><a href="https://alexbiotech.github.io/synbio-column/">Biotech Pioneers Column<span class="ext-arrow" aria-hidden="true">→</span></a></h3>
-              <p>24 Chinese essays on pioneers in synthetic biology and biomedicine, with original diagrams and visual cards.</p>
-            </article>
-          </div>
-        </section>
+        <section class="home-projects" aria-labelledby="h-projects" id="projects">
+  <div class="project-section-heading"><h2 id="h-projects">Projects & research tools</h2><a href="/projects/">Browse all projects</a></div>
+  <div class="project-cards"><article class="project-card" id="project-ai-bio-atlas" data-spotlight>
+  <div class="project-meta"><span>AI × Biology</span></div>
+  <h3><a href="/ai-bio-atlas/">AI × Bio Atlas</a></h3>
+  <p>Explore research across proteins, genomics, cells, drug discovery and imaging. Compare methods, inputs, outputs and original sources.</p>
+</article><article class="project-card" id="project-cgt-atlas" data-spotlight>
+  <div class="project-meta"><span>Cell &amp; gene therapy</span></div>
+  <h3><a href="/cgt-atlas/">CGT Atlas</a></h3>
+  <p>Explore therapies by disease, technology, evidence stage and region, with mechanism diagrams and links to trial and regulatory records.</p>
+</article><article class="project-card" id="project-landscape" data-spotlight>
+  <div class="project-meta"><span>Research landscape</span></div>
+  <h3><a href="https://alexbiotech.github.io/biomedicine-rd-landscape/">Biomedicine R&amp;D Landscape</a></h3>
+  <p>Connect biological mechanisms, technology platforms and drug modalities in an interactive research map.</p>
+</article><article class="project-card" id="project-mrnax" data-spotlight>
+  <div class="project-meta"><span>RNA design</span></div>
+  <h3><a href="https://alexbiotech.github.io/mRNAx/">mRNAx</a></h3>
+  <p>Explore RNA candidates and computational results, follow their sources, and export sequences as GenBank or FASTA.</p>
+</article><article class="project-card" id="project-pioneers" data-spotlight>
+  <div class="project-meta"><span>People &amp; ideas</span></div>
+  <h3><a href="https://alexbiotech.github.io/synbio-column/">Biotech Pioneers Column</a></h3>
+  <p>Read illustrated essays on researchers, their scientific questions and their engineering approaches in biotechnology.</p>
+</article><article class="project-card" id="project-methods" data-spotlight>
+  <div class="project-meta"><span>Experimental methods</span><span class="project-access">Owner access only</span></div>
+  <h3><a href="https://cellular-methods-atlas-huining.peacefulbluff9.chatgpt.site">Cellular Methods Atlas</a></h3>
+  <p>Explore molecular recognition and cellular function through method explanations, animations and original literature.</p><p class="project-access-note">Opens in ChatGPT with an authorized account.</p>
+</article></div>
+</section>
         <section class="home-bio" aria-label="About Hui Ning" data-spotlight>
           <div class="bio-col">
             <p>PhD, Tsinghua University (2026)</p>

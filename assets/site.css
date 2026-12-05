@@ -451,3 +451,33 @@ html:lang(zh-CN) .reading-copy h2 { font-size: 21px; line-height: 1.6; letter-sp
 .reading-copy .loop-note p,
 .reading-copy .publication-meta,
 .work-entry h3 { text-wrap: balance; }
+
+/* Shared project directory and homepage entrances. */
+.project-section-heading { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 24px; }
+.project-section-heading h2 { font-size: 22px; font-weight: 600; }
+.project-section-heading > a { display: inline-flex; align-items: center; min-height: 44px; font-size: 14px; text-decoration: underline; }
+.project-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; margin-bottom: 10px; font-size: 14px; color: var(--secondary-ink); }
+.project-access { padding: 2px 8px; background: #eee8ea; color: #76283a; border-radius: 4px; }
+.project-card p { font-size: 16px; text-wrap: pretty; }
+.project-card .project-access-note { font-size: 14px; }
+.project-directory { max-width: 1400px; width: 100%; margin-inline: auto; }
+.project-directory-heading { margin: 32px 0 44px; max-width: 850px; }
+.project-directory h1 { color: var(--accent); font-size: clamp(36px, 4.5vw, 64px); line-height: 1.2; letter-spacing: -.04em; font-weight: 500; }
+.project-directory-heading > p { font-size: 19px; line-height: 1.75; margin-top: 20px; color: var(--body-ink); }
+.project-directory section { margin-top: 36px; padding-top: 24px; border-top: 1px solid #dedede; }
+.project-directory section > h2 { font-size: 22px; font-weight: 600; }
+.project-directory .project-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 56px; margin-top: 28px; }
+.project-directory .project-card { padding-bottom: 12px; }
+.project-directory .project-card h3 { font-size: 23px; }
+.project-directory .directory-note { margin-top: 12px; font-size: 16px; color: var(--secondary-ink); }
+.project-further ul { display: flex; flex-wrap: wrap; gap: 12px 32px; padding: 0; margin: 12px 0 0; list-style: none; }
+.project-further a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: underline; }
+@media (min-width: 701px) {
+  .masthead { flex-wrap: wrap; }
+  .masthead nav { flex-wrap: wrap; gap: 8px clamp(16px, 2vw, 32px); }
+}
+@media (max-width: 700px) {
+  .masthead nav { font-size: 14px; justify-content: flex-start; gap: 0 18px; }
+  .project-directory .project-cards { grid-template-columns: 1fr; gap: 28px; }
+  .project-directory-heading { margin: 24px 0 32px; }
+}
