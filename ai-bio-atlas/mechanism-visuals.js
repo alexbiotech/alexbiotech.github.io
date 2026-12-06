@@ -82,5 +82,5 @@ function draw(kind){
  default:return '';
  }
 }
-window.atlasConceptDiagram=function(kind){if(!labels[kind])return '';const l=labels[kind];return `<figure class="concept-diagram"><div class="concept-heading"><strong>${l.join(' → ')}</strong><span>概念示意</span></div><svg viewBox="0 0 900 180" role="img" aria-label="${l.join('，随后')}；图形为示意而非真实数据">${draw(kind)}${arrow(262)}${arrow(574)}</svg><div class="concept-labels">${l.map(x=>`<span>${x}</span>`).join('')}</div><figcaption>固定示意图形，非真实数据、非原论文架构。箭头表示资料处理，不表示生物学因果。</figcaption></figure>`;};
+window.atlasConceptDiagram=function(kind){if(!labels[kind])return '';const l=labels[kind];return `<figure class="concept-diagram"><div class="concept-heading"><strong>${l.join(' → ')}</strong><span>概念示意</span></div><svg viewBox="0 0 900 180" role="img" aria-label="${l.join('，随后')}；图形为示意而非真实数据">${draw(kind)}${arrow(262)}${arrow(574)}</svg><div class="concept-labels">${l.map(x=>`<span>${x}</span>`).join('')}</div></figure>`;};
 })();

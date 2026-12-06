@@ -38,7 +38,7 @@ async function load(ids,path='mechanism-rationales.json',retry=false){
 }
 function sourceLinks(c,ids){
  const refs=array(ids).map(id=>array(c.references).find(r=>r.id===id)).filter(Boolean);
- if(!refs.length)return '<p class="rationale-source-empty">这一步尚无可对应的来源，请结合明确标注的未知或不适用范围阅读。</p>';
+ if(!refs.length)return '<p class="rationale-source-empty">来源未提供。</p>';
  return `<ul class="rationale-sources">${refs.map(r=>`<li><a href="${esc(url(r.url))}" target="_blank" rel="noopener noreferrer">${esc(r.title)}</a><small>${esc(sourceKinds[r.kind]||r.kind)} · 本次读取：${esc(readScopes[r.readScope]||r.readScope)} · 核对日期 ${esc(r.checkedAt)}</small></li>`).join('')}</ul>`;
 }
 function claim(c,v,sources=true){return v?.text?`<div class="rationale-claim"><p>${esc(v.text)}</p>${badge(v.evidenceLevel)}${sources?sourceLinks(c,v.sourceIds):''}</div>`:'<p class="rationale-missing">本项说明尚未提供。</p>';}
@@ -61,17 +61,17 @@ function heading(c){if(c.scope==='diagnostic_monitoring')return '为什么进行
 function section(c,title,body,open=false){return `<details class="rationale-detail" ${open?'open':''}><summary>${esc(title)}</summary><div>${body}</div></details>`;}
 function targets(c){return array(c.targets).map(t=>`<article class="rationale-target"><h4>${esc(t.name)}</h4><p>${esc(t.explanation)}</p>${badge(t.evidenceLevel)}${sourceLinks(c,t.sourceIds)}</article>`).join('')||'<p>该组件未列独立作用靶点；请按上方研究对象和适用范围阅读。</p>';}
 function render(record){const id=typeof record==='string'?record:record.id,c=state.records.get(id);
- if(!c)return `<section class="rationale-unavailable"><h3>逐项机制解释</h3><p>${state.loading?'正在载入机制资料…':state.error?'机制资料暂未载入；下方仍可阅读原记录的机制摘要与证据。':'这条记录的逐项机制解释尚未补齐；下方保留原有机制摘要与证据。'}</p></section>`;
+ if(!c)return `<section class="rationale-unavailable"><h3>逐项机制解释</h3><p>${state.loading?'正在载入机制资料…':state.error?'机制图暂不可用。':'暂无机制图。'}</p></section>`;
  const bridge=c.evidenceBridge||{};
- let body=`<header class="rationale-header"><p class="rationale-eyebrow">MECHANISM · 机制与证据</p><h3>${heading(c)}</h3><p class="rationale-status">${esc(statuses[c.mechanismStatus]||c.mechanismStatus)} · 描述机制理解范围，不是疗效评级</p><p class="rationale-review-note">本轮新增解释已注明原始来源；独立医疗模型复核尚未完成，不沿用旧资料卡回执。</p></header>`;
- body+=`<div class="rationale-intro"><h4>从什么问题出发</h4>${claim(c,c.diseaseContext,false)}<h4>为什么与这项干预或方法有关</h4>${claim(c,c.rationale,false)}<details class="rationale-intro-sources"><summary>查看这两段的支持来源</summary>${sourceLinks(c,[...new Set([...array(c.diseaseContext?.sourceIds),...array(c.rationale?.sourceIds)])])}</details></div>`;
+ let body=`<header class="rationale-header"><p class="rationale-eyebrow">MECHANISM · 机制与证据</p><h3>${heading(c)}</h3><p class="rationale-status">${esc(statuses[c.mechanismStatus]||c.mechanismStatus)}</p></header>`;
+ body+=`<div class="rationale-intro"><h4>从什么问题出发</h4>${claim(c,c.diseaseContext,false)}<h4>为什么与这项干预或方法有关</h4>${claim(c,c.rationale,false)}<details class="rationale-intro-sources"><summary>来源</summary>${sourceLinks(c,[...new Set([...array(c.diseaseContext?.sourceIds),...array(c.rationale?.sourceIds)])])}</details></div>`;
  body+=termPanel(c)+graph(c);
  body+=section(c,'作用对象与具体处理',targets(c)+claim(c,c.intervention));
  body+=section(c,'从机制到获益，还差哪些联系',`<h4>机制证据</h4>${claim(c,bridge.mechanistic)}<h4>患者或临床结果</h4>${claim(c,bridge.clinical)}<h4>仍未建立的联系</h4>${claim(c,bridge.unproven)}`,true);
  body+=section(c,'什么条件下才可能奏效',claimList(c,c.successConditions));
  body+=section(c,'没有解决什么，以及可能怎样失效',claimList(c,c.whatItDoesNotSolve)+claimList(c,c.failureModes),true);
  if(array(c.gapNotes).length)body+=`<aside class="rationale-gaps"><h4>本条资料仍有的缺口</h4><ul>${c.gapNotes.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></aside>`;
- body+=`<footer class="rationale-footer"><p>节点和连线各有自己的证据范围。选择一项可查看来源；图中提出的联系不等于整条路径已在人群中验证。</p><button type="button" class="button" data-rationale-export="${esc(id)}">导出机制说明</button></footer>`;
+ body+=`<footer class="rationale-footer"><button type="button" class="button" data-rationale-export="${esc(id)}">导出机制说明</button></footer>`;
  return `<section class="mechanism-rationale" data-rationale-root="${esc(id)}" aria-label="${esc(heading(c))}">${body}</section>`;
 }
 function findRoot(id){return [...document.querySelectorAll('[data-rationale-root]')].find(e=>e.dataset.rationaleRoot===id);}
