@@ -483,14 +483,40 @@ html:lang(zh-CN) .reading-copy h2 { font-size: 21px; line-height: 1.6; letter-sp
 }
 
 /* Compact project entrances. */
-.project-card { display: flex; flex-wrap: wrap; align-content: flex-start; align-items: baseline; gap: 8px 12px; }
+.project-card { display: flex; flex-wrap: wrap; align-content: flex-start; align-items: baseline; gap: 6px 12px; }
 .project-card h2, .project-card h3 { margin: 0; font-size: 18px; line-height: 1.5; font-weight: 600; }
 .project-card h2 a { text-decoration: underline; text-decoration-color: #cfcfcf; text-underline-offset: 5px; }
 .project-card h2 a:hover { color: var(--accent); text-decoration-color: var(--accent); }
+.project-card .project-desc { flex-basis: 100%; margin: 2px 0 0; font-size: 15px; line-height: 1.6; color: var(--secondary-ink); text-wrap: pretty; }
 .project-directory .project-card h2 { font-size: 23px; }
 .project-directory > .project-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 56px; margin-top: 0; }
 .project-directory > .project-cards > .project-card { padding-block: 24px; border-top: 1px solid #dedede; }
 .project-access { font-size: 14px; }
 @media (max-width: 700px) {
   .project-directory > .project-cards { grid-template-columns: 1fr; }
+}
+
+/* First-screen identity block on homepage. */
+.home-intro { margin-top: clamp(22px, 3vw, 44px); padding-bottom: clamp(22px, 2.8vw, 36px); border-bottom: 1px solid #dedede; max-width: 74ch; }
+.home-role { font-size: 14px; font-weight: 600; color: var(--accent); letter-spacing: -.01em; line-height: 1.5; }
+.home-focus { margin-top: 10px; font-size: clamp(22px, 2.3vw, 32px); font-weight: 600; line-height: 1.32; letter-spacing: -.025em; color: var(--ink); text-wrap: balance; }
+.home-highlights { margin-top: 12px; font-size: 15px; line-height: 1.65; color: var(--secondary-ink); text-wrap: pretty; }
+.home-highlights a { color: var(--body-ink); text-decoration: underline; text-decoration-color: #cfcfcf; text-underline-offset: 4px; }
+.home-highlights a:hover { color: var(--accent); text-decoration-color: var(--accent); }
+.home-links { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 22px; margin-top: 10px; font-size: 14px; }
+.home-links a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: underline; text-decoration-color: #cfcfcf; text-underline-offset: 5px; }
+.home-links a:hover { color: var(--accent); text-decoration-color: var(--accent); }
+.home-links .home-link-primary { font-weight: 600; color: var(--accent); text-decoration-color: var(--accent); }
+html:lang(zh-CN) .home-focus { line-height: 1.45; letter-spacing: -.01em; }
+html:lang(zh-CN) .home-highlights { line-height: 1.75; }
+.about-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 28px; margin-top: 14px; }
+.about-actions .more-principles { margin-top: 0; }
+@media (max-width: 700px) {
+  .home-intro { margin-top: 16px; padding-bottom: 18px; }
+  .home-role { font-size: 13px; }
+  .home-focus { margin-top: 8px; font-size: 21px; line-height: 1.35; }
+  .home-highlights { margin-top: 10px; font-size: 14px; line-height: 1.6; }
+  .home-links { gap: 0 16px; margin-top: 8px; font-size: 13.5px; }
+  .home-links a { min-height: 40px; }
+  .hero { margin-top: 22px; }
 }
