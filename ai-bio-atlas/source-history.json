@@ -7588,6 +7588,3691 @@
         "tools-scivisagentbench",
         "tools-variantscape"
       ]
+    },
+    {
+      "checkedAt": "2026-12-28",
+      "source": "Europe PMC",
+      "scope": "按会议题名与原始链接或 DOI 匹配另外两条会议记录和一条有期刊出处的研究资源。",
+      "updatedIDs": [
+        "drug-d34a2df094",
+        "imaging-cryofire",
+        "protein-tape"
+      ]
     }
-  ]
+  ],
+  "bibliographyUpdates": {
+    "checkedAt": "2026-12-28",
+    "scope": "按来源补充署名、日期与标识。题名发生变化的预印本保留原名，另列与署名对应的登记题名。",
+    "records": [
+      {
+        "id": "gen-alphagenome",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/41606153/"
+        ]
+      },
+      {
+        "id": "gen-evo-2",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/41781614/"
+        ]
+      },
+      {
+        "id": "sc-pie",
+        "fields": [
+          "authors",
+          "publicationDate"
+        ],
+        "sources": [
+          "https://api.crossref.org/works/10.64898/2026.10.02.756297"
+        ]
+      },
+      {
+        "id": "gen-nucleotide-transformer",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/39609566/"
+        ]
+      },
+      {
+        "id": "gen-borzoi",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/39779956/"
+        ]
+      },
+      {
+        "id": "protein-bioemu",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/40638710/"
+        ]
+      },
+      {
+        "id": "imaging-conch",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/38504017/"
+        ]
+      },
+      {
+        "id": "imaging-gigapath",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/38778098/"
+        ]
+      },
+      {
+        "id": "gen-rhofold",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/39572716/"
+        ]
+      },
+      {
+        "id": "protein-alphafold-3",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/38718835/"
+        ]
+      },
+      {
+        "id": "drug-10d3e3c6b7",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/38147829/"
+        ]
+      },
+      {
+        "id": "drug-ada4454810",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/38316797/"
+        ]
+      },
+      {
+        "id": "protein-openfold",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/38744917/"
+        ]
+      },
+      {
+        "id": "drug-posebusters",
+        "fields": [
+          "authors",
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/38425520/"
+        ]
+      },
+      {
+        "id": "gen-evo-1",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/39541441/"
+        ]
+      },
+      {
+        "id": "imaging-uni",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/38504018/"
+        ]
+      },
+      {
+        "id": "protein-alphamissense",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/37733863/"
+        ]
+      },
+      {
+        "id": "drug-diffdock",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://iclr.cc/virtual/2023/poster/11750"
+        ]
+      },
+      {
+        "id": "protein-esmfold",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/36927031/"
+        ]
+      },
+      {
+        "id": "gen-extra-1",
+        "fields": [
+          "authors",
+          "publicationDate"
+        ],
+        "sources": [
+          "https://proceedings.neurips.cc/paper_files/paper/2023/hash/86ab6927ee4ae9bde4247793c46797c7-Abstract-Conference.html"
+        ]
+      },
+      {
+        "id": "imaging-cebra",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/37138088/"
+        ]
+      },
+      {
+        "id": "drug-d34a2df094",
+        "fields": [
+          "pmid",
+          "citations",
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/36131149/"
+        ]
+      },
+      {
+        "id": "gen-rna-fm",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://api.crossref.org/works/10.1101/2022.08.06.503062"
+        ]
+      },
+      {
+        "id": "drug-molclr",
+        "fields": [
+          "authors",
+          "publicationDate"
+        ],
+        "sources": [
+          "https://api.crossref.org/works/10.1038/s42256-022-00447-x"
+        ]
+      },
+      {
+        "id": "protein-prottrans",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/34232869/"
+        ]
+      },
+      {
+        "id": "imaging-mesmer",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/34795433/"
+        ]
+      },
+      {
+        "id": "protein-rosettafold",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/34282049/"
+        ]
+      },
+      {
+        "id": "protein-esm-1b",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/33876751/"
+        ]
+      },
+      {
+        "id": "imaging-cellpose",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/33318659/"
+        ]
+      },
+      {
+        "id": "imaging-cryodrgn",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/33542510/"
+        ]
+      },
+      {
+        "id": "gen-enformer",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/34608324/"
+        ]
+      },
+      {
+        "id": "drug-2b91bbccc0",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/33119053/"
+        ]
+      },
+      {
+        "id": "protein-alphafold-2",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/34265844/"
+        ]
+      },
+      {
+        "id": "protein-deepfri",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/34039967/"
+        ]
+      },
+      {
+        "id": "drug-29af3adace",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/32084340/"
+        ]
+      },
+      {
+        "id": "drug-91492f3228",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/33096023/"
+        ]
+      },
+      {
+        "id": "drug-9f5b5c0dc4",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/31408336/"
+        ]
+      },
+      {
+        "id": "drug-6b69e138ce",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/31361484/"
+        ]
+      },
+      {
+        "id": "gen-spliceai",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/30661751/"
+        ]
+      },
+      {
+        "id": "gen-deepvariant",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/30247488/"
+        ]
+      },
+      {
+        "id": "imaging-care",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/30478326/"
+        ]
+      },
+      {
+        "id": "imaging-deeplabcut",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/30127430/"
+        ]
+      },
+      {
+        "id": "drug-6a3162ae05",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/29949996/"
+        ]
+      },
+      {
+        "id": "drug-9f1ec8c03d",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/29629118/"
+        ]
+      },
+      {
+        "id": "gen-deepsea",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/26301843/"
+        ]
+      },
+      {
+        "id": "gen-spliceai2",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://api.crossref.org/works/10.64898/2026.10.08.757673"
+        ]
+      },
+      {
+        "id": "imaging-titan",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/41193692/"
+        ]
+      },
+      {
+        "id": "africa-pharmacogenetic-ai",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/41115876/"
+        ]
+      },
+      {
+        "id": "gen-genome-benchmark",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/41315262/"
+        ]
+      },
+      {
+        "id": "gen-rna-benchmark",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/41354659/"
+        ]
+      },
+      {
+        "id": "drug-4a3726c658",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/39574417/"
+        ]
+      },
+      {
+        "id": "imaging-cellpose3",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/39939718/"
+        ]
+      },
+      {
+        "id": "gen-ernie-rna",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/41253752/"
+        ]
+      },
+      {
+        "id": "gen-gena-lm",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/39817513/"
+        ]
+      },
+      {
+        "id": "drug-d06a7d015f",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/40025560/"
+        ]
+      },
+      {
+        "id": "gen-expression-review",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/40360798/"
+        ]
+      },
+      {
+        "id": "gen-rinalmo",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/40593636/"
+        ]
+      },
+      {
+        "id": "imaging-microsam",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/39939717/"
+        ]
+      },
+      {
+        "id": "gen-utr-lm",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/38855263/"
+        ]
+      },
+      {
+        "id": "imaging-virchow",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/39039250/"
+        ]
+      },
+      {
+        "id": "imaging-chief",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/39232164/"
+        ]
+      },
+      {
+        "id": "drug-3f90193296",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/38572755/"
+        ]
+      },
+      {
+        "id": "protein-alphafold-db-2024",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/37933859/"
+        ]
+      },
+      {
+        "id": "gen-plantrna-fm",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/39703563/"
+        ]
+      },
+      {
+        "id": "interpretable-ml-biology-review",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/39122941/"
+        ]
+      },
+      {
+        "id": "imaging-modelangelo",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/38408488/"
+        ]
+      },
+      {
+        "id": "gen-cadd2024",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/38183205/"
+        ]
+      },
+      {
+        "id": "gen-caduceus",
+        "fields": [
+          "authors",
+          "publicationDate"
+        ],
+        "sources": [
+          "https://proceedings.mlr.press/v235/schiff24a.html"
+        ]
+      },
+      {
+        "id": "sc-cellplm",
+        "fields": [
+          "authors",
+          "publicationDate"
+        ],
+        "sources": [
+          "https://proceedings.iclr.cc/paper_files/paper/2024/hash/173bcdbd820edbe43284e0941109ada9-Abstract-Conference.html"
+        ]
+      },
+      {
+        "id": "imaging-cellvit",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/38507894/"
+        ]
+      },
+      {
+        "id": "gen-chrombpnet",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://api.crossref.org/works/10.1101/2024.12.25.630221"
+        ]
+      },
+      {
+        "id": "gen-extra-3",
+        "fields": [
+          "authors",
+          "publicationDate"
+        ],
+        "sources": [
+          "https://api.crossref.org/works/10.1038/s42256-024-00872-0"
+        ]
+      },
+      {
+        "id": "gen-extra-2",
+        "fields": [
+          "authors",
+          "publicationDate"
+        ],
+        "sources": [
+          "https://proceedings.iclr.cc/paper_files/paper/2024/hash/b633e7052970b8f5aa1a69164d99e9e8-Abstract-Conference.html"
+        ]
+      },
+      {
+        "id": "drug-63b31b879b",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/37953279/"
+        ]
+      },
+      {
+        "id": "imaging-dynamight",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/39123079/"
+        ]
+      },
+      {
+        "id": "protein-rosettafold-all-atom",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/38452047/"
+        ]
+      },
+      {
+        "id": "biological-ml-leakage",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/39122953/"
+        ]
+      },
+      {
+        "id": "gen-extra-4",
+        "fields": [
+          "authors",
+          "publicationDate"
+        ],
+        "sources": [
+          "https://api.crossref.org/works/10.1038/s42256-024-00836-4"
+        ]
+      },
+      {
+        "id": "gen-rna-msm",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/37941140/"
+        ]
+      },
+      {
+        "id": "protein-af-conformations",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/37956700/"
+        ]
+      },
+      {
+        "id": "protein-deepgo-se",
+        "fields": [
+          "authors",
+          "publicationDate"
+        ],
+        "sources": [
+          "https://api.crossref.org/works/10.1038/s42256-024-00795-w"
+        ]
+      },
+      {
+        "id": "drug-0585a6c2a2",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/38383444/"
+        ]
+      },
+      {
+        "id": "gen-ribonanza",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://api.crossref.org/works/10.1101/2024.02.24.581671"
+        ]
+      },
+      {
+        "id": "imaging-medsam",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/38253604/"
+        ]
+      },
+      {
+        "id": "gen-splicebert",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/38605640/"
+        ]
+      },
+      {
+        "id": "drug-47bc050e99",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/37833262/"
+        ]
+      },
+      {
+        "id": "imaging-plip",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/37592105/"
+        ]
+      },
+      {
+        "id": "protein-afsample",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/37713472/"
+        ]
+      },
+      {
+        "id": "gen-absplice",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/37142848/"
+        ]
+      },
+      {
+        "id": "protein-ddmut",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/37283042/"
+        ]
+      },
+      {
+        "id": "drug-08c07526c1",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/36484092/"
+        ]
+      },
+      {
+        "id": "drug-e090e6203e",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/37272707/"
+        ]
+      },
+      {
+        "id": "drug-d68d4779be",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/38177786/"
+        ]
+      },
+      {
+        "id": "gen-expression-failure",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/38036790/"
+        ]
+      },
+      {
+        "id": "drug-be1e8feb9e",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/36691617/"
+        ]
+      },
+      {
+        "id": "protein-primateai-3d",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/37262156/"
+        ]
+      },
+      {
+        "id": "protein-alphafold-interactions",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/36690744/"
+        ]
+      },
+      {
+        "id": "drug-f7c4522990",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/35165275/"
+        ]
+      },
+      {
+        "id": "gen-sei",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/35817977/"
+        ]
+      },
+      {
+        "id": "protein-alphafold-db",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/34791371/"
+        ]
+      },
+      {
+        "id": "imaging-cryofire",
+        "fields": [
+          "pmid",
+          "citations",
+          "authors",
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/37529401/"
+        ]
+      },
+      {
+        "id": "imaging-bioimagemodelzoo",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://api.crossref.org/works/10.1101/2022.06.07.495102"
+        ]
+      },
+      {
+        "id": "imaging-cellpose2",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/36344832/"
+        ]
+      },
+      {
+        "id": "protein-colabfold",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/35637307/"
+        ]
+      },
+      {
+        "id": "imaging-delta2",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/35041653/"
+        ]
+      },
+      {
+        "id": "imaging-deepliif",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/36118303/"
+        ]
+      },
+      {
+        "id": "drug-71316c47c4",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/34571537/"
+        ]
+      },
+      {
+        "id": "protein-deepgozero",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/35758802/"
+        ]
+      },
+      {
+        "id": "protein-deeploc-2-0",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/35489069/"
+        ]
+      },
+      {
+        "id": "protein-deeptmhmm",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://api.crossref.org/works/10.1101/2022.04.08.487609"
+        ]
+      },
+      {
+        "id": "imaging-vame",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/36400882/"
+        ]
+      },
+      {
+        "id": "protein-alphafold-complexes",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/35273146/"
+        ]
+      },
+      {
+        "id": "gen-rnabert",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/35211670/"
+        ]
+      },
+      {
+        "id": "protein-representation-geometry",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/35395843/"
+        ]
+      },
+      {
+        "id": "protein-netsurfp-3-0",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/35648435/"
+        ]
+      },
+      {
+        "id": "imaging-omnipose",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/36253643/"
+        ]
+      },
+      {
+        "id": "imaging-porpoise",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/35944502/"
+        ]
+      },
+      {
+        "id": "imaging-pathomicfusion",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/32881682/"
+        ]
+      },
+      {
+        "id": "gen-pangolin",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/35449021/"
+        ]
+      },
+      {
+        "id": "protein-proteinbert",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/35020807/"
+        ]
+      },
+      {
+        "id": "gen-eternafold",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/36192461/"
+        ]
+      },
+      {
+        "id": "imaging-sleap",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/35379947/"
+        ]
+      },
+      {
+        "id": "protein-af2-alternative-states",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/35238773/"
+        ]
+      },
+      {
+        "id": "protein-scannet",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/35637310/"
+        ]
+      },
+      {
+        "id": "gen-orca",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/35551308/"
+        ]
+      },
+      {
+        "id": "protein-signalp-6-0",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/34980915/"
+        ]
+      },
+      {
+        "id": "imaging-hist2st",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/35849101/"
+        ]
+      },
+      {
+        "id": "gen-clair3",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/38177392/"
+        ]
+      },
+      {
+        "id": "drug-344cb756b8",
+        "fields": [
+          "authors",
+          "publicationDate"
+        ],
+        "sources": [
+          "https://papers.nips.cc/paper_files/paper/2022/hash/2f89a23a19d1617e7fb16d4f7a049ce2-Abstract-Conference.html"
+        ]
+      },
+      {
+        "id": "protein-tmbed",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/35941534/"
+        ]
+      },
+      {
+        "id": "gen-saluki",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/36419176/"
+        ]
+      },
+      {
+        "id": "imaging-ctranspath",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/35952419/"
+        ]
+      },
+      {
+        "id": "gen-ufold",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/34792173/"
+        ]
+      },
+      {
+        "id": "sc-scbert",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://api.crossref.org/works/10.1038/s42256-022-00534-z"
+        ]
+      },
+      {
+        "id": "drug-b04b949ec5",
+        "fields": [
+          "authors",
+          "publicationDate"
+        ],
+        "sources": [
+          "https://api.crossref.org/works/10.1038/s42256-021-00409-9"
+        ]
+      },
+      {
+        "id": "drug-74cc4325f8",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/33893803/"
+        ]
+      },
+      {
+        "id": "imaging-toad",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/33953404/"
+        ]
+      },
+      {
+        "id": "gen-dv-glnexus",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/33399819/"
+        ]
+      },
+      {
+        "id": "imaging-bsoid",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/34465784/"
+        ]
+      },
+      {
+        "id": "gen-bpnet",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/33603233/"
+        ]
+      },
+      {
+        "id": "imaging-cellprofiler4",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/34507520/"
+        ]
+      },
+      {
+        "id": "protein-d-script",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/34536380/"
+        ]
+      },
+      {
+        "id": "gen-dnabert",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/33538820/"
+        ]
+      },
+      {
+        "id": "imaging-clam",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/33649564/"
+        ]
+      },
+      {
+        "id": "drug-ed35527a35",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/31950132/"
+        ]
+      },
+      {
+        "id": "protein-deepdist",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/33494711/"
+        ]
+      },
+      {
+        "id": "imaging-deepemhancer",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/34267316/"
+        ]
+      },
+      {
+        "id": "imaging-deepethogram",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/34473051/"
+        ]
+      },
+      {
+        "id": "imaging-deepimagej",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/34594030/"
+        ]
+      },
+      {
+        "id": "drug-855fb23de0",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/33275143/"
+        ]
+      },
+      {
+        "id": "protein-deeprank",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/34862392/"
+        ]
+      },
+      {
+        "id": "gen-deeptrio",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://api.crossref.org/works/10.1101/2021.04.05.438434"
+        ]
+      },
+      {
+        "id": "imaging-csbdeep",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/33859193/"
+        ]
+      },
+      {
+        "id": "gen-fraser",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/33483494/"
+        ]
+      },
+      {
+        "id": "protein-eve",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/34707284/"
+        ]
+      },
+      {
+        "id": "protein-dynamut2",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/32881105/"
+        ]
+      },
+      {
+        "id": "protein-flip",
+        "fields": [
+          "authors",
+          "publicationDate"
+        ],
+        "sources": [
+          "https://datasets-benchmarks-proceedings.neurips.cc/paper_files/paper/2021/hash/2b44928ae11fb9384c4cf38708677c48-Abstract-round2.html"
+        ]
+      },
+      {
+        "id": "drug-e1d5de936f",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/34108002/"
+        ]
+      },
+      {
+        "id": "gen-pepper",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/34725481/"
+        ]
+      },
+      {
+        "id": "protein-deepaccnet",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/33637700/"
+        ]
+      },
+      {
+        "id": "imaging-livecell",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/34462594/"
+        ]
+      },
+      {
+        "id": "drug-ea3e8c81f6",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/34391475/"
+        ]
+      },
+      {
+        "id": "protein-msa-transformer",
+        "fields": [
+          "authors",
+          "publicationDate"
+        ],
+        "sources": [
+          "https://proceedings.mlr.press/v139/rao21a.html"
+        ]
+      },
+      {
+        "id": "drug-a937faaed6",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/33070179/"
+        ]
+      },
+      {
+        "id": "protein-netgo-2-0",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/34038555/"
+        ]
+      },
+      {
+        "id": "gen-mxfold2",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/33574226/"
+        ]
+      },
+      {
+        "id": "drug-dfb0818481",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/33577560/"
+        ]
+      },
+      {
+        "id": "imaging-he2rna",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/32747659/"
+        ]
+      },
+      {
+        "id": "drug-11b259269e",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/32152607/"
+        ]
+      },
+      {
+        "id": "gen-basenji2",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/32687525/"
+        ]
+      },
+      {
+        "id": "imaging-delta",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/32282792/"
+        ]
+      },
+      {
+        "id": "protein-masif",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/31819266/"
+        ]
+      },
+      {
+        "id": "gen-deepripe",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/31992613/"
+        ]
+      },
+      {
+        "id": "gen-deepc",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/33046896/"
+        ]
+      },
+      {
+        "id": "gen-deepclip",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/32558887/"
+        ]
+      },
+      {
+        "id": "protein-deepgoplus",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/31350877/"
+        ]
+      },
+      {
+        "id": "drug-cf65d7aa15",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/31665429/"
+        ]
+      },
+      {
+        "id": "protein-alphafold",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/31942072/"
+        ]
+      },
+      {
+        "id": "protein-trrosetta",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/31896580/"
+        ]
+      },
+      {
+        "id": "protein-mutpred2",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/33219223/"
+        ]
+      },
+      {
+        "id": "imaging-stnet",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/32572199/"
+        ]
+      },
+      {
+        "id": "drug-02866556f3",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/32282202/"
+        ]
+      },
+      {
+        "id": "drug-14b3b52a47",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/33390943/"
+        ]
+      },
+      {
+        "id": "imaging-nuclick",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/32769053/"
+        ]
+      },
+      {
+        "id": "gen-akita",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/33046897/"
+        ]
+      },
+      {
+        "id": "protein-thermonet",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/33253214/"
+        ]
+      },
+      {
+        "id": "gen-xpresso",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/32433972/"
+        ]
+      },
+      {
+        "id": "drug-1ec53f5d5a",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/34123272/"
+        ]
+      },
+      {
+        "id": "drug-5efeaafd27",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/32428219/"
+        ]
+      },
+      {
+        "id": "drug-22dad884ee",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/32201802/"
+        ]
+      },
+      {
+        "id": "gen-aparent",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/31178116/"
+        ]
+      },
+      {
+        "id": "gen-clair",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/30824707/"
+        ]
+      },
+      {
+        "id": "drug-2fb12252d6",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/31448325/"
+        ]
+      },
+      {
+        "id": "imaging-caiman",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/30652683/"
+        ]
+      },
+      {
+        "id": "imaging-campanella",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/31308507/"
+        ]
+      },
+      {
+        "id": "drug-aa399037a8",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/31477924/"
+        ]
+      },
+      {
+        "id": "drug-71249c78dc",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/30768156/"
+        ]
+      },
+      {
+        "id": "drug-dca7a36f26",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/32035227/"
+        ]
+      },
+      {
+        "id": "drug-d27f95a2df",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/31199797/"
+        ]
+      },
+      {
+        "id": "protein-deepddg",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/30759982/"
+        ]
+      },
+      {
+        "id": "gen-deepribo",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/30753697/"
+        ]
+      },
+      {
+        "id": "gen-deepsignal",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/30994904/"
+        ]
+      },
+      {
+        "id": "gen-deepmod",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/31164644/"
+        ]
+      },
+      {
+        "id": "drug-04bf5ec399",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/31066443/"
+        ]
+      },
+      {
+        "id": "protein-tape",
+        "fields": [
+          "pmid",
+          "citations",
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/33390682/"
+        ]
+      },
+      {
+        "id": "gen-factornet",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/30922998/"
+        ]
+      },
+      {
+        "id": "imaging-leap",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/30573820/"
+        ]
+      },
+      {
+        "id": "protein-gemme",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/31406981/"
+        ]
+      },
+      {
+        "id": "drug-ab5eb9fa59",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/30887799/"
+        ]
+      },
+      {
+        "id": "imaging-hovernet",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/31561183/"
+        ]
+      },
+      {
+        "id": "gen-mrl",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/31267113/"
+        ]
+      },
+      {
+        "id": "protein-spot-1d",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/30535134/"
+        ]
+      },
+      {
+        "id": "drug-8731fea3e1",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/30842833/"
+        ]
+      },
+      {
+        "id": "protein-beplerberger",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://cap.csail.mit.edu/sites/default/files/research-pdfs/Learning%20Protein%20Sequence%20Embeddings%20Using%20Information%20from%20Structure-%20Bonnie%20Berger.pdf"
+        ]
+      },
+      {
+        "id": "gen-mmsplice",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/30823901/"
+        ]
+      },
+      {
+        "id": "drug-6ca20bb596",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/31510700/"
+        ]
+      },
+      {
+        "id": "protein-seqvec",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/31847804/"
+        ]
+      },
+      {
+        "id": "drug-761a2d97f0",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/31572784/"
+        ]
+      },
+      {
+        "id": "protein-pipr",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/31510705/"
+        ]
+      },
+      {
+        "id": "drug-baa88041e5",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/30561548/"
+        ]
+      },
+      {
+        "id": "protein-netgo",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/31106361/"
+        ]
+      },
+      {
+        "id": "protein-netsurfp-2-0",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/30785653/"
+        ]
+      },
+      {
+        "id": "drug-c36d38fe84",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/31592466/"
+        ]
+      },
+      {
+        "id": "imaging-phasestain",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/30728961/"
+        ]
+      },
+      {
+        "id": "imaging-topaz",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/31591578/"
+        ]
+      },
+      {
+        "id": "gen-spot-rna",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/31776342/"
+        ]
+      },
+      {
+        "id": "imaging-cryolo",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/31240256/"
+        ]
+      },
+      {
+        "id": "protein-unirep",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/31636460/"
+        ]
+      },
+      {
+        "id": "imaging-virtualstaining",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/31142829/"
+        ]
+      },
+      {
+        "id": "drug-0266217e70",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/30165565/"
+        ]
+      },
+      {
+        "id": "drug-6066e98659",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/31116390/"
+        ]
+      },
+      {
+        "id": "imaging-ilastik",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/31570887/"
+        ]
+      },
+      {
+        "id": "drug-f563a8bd0a",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/29943074/"
+        ]
+      },
+      {
+        "id": "drug-4528125b45",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/29532027/"
+        ]
+      },
+      {
+        "id": "imaging-cellprofiler3",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/29969450/"
+        ]
+      },
+      {
+        "id": "imaging-coudray",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/30224757/"
+        ]
+      },
+      {
+        "id": "protein-deepsequence",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/30250057/"
+        ]
+      },
+      {
+        "id": "drug-38531d7be9",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/29666228/"
+        ]
+      },
+      {
+        "id": "gen-expecto",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/30013180/"
+        ]
+      },
+      {
+        "id": "drug-8ca7243040",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/30423097/"
+        ]
+      },
+      {
+        "id": "protein-deepgo",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/29028931/"
+        ]
+      },
+      {
+        "id": "drug-b729e65183",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/29253077/"
+        ]
+      },
+      {
+        "id": "drug-1a39e2093a",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/29757353/"
+        ]
+      },
+      {
+        "id": "protein-iupred2a",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/29860432/"
+        ]
+      },
+      {
+        "id": "imaging-insilicolabeling",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/29656897/"
+        ]
+      },
+      {
+        "id": "imaging-lfads",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/30224673/"
+        ]
+      },
+      {
+        "id": "imaging-labelfree",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/30224672/"
+        ]
+      },
+      {
+        "id": "drug-0472451e24",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/30155234/"
+        ]
+      },
+      {
+        "id": "gen-outrider",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/30503520/"
+        ]
+      },
+      {
+        "id": "drug-45f4d4f671",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/30555904/"
+        ]
+      },
+      {
+        "id": "gen-ideep",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/29722865/"
+        ]
+      },
+      {
+        "id": "gen-primateai",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/30038395/"
+        ]
+      },
+      {
+        "id": "gen-ideeps",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/29970003/"
+        ]
+      },
+      {
+        "id": "gen-basenji",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/29588361/"
+        ]
+      },
+      {
+        "id": "drug-446e5fc33b",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/28924171/"
+        ]
+      },
+      {
+        "id": "gen-mpra-dragonn",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/29097404/"
+        ]
+      },
+      {
+        "id": "gen-deepcpg",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/28395661/"
+        ]
+      },
+      {
+        "id": "protein-deeploc",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/29036616/"
+        ]
+      },
+      {
+        "id": "drug-6f1408758a",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/28316655/"
+        ]
+      },
+      {
+        "id": "drug-501b0db826",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/28256516/"
+        ]
+      },
+      {
+        "id": "imaging-cryosparc",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/28165473/"
+        ]
+      },
+      {
+        "id": "gen-basset",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/27197224/"
+        ]
+      },
+      {
+        "id": "imaging-cellpainting",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/27560178/"
+        ]
+      },
+      {
+        "id": "gen-danq",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/27084946/"
+        ]
+      },
+      {
+        "id": "imaging-deepcell",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/27814364/"
+        ]
+      },
+      {
+        "id": "gen-deepchrome",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/27587684/"
+        ]
+      },
+      {
+        "id": "imaging-deeppicker",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/27424268/"
+        ]
+      },
+      {
+        "id": "drug-cedc21713f",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/27558503/"
+        ]
+      },
+      {
+        "id": "gen-revel",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/27666373/"
+        ]
+      },
+      {
+        "id": "imaging-suite2p",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://api.crossref.org/works/10.1101/061507"
+        ]
+      },
+      {
+        "id": "drug-2f7300c098",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/26437739/"
+        ]
+      },
+      {
+        "id": "imaging-moseq",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/26687221/"
+        ]
+      },
+      {
+        "id": "gen-deepbind",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/26213851/"
+        ]
+      },
+      {
+        "id": "drug-3ac634d3bb",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/25860834/"
+        ]
+      },
+      {
+        "id": "gen-cadd",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/24487276/"
+        ]
+      },
+      {
+        "id": "gen-rnafold-learning",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/16873527/"
+        ]
+      },
+      {
+        "id": "imaging-cellprofiler",
+        "fields": [
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/17076895/"
+        ]
+      },
+      {
+        "id": "sc-cellgemma",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://api.crossref.org/works/10.64898/2026.12.02.770332"
+        ]
+      },
+      {
+        "id": "sc-c2s",
+        "fields": [
+          "authors",
+          "publicationDate"
+        ],
+        "sources": [
+          "https://proceedings.mlr.press/v235/levine24a.html"
+        ]
+      },
+      {
+        "id": "sc-langcell",
+        "fields": [
+          "authors",
+          "publicationDate"
+        ],
+        "sources": [
+          "https://proceedings.mlr.press/v235/zhao24u.html"
+        ]
+      },
+      {
+        "id": "sc-sccello",
+        "fields": [
+          "authors",
+          "publicationDate"
+        ],
+        "sources": [
+          "https://proceedings.neurips.cc/paper_files/paper/2024/hash/0be40478ab6ee0006ee3b38b158bbc8f-Abstract-Conference.html"
+        ]
+      },
+      {
+        "id": "sc-celllm",
+        "fields": [
+          "authors",
+          "publicationDate"
+        ],
+        "sources": [
+          "https://arxiv.org/abs/2306.04371"
+        ]
+      },
+      {
+        "id": "sc-chemcpa",
+        "fields": [
+          "authors",
+          "publicationDate"
+        ],
+        "sources": [
+          "https://proceedings.neurips.cc/paper_files/paper/2022/hash/aa933b5abc1be30baece1d230ec575a7-Abstract-Conference.html"
+        ]
+      },
+      {
+        "id": "protein-proteingym",
+        "fields": [
+          "authors",
+          "publicationDate"
+        ],
+        "sources": [
+          "https://proceedings.neurips.cc/paper_files/paper/2023/hash/cac723e5ff29f65e3fcbb0739ae91bee-Abstract-Datasets_and_Benchmarks.html"
+        ]
+      },
+      {
+        "id": "protein-esm3",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/39818825/"
+        ]
+      },
+      {
+        "id": "protein-esmc",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://api.crossref.org/works/10.64898/2026.06.03.729735"
+        ]
+      },
+      {
+        "id": "protein-boltz2",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://api.crossref.org/works/10.1101/2025.06.14.659707"
+        ]
+      },
+      {
+        "id": "protein-chai1",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://api.crossref.org/works/10.1101/2024.10.10.615955"
+        ]
+      },
+      {
+        "id": "protein-neuralplexer",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://api.crossref.org/works/10.1038/s42256-024-00792-z"
+        ]
+      },
+      {
+        "id": "protein-protenix-v2",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://api.crossref.org/works/10.64898/2026.04.10.717613"
+        ]
+      },
+      {
+        "id": "protein-saprot-original",
+        "fields": [
+          "authors",
+          "publicationDate"
+        ],
+        "sources": [
+          "https://proceedings.iclr.cc/paper_files/paper/2024/hash/1c42513b8895ab11fbbb5b7e8e6b6b02-Abstract-Conference.html"
+        ]
+      },
+      {
+        "id": "protein-prosst",
+        "fields": [
+          "authors",
+          "publicationDate"
+        ],
+        "sources": [
+          "https://proceedings.neurips.cc/paper_files/paper/2024/hash/3ed57b293db0aab7cc30c44f45262348-Abstract-Conference.html"
+        ]
+      },
+      {
+        "id": "protein-xtrimopglm",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/40181110/"
+        ]
+      },
+      {
+        "id": "protein-proteinmpnn",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/36108050/"
+        ]
+      },
+      {
+        "id": "protein-rfdiffusion",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/37433327/"
+        ]
+      },
+      {
+        "id": "protein-instanovop",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/42431899/"
+        ]
+      },
+      {
+        "id": "protein-flip2",
+        "fields": [
+          "authors",
+          "publicationDate"
+        ],
+        "sources": [
+          "https://proceedings.mlr.press/v306/didi26a.html"
+        ]
+      },
+      {
+        "id": "protein-protrek",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/41039041/"
+        ]
+      },
+      {
+        "id": "gen-bend",
+        "fields": [
+          "authors",
+          "publicationDate"
+        ],
+        "sources": [
+          "https://proceedings.iclr.cc/paper_files/paper/2024/hash/429e7b31625a8b7839f9e4d6e2aa9bb9-Abstract-Conference.html"
+        ]
+      },
+      {
+        "id": "gen-bend2",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://arxiv.org/abs/2611.03806"
+        ]
+      },
+      {
+        "id": "gen-dart-eval",
+        "fields": [
+          "authors",
+          "publicationDate"
+        ],
+        "sources": [
+          "https://papers.nips.cc/paper_files/paper/2024/hash/71998bfc3217ffe1cca1ee084dfadadd-Abstract-Datasets_and_Benchmarks_Track.html"
+        ]
+      },
+      {
+        "id": "gen-segmentnt",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/41162646/"
+        ]
+      },
+      {
+        "id": "gen-ntv3",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://instadeep.com/wp-content/uploads/2025/12/NT_v3.pdf"
+        ]
+      },
+      {
+        "id": "gen-gpn-msa",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/39747647/"
+        ]
+      },
+      {
+        "id": "gen-gpn-star",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/42717086/"
+        ]
+      },
+      {
+        "id": "gen-get",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/39779852/"
+        ]
+      },
+      {
+        "id": "gen-puffin",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/38662817/"
+        ]
+      },
+      {
+        "id": "gen-splicetransformer",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/39443442/"
+        ]
+      },
+      {
+        "id": "gen-deepsomatic",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/41102444/"
+        ]
+      },
+      {
+        "id": "gen-princeton-methylation",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/42977821/"
+        ]
+      },
+      {
+        "id": "gen-seal",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/42881222/"
+        ]
+      },
+      {
+        "id": "gen-dnaberts",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/40662791/"
+        ]
+      },
+      {
+        "id": "clinical-medpalm",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/37438534/"
+        ]
+      },
+      {
+        "id": "clinical-medpalm2",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/39779926/"
+        ]
+      },
+      {
+        "id": "clinical-amie-diagnostic",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/40205050/"
+        ]
+      },
+      {
+        "id": "clinical-amie-multimodal",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/42135531/"
+        ]
+      },
+      {
+        "id": "clinical-amie-management",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/42310463/"
+        ]
+      },
+      {
+        "id": "clinical-medgemma",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/42839104/"
+        ]
+      },
+      {
+        "id": "clinical-survivehr",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/42106492/"
+        ]
+      },
+      {
+        "id": "clinical-medgemma15",
+        "fields": [
+          "doi",
+          "authors"
+        ],
+        "sources": [
+          "https://arxiv.org/abs/2604.05081",
+          "https://api.datacite.org/dois/10.48550/arxiv.2604.05081"
+        ]
+      },
+      {
+        "id": "clinical-foresight",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/38519155/"
+        ]
+      },
+      {
+        "id": "clinical-motor",
+        "fields": [
+          "authors",
+          "publicationDate"
+        ],
+        "sources": [
+          "https://proceedings.iclr.cc/paper_files/paper/2024/hash/b36554b97da741b1c48c9de05c73993e-Abstract-Conference.html"
+        ]
+      },
+      {
+        "id": "clinical-huatuogpt",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://api.crossref.org/works/10.18653/v1/2023.findings-emnlp.725"
+        ]
+      },
+      {
+        "id": "clinical-huatuogpt-o1",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://api.crossref.org/works/10.18653/v1/2025.findings-acl.751"
+        ]
+      },
+      {
+        "id": "clinical-huatuogpt-vision",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://api.crossref.org/works/10.18653/v1/2024.emnlp-main.418"
+        ]
+      },
+      {
+        "id": "clinical-medasr",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://arxiv.org/abs/2605.16555"
+        ]
+      },
+      {
+        "id": "clinical-raven",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://api.crossref.org/works/10.1038/s41746-026-03386-8"
+        ]
+      },
+      {
+        "id": "clinical-gmai-perspective",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/37045921/"
+        ]
+      },
+      {
+        "id": "tools-era",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/42156545/"
+        ]
+      },
+      {
+        "id": "tools-google-coscientist",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/42156544/"
+        ]
+      },
+      {
+        "id": "tools-openscientist",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/43039361/"
+        ]
+      },
+      {
+        "id": "tools-coscientist-cmu",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/38123806/"
+        ]
+      },
+      {
+        "id": "tools-chemcrow",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/38799228/"
+        ]
+      },
+      {
+        "id": "tools-labos",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://arxiv.org/abs/2510.14861"
+        ]
+      },
+      {
+        "id": "clinical-medhelm",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/41559415/"
+        ]
+      },
+      {
+        "id": "clinical-ehr-foundations-review",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/37516790/"
+        ]
+      },
+      {
+        "id": "imaging-cellsam",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/41360960/"
+        ]
+      },
+      {
+        "id": "imaging-cell-dino",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/41460955/"
+        ]
+      },
+      {
+        "id": "imaging-gpfm",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/40897898/"
+        ]
+      },
+      {
+        "id": "imaging-prism2",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/42538427/"
+        ]
+      },
+      {
+        "id": "imaging-pathbench",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/42642435/"
+        ]
+      },
+      {
+        "id": "imaging-pathology-robustness",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/42277006/"
+        ]
+      },
+      {
+        "id": "imaging-clinical-pathology-benchmark",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/40240324/"
+        ]
+      },
+      {
+        "id": "imaging-intraoperative-fm",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/42742185/"
+        ]
+      },
+      {
+        "id": "imaging-jump-genetic",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/40775081/"
+        ]
+      },
+      {
+        "id": "imaging-jump-three-million",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/38594452/"
+        ]
+      },
+      {
+        "id": "imaging-jump-chemical",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://api.crossref.org/works/10.1101/2023.03.23.534023"
+        ]
+      },
+      {
+        "id": "imaging-morphology-ssl-benchmark",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/42957788/"
+        ]
+      },
+      {
+        "id": "imaging-dl4miceverywhere",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/38760611/"
+        ]
+      },
+      {
+        "id": "imaging-bioimage-chatbot",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/39122937/"
+        ]
+      },
+      {
+        "id": "imaging-cytoself",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/35879608/"
+        ]
+      },
+      {
+        "id": "imaging-threads",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/43064800/"
+        ]
+      },
+      {
+        "id": "imaging-musk-exact",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/39779851/"
+        ]
+      },
+      {
+        "id": "imaging-pathchat",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/38866050/"
+        ]
+      },
+      {
+        "id": "imaging-virchow2",
+        "fields": [
+          "doi",
+          "authors",
+          "publicationDate"
+        ],
+        "sources": [
+          "https://arxiv.org/abs/2408.00738",
+          "https://api.datacite.org/dois/10.48550/arxiv.2408.00738"
+        ]
+      },
+      {
+        "id": "imaging-phikon2",
+        "fields": [
+          "doi",
+          "authors",
+          "publicationDate"
+        ],
+        "sources": [
+          "https://arxiv.org/abs/2409.09173",
+          "https://api.datacite.org/dois/10.48550/arxiv.2409.09173"
+        ]
+      },
+      {
+        "id": "imaging-hest",
+        "fields": [
+          "authors",
+          "publicationDate"
+        ],
+        "sources": [
+          "https://papers.neurips.cc/paper_files/paper/2024/hash/60a899cc31f763be0bde781a75e04458-Abstract-Datasets_and_Benchmarks_Track.html"
+        ]
+      },
+      {
+        "id": "imaging-kronos",
+        "fields": [
+          "doi",
+          "authors",
+          "publicationDate"
+        ],
+        "sources": [
+          "https://arxiv.org/abs/2506.03373",
+          "https://api.datacite.org/dois/10.48550/arxiv.2506.03373"
+        ]
+      },
+      {
+        "id": "imaging-vortex",
+        "fields": [
+          "doi",
+          "authors",
+          "publicationDate"
+        ],
+        "sources": [
+          "https://arxiv.org/abs/2502.17761",
+          "https://api.datacite.org/dois/10.48550/arxiv.2502.17761"
+        ]
+      },
+      {
+        "id": "imaging-stardist",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://api.crossref.org/works/10.1007/978-3-030-00934-2_30"
+        ]
+      },
+      {
+        "id": "imaging-noise2void",
+        "fields": [
+          "doi",
+          "authors"
+        ],
+        "sources": [
+          "https://api.crossref.org/works/10.1109/cvpr.2019.00223"
+        ]
+      },
+      {
+        "id": "drug-txgnn",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/39322717/"
+        ]
+      },
+      {
+        "id": "drug-rentosertib-phase2a",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/40461817/"
+        ]
+      },
+      {
+        "id": "drug-posebench",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/41624973/"
+        ]
+      },
+      {
+        "id": "drug-runs-n-poses",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/42103936/"
+        ]
+      },
+      {
+        "id": "drug-tdc2",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://api.crossref.org/works/10.1101/2024.06.12.598655"
+        ]
+      },
+      {
+        "id": "drug-unimol-plus",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/39160169/"
+        ]
+      },
+      {
+        "id": "drug-nexttopdocker",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/42679147/"
+        ]
+      },
+      {
+        "id": "drug-drugplayground",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/43120027/"
+        ]
+      },
+      {
+        "id": "drug-benchmarking-platforms",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/41206130/"
+        ]
+      },
+      {
+        "id": "drug-gem",
+        "fields": [
+          "authors",
+          "publicationDate"
+        ],
+        "sources": [
+          "https://api.crossref.org/works/10.1038/s42256-021-00438-4"
+        ]
+      },
+      {
+        "id": "drug-molformer",
+        "fields": [
+          "authors",
+          "publicationDate"
+        ],
+        "sources": [
+          "https://api.crossref.org/works/10.1038/s42256-022-00580-7"
+        ]
+      },
+      {
+        "id": "drug-grover",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://papers.neurips.cc/paper_files/paper/2020/hash/94aef38441efa3380a3bed3faf1f9d5d-Abstract.html"
+        ]
+      },
+      {
+        "id": "drug-unimol2",
+        "fields": [
+          "authors",
+          "publicationDate"
+        ],
+        "sources": [
+          "https://papers.neurips.cc/paper_files/paper/2024/hash/53923bb44655a7defb31c7744c01b62b-Abstract-Conference.html"
+        ]
+      },
+      {
+        "id": "drug-unimol-original",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://iclr.cc/virtual/2023/poster/11617"
+        ]
+      },
+      {
+        "id": "drug-diffdock-l",
+        "fields": [
+          "authors",
+          "publicationDate"
+        ],
+        "sources": [
+          "https://proceedings.iclr.cc/paper_files/paper/2024/hash/db334db287337b2a365120b524300ef3-Abstract-Conference.html"
+        ]
+      },
+      {
+        "id": "drug-unimol-docking2",
+        "fields": [
+          "doi",
+          "authors",
+          "publicationDate"
+        ],
+        "sources": [
+          "https://arxiv.org/abs/2405.11769",
+          "https://api.datacite.org/dois/10.48550/arxiv.2405.11769"
+        ]
+      },
+      {
+        "id": "drug-plinder",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://api.crossref.org/works/10.1101/2024.07.17.603955"
+        ]
+      },
+      {
+        "id": "drug-interformer",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/39587070/"
+        ]
+      },
+      {
+        "id": "drug-surfdock",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/39604569/"
+        ]
+      },
+      {
+        "id": "drug-drugclip-science",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/41505557/"
+        ]
+      },
+      {
+        "id": "protein-foldseek",
+        "fields": [
+          "authors",
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/37156916/"
+        ]
+      },
+      {
+        "id": "protein-foldmason",
+        "fields": [
+          "authors",
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/41610233/"
+        ]
+      },
+      {
+        "id": "protein-phase-grammar-2026",
+        "fields": [
+          "authors",
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/42974382/"
+        ]
+      },
+      {
+        "id": "protein-tcr-esm",
+        "fields": [
+          "authors",
+          "publicationDate"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/38146434/"
+        ]
+      },
+      {
+        "id": "imaging-unet",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://api.crossref.org/works/10.1007/978-3-319-24574-4_28"
+        ]
+      },
+      {
+        "id": "imaging-hipt",
+        "fields": [
+          "doi",
+          "authors"
+        ],
+        "sources": [
+          "https://api.crossref.org/works/10.1109/cvpr52688.2022.01567"
+        ]
+      },
+      {
+        "id": "imaging-sish",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/36217022/"
+        ]
+      },
+      {
+        "id": "imaging-madeleine",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/04788.pdf"
+        ]
+      },
+      {
+        "id": "protein-rfdpoly",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/43149754/"
+        ]
+      },
+      {
+        "id": "protein-na-mpnn",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/43149755/"
+        ]
+      },
+      {
+        "id": "protein-rfdiffusion3",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/42879533/"
+        ]
+      },
+      {
+        "id": "gen-rhoagent",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/43058249/"
+        ]
+      },
+      {
+        "id": "gen-compass",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://api.crossref.org/works/10.64898/2026.10.21.760802"
+        ]
+      },
+      {
+        "id": "gen-evo2-icl",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://api.crossref.org/works/10.64898/2026.10.28.762639"
+        ]
+      },
+      {
+        "id": "gen-bolero",
+        "fields": [
+          "citationTitle",
+          "citationDate",
+          "citationVersion",
+          "authors"
+        ],
+        "sources": [
+          "https://api.crossref.org/works/10.64898/2026.10.19.760026",
+          "https://api.biorxiv.org/details/biorxiv/10.64898/2026.10.19.760026"
+        ]
+      },
+      {
+        "id": "sc-devo",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://api.crossref.org/works/10.64898/2026.12.13.773672"
+        ]
+      },
+      {
+        "id": "protein-antigen",
+        "fields": [
+          "citationTitle",
+          "citationDate",
+          "citationVersion",
+          "authors"
+        ],
+        "sources": [
+          "https://api.crossref.org/works/10.64898/2026.08.27.741102",
+          "https://api.biorxiv.org/details/biorxiv/10.64898/2026.08.27.741102"
+        ]
+      },
+      {
+        "id": "protein-germinal-multi",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://api.crossref.org/works/10.64898/2026.11.10.765734"
+        ]
+      },
+      {
+        "id": "drug-agent-lnp",
+        "fields": [
+          "authors"
+        ],
+        "sources": [
+          "https://pubmed.ncbi.nlm.nih.gov/42806112/"
+        ]
+      }
+    ]
+  }
 }

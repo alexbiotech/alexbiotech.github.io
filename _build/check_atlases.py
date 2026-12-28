@@ -72,6 +72,24 @@ def check_ai():
     bib = (AI / "bibliography.bib").read_text(encoding="utf-8")
     ids = re.findall(r"^@\w+\{([^,]+),", bib, re.M)
     assert len(ids) == len(data) and set(ids) == data.keys(), "BibTeX keys differ from library IDs"
+    references = dict(zip(ids, re.split(r"(?=^@)", bib, flags=re.M)[1:]))
+    for row in entries:
+        reference = references[row["id"]]
+        if row["evidence"] in {"journal", "preprint", "conference"}:
+            assert row.get("authors"), row["id"]
+        if row["evidence"] in {"journal", "preprint"}:
+            assert re.fullmatch(r"\d{4}-\d{2}-\d{2}", row.get("publicationDate", "")), row["id"]
+        if row.get("authors"):
+            line = re.search(r"^  author = \{(.*)\},$", reference, re.M)
+            assert line and len(line[1].split(" and ")) == len(row["authors"]), row["id"]
+        for key in ("pmid", "doi"):
+            if row.get(key):
+                assert f"{key} = {{{row[key]}}}".lower() in reference.lower(), row["id"]
+        if row.get("citationTitle"):
+            assert row["citationTitle"] in reference and row["citationVersion"] and row["citationDate"]
+    for item in read(AI / "source-history.json").get("bibliographyUpdates", {}).get("records", []):
+        assert item["id"] in data and all(data[item["id"]].get(f) for f in item["fields"])
+        assert item["sources"] and all(u.startswith("https://") for u in item["sources"])
     for field in ("doi", "pmid"):
         ids = [str(r[field]).lower() for r in entries if r.get(field)]
         assert len(ids) == len(set(ids)), f"Duplicate {field}"
