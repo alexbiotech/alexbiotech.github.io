@@ -21122,7 +21122,7 @@
     "modality": "car-t",
     "stage": "clinical",
     "phase": "Phase 1",
-    "stageNote": "截至本条核验，所列试验登记为进行中但不招募（登记更新：2026-06-18）。该状态仅对应这一试验，不代表全球所有开发或当前可获得治疗。",
+    "stageNote": "截至本条核验，所列试验登记为进行中但不招募（登记更新：2026-06-18）。该状态仅对应这一试验，不代表全球所有开发或当前可获得治疗。 公司层面：创始人已于2026-11-30结束管理董事会职务；2026-12-11 BioNTech 与 Arife 宣布不再推进原先潜在交易。这些治理事项不改变本条试验的证据范围。",
     "sponsor": [
       "BioNTech Cell & Gene Therapies GmbH"
     ],
@@ -21166,11 +21166,26 @@
         "kind": "registry",
         "date": "2026-06-18",
         "note": "研究干预、人群、阶段及登记状态；不是疗效确认。"
+      },
+      {
+        "title": "BioNTech Announces Hesham A. Abdullah, M.D. to Join as Chief Research & Development Officer and Chief Medical Officer",
+        "url": "https://www.globenewswire.com/news-release/2026/11/30/3411775/0/en/biontech-announces-hesham-a-abdullah-m-d-to-join-as-chief-research-development-officer-and-chief-medical-officer.html",
+        "kind": "official",
+        "date": "2026-11-30",
+        "note": "公司宣布 Ugur Sahin 与 Özlem Türeci 自2026-11-30起结束管理董事会职务；与本试验疗效无关。"
+      },
+      {
+        "title": "Update on Discussions with Arife SE",
+        "url": "https://www.biontech.com/int/en/home/mediaroom/news/statements/2026/12/Update-on-Discussions-with-Arife-SE.html",
+        "kind": "official",
+        "date": "2026-12-11",
+        "note": "BioNTech 与 Arife 相互同意不再推进原先报道的潜在交易。"
       }
     ],
     "featured": false,
     "verification": "primary-source",
-    "updatedAt": "2026-12-02"
+    "updatedAt": "2026-12-28",
+    "sourceCheckedAt": "2026-12-28"
   },
   {
     "id": "oncology-breyanzi",
@@ -30155,8 +30170,12 @@
   },
   {
     "id": "coverage-nct07748403",
-    "name": "PM577：Wilson病先导编辑研究",
-    "aliases": [],
+    "name": "PM577a：Wilson病体内先导编辑研究",
+    "aliases": [
+      "PM577",
+      "PM577a",
+      "Prime Medicine"
+    ],
     "area": "metabolic",
     "diseases": [
       "Wilson病"
@@ -30169,24 +30188,27 @@
     "modality": "gene-editing",
     "stage": "clinical",
     "phase": "Phase 1/Phase 2",
-    "stageNote": "仅按NCT07748403：Phase 1/Phase 2，招募中（登记更新2026-11-30）。这不是项目全球最高阶段或全部地区状态。",
+    "stageNote": "NCT07748403：Phase 1/Phase 2，招募中（登记更新2026-12-28）。Prime Medicine 于2026年10月宣布首位患者已接受 PM577a 给药；登记与公司公告都不提供人体纠正效率或疗效结果。初步临床数据尚未在本条来源中公布。",
     "sponsor": [
       "Prime Medicine, Inc."
     ],
-    "countries": [],
+    "countries": [
+      "US",
+      "NZ"
+    ],
     "target": "ATP7B相关铜代谢",
-    "summary": "以恢复遗传缺陷相关铜代谢功能为目标，开展体内先导编辑临床研究。 登记本身不提供人体纠正效率或疗效结果。",
+    "summary": "以纠正 ATP7B H1069Q 为目标的体内先导编辑研究。公司已宣布首位患者给药，但尚无公开疗效结果。",
     "input": "Wilson病；具体人群限制以所述登记为准。",
     "output": "拟评价：安全性和铜代谢相关终点。",
     "mechanism": "以恢复遗传缺陷相关铜代谢功能为目标，开展体内先导编辑临床研究。",
-    "evidenceSummary": "已核对NCT07748403干预、人群与研究设计。本条以登记说明研究问题，不把注册存在或分期当作已证实疗效。登记本身不提供人体纠正效率或疗效结果。",
+    "evidenceSummary": "NCT07748403 确认干预为 PM577a、人群为至少携带一个 ATP7B p.H1069Q 等位基因的成人和青少年，分期为 Phase 1/Phase 2，状态为招募中。Prime Medicine 2026年10月新闻稿宣布全球 Phase 1/2 试验已完成首位患者给药。给药事实不等于安全性或疗效已证实。",
     "pros": [
       "聚焦ATP7B相关铜代谢",
       "明确跟踪安全性和铜代谢相关终点"
     ],
     "cons": [
-      "登记本身不提供人体纠正效率或疗效结果。",
-      "评估提醒：没有对应结果论文时，不能据登记计算效应大小或安全事件率。"
+      "登记和公司公告本身不提供人体纠正效率或疗效结果。",
+      "评估提醒：首次给药只说明试验已开始人体暴露，不能推断编辑效率或铜代谢改善。"
     ],
     "safety": [
       "评估提醒：本登记的安全性目标不等于已证明安全；需要对应结果及长期随访来判断产品特有风险。"
@@ -30198,18 +30220,25 @@
     ],
     "sources": [
       {
-        "title": "A Phase 1/2 Clinical Study to Evaluate Safety, Tolerability, Biological Activity, and Initial Efficacy of Prime Editing (PM577a) for the Treatment of Wilson Disease (WD) in Adult and Adolescent Participants With at Least One Allele Harboring the p.H1069Q Mutation in ATP7B",
+        "title": "A Phase 1/2 Clinical Study to Evaluate Safety, Tolerability, Biological Activity, and Initial Efficacy of Prime Editing (PM577a) for the Treatment of Wilson Disease",
         "url": "https://clinicaltrials.gov/study/NCT07748403",
         "kind": "registry",
-        "date": "2026-11-30",
+        "date": "2026-12-28",
         "note": "直接支持特定干预、人群、分期与本试验登记状态；不自动支持疗效。"
+      },
+      {
+        "title": "Prime Medicine Announces First Patient Dosed in Global Phase 1/2 Clinical Trial of PM577a for H1069Q-Mutated Wilson Disease",
+        "url": "https://investors.primemedicine.com/news-releases/news-release-details/prime-medicine-announces-first-patient-dosed-global-phase-12/",
+        "kind": "sponsor",
+        "date": "2026-10",
+        "note": "公司宣布首位患者给药；不是结果论文。"
       }
     ],
-    "featured": false,
+    "featured": true,
     "verification": "primary-source",
-    "updatedAt": "2026-12-03",
-    "sourceCheckedAt": "2026-12-03",
-    "evidenceAsOf": "2026-12-02"
+    "updatedAt": "2026-12-28",
+    "sourceCheckedAt": "2026-12-28",
+    "evidenceAsOf": "2026-12-28"
   },
   {
     "id": "coverage-nct03513939",
@@ -32171,5 +32200,498 @@
     "updatedAt": "2026-12-03",
     "sourceCheckedAt": "2026-12-03",
     "evidenceAsOf": "2026-12-02"
+  },
+  {
+    "aliases": [
+      "intismeran",
+      "mRNA-4157",
+      "V940",
+      "INTerpath-001"
+    ],
+    "diseaseEn": [
+      "Resected stage IIB-IV melanoma"
+    ],
+    "phase": "Phase 3",
+    "sponsor": [
+      "Merck Sharp & Dohme LLC",
+      "ModernaTX, Inc."
+    ],
+    "countries": [
+      "US"
+    ],
+    "regulatory": [],
+    "trialIds": [
+      "NCT05933577",
+      "NCT03897881"
+    ],
+    "featured": true,
+    "verification": "primary-source",
+    "updatedAt": "2026-12-28",
+    "sourceCheckedAt": "2026-12-28",
+    "evidenceAsOf": "2026-12-28",
+    "id": "oncology-intismeran",
+    "name": "intismeran autogene（mRNA-4157 / V940）联合 pembrolizumab",
+    "area": "oncology",
+    "diseases": [
+      "完全切除的IIB–IV期黑色素瘤"
+    ],
+    "modality": "in-vivo-gene",
+    "stage": "clinical",
+    "stageNote": "III期 INTerpath-001 已发表；FDA 于2026-12-22受理并给予优先审评，PDUFA 目标日 2027-06-28。优先审评不是批准。登记 NCT05933577 最近一次公开更新仍为2025-09-24，结果以 NEJM 与公司公告为准。",
+    "target": "患者特异肿瘤新抗原",
+    "summary": "个体化 mRNA 新抗原疗法联合 pembrolizumab，用于完全切除的高危黑色素瘤辅助治疗。III期达到无复发生存和远处转移无病生存终点，但中期总生存尚未跨过预设有效性边界。",
+    "input": "完全切除的IIB–IV期皮肤黑色素瘤；按肿瘤与正常样本设计的个体化 mRNA，编码最多34个新抗原。",
+    "output": "主要终点为研究者评估的无复发生存；关键次要终点包括远处转移无病生存和总生存。",
+    "mechanism": "个体化 mRNA 编码患者肿瘤新抗原，意图诱导或扩增针对这些抗原的T细胞应答，并与 PD-1 阻断联合。",
+    "evidenceSummary": "NEJM 2026：1,137人按2:1随机；中位随访24.6个月。24个月无复发生存 82.2% 对 70.0%（HR 0.58）；远处转移无病生存 88.5% 对 80.2%。中期总生存 HR 0.77（95% CI 0.45–1.31），未达到预设有效性边界。因任一研究药物停用的比例为 16.6% 对 9.5%。",
+    "pros": [
+      "随机、双盲 III 期达到主要终点",
+      "个体化生产在大型多中心试验中完成"
+    ],
+    "cons": [
+      "评估提醒：中期总生存尚未成熟，不能写成已证实生存获益",
+      "评估提醒：优先审评不等于批准；结果不能外推到其他癌种",
+      "评估提醒：膀胱癌 II 期仅有公司口径的扩展标准，详细数据尚未在本条引用的来源中公开"
+    ],
+    "safety": [
+      "联合组3级及以上不良事件 23.6%，对照组 20.3%",
+      "研究者未将死亡归因于 intismeran；仍需结合 pembrolizumab 已知免疫相关风险阅读"
+    ],
+    "comparators": [
+      "pembrolizumab 单药辅助治疗",
+      "其他新抗原疫苗研究"
+    ],
+    "sources": [
+      {
+        "title": "Intismeran Autogene plus Pembrolizumab for Resected Stage IIB to IV Melanoma.",
+        "url": "https://doi.org/10.1056/NEJMoa2609762",
+        "kind": "paper",
+        "date": "2026-12-17",
+        "note": "III期主要与关键次要终点、样本量与随访；PubMed 43013837。"
+      },
+      {
+        "title": "Merck and Moderna Receive U.S. FDA Priority Review for Intismeran Autogene Plus KEYTRUDA",
+        "url": "https://www.merck.com/news/merck-and-moderna-receive-u-s-fda-priority-review-for-intismeran-autogene-plus-keytruda-pembrolizumab-as-adjuvant-therapy-for-completely-resected-stage-iib-iv-melanoma/",
+        "kind": "sponsor",
+        "date": "2026-12-22",
+        "note": "优先审评与 PDUFA 2027-06-28；公司公告不是批准文件。"
+      },
+      {
+        "title": "ClinicalTrials.gov: NCT05933577",
+        "url": "https://clinicaltrials.gov/study/NCT05933577",
+        "kind": "registry",
+        "date": "2025-09-24",
+        "note": "登记确认 III 期设计与干预；公开更新时间早于论文发表，登记本身不提供本次结果数字。"
+      }
+    ]
+  },
+  {
+    "aliases": [
+      "mRNA-3927",
+      "Paramount",
+      "PARAMOUNT"
+    ],
+    "diseaseEn": [
+      "Propionic acidemia"
+    ],
+    "phase": "Phase 1/Phase 2",
+    "sponsor": [
+      "ModernaTX, Inc.",
+      "Recordati"
+    ],
+    "countries": [
+      "US",
+      "CA",
+      "FR",
+      "JP",
+      "NL",
+      "SA",
+      "ES",
+      "GB"
+    ],
+    "regulatory": [],
+    "trialIds": [
+      "NCT04159103"
+    ],
+    "featured": true,
+    "verification": "primary-source",
+    "updatedAt": "2026-12-28",
+    "sourceCheckedAt": "2026-12-28",
+    "evidenceAsOf": "2026-12-28",
+    "id": "metabolic-mrna-3927",
+    "name": "mRNA-3927：丙酸血症细胞内蛋白替代",
+    "area": "metabolic",
+    "diseases": [
+      "丙酸血症"
+    ],
+    "modality": "in-vivo-gene",
+    "stage": "clinical",
+    "stageNote": "开放标签 Paramount 注册性研究已报 topline；公司称开始准备申报。截至资料日期尚未批准。登记 NCT04159103 最近公开更新为2026-01-22，topline 以2026-12-24公司公告为准。",
+    "target": "PCCA / PCCB 与丙酰辅酶A羧化酶功能",
+    "summary": "两条 mRNA 分别编码 PCCA 和 PCCB，意图在细胞内恢复酶功能。开放标签研究以患者自身治疗前对照报告事件下降，完整数据尚未公布。",
+    "input": "1岁以上丙酸血症参与者；静脉输注 mRNA-3927。",
+    "output": "年化代谢失代偿事件与丙酸血症相关住院；比较对象为相近时长的治疗前时期。",
+    "mechanism": "递送编码正常 PCCA 和 PCCB 亚基的 mRNA，意图恢复细胞内 PCC 酶活性。",
+    "evidenceSummary": "Moderna 与 Recordati 2026-12-24 公告：Paramount Part 2 纳入24名参与者，约12个月治疗后，代谢失代偿事件年化率下降54%，丙酸血症相关住院下降52%。两项比较都是相对同一批患者治疗前、时长相近的时期。公告未给出绝对事件率、置信区间或完整安全性计数。",
+    "pros": [
+      "针对疾病酶缺陷本身，而不是只处理急性代谢危象",
+      "注册性研究给出预先定义的事件终点方向"
+    ],
+    "cons": [
+      "评估提醒：开放标签、自身前后对照，不能排除随访强度等时间变化",
+      "评估提醒：完整数据尚未发表；topline 百分比不能代替正式论文",
+      "评估提醒：2024年 Nature 剂量探索中期结果与本次 Part 2 不是同一分析"
+    ],
+    "safety": [
+      "公司称总体耐受，限制治疗的副作用不常见；最常见治疗中不良事件与疾病本身表现一致",
+      "反复静脉给药的长期安全性仍需完整数据与随访"
+    ],
+    "comparators": [
+      "营养与支持治疗",
+      "肝移植",
+      "PCCA／PCCB双亚基补充小鼠研究"
+    ],
+    "sources": [
+      {
+        "title": "Moderna and Recordati Announce Positive Results from Pivotal Study of mRNA-3927 in Propionic Acidemia",
+        "url": "https://www.newswire.com/newsroom/en/healthcare-and-pharmaceutical/moderna-and-recordati-announce-positive-results-from-pivotal-study-of-mrna-1564804",
+        "kind": "sponsor",
+        "date": "2026-12-24",
+        "note": "topline：54% 与 52%，自身治疗前对照；完整数据待会议发表。"
+      },
+      {
+        "title": "ClinicalTrials.gov: NCT04159103",
+        "url": "https://clinicaltrials.gov/study/NCT04159103",
+        "kind": "registry",
+        "date": "2026-01-22",
+        "note": "开放标签剂量优化与扩展研究登记；登记更新早于 topline 公告。"
+      },
+      {
+        "title": "Interim analyses of a first-in-human phase 1/2 mRNA trial for propionic acidaemia.",
+        "url": "https://doi.org/10.1038/s41586-024-07266-7",
+        "kind": "paper",
+        "date": "2024-04",
+        "note": "早期剂量探索中期分析，不能与2026年 Part 2 topline 直接比较。"
+      }
+    ]
+  },
+  {
+    "aliases": [
+      "MP-BE",
+      "MP-ABE",
+      "MP-CBE"
+    ],
+    "diseaseEn": [
+      "Hurler syndrome variants",
+      "TP53 splice-site mutations"
+    ],
+    "phase": "",
+    "sponsor": [],
+    "countries": [
+      "CN"
+    ],
+    "regulatory": [],
+    "trialIds": [],
+    "featured": false,
+    "verification": "primary-source",
+    "updatedAt": "2026-12-28",
+    "sourceCheckedAt": "2026-12-28",
+    "evidenceAsOf": "2026-12-28",
+    "id": "gene-editing-mp-be",
+    "name": "MP-BE：错配编程 ADAR 碱基编辑",
+    "area": "other",
+    "diseases": [
+      "Hurler综合征相关变异（细胞研究）",
+      "TP53剪接位点变异（细胞研究）"
+    ],
+    "modality": "gene-editing",
+    "stage": "preclinical",
+    "stageNote": "本卡限定 Nature Biotechnology 2026-12-08 论文中的细胞研究；不是已进入人体的治疗产品。",
+    "target": "致病点突变的腺嘌呤或胞嘧啶碱基",
+    "summary": "把 ADAR 用于 CRISPR 诱导的 DNA–RNA 杂交，通过错配编程减少旁位编辑。人体证据尚未建立。",
+    "input": "HEK293T 细胞内源位点，以及 Hurler 与 TP53 相关致病变异的细胞模型",
+    "output": "论文报告 MP-ABE 内源位点最高编辑效率 32.9%；MP-CBE 内源位点最高约 3%。",
+    "mechanism": "在错配编程 RNA 引导下，ADAR 同源蛋白对特定错配中的碱基进行脱氨，以降低旁位编辑。",
+    "evidenceSummary": "Nature Biotechnology 摘要：MP-ABE 在 HEK293T 的73个内源位点最高编辑效率 32.9%；胞嘧啶编辑最高约 3%。作者报告全基因组与转录组脱靶较低，并在细胞中纠正 Hurler 与 TP53 相关变异。这些是细胞实验结果。",
+    "pros": [
+      "直接针对旁位编辑这一碱基编辑限制",
+      "同时报告腺嘌呤与较低效率的胞嘧啶编辑"
+    ],
+    "cons": [
+      "评估提醒：细胞编辑效率不能外推为体内治疗窗",
+      "评估提醒：MP-CBE 效率仍低，不能与 MP-ABE 合并解读"
+    ],
+    "safety": [
+      "论文报告基因组与转录组脱靶较低；长期遗传安全性仍需独立体内研究"
+    ],
+    "comparators": [
+      "TadA 碱基编辑器",
+      "其他 DNA 碱基编辑路线"
+    ],
+    "sources": [
+      {
+        "title": "Mismatch-programmed ADARs enable precision adenine and cytosine DNA base editing.",
+        "url": "https://doi.org/10.1038/s41587-026-03367-y",
+        "kind": "paper",
+        "date": "2026-12-08",
+        "note": "PubMed 43155168；细胞水平编辑效率与旁位编辑比较。"
+      }
+    ],
+    "authorInstitutions": [
+      "Peking University"
+    ]
+  },
+  {
+    "aliases": [
+      "APN",
+      "in vivo mRNA CAR-T"
+    ],
+    "diseaseEn": [
+      "Multiple myeloma mouse model",
+      "Type 1 diabetes mouse model"
+    ],
+    "phase": "",
+    "sponsor": [],
+    "countries": [
+      "US"
+    ],
+    "regulatory": [],
+    "trialIds": [],
+    "featured": false,
+    "verification": "primary-source",
+    "updatedAt": "2026-12-28",
+    "sourceCheckedAt": "2026-12-28",
+    "evidenceAsOf": "2026-12-28",
+    "id": "oncology-apn-mrna-cart",
+    "name": "抗原呈递纳米颗粒介导的体内 mRNA CAR-T",
+    "area": "oncology",
+    "diseases": [
+      "多发性骨髓瘤小鼠模型",
+      "1型糖尿病小鼠模型"
+    ],
+    "modality": "car-t",
+    "stage": "preclinical",
+    "stageNote": "本卡限定 Nature Biomedical Engineering 2026-12-11 论文中的小鼠研究；不是已开展的人体体内 CAR-T 产品。",
+    "target": "BCMA；胰岛β细胞自身反应性T细胞",
+    "summary": "用展示肽–MHC 的 mRNA 脂质纳米颗粒，把病毒特异 CD8 T 细胞在体内改写成 CAR-T，或递送促凋亡 mRNA 清除自身反应性 T 细胞。证据限于小鼠。",
+    "input": "小鼠多发性骨髓瘤或1型糖尿病模型；抗原特异 CD8 T 细胞",
+    "output": "论文报告骨髓瘤模型中的肿瘤控制，以及糖尿病模型中的血糖控制与生存改善。",
+    "mechanism": "纳米颗粒通过 T 细胞受体相关内吞，把 CAR mRNA 或 caspase 6 mRNA 递送到抗原特异 CD8 T 细胞。",
+    "evidenceSummary": "Nature Biomedical Engineering 摘要：携带 BCMA CAR mRNA 的抗原呈递纳米颗粒在小鼠中把病毒特异 T 细胞重编程为 CAR-T，并控制人骨髓瘤模型；另一策略在1型糖尿病小鼠中清除自身反应性 T 细胞。两项都是动物研究。",
+    "pros": [
+      "探索无需体外制备的体内细胞改写",
+      "同一递送思路分别用于肿瘤与自身免疫模型"
+    ],
+    "cons": [
+      "评估提醒：小鼠结果不能写成人体疗效",
+      "评估提醒：瞬时 mRNA 表达的持久性与再给药策略仍待临床研究"
+    ],
+    "safety": [
+      "论文称糖尿病模型中未见明显肝肾毒性；人体输注与免疫风险尚未在该研究中评估"
+    ],
+    "comparators": [
+      "体外制备 CAR-T",
+      "Descartes-08 等 mRNA CAR-T 临床路线"
+    ],
+    "sources": [
+      {
+        "title": "In vivo engineering of antigen-specific T cells for CAR T cell therapy in multiple myeloma and autoimmune T cell depletion in diabetes.",
+        "url": "https://doi.org/10.1038/s41551-026-01833-1",
+        "kind": "paper",
+        "date": "2026-12-11",
+        "note": "PubMed 43173253；小鼠体内 mRNA 工程。"
+      }
+    ]
+  },
+  {
+    "aliases": [
+      "DOPG mRNA-LNP",
+      "tolerogenic mRNA-LNP"
+    ],
+    "diseaseEn": [
+      "Mouse model of multiple sclerosis"
+    ],
+    "phase": "",
+    "sponsor": [],
+    "countries": [
+      "US",
+      "TW"
+    ],
+    "regulatory": [],
+    "trialIds": [],
+    "featured": false,
+    "verification": "primary-source",
+    "updatedAt": "2026-12-28",
+    "sourceCheckedAt": "2026-12-28",
+    "evidenceAsOf": "2026-12-28",
+    "id": "immune-dopg-lnp-ms",
+    "name": "阴离子脂质 mRNA-LNP：小鼠多发性硬化模型",
+    "area": "immune",
+    "diseases": [
+      "多发性硬化小鼠模型"
+    ],
+    "modality": "in-vivo-gene",
+    "stage": "preclinical",
+    "stageNote": "本卡限定 ACS Nano 2026-12-22 论文中的制剂与小鼠研究；不是人体自身免疫治疗。",
+    "target": "髓鞘抗原 MOG 与固有免疫激活",
+    "summary": "在 mRNA-LNP 中加入阴离子脂质，调节免疫细胞取向与免疫原性。含 DOPG 的配方在小鼠多发性硬化模型中减轻疾病。",
+    "input": "40种 LNP 配方筛选；小鼠多发性硬化模型与 MOG 抗原 mRNA",
+    "output": "论文报告固有免疫激活下降、IL-10 升高，以及模型中神经炎症与T细胞浸润减轻。",
+    "mechanism": "阴离子脂质改变 LNP 的免疫细胞取向和固有免疫激活，使部分配方偏向耐受性应答。",
+    "evidenceSummary": "ACS Nano 摘要：阴离子脂质可增强对脾脏树突状细胞的递送，并按脂质种类调节细胞因子。含 DOPG 的领先配方降低固有激活并诱导 IL-10；编码 MOG 后在小鼠模型中减轻疾病。这是临床前证据。",
+    "pros": [
+      "把 LNP 免疫原性从疫苗佐剂效应扩展到可调的耐受方向",
+      "同时比较递送取向与疾病模型读出"
+    ],
+    "cons": [
+      "评估提醒：小鼠模型改善不等于人体自身免疫病疗效",
+      "评估提醒：耐受性配方与促炎配方必须分开，不能按同一平台外推"
+    ],
+    "safety": [
+      "免疫调节方向改变后，仍需评估感染防御与长期免疫平衡"
+    ],
+    "comparators": [
+      "常规促炎 mRNA-LNP 疫苗配方",
+      "其他抗原特异耐受策略"
+    ],
+    "sources": [
+      {
+        "title": "Anionic Lipids Modulate mRNA-Lipid Nanoparticle Immunogenicity and Confer Protection in a Mouse Model of Multiple Sclerosis.",
+        "url": "https://doi.org/10.1021/acsnano.6c00485",
+        "kind": "paper",
+        "date": "2026-12-22",
+        "note": "PubMed 43139479；末位作者 Weissman D。"
+      }
+    ],
+    "authorInstitutions": [
+      "University of Pennsylvania",
+      "Taipei Medical University"
+    ]
+  },
+  {
+    "aliases": [
+      "dArc1",
+      "Drosophila Arc capsid"
+    ],
+    "diseaseEn": [
+      "Duchenne muscular dystrophy mouse model",
+      "mdx mice"
+    ],
+    "phase": "",
+    "sponsor": [],
+    "countries": [
+      "US"
+    ],
+    "regulatory": [],
+    "trialIds": [],
+    "featured": false,
+    "verification": "primary-source",
+    "updatedAt": "2026-12-28",
+    "sourceCheckedAt": "2026-12-28",
+    "evidenceAsOf": "2026-12-28",
+    "id": "musculo-darc1-capsid",
+    "name": "重组果蝇 Arc 衣壳：肌营养不良小鼠递送",
+    "area": "musculoskeletal",
+    "diseases": [
+      "杜氏肌营养不良小鼠模型"
+    ],
+    "modality": "in-vivo-gene",
+    "stage": "preclinical",
+    "stageNote": "本卡限定 Nature Communications 2026-11-04 论文中的体外组装衣壳与 mdx 小鼠研究。",
+    "target": "肌营养不良相关外显子与 dystrophin 表达",
+    "summary": "用纯化重组蛋白与体外转录 RNA 组装果蝇 Arc 衣壳，包装 mRNA 或 Cas9 RNP。小鼠肌肉注射后观察到外显子跳跃和 dystrophin 恢复。",
+    "input": "mdx 小鼠；肌内注射携带 Cas9 编辑工具的 dArc1 衣壳",
+    "output": "论文报告最高约 18% 外显子跳跃，并在肌纤维中恢复 dystrophin 表达。",
+    "mechanism": "重组 dArc1 衣壳通过与 SORCS2 相互作用结合哺乳动物细胞，递送 mRNA 或 Cas9 RNP。",
+    "evidenceSummary": "Nature Communications 摘要：体外重组 dArc1 衣壳可包装 mRNA 和 Cas9 RNP；肌内注射后在 mdx 小鼠中达到最高约 18% 外显子跳跃并恢复肌纤维 dystrophin。这是动物递送研究。",
+    "pros": [
+      "提供不依赖细胞组装的蛋白纳米颗粒递送路线",
+      "同时展示 mRNA 与基因编辑载荷"
+    ],
+    "cons": [
+      "评估提醒：18% 外显子跳跃是小鼠肌肉局部结果，不是人体功能获益",
+      "评估提醒：全身递送、免疫反应与重复给药尚未由该摘要确立"
+    ],
+    "safety": [
+      "蛋白衣壳的免疫原性、组织分布与重复给药风险需单独评估"
+    ],
+    "comparators": [
+      "AAV 基因治疗",
+      "LNP 递送基因编辑工具"
+    ],
+    "sources": [
+      {
+        "title": "In vitro-reconstituted Drosophila Arc capsids deliver gene editors to dystrophic muscle.",
+        "url": "https://doi.org/10.1038/s41467-026-79058-8",
+        "kind": "paper",
+        "date": "2026-11-04",
+        "note": "PubMed 43155071；末位作者 Zhang F。"
+      }
+    ],
+    "authorInstitutions": [
+      "McGovern Institute for Brain Research at MIT",
+      "Broad Institute",
+      "Howard Hughes Medical Institute"
+    ]
+  },
+  {
+    "aliases": [
+      "base-optimized saRNA",
+      "VEGF saRNA"
+    ],
+    "diseaseEn": [
+      "Post-myocardial infarction recovery"
+    ],
+    "phase": "",
+    "sponsor": [],
+    "countries": [
+      "JP"
+    ],
+    "regulatory": [],
+    "trialIds": [],
+    "featured": false,
+    "verification": "primary-source",
+    "updatedAt": "2026-12-28",
+    "sourceCheckedAt": "2026-12-28",
+    "evidenceAsOf": "2026-12-28",
+    "id": "cardiovascular-sarna-vegf",
+    "name": "m5C 优化 saRNA：心梗后心脏修复研究",
+    "area": "cardiovascular",
+    "diseases": [
+      "心肌梗死后心脏修复（小鼠与兔模型）"
+    ],
+    "modality": "in-vivo-gene",
+    "stage": "preclinical",
+    "stageNote": "本卡限定 Nature Biomedical Engineering 2026-12-21 论文中的动物研究；不是已批准的心脏 RNA 治疗。",
+    "target": "心肌 VEGF 表达与缺血后修复",
+    "summary": "5-甲基胞苷修饰的自扩增 RNA 在小鼠心脏以更低剂量达到更高、更持久的表达。VEGF saRNA 改善心梗后灌注、纤维化、心功能与生存；常规 mRNA 在相同低剂量无效。",
+    "input": "心梗小鼠与兔模型；心肌内注射 saRNA 或对照 mRNA",
+    "output": "论文报告同剂量荧光素酶 saRNA 心脏表达比常规 mRNA 高 31.5 倍，以及 VEGF saRNA 的功能与生存改善。",
+    "mechanism": "自扩增 RNA 在细胞内复制，提高蛋白表达；碱基优化用于在较低剂量下维持心脏局部表达。",
+    "evidenceSummary": "Nature Biomedical Engineering 摘要：单次 0.5 μg 心肌内注射后，小鼠心脏荧光素酶表达比同剂量 mRNA 高 31.5 倍，且脱靶分布很少。VEGF saRNA 恢复局部灌注、减少纤维化、改善左室功能并提高生存；兔模型再现心脏局限表达。",
+    "pros": [
+      "针对常规 mRNA 心脏治疗的剂量限制",
+      "同时报告小鼠功能结局与兔模型表达"
+    ],
+    "cons": [
+      "评估提醒：动物心梗模型不能外推为人体心衰治疗获益",
+      "评估提醒：心肌内注射路径与全身给药不是同一递送问题"
+    ],
+    "safety": [
+      "论文称脱靶分布很少；自扩增 RNA 的炎症反应与表达持续时间仍需独立评估"
+    ],
+    "comparators": [
+      "常规 mRNA 心脏注射",
+      "其他心肌基因治疗路线"
+    ],
+    "sources": [
+      {
+        "title": "Base-optimized self-amplifying RNA enables low-dose administration for cardiac expression and post-myocardial infarction recovery.",
+        "url": "https://doi.org/10.1038/s41551-026-01835-z",
+        "kind": "paper",
+        "date": "2026-12-21",
+        "note": "PubMed 43224010；作者列表含 Saito H。"
+      }
+    ]
   }
 ]

@@ -8,20 +8,20 @@
     "sha256": "2093fe9153483bb12fbfda16e4a5f1acfc4af8ff5523ae5da2ce7a446e994e4a"
   },
   "app.js": {
-    "bytes": 63423,
-    "sha256": "103c33f339fd85e9700bd41814301afdc9f15558fed5722e8b72a7516edb587a"
+    "bytes": 62594,
+    "sha256": "047094394ae18f67d2fc8b4fc6f235bc11cfb525e3b72379f3e08473f49b40e8"
   },
   "README.md": {
     "bytes": 3685,
-    "sha256": "f5204a303983070dac508c3e31989645a9155c5fd6b0deba2529240862b54f7d"
+    "sha256": "7bfef3365e80a99b877cbf801ed782c9b77ef92f2e05b94969346903598cc33c"
   },
   "coverage.json": {
     "bytes": 1519,
-    "sha256": "a50c867e9f4766b8541a7267d3f92428de503e7092fc590e78f5dccc8f3163a0"
+    "sha256": "32478ff5d0a5b7930b42ed3abbffe56cd92dd9941da7019f5dcc9dd04c79909f"
   },
   "therapies.json": {
-    "bytes": 1339531,
-    "sha256": "88269603321466760b5d2d72e303652006a395c33ddd3fe18f5e74cda49ff5bf"
+    "bytes": 1362717,
+    "sha256": "a9694527da4ca1f9721414c03d1874c477e92990658d7fd0d8bbec4d13001fbc"
   },
   "approved-catalog.json": {
     "bytes": 205889,
@@ -41,15 +41,15 @@
   },
   "release.json": {
     "bytes": 401,
-    "sha256": "ec9244833e5209d3b175209644c54f30459284b562d61138e8c0d492533e0d56"
+    "sha256": "041c5767c6f5959547cc1b51c70a1cff397ef28d6cda72245fce620f64d43f40"
   },
   "index.html": {
-    "bytes": 20354,
-    "sha256": "653e6bb77a24b028356d6f07f27aeac725deac325afa278cb22b39aaa1e6d3e6"
+    "bytes": 13667,
+    "sha256": "90e2a35d3783d7f4a5de0b5d7a451c2307bbf7d5beb74614620bc451eead123b"
   },
   "sources.json": {
-    "bytes": 237280,
-    "sha256": "cee5c243478a4924da7026599ef0e549d345fad7a3a69c6fd29cbc343587653a"
+    "bytes": 243916,
+    "sha256": "45596be658a78bdc6afc75e8ddb7932a506cfb027a3730b36b1a723c48be5746"
   },
   "mechanisms.js": {
     "bytes": 10455,
@@ -72,8 +72,8 @@
     "sha256": "fe6a22001c325886a97d080898a81a0f9ccb49b341ac2845f4136edc3809bc53"
   },
   "coverage.html": {
-    "bytes": 131580,
-    "sha256": "e27563bed302f947ca29efd840c277bedf03e8e6020a1008e7af93bb740ca126"
+    "bytes": 131921,
+    "sha256": "348882e3d09597465abddeb871b80feb8cfc6a38f787b9689caa11e904c168e6"
   },
   "coverage.css": {
     "bytes": 4444,
@@ -84,8 +84,8 @@
     "sha256": "e2a075d00e8bf6d35ea0f4ad59f2aba8c0bae371d790036ec950371a38d909f7"
   },
   "rationale-ui.js": {
-    "bytes": 15081,
-    "sha256": "bdc41e9ec4e324e8c766d08eef5b2e59557773ff2e39622aa3e1144563bb6d2d"
+    "bytes": 14508,
+    "sha256": "706d98a68a88840e79d00c1f60c0f295df0b8fa3e2431dd6fc2d4f21c26b6729"
   },
   "rationale-ui.css": {
     "bytes": 5186,

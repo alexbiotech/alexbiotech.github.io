@@ -178,9 +178,13 @@
     "citations": 274,
     "featured": true,
     "verification": "primary",
-    "verifiedAt": "2026-12-02",
+    "verifiedAt": "2026-12-28",
     "citationSource": "Europe PMC",
-    "citationSnapshotDate": "2026-12-02"
+    "citationSnapshotDate": "2026-12-02",
+    "relatedRecordIds": [
+      "gen-evo2-icl",
+      "gen-compass"
+    ]
   },
   {
     "id": "sc-pie",
@@ -303,7 +307,7 @@
     "url": "https://arcinstitute.org/news/virtual-cell-challenge-2026-wrap-up",
     "sourceUrl": "https://arcinstitute.org/news/virtual-cell-challenge-2026-wrap-up",
     "evidence": "resource",
-    "summary": "跨细胞背景的响应预测基准，强调多指标与实验重复参照。官方分析指出当前模型对细胞背景特异响应的恢复仍然有限，参考响应转移是强基线。",
+    "summary": "2026年挑战要求只给未扰动对照细胞，预测三个几乎没有公开扰动数据的细胞系中 300 个 CRISPRi 敲低的转录反应。官方公布第一名综合分 0.440；该分数不是准确率，0 对应细胞背景均值，1 对应独立重复实验。",
     "input": "赛事提供未扰动对照细胞的表达数据与待预测靶标清单；外部参考或训练数据由参赛者自行选用。",
     "output": "响应表达预测、多维基准评分及排名",
     "pros": [
@@ -311,9 +315,9 @@
       "揭示总体得分之外的背景特异性不足"
     ],
     "cons": [
-      "官方说明：综合分数不是准确率",
-      "多数测试靶标在其他细胞系已有公开参考数据；榜单允许查看分数后重新提交，解释泛化表现时需考虑这些条件。",
-      "官方将验证榜反馈导致过拟合列为表现下降的一种可能解释，尚未证实因果关系。"
+      "官方说明：综合分数不是准确率；六个指标差异很大，第一名 JACCARD 仅约 0.06",
+      "多数测试靶标在其他细胞系已有公开参考数据；获胜方法主要建立在把已测敲低结果迁移到新细胞系",
+      "官方指出模型对细胞系特异响应的恢复仍然有限，预测常接近跨细胞系平均响应"
     ],
     "methods": [
       "Benchmark",
@@ -326,7 +330,12 @@
     "citations": null,
     "featured": true,
     "verification": "primary",
-    "verifiedAt": "2026-12-02"
+    "verifiedAt": "2026-12-28",
+    "relatedRecordIds": [
+      "sc-state",
+      "sc-devo",
+      "sc-cellgemma"
+    ]
   },
   {
     "id": "gen-nucleotide-transformer",
@@ -16160,7 +16169,7 @@
   },
   {
     "shortTitle": "CellGemma E4B",
-    "summary": "Google DeepMind 于2026年12月发布的转录响应模型。它学习平均响应之外的残差排序，再经数据集专用解码器生成表达预测；公开证据目前是研究技术报告。",
+    "summary": "Google DeepMind 于2026年12月发布的转录响应模型。它学习平均响应之外的残差排序，再经数据集专用解码器生成表达预测。官方博客称训练数据超过 5.64 亿个细胞状态，并与合作实验室找到使原先低抗原肿瘤细胞对 CAR-T 更敏感的候选药物；该验证是细胞实验，不是人体疗效。",
     "input": "基线细胞表达、扰动背景与数据集平均响应参照",
     "output": "残差差异基因排序；经专用解码器得到表达变化预测",
     "pros": [
@@ -16169,7 +16178,8 @@
     ],
     "cons": [
       "作者基准结论限于所报告的数据、划分和指标",
-      "细胞培养中的验证不等于人体治疗获益；不是通用对话助手"
+      "细胞培养中的验证不等于人体治疗获益；不是通用对话助手",
+      "评估提醒：预印本与技术报告需与后续同行评审版本分开阅读"
     ],
     "methods": [
       "Gemma 4 E4B",
@@ -16196,7 +16206,7 @@
     "publicationDate": "2026-12-01",
     "venue": "Google DeepMind technical report",
     "evidence": "preprint",
-    "doi": "",
+    "doi": "10.64898/2026.12.02.770332",
     "url": "https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf",
     "sourceUrl": "https://gemma.ai/models/cellgemma/model-card/",
     "aliases": [
@@ -16208,7 +16218,7 @@
     "id": "sc-cellgemma",
     "category": "singlecell",
     "citations": null,
-    "verifiedAt": "2026-12-03",
+    "verifiedAt": "2026-12-28",
     "affiliationProvenance": {
       "basis": "报告首页；US仅据明确美国大学，不推断Google作者全部国家。",
       "sourceUrl": "https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf",
@@ -16221,8 +16231,11 @@
     },
     "additionalSources": [
       "https://deepmind.google/models/gemma/cellgemma/",
-      "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
-    ]
+      "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "https://www.biorxiv.org/content/10.64898/2026.12.02.770332v1",
+      "https://huggingface.co/google/cellgemma-e4b"
+    ],
+    "publicationStatus": "technical report and bioRxiv preprint"
   },
   {
     "shortTitle": "Cell2Sentence / C2S",
@@ -23439,5 +23452,741 @@
       "basis": "主作者单位归并至本站机构名称；原文用名保留在此",
       "sourceUrl": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/04788.pdf"
     }
+  },
+  {
+    "id": "protein-rfdpoly",
+    "title": "De novo design of RNA and nucleoprotein complexes.",
+    "shortTitle": "RFDpoly",
+    "year": 2026,
+    "category": "protein",
+    "institutions": [
+      "University of Washington",
+      "Institute for Protein Design",
+      "Fred Hutchinson Cancer Center",
+      "Heidelberg University"
+    ],
+    "countries": [
+      "US",
+      "DE"
+    ],
+    "venue": "Nature Methods",
+    "doi": "10.1038/s41592-026-03340-2",
+    "url": "https://doi.org/10.1038/s41592-026-03340-2",
+    "sourceUrl": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-026-03340-2&format=json&resultType=core&pageSize=3",
+    "evidence": "journal",
+    "publicationDate": "2026-12-07",
+    "summary": "用面向 RNA、DNA 与蛋白的扩散框架从头设计核酸三级结构和蛋白–核酸组装。论文用 SHAPE-seq 与电镜验证新 RNA 折叠，其中一个蛋白–核酸组装的晶体结构与设计模型接近。",
+    "input": "目标核酸或蛋白–核酸结构约束",
+    "output": "候选 RNA / 核蛋白复合物结构与对应序列设计",
+    "pros": [
+      "把蛋白从头设计思路扩展到核酸三级结构",
+      "部分设计有化学足迹、电镜或晶体结构证据"
+    ],
+    "cons": [
+      "评估提醒：结构可设计性不等于任意功能 RNA 都能实现",
+      "评估提醒：实验验证覆盖的是论文所选案例，不能外推到全部设计"
+    ],
+    "methods": [
+      "Diffusion model",
+      "RoseTTAFold",
+      "Structure-based design"
+    ],
+    "tasks": [
+      "RNA结构生成研究",
+      "核蛋白复合物设计"
+    ],
+    "aliases": [
+      "RFdiffusion-polymer",
+      "RoseTTAFold diffusion-polymer"
+    ],
+    "relatedRecordIds": [
+      "protein-rfdiffusion",
+      "protein-rfdiffusion3",
+      "protein-na-mpnn"
+    ],
+    "citations": null,
+    "featured": true,
+    "verification": "metadata+abstract",
+    "verifiedAt": "2026-12-28",
+    "recordKind": "research"
+  },
+  {
+    "id": "protein-na-mpnn",
+    "title": "Nucleic acid sequence design and protein-DNA specificity prediction with NA-MPNN.",
+    "shortTitle": "NA-MPNN",
+    "year": 2026,
+    "category": "protein",
+    "institutions": [
+      "University of Washington",
+      "Institute for Protein Design",
+      "Rice University"
+    ],
+    "countries": [
+      "US"
+    ],
+    "venue": "Nature Methods",
+    "doi": "10.1038/s41592-026-03313-5",
+    "url": "https://doi.org/10.1038/s41592-026-03313-5",
+    "sourceUrl": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-026-03313-5&format=json&resultType=core&pageSize=3",
+    "evidence": "journal",
+    "publicationDate": "2026-12-07",
+    "summary": "在共享几何图中同时表示蛋白、DNA 和 RNA，做核酸序列设计与蛋白–DNA 特异性预测。论文报告其在 RNA 假结序列设计和固定对接的蛋白–DNA 特异性预测上优于对照方法。",
+    "input": "核酸或核酸–蛋白复合物的三维结构",
+    "output": "候选核酸序列，或蛋白–DNA 结合特异性预测",
+    "pros": [
+      "把核酸反向折叠与蛋白–DNA 特异性放在同一几何框架",
+      "覆盖 DNA、RNA 及蛋白结合核酸的序列设计"
+    ],
+    "cons": [
+      "评估提醒：序列设计分数不等于实验结合或催化功能",
+      "评估提醒：预测几何上的特异性评估依赖输入结构质量"
+    ],
+    "methods": [
+      "Message-passing neural network",
+      "Inverse folding"
+    ],
+    "tasks": [
+      "核酸序列设计",
+      "蛋白–DNA特异性预测"
+    ],
+    "aliases": [
+      "Nucleic Acid MPNN"
+    ],
+    "relatedRecordIds": [
+      "protein-rfdpoly",
+      "protein-rfdiffusion3"
+    ],
+    "citations": null,
+    "featured": true,
+    "verification": "metadata+abstract",
+    "verifiedAt": "2026-12-28",
+    "recordKind": "research"
+  },
+  {
+    "id": "protein-rfdiffusion3",
+    "title": "Atomic functional site scaffolding in biopolymers with RFdiffusion3.",
+    "shortTitle": "RFdiffusion3",
+    "year": 2026,
+    "category": "protein",
+    "institutions": [
+      "University of Washington",
+      "Institute for Protein Design",
+      "Technical University of Denmark"
+    ],
+    "countries": [
+      "US",
+      "DK"
+    ],
+    "venue": "Science",
+    "doi": "10.1126/science.aeh2982",
+    "url": "https://doi.org/10.1126/science.aeh2982",
+    "sourceUrl": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1126%2Fscience.aeh2982&format=json&resultType=core&pageSize=3",
+    "evidence": "journal",
+    "publicationDate": "2026-11-26",
+    "summary": "用自由原子扩散满足复杂原子约束，覆盖酶设计和 RNA 结构设计等任务。论文以零样本 96 条构建的磷酸三酯酶和转甲状腺素蛋白锌蛋白酶为例，报告获得有活性的催化剂。",
+    "input": "原子级功能位点与生物聚合物约束",
+    "output": "满足约束的候选酶或核酸结构设计",
+    "pros": [
+      "把功能位点约束推进到原子尺度",
+      "酶设计案例有实验活性证据"
+    ],
+    "cons": [
+      "评估提醒：96 条构建的成功率不能代表任意催化目标",
+      "评估提醒：RNA 结构任务与酶活性任务需分开评价"
+    ],
+    "methods": [
+      "Diffusion model",
+      "Atom-level scaffolding"
+    ],
+    "tasks": [
+      "酶设计",
+      "RNA结构生成研究"
+    ],
+    "aliases": [
+      "RFD3",
+      "RFdiffusion 3"
+    ],
+    "relatedRecordIds": [
+      "protein-rfdiffusion",
+      "protein-rfdpoly"
+    ],
+    "citations": null,
+    "featured": true,
+    "verification": "metadata+abstract",
+    "verifiedAt": "2026-12-28",
+    "recordKind": "research"
+  },
+  {
+    "id": "gen-rhoagent",
+    "title": "Programmable functional RNA design with a virtual scientist.",
+    "shortTitle": "RhoAgent",
+    "year": 2026,
+    "category": "genomics",
+    "institutions": [
+      "Chinese University of Hong Kong",
+      "Hangzhou Institute of Medicine, Chinese Academy of Sciences",
+      "MIT",
+      "City University of Hong Kong"
+    ],
+    "countries": [
+      "HK",
+      "CN",
+      "US"
+    ],
+    "venue": "Nature Biotechnology",
+    "doi": "10.1038/s41587-026-03362-3",
+    "url": "https://doi.org/10.1038/s41587-026-03362-3",
+    "sourceUrl": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41587-026-03362-3&format=json&resultType=core&pageSize=3",
+    "evidence": "journal",
+    "publicationDate": "2026-11-19",
+    "summary": "用实验反馈迭代设计功能 RNA。摘要称对结构未知的 hovlinc 核酶，切割效率相对人工截短构最高提高约六倍；荧光适配体支架相对野生型提高 230%。",
+    "input": "功能基序、碱基相互作用约束与后续实验读出",
+    "output": "候选核酶、适配体及组合 RNA 支架",
+    "pros": [
+      "把生成设计与实验反馈连成可重复循环",
+      "案例覆盖核酶、适配体和双功能空间支架"
+    ],
+    "cons": [
+      "评估提醒：摘要中的倍数提升限于论文所选构建与测定条件",
+      "评估提醒：代理迭代成功不等于任意治疗性 RNA 都可自动设计"
+    ],
+    "methods": [
+      "Agentic design",
+      "Diffusion model",
+      "Experimental feedback"
+    ],
+    "tasks": [
+      "功能RNA设计",
+      "科研代理与实验闭环"
+    ],
+    "aliases": [
+      "Rho Agent",
+      "RDiff"
+    ],
+    "citations": null,
+    "featured": true,
+    "verification": "metadata+abstract",
+    "verifiedAt": "2026-12-28",
+    "recordKind": "research"
+  },
+  {
+    "id": "gen-compass",
+    "title": "Systematic mapping of the prokaryotic noncoding sequence space with a genomic language model",
+    "shortTitle": "COMPASS",
+    "year": 2026,
+    "category": "genomics",
+    "institutions": [
+      "Arc Institute"
+    ],
+    "countries": [
+      "US"
+    ],
+    "venue": "bioRxiv / Arc Institute COMPASS",
+    "doi": "10.64898/2026.10.21.760802",
+    "url": "https://compass.arcinstitute.org/about",
+    "sourceUrl": "https://doi.org/10.64898/2026.10.21.760802",
+    "evidence": "preprint",
+    "publicationDate": "2026-10-21",
+    "summary": "用在细菌和古菌基因间序列上微调的 Evo 2（Evo-PIN）整理 3.76 亿条基因间序列。网站展示 25 万多个候选结构化 RNA 簇，MCP 服务器可供检索 500 多万个簇。",
+    "input": "原核基因间序列、结构与邻近基因上下文",
+    "output": "非编码序列簇、候选结构化 RNA 与可检索图谱",
+    "pros": [
+      "把难对齐的非编码 RNA 空间做成可检索资源",
+      "同时提供网站与 MCP 检索入口"
+    ],
+    "cons": [
+      "评估提醒：预印本与图谱收录不等于候选 RNA 已完成功能验证",
+      "评估提醒：簇数量不是已确认新功能分子的数量"
+    ],
+    "methods": [
+      "Genomic language model",
+      "Clustering",
+      "MCP"
+    ],
+    "tasks": [
+      "非编码RNA发现",
+      "资料组织"
+    ],
+    "aliases": [
+      "Evo-PIN",
+      "COMPrehensive Atlas of Structured Sequences"
+    ],
+    "relatedRecordIds": [
+      "gen-evo-2",
+      "tools-compass-mcp"
+    ],
+    "additionalSources": [
+      "https://www.biorxiv.org/content/10.64898/2026.10.21.760802v1",
+      "https://compass.arcinstitute.org/agents"
+    ],
+    "citations": null,
+    "featured": true,
+    "verification": "primary",
+    "verifiedAt": "2026-12-28",
+    "recordKind": "resource"
+  },
+  {
+    "id": "tools-compass-mcp",
+    "title": "COMPASS Model Context Protocol server",
+    "shortTitle": "COMPASS MCP",
+    "year": 2026,
+    "category": "research-tools",
+    "institutions": [
+      "Arc Institute"
+    ],
+    "countries": [
+      "US"
+    ],
+    "venue": "Arc Institute COMPASS",
+    "doi": "",
+    "url": "https://compass.arcinstitute.org/agents",
+    "sourceUrl": "https://compass.arcinstitute.org/about",
+    "evidence": "resource",
+    "publicationDate": "2026-10",
+    "summary": "COMPASS 提供 MCP 服务器，让研究者或 AI agent 检索超过 500 万个非编码序列簇。该入口用于查找候选，不自动完成功能实验。",
+    "input": "簇检索条件与基因组上下文问题",
+    "output": "候选非编码序列簇及其结构与邻近基因注释",
+    "pros": [
+      "把大型非编码图谱接到可调用检索接口",
+      "支持人工与 agent 共同查看候选"
+    ],
+    "cons": [
+      "评估提醒：检索命中不是实验验证",
+      "评估提醒：agent 自主检索仍需人工核对来源与候选身份"
+    ],
+    "methods": [
+      "MCP",
+      "Database retrieval"
+    ],
+    "tasks": [
+      "科研代理与实验系统",
+      "资料检索"
+    ],
+    "relatedRecordIds": [
+      "gen-compass"
+    ],
+    "citations": null,
+    "featured": false,
+    "verification": "primary",
+    "verifiedAt": "2026-12-28",
+    "recordKind": "software"
+  },
+  {
+    "id": "gen-evo2-icl",
+    "title": "Few-shot regulatory sequence design with a genomic language model",
+    "shortTitle": "Evo 2 上下文设计",
+    "year": 2026,
+    "category": "genomics",
+    "institutions": [
+      "Stanford University",
+      "Arc Institute"
+    ],
+    "countries": [
+      "US"
+    ],
+    "venue": "bioRxiv / Arc Institute",
+    "doi": "10.64898/2026.10.28.762639",
+    "url": "https://doi.org/10.64898/2026.10.28.762639",
+    "sourceUrl": "https://arcinstitute.org/news/evo-2-in-context-learning",
+    "evidence": "preprint",
+    "publicationDate": "2026-10-29",
+    "summary": "用少量示例提示 Evo 2 从头设计调控序列。Arc 介绍称 9 个增强子设计中 7 个在小鼠脑中有可检测表达，其中 2 个对第 5 层神经元的标记特异性为 73% 和 95%。",
+    "input": "少量同类调控序列示例与目标细胞类型",
+    "output": "候选增强子或其他调控序列",
+    "pros": [
+      "把基因组语言模型用于少样本序列设计",
+      "部分增强子设计有小鼠脑内标记证据"
+    ],
+    "cons": [
+      "评估提醒：预印本结果限于所选细胞类型与 9 个测试设计",
+      "评估提醒：同伴预印本中的蛋白、CRISPR 位点和噬菌体基因组设计当时仍主要是计算案例"
+    ],
+    "methods": [
+      "Genomic language model",
+      "In-context learning"
+    ],
+    "tasks": [
+      "调控序列设计",
+      "基因组分析"
+    ],
+    "aliases": [
+      "Evo 2 ICL",
+      "EvoCre6"
+    ],
+    "relatedRecordIds": [
+      "gen-evo-2"
+    ],
+    "additionalSources": [
+      "https://arcinstitute.org/news/evo-2-in-context-learning",
+      "https://doi.org/10.64898/2026.10.28.762643"
+    ],
+    "citations": null,
+    "featured": true,
+    "verification": "primary",
+    "verifiedAt": "2026-12-28",
+    "recordKind": "research"
+  },
+  {
+    "id": "gen-bolero",
+    "title": "Predicting state-specific regulation across cellular contexts and species with Bolero",
+    "shortTitle": "Bolero",
+    "year": 2026,
+    "category": "genomics",
+    "institutions": [
+      "Arc Institute",
+      "Harvard Medical School"
+    ],
+    "countries": [
+      "US"
+    ],
+    "venue": "bioRxiv / Arc Institute",
+    "doi": "10.64898/2026.10.19.760026",
+    "url": "https://doi.org/10.64898/2026.10.19.760026",
+    "sourceUrl": "https://arcinstitute.org/news/bolero",
+    "evidence": "preprint",
+    "publicationDate": "2026-10-20",
+    "summary": "用 DNA 序列和细胞状态嵌入预测状态特异的转录丰度与染色质可及性。模型基于超过千万细胞的表观与多组学图谱，预印本尚未经同行评审。",
+    "input": "DNA序列与细胞状态嵌入",
+    "output": "细胞状态特异的表达与染色质可及性预测",
+    "pros": [
+      "把序列模型条件化到具体细胞状态",
+      "可用于提出跨细胞类型的调控假设"
+    ],
+    "cons": [
+      "评估提醒：预印本预测不等于已完成独立实验验证",
+      "评估提醒：虚拟插入或跨物种迁移结果需按原文任务核对"
+    ],
+    "methods": [
+      "Sequence-to-function model",
+      "Cell-state conditioning"
+    ],
+    "tasks": [
+      "调控预测",
+      "细胞状态建模"
+    ],
+    "relatedRecordIds": [
+      "gen-alphagenome",
+      "sc-devo"
+    ],
+    "additionalSources": [
+      "https://arcinstitute.org/news/bolero"
+    ],
+    "citations": null,
+    "featured": false,
+    "verification": "primary",
+    "verifiedAt": "2026-12-28",
+    "recordKind": "research"
+  },
+  {
+    "id": "sc-devo",
+    "title": "Devo: A spatiotemporal world model of cell state across development and disease",
+    "shortTitle": "Devo",
+    "year": 2026,
+    "category": "singlecell",
+    "institutions": [
+      "Arc Institute"
+    ],
+    "countries": [
+      "US"
+    ],
+    "venue": "bioRxiv / Arc Institute",
+    "doi": "10.64898/2026.12.13.773672",
+    "url": "https://doi.org/10.64898/2026.12.13.773672",
+    "sourceUrl": "https://arcinstitute.org/news/devo",
+    "evidence": "preprint",
+    "publicationDate": "2026-12-14",
+    "summary": "把细胞状态转变做成可向前滚动的时空模型，用发育、类器官和疾病图谱模拟连续轨迹。预印本报告其在多步滚动中保持对真实细胞状态的跟踪，但仍属计算模拟。",
+    "input": "起始细胞状态、局部微环境与目标条件",
+    "output": "后续细胞状态轨迹与条件分支预测",
+    "pros": [
+      "显式模拟多阶段状态转变，而不只比较起点和终点",
+      "覆盖胚胎发育、类器官和部分疾病图谱"
+    ],
+    "cons": [
+      "评估提醒：滚动预测不是同一细胞被连续观测的事实",
+      "评估提醒：预印本结果需独立重复，不能直接当作干预方案"
+    ],
+    "methods": [
+      "World model",
+      "Transformer",
+      "Trajectory rollout"
+    ],
+    "tasks": [
+      "细胞命运预测",
+      "虚拟细胞"
+    ],
+    "relatedRecordIds": [
+      "sc-state",
+      "sc-vcc2026",
+      "gen-bolero"
+    ],
+    "additionalSources": [
+      "https://arcinstitute.org/news/devo",
+      "https://github.com/siyuh/Devo"
+    ],
+    "citations": null,
+    "featured": true,
+    "verification": "primary",
+    "verifiedAt": "2026-12-28",
+    "recordKind": "research"
+  },
+  {
+    "id": "protein-antigen",
+    "title": "Forecasting viral evolution from phylogenetic trees",
+    "shortTitle": "antiGen",
+    "year": 2026,
+    "category": "protein",
+    "institutions": [
+      "Stanford University",
+      "Arc Institute"
+    ],
+    "countries": [
+      "US"
+    ],
+    "venue": "bioRxiv / Arc Institute",
+    "doi": "10.64898/2026.08.27.741102",
+    "url": "https://doi.org/10.64898/2026.08.27.741102",
+    "sourceUrl": "https://arcinstitute.org/news/antigen-germinal-multi",
+    "evidence": "preprint",
+    "publicationDate": "2026-11-17",
+    "summary": "从病毒进化树学习突变，预测尚未广泛出现的氨基酸变化。Arc 介绍称其在 SARS-CoV-2 等病毒上用于收窄候选突变，部分预测经假病毒感染实验检查。",
+    "input": "带突变注释的病毒系统发育树",
+    "output": "未来可能出现的突变排序",
+    "pros": [
+      "利用进化树上的历史突变，而不只统计序列频率",
+      "部分高排名预测有假病毒感染实验"
+    ],
+    "cons": [
+      "评估提醒：预印本预测不能确定哪个流行株会更适应",
+      "评估提醒：假病毒实验不等于传播或致病性评估"
+    ],
+    "methods": [
+      "Phylogenetic model",
+      "Mutation forecasting"
+    ],
+    "tasks": [
+      "病毒进化预测",
+      "抗体设计辅助"
+    ],
+    "relatedRecordIds": [
+      "protein-germinal-multi"
+    ],
+    "additionalSources": [
+      "https://arcinstitute.org/news/antigen-germinal-multi",
+      "https://github.com/evo-design/antiGen"
+    ],
+    "citations": null,
+    "featured": false,
+    "verification": "primary",
+    "verifiedAt": "2026-12-28",
+    "recordKind": "research"
+  },
+  {
+    "id": "protein-germinal-multi",
+    "title": "Antibody design across observed and forecasted antigenic evolution",
+    "shortTitle": "Germinal Multi",
+    "year": 2026,
+    "category": "protein",
+    "institutions": [
+      "Stanford University",
+      "Arc Institute"
+    ],
+    "countries": [
+      "US"
+    ],
+    "venue": "bioRxiv / Arc Institute",
+    "doi": "10.64898/2026.11.10.765734",
+    "url": "https://doi.org/10.64898/2026.11.10.765734",
+    "sourceUrl": "https://arcinstitute.org/news/antigen-germinal-multi",
+    "evidence": "preprint",
+    "publicationDate": "2026-11-17",
+    "summary": "同时针对多个已观察或预测的抗原变异设计或改构抗体。Arc 介绍称重新设计的抗体在假病毒实验中扩大了中和范围；结合不等于中和。",
+    "input": "多个抗原变异与可选的起始抗体",
+    "output": "候选抗体序列及计算结合评估",
+    "pros": [
+      "把抗体设计从单一靶标扩展到多个变异",
+      "部分设计有结合与中和实验"
+    ],
+    "cons": [
+      "评估提醒：预印本案例限于所选病毒或 EGFR 突变组合",
+      "评估提醒：结合实验与感染阻断需要分开阅读"
+    ],
+    "methods": [
+      "Antibody design",
+      "Multi-target optimization"
+    ],
+    "tasks": [
+      "抗体设计",
+      "抗原变异覆盖"
+    ],
+    "aliases": [
+      "Germinal"
+    ],
+    "relatedRecordIds": [
+      "protein-antigen"
+    ],
+    "additionalSources": [
+      "https://arcinstitute.org/news/antigen-germinal-multi",
+      "https://github.com/twidatalla/germinal-multi"
+    ],
+    "citations": null,
+    "featured": true,
+    "verification": "primary",
+    "verifiedAt": "2026-12-28",
+    "recordKind": "research"
+  },
+  {
+    "id": "drug-agent-lnp",
+    "title": "Accelerated discovery of thermostable mRNA-lipid nanoparticle vaccines using data-efficient AI.",
+    "shortTitle": "AGENT",
+    "year": 2026,
+    "category": "drug",
+    "institutions": [
+      "MIT",
+      "David H. Koch Institute for Integrative Cancer Research"
+    ],
+    "countries": [
+      "US"
+    ],
+    "venue": "Nature Biotechnology",
+    "doi": "10.1038/s41587-026-03331-w",
+    "url": "https://doi.org/10.1038/s41587-026-03331-w",
+    "sourceUrl": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41587-026-03331-w&format=json&resultType=core&pageSize=3",
+    "evidence": "journal",
+    "publicationDate": "2026-09-28",
+    "summary": "用高通量实验与贝叶斯优化寻找耐热 mRNA-LNP 配方。摘要称固态制剂在 37°C 存放两个月以上仍保留 100% 生物活性，并在啮齿类与非人灵长类中诱导抗原特异性免疫应答。",
+    "input": "mRNA-LNP 配方变量与高通量实验读出",
+    "output": "候选耐热固态制剂及其稳定性与免疫原性评估",
+    "pros": [
+      "把数据效率较高的优化循环用于制剂筛选",
+      "覆盖 Moderna SM-102 与 Pfizer-BioNTech ALC-0315 相关组成"
+    ],
+    "cons": [
+      "评估提醒：动物免疫原性不等于人体保护效果",
+      "评估提醒：固态耐热结果限于论文测试的配方与储存条件"
+    ],
+    "methods": [
+      "Bayesian optimization",
+      "High-throughput formulation screen"
+    ],
+    "tasks": [
+      "制剂优化",
+      "mRNA递送"
+    ],
+    "aliases": [
+      "Algorithm-Guided Experimental design for lipid Nanoparticle Thermostabilization"
+    ],
+    "citations": null,
+    "featured": true,
+    "verification": "metadata+abstract",
+    "verifiedAt": "2026-12-28",
+    "recordKind": "research"
+  },
+  {
+    "id": "tools-heuristic-learning",
+    "title": "Beating Neural Nets with Code",
+    "shortTitle": "Heuristic Learning",
+    "year": 2026,
+    "category": "research-tools",
+    "institutions": [],
+    "countries": [],
+    "venue": "Author blog",
+    "doi": "",
+    "url": "https://trinkle23897.github.io/beating-neural-nets/",
+    "sourceUrl": "https://trinkle23897.github.io/beating-neural-nets/",
+    "evidence": "resource",
+    "publicationDate": "2026-12-24",
+    "summary": "作者报告用代码而非神经网络完成若干基准：ImageNet Top-1 66.0%，高于文中所列 AlexNet 56.5%，低于 ResNet-18 69.8%；写出的围棋程序对 Pachi 512 盘胜 384 盘。这是作者自报结果，不是同行评审论文。",
+    "input": "基准任务、训练或自弈反馈，以及代码迭代",
+    "output": "可运行的启发式程序及其作者报告分数",
+    "pros": [
+      "把“代码本身可作为策略”做成可检查的公开实验记录",
+      "同时给出 ImageNet、围棋等不同任务的分数"
+    ],
+    "cons": [
+      "评估提醒：作者写明验证集用于调参，部分实验重复使用同一测试集",
+      "评估提醒：ImageNet 分数仍低于 ResNet-18；结果未经独立重跑",
+      "评估提醒：代码分类器可能主要是在拟合经典学习算法，而不是手写规则策略"
+    ],
+    "methods": [
+      "Heuristic search",
+      "Code generation",
+      "Benchmark evaluation"
+    ],
+    "tasks": [
+      "方法比较",
+      "科研代理与实验系统"
+    ],
+    "aliases": [
+      "HL",
+      "code-first",
+      "翁家翌"
+    ],
+    "relatedRecordIds": [
+      "tools-life-zip"
+    ],
+    "citations": null,
+    "featured": true,
+    "verification": "primary",
+    "verifiedAt": "2026-12-28",
+    "recordKind": "perspective",
+    "publicationStatus": "作者博客与公开实验记录，未经同行评审"
+  },
+  {
+    "id": "tools-life-zip",
+    "title": "life.zip: compact NumPy programs for DNA, RNA, protein, cell and tissue tasks",
+    "shortTitle": "life.zip",
+    "year": 2026,
+    "category": "research-tools",
+    "institutions": [
+      "Northwestern University"
+    ],
+    "countries": [
+      "US"
+    ],
+    "venue": "GitHub / Open-SSI",
+    "doi": "",
+    "url": "https://github.com/Open-SSI/life.zip",
+    "sourceUrl": "https://github.com/Open-SSI/life.zip",
+    "evidence": "resource",
+    "publicationDate": "2026-12-28",
+    "summary": "作者发布五个紧凑 NumPy 程序，合计 196,766 字节，并与选定的冻结基础模型比较。仓库写明：蛋白与组织程序本身是从 ESM-2 和 Phikon 蒸馏的小网络；RNA 与组织差异的 95% 区间包含 0；蛋白规则低于另外四个蛋白基线。",
+    "input": "各任务规定的序列、图像或追踪细胞核裁剪",
+    "output": "作者报告的任务分数与程序字节数",
+    "pros": [
+      "把预测规则写成可阅读的短程序",
+      "仓库同时给出基线选择和不确定性说明"
+    ],
+    "cons": [
+      "评估提醒：字节数不含训练成本；蛋白和组织程序依赖教师模型蒸馏",
+      "评估提醒：DNA 测试只有两个基因组；评测集在修订中被重复使用",
+      "评估提醒：作者自报分数，尚无独立复现"
+    ],
+    "methods": [
+      "Compact programs",
+      "Distillation",
+      "Benchmark comparison"
+    ],
+    "tasks": [
+      "方法比较",
+      "生命科学压缩模型"
+    ],
+    "aliases": [
+      "Open-SSI life.zip"
+    ],
+    "relatedRecordIds": [
+      "tools-heuristic-learning",
+      "gen-rna-fm"
+    ],
+    "additionalSources": [
+      "https://weiminwu2000.github.io/blog/life-zip.html",
+      "https://github.com/Open-SSI/life.zip/blob/aefa900/README.md"
+    ],
+    "citations": null,
+    "featured": true,
+    "verification": "primary",
+    "verifiedAt": "2026-12-28",
+    "recordKind": "resource",
+    "publicationStatus": "公开代码仓库与研究笔记，未经同行评审"
   }
 ]

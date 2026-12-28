@@ -1,6 +1,6 @@
 /* Source-linked editorial explanations; no architecture inference from broad keywords. */
 window.ATLAS_EXPLANATIONS = {
-  "version": "2026-12-03-coverage-expansion",
+  "version": "2026-12-28-late-2026-expansion",
   "scope": "按具体条目与原文核对的说明；未列条目不由关键词推断架构。验证文字是编辑提出的问题，不代表论文缺少对应验证。",
   "validationQuestions": {
     "generic": "先确定本条输出的参考标准和适用对象，再检查数据划分与外部验证。若是资料库、基准或综述，应核对来源、版本、覆盖范围及数据重叠，不能把它当作已验证的预测器。",
@@ -463,6 +463,46 @@ window.ATLAS_EXPLANATIONS = {
         "https://doi.org/10.1073/pnas.1901979116",
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC6955331/"
       ]
+    },
+
+    "protein-rfdpoly": {
+      "kind": "model",
+      "representation": "用面向多种生物聚合物的扩散框架生成 RNA 或核蛋白复合物结构假设；生成结构仍需独立实验检验。",
+      "validation": "rna-structure",
+      "sources": ["https://doi.org/10.1038/s41592-026-03340-2"],
+      "diagram": "generative"
+    },
+    "protein-rfdiffusion3": {
+      "kind": "model",
+      "representation": "以自由原子扩散满足功能位点约束，输出候选酶或核酸结构；原子约束满足不等于催化或折叠功能已实现。",
+      "validation": "structure",
+      "sources": ["https://doi.org/10.1126/science.aeh2982"],
+      "diagram": "generative"
+    },
+    "gen-rhoagent": {
+      "kind": "model",
+      "representation": "代理提出 RNA 候选，再用实验读出迭代修正；计算设计与实验反馈是不同证据层。",
+      "validation": "rna-structure",
+      "sources": ["https://doi.org/10.1038/s41587-026-03362-3"]
+    },
+    "gen-compass": {
+      "kind": "resource",
+      "representation": "按序列关系、预测结构和邻近基因组织原核非编码簇；图谱收录不是功能验证。",
+      "validation": "resource",
+      "sources": ["https://compass.arcinstitute.org/about", "https://doi.org/10.64898/2026.10.21.760802"],
+      "diagram": "resource"
+    },
+    "tools-heuristic-learning": {
+      "kind": "perspective",
+      "representation": "作者用代码迭代替代神经网络策略；分数来自作者自报基准，需核对数据划分与独立重跑。",
+      "validation": "challenge",
+      "sources": ["https://trinkle23897.github.io/beating-neural-nets/"]
+    },
+    "tools-life-zip": {
+      "kind": "benchmark",
+      "representation": "五个短程序分别对应 DNA、RNA、蛋白、细胞和组织任务；字节数、教师模型蒸馏和评测不确定性需分开阅读。",
+      "validation": "challenge",
+      "sources": ["https://github.com/Open-SSI/life.zip"]
     },
     "sc-cellgemma": {
       "kind": "model",
