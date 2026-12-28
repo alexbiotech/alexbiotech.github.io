@@ -12,7 +12,27 @@ const graph=(x,y,highlight=false)=>[[0,1],[0,2],[1,3],[2,3],[3,4]].map(([a,b])=>
 const sequence=(x,y)=>Array.from({length:8},(_,i)=>rect(x+i*22,y,16,30,i%3===0?accent:light)).join('');
 const cells=(x,y,outline=false)=>[[0,5,22,15],[55,3,16,25],[27,51,28,17],[87,51,18,23],[124,4,25,20],[145,58,20,16]].map(([a,b,rx,ry])=>`<ellipse cx="${x+a}" cy="${y+b}" rx="${rx}" ry="${ry}" fill="${outline?'none':light}" stroke="${outline?accent:ink}" stroke-width="${outline?4:1.5}"/>`).join('');
 const arrow=(x)=>path(`M ${x} 90 h 48 m -10 -7 10 7 -10 7`,'#9aafb8',2);
+/* Editorial schematics. All positions are illustrative. */
+const rows=(x,y,w=144,shade=ink)=>[0,1,2,3].map(i=>rect(x,y+i*22,w-[10,34,0,19][i],9,i===1?accent:shade)).join('');
+const dots=(x,y,color)=>[0,1,2].map(i=>[0,1,2,3].map(j=>circle(x+j*22,y+i*23,7,color)).join('')).join('');
+const spectrum=(x,y,heights,color=ink)=>line(x-3,y,x+173,y,'#98b5c1')+heights.map((h,i)=>line(x+i*15,y,x+i*15,y-h,i===6?accent:color,4)).join('');
+const trace=(x,y)=>path('M '+x+' '+y+' h 25 q 6 -12 12 0 h 14 l 9 15 10 -61 10 76 7 -30 h 16 q 13 -35 26 0 h 32',ink,3);
+const sampleTiles=(x,y)=>[1,0,0,1,1,0,1,0,0,1,0,1].map((type,i)=>rect(x+Math.floor(i/3)*36,y+(i%3)*33,27,25,type?ink:'#acc9d3')).join('');
+const evaluate=(x,y)=>[0,1,2].map((i)=>line(x,y+i*30,x+144,y+i*30,light,4)+line(x+[28,73,61][i],y+i*30,x+[83,132,104][i],y+i*30,ink,3)+circle(x+[62,98,81][i],y+i*30,6,i===1?accent:ink)).join('');
 const labels={
+'benchmark-split':['研究对象与参照','分组或更换评测条件','各条件下的结果比较'],
+'expression-transfer':['表达与样本资料','样本特征与差异','跨样本比较或预测'],
+'spatial-atlas':['空间表达与坐标','切片间的共同表征','区域与细胞映射'],
+'protein-text':['蛋白质序列与问题','序列与语言的联合表示','待核查的功能描述'],
+'pair-label':['两类对象或对象对','汇合配对信息','关系或属性估计'],
+'spectrum-recovery':['频谱观测','信号表示与模型处理','重建频谱与参照比较'],
+'spectrum-structure':['光谱或分子数据','带标记的数值文本','结构等跨模态输出'],
+'instance-masks':['三维显微图像','多尺度区域与分割','分离的目标掩膜'],
+'image-neighbors':['查询图像','图库中的特征距离','相似病例候选'],
+'molecule-text':['分子图与图像','结构表示与语言问题','开放式问答结果'],
+'signal-evaluation':['生理信号记录','时间信号的表示或汇总','分类表现与误差'],
+'evidence-extraction':['文档与摘要','识别实体与上下文','待核对的结构化字段'],
+'paired-interval':['同一受试者的两种检查','配对检出结果','检出率差与非劣界值'],
 "semantic-segmentation":["待分析图像","卷积编码、解码与跨层联系","像素类别掩膜"],
 "audio-text":["医学口述音频", "语音识别表示", "待核对的转写文字"],
 "event-sequence":["按时间组织的医疗记录", "事件序列表示", "后续事件的概率预测"],
@@ -47,6 +67,19 @@ const labels={
 'resource':['来源资料或提交结果','版本、来源与索引','资料条目或评测结果']};
 function draw(kind){
  switch(kind){
+ case 'benchmark-split':return sampleTiles(61,47)+dots(360,68,ink)+line(446,32,446,147,'#adc4cd')+dots(465,68,accent)+evaluate(684,60);
+ case 'expression-transfer':return grid(56,33,7,5,20)+cloud(401,90)+cloud(483,76)+path('M 678 132 C 710 132 735 124 743 62 S 780 133 842 133')+path('M 678 132 C 715 132 770 122 792 68 S 824 126 842 133',accent,3);
+ case 'spatial-atlas':return grid(40,46,4,4,19)+grid(134,62,4,4,20)+cloud(399,77)+cloud(477,99)+path('M 394 119 Q 444 164 495 48',accent)+path('M 660 91 Q 671 19 759 33 T 854 110 Q 833 157 764 140 T 660 91 Z',ink,2)+cloud(714,83)+cloud(799,88);
+ case 'protein-text':return sequence(40,52)+rect(40,104,94,10,ink)+rect(147,104,57,10,'#a7bcc8')+sequence(358,36)+[0,1,2,3].map(i=>line(366+i*44,67,497-i*33,111,i%2?accent:ink,2)).join('')+rect(373,111,144,22,'#aac8d3')+rows(687,50);
+ case 'pair-label':return graph(46,82)+[0,1].map(i=>circle(379,52+i*72,18,i?ink:accent)+line(398,52+i*72,490,88,i?ink:accent,3)).join('')+circle(493,88,21,light)+rows(688,53,149);
+ case 'spectrum-recovery':return spectrum(46,134,[7,15,42,8,17,7,98,9,10,33,6,18])+grid(379,32,6,5,20)+spectrum(674,134,[7,18,48,7,19,10,92,28,14,35,5,18],'#83a7b7')+path('M 671 106 Q 727 94 761 42 Q 794 88 844 105',ink,2);
+ case 'spectrum-structure':return spectrum(46,134,[7,15,42,8,17,7,98,9,10,33,6,18])+rows(368,51,155)+graph(681,81,true);
+ case 'instance-masks':return [0,1,2].map(i=>rect(46+19*i,28+20*i,134,83,['#b1ccd5','#82a2b2','#e4eef2'][i])).join('')+cloud(148,99)+cells(373,60)+cells(688,60,true);
+ case 'image-neighbors':return circle(124,90,61,light)+circle(143,81,17,'#85aabc')+path('M 80 58 Q 135 142 158 72 L 179 67 M 97 79 L 92 105 M 137 103 L 159 134',ink)+cloud(411,84)+cloud(475,71)+circle(443,99,7,accent)+[0,1,2].map(i=>circle(697+i*59,86,25,light)+circle(702+i*59,82+i*4,10,i?ink:accent)+rect(680+i*59,125,35-i*7,5,ink)).join('');
+ case 'molecule-text':return graph(45,85)+grid(362,42,4,5,16)+rows(447,48,91,'#86a2af')+rows(688,48,145);
+ case 'signal-evaluation':return trace(43,88)+rect(359,36,75,113,light)+rect(439,36,40,113,'#9fc0ce')+rect(484,36,46,113,light)+trace(361,94)+evaluate(689,58);
+ case 'evidence-extraction':return rect(47,22,163,135,'#e5eff2')+rows(58,49,141)+rows(362,49,164,'#a3bfca')+rect(367,47,41,13,ink)+rect(438,91,49,13,ink)+[0,1,2].map(i=>rect(689,40+34*i,42,21,ink)+rect(737,40+34*i,96-i*18,21,i===1?accent:light)).join('');
+ case 'paired-interval':return [0,1,2].map(i=>circle(72,48+i*42,10,ink)+line(83,48+i*42,148,48+i*42)+rect(148,37+i*42,23,22,light)+rect(178,37+i*42,23,22,'#96b6c6')).join('')+grid(390,35,2,2,49)+line(671,90,850,90,'#94b3bf',2)+line(741,35,741,144,accent,3)+line(803,45,803,137,light,3)+path('M 695 78 v 24 m 0 -12 h 130 m 0 -12 v 24')+circle(769,90,8,ink);
  case 'structure':return sequence(40,75)+grid(362,33,6,6,16)+path('M 665 85 C 700 15 740 145 785 70 S 835 35 855 110')+path('M 690 120 C 730 175 770 20 815 110',accent);
  case 'sequence':return sequence(40,75)+sequence(355,100)+[0,1,2].map(i=>path(`M ${370+i*35} 90 Q ${435+i*6} ${15+i*8} ${508-i*17} 90`,i%2?accent:ink,2)).join('')+Array.from({length:9},(_,i)=>rect(675+i*18,120-(i*23%65),12,20+(i*23%65),i%3?ink:accent)).join('');
  case 'count-latent':return grid(44,28,7,6)+`<ellipse cx="443" cy="88" rx="88" ry="59" fill="#edf3f5" stroke="#b6cbd5"/>`+cloud(439,88)+[80,25,47,58,48,35,22,14,7].map((h,i)=>rect(675+i*19,138-h,8,h,ink)+rect(684+i*19,138-Math.round(h*(i===0?.7:1.2)),7,Math.round(h*(i===0?.7:1.2)),accent)).join('');

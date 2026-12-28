@@ -1,8 +1,8 @@
 {
-  "snapshot": "2026-12-02",
-  "records": 179,
+  "snapshot": "2026-12-28",
+  "records": 180,
   "regions": {
-    "US": 55,
+    "US": 56,
     "EU": 36,
     "JP": 30,
     "CN": 13,
@@ -13,6 +13,13 @@
   },
   "unit": "product-jurisdiction source records; not unique active marketed products",
   "baseCatalogRecords": 121,
-  "selectedRegionalAdditions": 58,
-  "scopeNote": "有界官方产品—地区目录；部分为历史或身份待核条目。状态日期、首次许可和商业供应分别理解。"
+  "selectedRegionalAdditions": 59,
+  "scopeNote": "本次复查 FDA 产品目录，并将加拿大 DPD 2026-12-03 记录和韩国 2024 年底历史表关联到相应疗法。各行保留来源时间，未全量刷新所有地区。",
+  "fdaDirectory": {
+    "asOf": "2026-12-22",
+    "retrievedAt": "2026-12-28",
+    "url": "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/approved-cellular-and-gene-therapy-products",
+    "sha256": "dbdc9a2f756873e408618ec92ff870b11d8a863ec3ef4bd934bb2dbeb3266174",
+    "entries": 56
+  }
 }

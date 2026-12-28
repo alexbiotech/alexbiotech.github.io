@@ -27,3 +27,74 @@
 @media(max-width:560px){.mechanism{scroll-margin-top:120px}.mechanism-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px}.mechanism-tabs button{padding-inline:8px}}
 
 .proposal-basis{font-size:14px;color:var(--muted);margin:8px 0 16px;line-height:1.6}
+
+/* Library shortcuts, study-specific figures and comparison links. */
+.library-shortcuts,.related-papers>div{display:flex;align-items:center;gap:10px}
+.mechanism-controls label{white-space:nowrap}
+.mechanism-caption>div{gap:6px 18px}
+.mechanism-caption .text-button,.related-papers button{overflow-wrap:anywhere;text-align:left;line-height:1.6}
+.detail-approach,.related-papers{margin:24px 0}
+.detail-approach h3,.related-papers h3{font-size:17px;margin:0 0 8px}
+.detail-approach p{margin:8px 0 16px;line-height:1.75}
+.related-papers>div{border-top:1px solid var(--line);justify-content:space-between;padding:5px 0}
+.pair-button{white-space:nowrap;font-size:14px}
+.compare-table .remove-compare[hidden]{display:none}
+.detail-source,.dialog-meta{overflow-wrap:anywhere}
+.dialog-body .concept-diagram{margin:14px 0;padding:12px}
+.dialog-body .concept-heading strong{font-size:14px}
+.result-actions{flex-wrap:wrap}
+.icon-button{font-size:14px}
+.filters #scope{font-variant-numeric:tabular-nums}
+.filters label:nth-child(4){flex:1.25}
+.library{scroll-margin-top:92px}
+@media(min-width:1100px){.search-panel{display:grid;grid-template-columns:minmax(294px,1fr) minmax(650px,2fr)}.filters{gap:10px}}
+@media(max-width:1099px){.search-panel{flex-wrap:wrap}.search-panel .search-input-wrap,.filters{flex-basis:100%}}
+@media(max-width:760px){
+  .mechanism .section-heading{display:flex;flex-wrap:wrap;gap:8px 14px}
+  .mechanism .section-heading h2{margin:0}
+  .library-shortcuts{gap:6px}
+  .library-shortcuts button{font-size:14px;min-height:38px;padding:6px 10px}
+  .library{scroll-margin-top:116px}
+  .filters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .filters .institution-filter{grid-column:1/-1;grid-row:1}
+  .filters label,.filters select{width:100%;min-width:0}
+  .filters select{padding-left:8px;font-size:14px}
+  .mechanism .mechanism-tabs{display:flex;gap:1px 4px;justify-content:flex-start}
+  .mechanism .mechanism-tabs button{flex:1 0 21%;padding:6px 1px;font-size:14px}
+  .mechanism-caption>div{gap:4px 16px;justify-content:flex-start}
+  .dialog-body .concept-diagram{padding:12px 8px}
+  .result-actions .export-menu{gap:6px;flex-wrap:wrap}
+}
+@media(max-width:370px){
+  .mechanism .mechanism-tabs button{flex:1 0 30%}
+  .search-input-wrap input{font-size:14px}
+  .mechanism .section-heading{justify-content:space-between}
+  .filters select{padding-left:6px;padding-right:20px}
+}
+
+/* Keep the same evidence dimension together on narrow screens. */
+@media(max-width:760px){
+  #compareContent .table-scroll{overflow:visible;min-width:0}
+  #compareContent .compare-table,
+  #compareContent .compare-table :is(thead,tbody,tr,th,td){display:block;width:100%;min-width:0;max-width:none;overflow-wrap:anywhere}
+  #compareContent .compare-table tr>th:first-child{position:static;padding:10px 14px;min-width:0;width:100%;max-width:none;background:#e6eff4;font-size:15px;font-weight:650;white-space:normal}
+  #compareContent .compare-table thead th:first-child{display:none}
+  #compareContent .compare-table :is(td,th){border-right:0;padding:14px;background:white}
+  #compareContent .compare-table td:before{content:attr(data-study);display:block;font-size:14px;font-weight:650;color:#235d75;margin-bottom:6px}
+  #compareContent .compare-table h3{margin:5px 0;font-size:18px}
+  #compareContent .compare-table th .remove-compare{right:10px;top:14px}
+  #compareContent .hero-actions{flex-wrap:wrap}
+}
+.small-label{display:none}
+.intro .intro-meta{flex-direction:row;align-items:center;gap:6px 10px;font-size:14px;padding-top:0}
+.intro-meta .text-button{margin:0}
+@media(min-width:761px){.intro{align-items:center}}
+@media(max-width:760px){
+ .category-tabs{display:grid;grid-template-columns:1fr 1fr;gap:0 6px}
+ .category-tabs .category-tab{justify-content:flex-start;gap:6px}
+ .category-tabs .category-tab b{margin-left:auto;font-size:12px}
+ .small-label{display:inline}.wide-label{display:none}
+ .intro .intro-meta{margin-top:10px}
+ .mechanism .concept-heading strong,.detail-approach .concept-heading strong{display:none}
+ .mechanism .concept-heading,.detail-approach .concept-heading{flex-direction:row;justify-content:flex-end;margin-bottom:0}
+}

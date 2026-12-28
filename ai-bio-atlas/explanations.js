@@ -1,6 +1,6 @@
 /* Source-linked editorial explanations; no architecture inference from broad keywords. */
 window.ATLAS_EXPLANATIONS = {
-  "version": "2026-12-28-late-2026-expansion",
+  "version": "2026-12-28",
   "scope": "按具体条目与原文核对的说明；未列条目不由关键词推断架构。验证文字是编辑提出的问题，不代表论文缺少对应验证。",
   "validationQuestions": {
     "generic": "先确定本条输出的参考标准和适用对象，再检查数据划分与外部验证。若是资料库、基准或综述，应核对来源、版本、覆盖范围及数据重叠，不能把它当作已验证的预测器。",
@@ -53,7 +53,49 @@ window.ATLAS_EXPLANATIONS = {
     "structural-search": "分别检查检索召回、错误匹配、对齐质量与计算成本。测试结构与参考库的重叠、预测结构的误差，以及结构相似能否支持具体功能判断，应分开核对。",
     "structural-alignment": "用有参考对应关系的数据检验多结构对齐，并检查局部错配与输入结构误差。对齐置信度不证明结构已实测，也不单独确定进化关系。",
     "image-retrieval": "分别评价检索质量、速度、存储与来源偏差；按患者或样本来源分离查询和参考档案。相似形态不等于相同诊断或治疗反应。",
-    "semantic-segmentation": "按独立标本或采集批次评价像素分类与边界误差，核对前景、背景和困难样本。若把语义掩膜进一步用于区分单个对象，还需单独检验实例识别；分割边界不等于诊断。"
+    "semantic-segmentation": "按独立标本或采集批次评价像素分类与边界误差，核对前景、背景和困难样本。若把语义掩膜进一步用于区分单个对象，还需单独检验实例识别；分割边界不等于诊断。",
+    "gen-context-length": "若限制可用序列长度并对齐计算预算，增益还集中在生物学上需要远程信息的任务吗？",
+    "gen-gfmbench": "同一组预测在原实现和统一接口中的指标能否逐项复现？坐标、等位基因方向和缺失值处理是否一致？",
+    "gen-scdeepvariant": "按供者和祖源留出后，罕见与常见变异的精确率、召回率是否都稳定？未覆盖位点是否从分母中剔除？",
+    "gen-grn-evidence": "切换参考库后，同一条边还排在前列吗？高富集是否只由少数有非零召回的扰动贡献？",
+    "gen-rna-primitives": "按结构家族和模板可用性分层后，已知片段覆盖较低的 RNA 是否仍有同等收益？",
+    "gen-pandora": "按来源队列留出后，突变、预后和药物响应任务的优势是否一致？细胞比例变化能否解释部分基因信号？",
+    "sc-study-provenance": "按独立研究和供者分别留出，并将基线可见基因与模型对齐后，模型排名还能保持吗？",
+    "sc-schlc": "在相同硬件和细胞输入下，内存、延迟和稀有亚群准确率是否都能维持预期水平？",
+    "sc-heimdall": "保持可见基因集合与骨架相同时，顺序和表达值编码各贡献了多少增益？该差异能否跨面板保持？",
+    "sc-fusemap": "留出整套平台或脑区后，定位偏差和未测基因误差如何变化？边界区域是否会被过度平滑？",
+    "sc-tinydense": "在保持样本和重复测量结构的前提下，变换状态空间的表示方式会改变哪些差异？",
+    "sc-paired-inference": "把参与者而非细胞作为留出单位后，通路方向是否由单个参与者驱动？",
+    "protein-proteinchat": "在没有近缘训练序列的家族中，每句话能否分别追溯到可靠注释？自动文本指标与专家逐条判断是否一致？",
+    "protein-homology-splits": "当近缘序列被分到同一侧后，分类器能否继续超过最近邻？远缘类别的样本量是否充足？",
+    "protein-riepair": "在从未出现过的蛋白节点上，改进是否超过随机种子间的波动？未标注关系是否被当作负例？",
+    "protein-dynaallo": "按蛋白家族和构象来源分层，动态特征对隐蔽位点的增益是否大于其对已知口袋的增益？",
+    "protein-dm-nmr": "在未见采样方式下，弱峰定位、峰强和假峰率能否与完整采样参照一致？",
+    "protein-fantasia-chestnut": "对缺少已知同源物的蛋白，新增术语有多少独立证据？结论对术语粒度是否敏感？",
+    "protein-cyp2d6-clearance": "分别留出单倍型、药物及两者时，误差是否仍低于只用药物均值的基线？",
+    "imaging-cytology-transfer": "如果同一患者的全部图像固定在一个集合中，各适配方法的相对排序是否改变？",
+    "imaging-wsi-recurrence": "根据患者划分数据并统一观察期后，复杂聚合方法能否在两个癌种中稳定超过简单基线？",
+    "imaging-cryoet-slabs": "留出整套断层图后，细小和大型结构的漏检及合并错误是否同时下降？",
+    "imaging-globeready": "去除重复照片及同一患者后，每种病的前十位命中率是否仍稳定？查询图数量是否主导平均表现？",
+    "imaging-cellposesam": "按实验室整组留出后，合并、过分割和小目标漏检三类错误如何变化？是否报告每个样本的表现？",
+    "imaging-brain-anomaly": "按中心和病灶类别同时留出，正常脑组织上的误报是否集中于特定年龄或设备？",
+    "drug-mcff-ddie": "验证集是否出现同一药物对的其他标签？按骨架分开后，知识图谱仍有独立增益吗？",
+    "drug-specmol": "比较的候选预算相同吗？只在有效输出上计算的误差是否同时报告了无效输出的比例？",
+    "drug-ada-prediction": "在检测定义和随访时间一致的外部试验中，预测概率与实际发生率还能对应吗？",
+    "drug-drugchat": "完全留出分子骨架后，回答中的具体主张能否逐条对应可核查的药理资料？",
+    "drug-organoid-transfer": "独立患者和未见化合物同时留出时，结果与逐药物均值或简单模型相差多少？",
+    "drug-mosq-labels": "测试细胞系是否在预训练的任何阶段贡献过标签？相同输入下，简单回归或最近邻的误差多大？",
+    "imaging-cin-signatures": "控制癌种构成后，哪些特征在外部患者中仍保留足够强的相关性？",
+    "clinical-ecg-scaling": "按独立患者数重算数据量并更换外部医院后，改善会出现在相近的规模区间吗？",
+    "clinical-report-extraction": "在真实的跨机构报告上，可能影响临床解释的字段是否比其他字段更容易出错？",
+    "clinical-pcavision": "若把无法取得可评价影像的参与者也纳入诊断路径，整体检出率与额外活检负担如何变化？",
+    "clinical-spikenet2": "固定汇总规则和阈值后，在新的中心与不同记录时长下，每百份记录会多出多少次人工复阅？",
+    "clinical-moa-idh1": "排除报告中直接或间接提示检测结果的字段后，跨医院、跨时间的增益还剩多少？",
+    "tools-variantscape": "按罕见变异和常见变异分层人工复核时，多少条边能在原文中找到方向与人群一致的证据？",
+    "tools-scivisagentbench": "图形表面相似而坐标、单位或分组有误时，哪些评判方式会漏检？",
+    "tools-el-agente-grafico": "当工具或模型版本变化时，能否识别首次偏离原记录的决定和受影响的下游结果？",
+    "tools-medical-agent-evidence": "当输入数值发生足以改变结论的变化时，最终报告和临床决定是否也随之改变？",
+    "tools-ophthalmic-code": "重复生成后，每个系统有多少份脚本同时满足患者隔离、评价正确和可复现要求？"
   },
   "profiles": {
     "protein-alphafold-2": {
@@ -464,45 +506,57 @@ window.ATLAS_EXPLANATIONS = {
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC6955331/"
       ]
     },
-
     "protein-rfdpoly": {
       "kind": "model",
       "representation": "用面向多种生物聚合物的扩散框架生成 RNA 或核蛋白复合物结构假设；生成结构仍需独立实验检验。",
       "validation": "rna-structure",
-      "sources": ["https://doi.org/10.1038/s41592-026-03340-2"],
+      "sources": [
+        "https://doi.org/10.1038/s41592-026-03340-2"
+      ],
       "diagram": "generative"
     },
     "protein-rfdiffusion3": {
       "kind": "model",
       "representation": "以自由原子扩散满足功能位点约束，输出候选酶或核酸结构；原子约束满足不等于催化或折叠功能已实现。",
       "validation": "structure",
-      "sources": ["https://doi.org/10.1126/science.aeh2982"],
+      "sources": [
+        "https://doi.org/10.1126/science.aeh2982"
+      ],
       "diagram": "generative"
     },
     "gen-rhoagent": {
       "kind": "model",
       "representation": "代理提出 RNA 候选，再用实验读出迭代修正；计算设计与实验反馈是不同证据层。",
       "validation": "rna-structure",
-      "sources": ["https://doi.org/10.1038/s41587-026-03362-3"]
+      "sources": [
+        "https://doi.org/10.1038/s41587-026-03362-3"
+      ]
     },
     "gen-compass": {
       "kind": "resource",
       "representation": "按序列关系、预测结构和邻近基因组织原核非编码簇；图谱收录不是功能验证。",
       "validation": "resource",
-      "sources": ["https://compass.arcinstitute.org/about", "https://doi.org/10.64898/2026.10.21.760802"],
+      "sources": [
+        "https://compass.arcinstitute.org/about",
+        "https://doi.org/10.64898/2026.10.21.760802"
+      ],
       "diagram": "resource"
     },
     "tools-heuristic-learning": {
       "kind": "perspective",
       "representation": "作者用代码迭代替代神经网络策略；分数来自作者自报基准，需核对数据划分与独立重跑。",
       "validation": "challenge",
-      "sources": ["https://trinkle23897.github.io/beating-neural-nets/"]
+      "sources": [
+        "https://trinkle23897.github.io/beating-neural-nets/"
+      ]
     },
     "tools-life-zip": {
       "kind": "benchmark",
       "representation": "五个短程序分别对应 DNA、RNA、蛋白、细胞和组织任务；字节数、教师模型蒸馏和评测不确定性需分开阅读。",
       "validation": "challenge",
-      "sources": ["https://github.com/Open-SSI/life.zip"]
+      "sources": [
+        "https://github.com/Open-SSI/life.zip"
+      ]
     },
     "sc-cellgemma": {
       "kind": "model",
@@ -1916,6 +1970,426 @@ window.ATLAS_EXPLANATIONS = {
       "sources": [
         "https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/04788.pdf"
       ]
+    },
+    "gen-context-length": {
+      "kind": "benchmark",
+      "representation": "按架构和任务交叉组织评测，比较预训练上下文长度改变时的迁移表现。",
+      "validation": "gen-context-length",
+      "sources": [
+        "https://doi.org/10.1101/gr.281731.125",
+        "https://pubmed.ncbi.nlm.nih.gov/43172875/"
+      ],
+      "diagram": "benchmark-split"
+    },
+    "gen-gfmbench": {
+      "kind": "software",
+      "representation": "中间接口将模型特有的分词和嵌入映射为任务规定的数据格式，再用统一的指标实现比较。",
+      "validation": "gen-gfmbench",
+      "sources": [
+        "https://doi.org/10.1093/bioinformatics/btag919",
+        "https://pubmed.ncbi.nlm.nih.gov/43150555/"
+      ],
+      "diagram": "resource"
+    },
+    "gen-scdeepvariant": {
+      "kind": "model",
+      "representation": "将位点附近的读段证据与人群频率共同编码，以配对 DNA 数据作为参考评价变异识别。",
+      "validation": "gen-scdeepvariant",
+      "sources": [
+        "https://doi.org/10.1093/nargab/lqag134",
+        "https://pubmed.ncbi.nlm.nih.gov/43156938/"
+      ],
+      "diagram": "read-pileup"
+    },
+    "gen-grn-evidence": {
+      "kind": "benchmark",
+      "representation": "分别用功能扰动、结合图谱和表型依赖数据评估边的排序，将对随机背景的富集与绝对覆盖分开。",
+      "validation": "gen-grn-evidence",
+      "sources": [
+        "https://doi.org/10.1186/s12859-026-06764-x",
+        "https://pubmed.ncbi.nlm.nih.gov/43193895/"
+      ],
+      "diagram": "benchmark-split"
+    },
+    "gen-rna-primitives": {
+      "kind": "research",
+      "representation": "以二级结构中的局部片段为表示单位，综合已观测与模型估计的局部几何关系，评价整体结构的偏差。",
+      "validation": "gen-rna-primitives",
+      "sources": [
+        "https://doi.org/10.1021/acs.jcim.6c03213",
+        "https://pubmed.ncbi.nlm.nih.gov/43183047/"
+      ],
+      "diagram": "sequence"
+    },
+    "gen-pandora": {
+      "kind": "model",
+      "representation": "自监督模型共同学习样本嵌入和基因层读出，以冻结编码器的多任务比较评估迁移。",
+      "validation": "gen-pandora",
+      "sources": [
+        "https://doi.org/10.1002/advs.79354",
+        "https://pubmed.ncbi.nlm.nih.gov/43218852/"
+      ],
+      "diagram": "expression-transfer"
+    },
+    "sc-study-provenance": {
+      "kind": "benchmark",
+      "representation": "先按发表记录追踪研究来源，再在同一批细胞上比较表达基线、不同编码器和多种划分。",
+      "validation": "sc-study-provenance",
+      "sources": [
+        "https://doi.org/10.1002/advs.79375",
+        "https://pubmed.ncbi.nlm.nih.gov/43218833/"
+      ],
+      "diagram": "benchmark-split"
+    },
+    "sc-schlc": {
+      "kind": "model",
+      "representation": "异质低秩压缩为不同组件分配不同的表示容量，分别对照原模型在各自任务上的指标。",
+      "validation": "sc-schlc",
+      "sources": [
+        "https://doi.org/10.1371/journal.pcbi.1015027",
+        "https://pubmed.ncbi.nlm.nih.gov/43222430/"
+      ],
+      "diagram": "cell-embedding"
+    },
+    "sc-heimdall": {
+      "kind": "benchmark",
+      "representation": "在简化的 Transformer 骨架上拆分分词组件，比较跨组织、跨物种与跨面板任务。",
+      "validation": "sc-heimdall",
+      "sources": [
+        "https://doi.org/10.1016/j.xgen.2026.101458",
+        "https://pubmed.ncbi.nlm.nih.gov/43172223/"
+      ],
+      "diagram": "cell-embedding"
+    },
+    "sc-fusemap": {
+      "kind": "model",
+      "representation": "自监督表征对齐基因、细胞与空间信息。配套智能体在图谱之上支持检索、可视化和注释。",
+      "validation": "sc-fusemap",
+      "sources": [
+        "https://doi.org/10.1038/s41592-026-03322-4",
+        "https://pubmed.ncbi.nlm.nih.gov/43224071/"
+      ],
+      "diagram": "spatial-atlas"
+    },
+    "sc-tinydense": {
+      "kind": "software",
+      "representation": "以每个样本在细胞状态空间中的密度形成可比较表示，再关联疾病和治疗史等样本级变量。",
+      "validation": "sc-tinydense",
+      "sources": [
+        "https://doi.org/10.1016/j.crmeth.2026.101678",
+        "https://pubmed.ncbi.nlm.nih.gov/43186672/"
+      ],
+      "diagram": "expression-transfer"
+    },
+    "sc-paired-inference": {
+      "kind": "benchmark",
+      "representation": "将细胞级检验与按受试者汇总的配对模型并列，并保持受试者结构进行标签置换。",
+      "validation": "sc-paired-inference",
+      "sources": [
+        "https://doi.org/10.1371/journal.pone.0364282",
+        "https://pubmed.ncbi.nlm.nih.gov/43165522/"
+      ],
+      "diagram": "benchmark-split"
+    },
+    "protein-proteinchat": {
+      "kind": "model",
+      "representation": "利用 Swiss-Prot 整理的超过 150 万组蛋白、问题和答案，学习序列与功能文本的对应关系。",
+      "validation": "protein-proteinchat",
+      "sources": [
+        "https://doi.org/10.1038/s41594-026-01943-z",
+        "https://pubmed.ncbi.nlm.nih.gov/43206546/"
+      ],
+      "diagram": "protein-text"
+    },
+    "protein-homology-splits": {
+      "kind": "benchmark",
+      "representation": "在随机划分和按序列一致性分组的划分上比较 6 种方法，另看最近邻直接转移标签的表现。",
+      "validation": "protein-homology-splits",
+      "sources": [
+        "https://doi.org/10.1142/s0219720026500174",
+        "https://pubmed.ncbi.nlm.nih.gov/43154603/"
+      ],
+      "diagram": "benchmark-split"
+    },
+    "protein-riepair": {
+      "kind": "model",
+      "representation": "把 ESM2 表示放入双曲图模型，结合对称的邻接关系和蛋白对的局部几何特征。",
+      "validation": "protein-riepair",
+      "sources": [
+        "https://doi.org/10.1016/j.compbiolchem.2026.109678",
+        "https://pubmed.ncbi.nlm.nih.gov/43243029/"
+      ],
+      "diagram": "pair-label"
+    },
+    "protein-dynaallo": {
+      "kind": "model",
+      "representation": "图模型把残基邻域与动态特征共同表示，对各残基是否属于变构区域评分。",
+      "validation": "protein-dynaallo",
+      "sources": [
+        "https://doi.org/10.1021/acs.jcim.6c02299",
+        "https://pubmed.ncbi.nlm.nih.gov/43242101/"
+      ],
+      "diagram": "sequence"
+    },
+    "protein-dm-nmr": {
+      "kind": "model",
+      "representation": "扩散模型学习完整频谱的统计特征，重建时同时考虑时域信号的低秩约束。",
+      "validation": "protein-dm-nmr",
+      "sources": [
+        "https://doi.org/10.1021/acs.analchem.6c06330",
+        "https://pubmed.ncbi.nlm.nih.gov/43196503/"
+      ],
+      "diagram": "spectrum-recovery"
+    },
+    "protein-fantasia-chestnut": {
+      "kind": "benchmark",
+      "representation": "对齐 FANTASIA、Blast2GO 和 AHRD 的注释，分开衡量术语完全相同、语义接近与注释覆盖。",
+      "validation": "protein-fantasia-chestnut",
+      "sources": [
+        "https://doi.org/10.3389/fbinf.2026.1993406",
+        "https://pubmed.ncbi.nlm.nih.gov/43214438/"
+      ],
+      "diagram": "benchmark-split"
+    },
+    "protein-cyp2d6-clearance": {
+      "kind": "model",
+      "representation": "将变异效应回归与对比学习结合，使蛋白语言模型的表征适配特定药物的代谢任务。",
+      "validation": "protein-cyp2d6-clearance",
+      "sources": [
+        "https://doi.org/10.1186/s13321-026-01347-7",
+        "https://pubmed.ncbi.nlm.nih.gov/43150370/"
+      ],
+      "diagram": "pair-label"
+    },
+    "imaging-cytology-transfer": {
+      "kind": "benchmark",
+      "representation": "对比线性探测、低秩适配、提示学习及其他适配方案，并把全量微调和 ResNet-50 纳入基线。",
+      "validation": "imaging-cytology-transfer",
+      "sources": [
+        "https://doi.org/10.1109/tbme.2026.3766486",
+        "https://pubmed.ncbi.nlm.nih.gov/43227412/"
+      ],
+      "diagram": "benchmark-split"
+    },
+    "imaging-wsi-recurrence": {
+      "kind": "benchmark",
+      "representation": "比较 15 个病理基础模型搭配线性、MLP、ViT 和 TransMIL 等聚合方法的表现，另评估整张切片编码器。",
+      "validation": "imaging-wsi-recurrence",
+      "sources": [
+        "https://doi.org/10.1016/j.labinv.2026.106191",
+        "https://pubmed.ncbi.nlm.nih.gov/43211730/"
+      ],
+      "diagram": "benchmark-split"
+    },
+    "imaging-cryoet-slabs": {
+      "kind": "research",
+      "representation": "聚合扩散模型特征得到区域估计，经 Cellpose 区分相连区域，再把所得掩膜作为监督信号。",
+      "validation": "imaging-cryoet-slabs",
+      "sources": [
+        "https://doi.org/10.1109/cvpr54509.2026.02122",
+        "https://pubmed.ncbi.nlm.nih.gov/43225864/"
+      ],
+      "diagram": "instance-masks"
+    },
+    "imaging-globeready": {
+      "kind": "research",
+      "representation": "GlobeReady 把照片映射成视觉向量，按相似度取回前十张候选图像。",
+      "validation": "imaging-globeready",
+      "sources": [
+        "https://doi.org/10.1136/bjo-2026-330846",
+        "https://pubmed.ncbi.nlm.nih.gov/43212083/"
+      ],
+      "diagram": "image-neighbors"
+    },
+    "imaging-cellposesam": {
+      "kind": "model",
+      "representation": "将 SAM v1 与 DINO v3 的预训练 Transformer 分别适配至 Cellpose 框架，比较跨图像类别和扰动下的表现。",
+      "validation": "imaging-cellposesam",
+      "sources": [
+        "https://doi.org/10.1038/s41592-026-03283-8",
+        "https://pubmed.ncbi.nlm.nih.gov/43228861/"
+      ],
+      "diagram": "segmentation"
+    },
+    "imaging-brain-anomaly": {
+      "kind": "benchmark",
+      "representation": "把重建误差和嵌入空间中的异常程度分别作为病灶线索，对照监督 U-Net 与微调的基础模型。",
+      "validation": "imaging-brain-anomaly",
+      "sources": [
+        "https://doi.org/10.1038/s41746-026-03516-2",
+        "https://pubmed.ncbi.nlm.nih.gov/43180389/"
+      ],
+      "diagram": "benchmark-split"
+    },
+    "drug-mcff-ddie": {
+      "kind": "model",
+      "representation": "将结构与图谱表示合并，对每个事件标签分别评分。分开报告辅助事件可见与骨架隔离的结果。",
+      "validation": "drug-mcff-ddie",
+      "sources": [
+        "https://doi.org/10.1080/10255842.2026.2778702",
+        "https://pubmed.ncbi.nlm.nih.gov/43217736/"
+      ],
+      "diagram": "pair-label"
+    },
+    "drug-specmol": {
+      "kind": "model",
+      "representation": "不同模态共享带类型标记的数值文本表示，由 70 亿参数模型处理，按各任务的标准分别计分。",
+      "validation": "drug-specmol",
+      "sources": [
+        "https://doi.org/10.1021/acs.jcim.6c02724",
+        "https://pubmed.ncbi.nlm.nih.gov/43239987/"
+      ],
+      "diagram": "spectrum-structure"
+    },
+    "drug-ada-prediction": {
+      "kind": "research",
+      "representation": "研究分别评估统计分类与定量系统药理模型，比较分类误差、绝对发生率偏差和相对趋势。",
+      "validation": "drug-ada-prediction",
+      "sources": [
+        "https://doi.org/10.1080/19420862.2026.2769699",
+        "https://pubmed.ncbi.nlm.nih.gov/43162156/"
+      ],
+      "diagram": "benchmark-split"
+    },
+    "drug-drugchat": {
+      "kind": "model",
+      "representation": "结构与图像各自编码，结合对话上下文生成回答。不同任务使用不同的评价口径。",
+      "validation": "drug-drugchat",
+      "sources": [
+        "https://doi.org/10.1016/j.crmeth.2026.101698",
+        "https://pubmed.ncbi.nlm.nih.gov/43223195/"
+      ],
+      "diagram": "molecule-text"
+    },
+    "drug-organoid-transfer": {
+      "kind": "research",
+      "representation": "显式建模药物与样本特征之间的交互。先比较细胞系数据的预测，再看各类器官队列上的迁移。",
+      "validation": "drug-organoid-transfer",
+      "sources": [
+        "https://doi.org/10.1016/j.isci.2026.118477",
+        "https://pubmed.ncbi.nlm.nih.gov/43219712/"
+      ],
+      "diagram": "expression-transfer"
+    },
+    "drug-mosq-labels": {
+      "kind": "benchmark",
+      "representation": "对比标签可见性不同的预训练设置，再用等规模子集、逐药回归和 RNA 近邻估计模型之外的贡献。",
+      "validation": "drug-mosq-labels",
+      "sources": [
+        "https://doi.org/10.1093/bioinformatics/btag934",
+        "https://pubmed.ncbi.nlm.nih.gov/43182983/"
+      ],
+      "diagram": "benchmark-split"
+    },
+    "imaging-cin-signatures": {
+      "kind": "research",
+      "representation": "固定病理基础模型的图块表示，利用门控注意力汇聚图块，对不同染色体不稳定性特征分别评分。",
+      "validation": "imaging-cin-signatures",
+      "sources": [
+        "https://doi.org/10.1016/j.prp.2026.156778",
+        "https://pubmed.ncbi.nlm.nih.gov/43166220/"
+      ],
+      "diagram": "attention-pool"
+    },
+    "clinical-ecg-scaling": {
+      "kind": "benchmark",
+      "representation": "采用一维视觉 Transformer 掩码自编码器，固定预处理和超参数，比较不同规模的预训练与随机初始化。",
+      "validation": "clinical-ecg-scaling",
+      "sources": [
+        "https://doi.org/10.1093/jamia/ocag213",
+        "https://pubmed.ncbi.nlm.nih.gov/43198590/"
+      ],
+      "diagram": "signal-evaluation"
+    },
+    "clinical-report-extraction": {
+      "kind": "benchmark",
+      "representation": "分别测试专用提取工具和通用语言模型，把生成字段与配对参考逐项比较。",
+      "validation": "clinical-report-extraction",
+      "sources": [
+        "https://doi.org/10.2196/92896",
+        "https://pubmed.ncbi.nlm.nih.gov/43192079/"
+      ],
+      "diagram": "evidence-extraction"
+    },
+    "clinical-pcavision": {
+      "kind": "research",
+      "representation": "多中心前瞻性配对比较。两种影像独立定位可疑病灶，以检出率差的 95% 置信区间对照预设界值。",
+      "validation": "clinical-pcavision",
+      "sources": [
+        "https://doi.org/10.1016/j.landig.2026.101076",
+        "https://pubmed.ncbi.nlm.nih.gov/43161175/"
+      ],
+      "diagram": "paired-interval"
+    },
+    "clinical-spikenet2": {
+      "kind": "research",
+      "representation": "把随时间变化的分数汇总到整份记录。研究对比最大值和在蒙特利尔队列提出的探索性高分位数方法。",
+      "validation": "clinical-spikenet2",
+      "sources": [
+        "https://doi.org/10.1002/epi.70667",
+        "https://pubmed.ncbi.nlm.nih.gov/43239149/"
+      ],
+      "diagram": "signal-evaluation"
+    },
+    "clinical-moa-idh1": {
+      "kind": "model",
+      "representation": "先评估关闭组织学工具时生成的结构化报告，再与组织学特征融合，按资料可用性比较三个子队列。",
+      "validation": "clinical-moa-idh1",
+      "sources": [
+        "https://doi.org/10.1109/tbme.2026.3764093",
+        "https://pubmed.ncbi.nlm.nih.gov/43192024/"
+      ],
+      "diagram": "clinical-multimodal"
+    },
+    "tools-variantscape": {
+      "kind": "resource",
+      "representation": "先抽取并统一实体名称，再根据摘要上下文复核三方关系，汇入可查询的文献图谱。",
+      "validation": "tools-variantscape",
+      "sources": [
+        "https://doi.org/10.1136/bmjopen-2026-119245",
+        "https://pubmed.ncbi.nlm.nih.gov/43243292/"
+      ],
+      "diagram": "evidence-extraction"
+    },
+    "tools-scivisagentbench": {
+      "kind": "benchmark",
+      "representation": "组合图像指标、代码与规则检查、任务专属评估和语言模型评判，再考察与专家判断的一致性。",
+      "validation": "tools-scivisagentbench",
+      "sources": [
+        "https://doi.org/10.1109/tvcg.2026.3767835",
+        "https://pubmed.ncbi.nlm.nih.gov/43241589/"
+      ],
+      "diagram": "benchmark-split"
+    },
+    "tools-el-agente-grafico": {
+      "kind": "software",
+      "representation": "图记录允许的状态转换和结果来源，模型在明确的决策点选择后续路径。",
+      "validation": "tools-el-agente-grafico",
+      "sources": [
+        "https://doi.org/10.1039/d6sc06851k",
+        "https://pubmed.ncbi.nlm.nih.gov/43208714/"
+      ],
+      "diagram": "graph-features"
+    },
+    "tools-medical-agent-evidence": {
+      "kind": "perspective",
+      "representation": "把各组件分别正确、信息完整传递和最终决策质量拆成三个可独立追问的问题。",
+      "validation": "tools-medical-agent-evidence",
+      "sources": [
+        "https://doi.org/10.2196/112250",
+        "https://pubmed.ncbi.nlm.nih.gov/43226748/"
+      ],
+      "diagram": "research-workflow"
+    },
+    "tools-ophthalmic-code": {
+      "kind": "benchmark",
+      "representation": "分开评价能否运行、所需补充提示、训练结果的宏平均 AUROC 与专家对代码质量的评分。",
+      "validation": "tools-ophthalmic-code",
+      "sources": [
+        "https://doi.org/10.1016/j.ophtha.2026.12.010",
+        "https://pubmed.ncbi.nlm.nih.gov/43186736/"
+      ],
+      "diagram": "research-workflow"
     }
   },
   "brainstormByRecordKind": {

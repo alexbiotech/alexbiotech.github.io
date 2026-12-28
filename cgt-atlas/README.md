@@ -2,7 +2,7 @@
 
 公开网站：https://alexbiotech.github.io/cgt-atlas/
 
-资料快照：2026-12-28。当前版本数量见 release.json。疗法、登记试验和产品—监管地区资料分别计数，不能混加成产品总数。
+资料更新：2026-12-28。当前版本数量见 release.json。疗法、登记试验和产品—监管地区资料分别计数，不能混加成产品总数。
 
 ## 使用
 
@@ -38,3 +38,15 @@
 纯静态 HTML/CSS/JavaScript，无需账户或后台。原始出版物权利归各权利人。公开仓库提供摘要性解读及溯源链接，不复制全文论文和完整研究方案。
 
 `comparators` 是相关技术路线或治疗选项，不代表原研究实际对照；页面和 Markdown/CSV 导出均明确标注。地区字段综合研究、开发与所列监管资料，不能直接当作获批或可及地区清单。预临床论文作者机构与试验申办方分列。
+
+## 2026-12-28
+
+本次重新读取 ClinicalTrials.gov 的 17 组查询和补充注册号，保留原有 ID，并补充有明确干预依据的记录。登记结果模块、分配、分期、入组口径和登记时间可以分别检索或导出。收录范围与日期见 registry-classification.md。新增论文与监管来源的适用人群、终点和分母见 therapies.json 的 outcomes 及 sources。不同研究的百分比不可作疗效排名。对照组、亚组或随访时间存在差异时，须按所列原文解释。
+
+监管目录核对了 2026-12-22 的 FDA 产品页。其余地区按各条来源日期保留。加拿大 DPD 的上市前取消、已批准和登记销售状态，以及韩国历史表的日期均不作首次批准或供货结论。
+
+按 [新增收录](https://alexbiotech.github.io/cgt-atlas/#trials?scope=new)、[状态变化](https://alexbiotech.github.io/cgt-atlas/#trials?scope=changed) 或 [关联疗法](https://alexbiotech.github.io/cgt-atlas/#trials?scope=linked) 过滤。新增收录按进入本索引的日期计算。状态变化与上次登记快照比较。疗法记录中的 `registryLinks` 保存对应登记的类型、状态、分期、更新日及结果模块标志。观察性研究仅链接到官方页面。
+
+[分享疗法对比](https://alexbiotech.github.io/cgt-atlas/#compare?ids=cgt-zenddmya,systemic-casgevy) 不改变读者自己的选择。2026-12-28 标记为新增的 36 项疗法与研究包括当天先行发布的 7 项。
+
+在仓库根目录运行 `python3 _build/check_atlases.py --refresh` 更新前端文件版本与清单，运行 `python3 _build/check_atlases.py` 核对统计、来源、登记关联与文件哈希。

@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "auditedAt": "2026-12-03",
-  "evidenceAsOf": "2026-12-02",
-  "auditVersion": "global-catalog-179-reconciled-2026-12-03",
-  "curatedRecords": 471,
+  "auditedAt": "2026-12-28",
+  "evidenceAsOf": "2026-12-28",
+  "auditVersion": "catalog-180-2026-12-28",
+  "curatedRecords": 507,
   "biomedBaseline": {
     "files": [
       {
@@ -24,8 +24,8 @@
     "originalExampleIdentityCount": 461
   },
   "sourceSnapshots": {
-    "cgt-atlas/therapies.json": "88269603321466760b5d2d72e303652006a395c33ddd3fe18f5e74cda49ff5bf",
-    "cgt-atlas/approved-catalog.json": "a941ccdfbe65df1e8dc13c0918a10d0c4379b6885b111fe803d1ca551f3228f9"
+    "cgt-atlas/therapies.json": "6545c7baebdfb6a71236950a0efb18c227637e1090fec0a31e5af08d60a4ec5c",
+    "cgt-atlas/approved-catalog.json": "94027c4e5a487a2273c8516d1b5bf0e83d0490c0f7da95344a986a0b581e4c14"
   },
   "scope": "按已列来源逐行交叉关联；这是有边界的资料集检查，不是全球所有疗法的清单。",
   "countingNotes": [
@@ -2675,8 +2675,8 @@
       "id": "regional-ca-1fc3130b8b68",
       "name": "ABECMA",
       "region": "CA",
-      "classification": "verified_missing_regional_event",
-      "classificationLabel": "地区事件待补齐",
+      "classification": "resolved_regional_event",
+      "classificationLabel": "已补地区事件",
       "matchedRecords": [
         {
           "record_id": "oncology-abecma",
@@ -2689,14 +2689,14 @@
         "https://health-products.canada.ca/api/drug/drugproduct/?brandname=ABECMA&lang=en&type=json",
         "https://health-products.canada.ca/api/drug/status/?id=100557&lang=en&type=json"
       ],
-      "needsFollowUp": true
+      "needsFollowUp": false
     },
     {
       "id": "regional-ca-ed314d8859d6",
       "name": "ADSTILADRIN",
       "region": "CA",
-      "classification": "verified_missing_regional_event",
-      "classificationLabel": "地区事件待补齐",
+      "classification": "resolved_regional_event",
+      "classificationLabel": "已补地区事件",
       "matchedRecords": [
         {
           "record_id": "oncology-adstiladrin",
@@ -2709,14 +2709,14 @@
         "https://health-products.canada.ca/api/drug/drugproduct/?brandname=ADSTILADRIN&lang=en&type=json",
         "https://health-products.canada.ca/api/drug/status/?id=106917&lang=en&type=json"
       ],
-      "needsFollowUp": true
+      "needsFollowUp": false
     },
     {
       "id": "regional-ca-ac98674ea496",
       "name": "AMTAGVI",
       "region": "CA",
-      "classification": "verified_missing_regional_event",
-      "classificationLabel": "地区事件待补齐",
+      "classification": "resolved_regional_event",
+      "classificationLabel": "已补地区事件",
       "matchedRecords": [
         {
           "record_id": "oncology-amtagvi",
@@ -2729,14 +2729,14 @@
         "https://health-products.canada.ca/api/drug/drugproduct/?brandname=AMTAGVI&lang=en&type=json",
         "https://health-products.canada.ca/api/drug/status/?id=106331&lang=en&type=json"
       ],
-      "needsFollowUp": true
+      "needsFollowUp": false
     },
     {
       "id": "regional-ca-aa71bd422e40",
       "name": "BEQVEZ",
       "region": "CA",
-      "classification": "verified_missing_regional_event",
-      "classificationLabel": "地区事件待补齐",
+      "classification": "resolved_regional_event",
+      "classificationLabel": "已补地区事件",
       "matchedRecords": [
         {
           "record_id": "systemic-beqvez",
@@ -2749,14 +2749,14 @@
         "https://health-products.canada.ca/api/drug/drugproduct/?brandname=BEQVEZ&lang=en&type=json",
         "https://health-products.canada.ca/api/drug/status/?id=103268&lang=en&type=json"
       ],
-      "needsFollowUp": true
+      "needsFollowUp": false
     },
     {
       "id": "regional-ca-d818daa9aca9",
       "name": "BREYANZI",
       "region": "CA",
-      "classification": "verified_missing_regional_event",
-      "classificationLabel": "地区事件待补齐",
+      "classification": "resolved_regional_event",
+      "classificationLabel": "已补地区事件",
       "matchedRecords": [
         {
           "record_id": "oncology-breyanzi",
@@ -2769,14 +2769,14 @@
         "https://health-products.canada.ca/api/drug/drugproduct/?brandname=BREYANZI&lang=en&type=json",
         "https://health-products.canada.ca/api/drug/status/?id=101618&lang=en&type=json"
       ],
-      "needsFollowUp": true
+      "needsFollowUp": false
     },
     {
       "id": "regional-ca-a1eaaa3363e8",
       "name": "CARVYKTI",
       "region": "CA",
-      "classification": "verified_missing_regional_event",
-      "classificationLabel": "地区事件待补齐",
+      "classification": "resolved_regional_event",
+      "classificationLabel": "已补地区事件",
       "matchedRecords": [
         {
           "record_id": "oncology-carvykti",
@@ -2789,14 +2789,14 @@
         "https://health-products.canada.ca/api/drug/drugproduct/?brandname=CARVYKTI&lang=en&type=json",
         "https://health-products.canada.ca/api/drug/status/?id=102410&lang=en&type=json"
       ],
-      "needsFollowUp": true
+      "needsFollowUp": false
     },
     {
       "id": "regional-ca-c5fda3cb7cd5",
       "name": "CASGEVY",
       "region": "CA",
-      "classification": "verified_missing_regional_event",
-      "classificationLabel": "地区事件待补齐",
+      "classification": "resolved_regional_event",
+      "classificationLabel": "已补地区事件",
       "matchedRecords": [
         {
           "record_id": "systemic-casgevy",
@@ -2809,14 +2809,14 @@
         "https://health-products.canada.ca/api/drug/drugproduct/?brandname=CASGEVY&lang=en&type=json",
         "https://health-products.canada.ca/api/drug/status/?id=104074&lang=en&type=json"
       ],
-      "needsFollowUp": true
+      "needsFollowUp": false
     },
     {
       "id": "regional-ca-2396836fc57d",
       "name": "HEMGENIX",
       "region": "CA",
-      "classification": "verified_missing_regional_event",
-      "classificationLabel": "地区事件待补齐",
+      "classification": "resolved_regional_event",
+      "classificationLabel": "已补地区事件",
       "matchedRecords": [
         {
           "record_id": "systemic-hemgenix",
@@ -2829,14 +2829,14 @@
         "https://health-products.canada.ca/api/drug/drugproduct/?brandname=HEMGENIX&lang=en&type=json",
         "https://health-products.canada.ca/api/drug/status/?id=103109&lang=en&type=json"
       ],
-      "needsFollowUp": true
+      "needsFollowUp": false
     },
     {
       "id": "regional-ca-89d9a9f3cada",
       "name": "KYMRIAH",
       "region": "CA",
-      "classification": "verified_missing_regional_event",
-      "classificationLabel": "地区事件待补齐",
+      "classification": "resolved_regional_event",
+      "classificationLabel": "已补地区事件",
       "matchedRecords": [
         {
           "record_id": "oncology-kymriah",
@@ -2849,14 +2849,14 @@
         "https://health-products.canada.ca/api/drug/drugproduct/?brandname=KYMRIAH&lang=en&type=json",
         "https://health-products.canada.ca/api/drug/status/?id=97104&lang=en&type=json"
       ],
-      "needsFollowUp": true
+      "needsFollowUp": false
     },
     {
       "id": "regional-ca-ef3f655d7871",
       "name": "LUXTURNA",
       "region": "CA",
-      "classification": "verified_missing_regional_event",
-      "classificationLabel": "地区事件待补齐",
+      "classification": "resolved_regional_event",
+      "classificationLabel": "已补地区事件",
       "matchedRecords": [
         {
           "record_id": "neuro-approved-luxturna",
@@ -2869,14 +2869,14 @@
         "https://health-products.canada.ca/api/drug/drugproduct/?brandname=LUXTURNA&lang=en&type=json",
         "https://health-products.canada.ca/api/drug/status/?id=99512&lang=en&type=json"
       ],
-      "needsFollowUp": true
+      "needsFollowUp": false
     },
     {
       "id": "regional-ca-49dc46355c4d",
       "name": "TECARTUS",
       "region": "CA",
-      "classification": "verified_missing_regional_event",
-      "classificationLabel": "地区事件待补齐",
+      "classification": "resolved_regional_event",
+      "classificationLabel": "已补地区事件",
       "matchedRecords": [
         {
           "record_id": "oncology-tecartus",
@@ -2890,14 +2890,14 @@
         "https://health-products.canada.ca/api/drug/status/?id=100600&lang=en&type=json",
         "https://health-products.canada.ca/api/drug/status/?id=102173&lang=en&type=json"
       ],
-      "needsFollowUp": true
+      "needsFollowUp": false
     },
     {
       "id": "regional-ca-c7e9f358fee7",
       "name": "YESCARTA",
       "region": "CA",
-      "classification": "verified_missing_regional_event",
-      "classificationLabel": "地区事件待补齐",
+      "classification": "resolved_regional_event",
+      "classificationLabel": "已补地区事件",
       "matchedRecords": [
         {
           "record_id": "oncology-yescarta",
@@ -2910,14 +2910,14 @@
         "https://health-products.canada.ca/api/drug/drugproduct/?brandname=YESCARTA&lang=en&type=json",
         "https://health-products.canada.ca/api/drug/status/?id=97587&lang=en&type=json"
       ],
-      "needsFollowUp": true
+      "needsFollowUp": false
     },
     {
       "id": "regional-ca-17222a487375",
       "name": "ZOLGENSMA",
       "region": "CA",
-      "classification": "verified_missing_regional_event",
-      "classificationLabel": "地区事件待补齐",
+      "classification": "resolved_regional_event",
+      "classificationLabel": "已补地区事件",
       "matchedRecords": [
         {
           "record_id": "neuro-approved-zolgensma",
@@ -2930,14 +2930,14 @@
         "https://health-products.canada.ca/api/drug/drugproduct/?brandname=ZOLGENSMA&lang=en&type=json",
         "https://health-products.canada.ca/api/drug/status/?id=99897&lang=en&type=json"
       ],
-      "needsFollowUp": true
+      "needsFollowUp": false
     },
     {
       "id": "regional-kr-58c186544364",
       "name": "킴리아주",
       "region": "KR",
-      "classification": "verified_missing_regional_event",
-      "classificationLabel": "地区事件待补齐",
+      "classification": "resolved_regional_event",
+      "classificationLabel": "已补地区事件",
       "matchedRecords": [
         {
           "record_id": "oncology-kymriah",
@@ -2948,14 +2948,14 @@
       "sourceUrls": [
         "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf"
       ],
-      "needsFollowUp": true
+      "needsFollowUp": false
     },
     {
       "id": "regional-kr-21fa3c7a6229",
       "name": "졸겐스마주",
       "region": "KR",
-      "classification": "verified_missing_regional_event",
-      "classificationLabel": "地区事件待补齐",
+      "classification": "resolved_regional_event",
+      "classificationLabel": "已补地区事件",
       "matchedRecords": [
         {
           "record_id": "neuro-approved-zolgensma",
@@ -2966,7 +2966,7 @@
       "sourceUrls": [
         "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf"
       ],
-      "needsFollowUp": true
+      "needsFollowUp": false
     },
     {
       "id": "regional-kr-28c7a7323d1c",
@@ -3140,8 +3140,8 @@
       "id": "regional-kr-ff8ee55ed7b7",
       "name": "럭스터나주",
       "region": "KR",
-      "classification": "verified_missing_regional_event",
-      "classificationLabel": "地区事件待补齐",
+      "classification": "resolved_regional_event",
+      "classificationLabel": "已补地区事件",
       "matchedRecords": [
         {
           "record_id": "neuro-approved-luxturna",
@@ -3152,14 +3152,14 @@
       "sourceUrls": [
         "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf"
       ],
-      "needsFollowUp": true
+      "needsFollowUp": false
     },
     {
       "id": "regional-kr-1ac27aa78f82",
       "name": "카빅티주",
       "region": "KR",
-      "classification": "verified_missing_regional_event",
-      "classificationLabel": "地区事件待补齐",
+      "classification": "resolved_regional_event",
+      "classificationLabel": "已补地区事件",
       "matchedRecords": [
         {
           "record_id": "oncology-carvykti",
@@ -3170,14 +3170,14 @@
       "sourceUrls": [
         "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf"
       ],
-      "needsFollowUp": true
+      "needsFollowUp": false
     },
     {
       "id": "regional-kr-9f49142a75b5",
       "name": "헴제닉스주",
       "region": "KR",
-      "classification": "verified_missing_regional_event",
-      "classificationLabel": "地区事件待补齐",
+      "classification": "resolved_regional_event",
+      "classificationLabel": "已补地区事件",
       "matchedRecords": [
         {
           "record_id": "systemic-hemgenix",
@@ -3188,7 +3188,7 @@
       "sourceUrls": [
         "https://ltfu.mfds.go.kr/kukuDocs/getFile/pRLUntKc8hL/pdf"
       ],
-      "needsFollowUp": true
+      "needsFollowUp": false
     },
     {
       "id": "regional-au-abae4086d265",
@@ -3335,6 +3335,25 @@
         "https://www.tga.gov.au/sites/default/files/auspar-talimogene-laherparepvec-160531.pdf",
         "https://www.tga.gov.au/resources/cancellations-by-sponsors/imlygic-talimogene-laherparepvec-one-million-pfuml-injection-solution-vial-cancelled-under-section-301c-act",
         "https://www.tga.gov.au/resources/cancellations-by-sponsors/imlygic-talimogene-laherparepvec-one-hundred-million-pfuml-injection-solution-vial-cancelled-under-section-301c-act"
+      ],
+      "needsFollowUp": false
+    },
+    {
+      "id": "fda-zenddmya",
+      "name": "ZENDDMYA (anitocabtagene autoleucel)",
+      "region": "US",
+      "classification": "resolved_added_record",
+      "classificationLabel": "已补独立记录",
+      "matchedRecords": [
+        {
+          "record_id": "cgt-zenddmya",
+          "name": "ZENDDMYA（anitocabtagene autoleucel）",
+          "basis": "FDA STN 125864"
+        }
+      ],
+      "sourceUrls": [
+        "https://www.fda.gov/vaccines-blood-biologics/zenddmya",
+        "https://www.fda.gov/media/197473/download?attachment"
       ],
       "needsFollowUp": false
     }
@@ -3989,7 +4008,7 @@
       "matchedRecords": [
         {
           "record_id": "neuro-clin-anpd001-0",
-          "name": "ANPD001",
+          "name": "Sasineprocel（ANPD001）",
           "basis": "normalized_alias"
         }
       ],
@@ -5739,7 +5758,7 @@
       "matchedRecords": [
         {
           "record_id": "coverage-nct07748403",
-          "name": "PM577：Wilson病先导编辑研究",
+          "name": "PM577a：Wilson病体内先导编辑研究",
           "basis": "primary_paper_or_registry_identity"
         }
       ],
@@ -10311,10 +10330,11 @@
       "area": "cardiovascular",
       "modality": "in-vivo-gene",
       "stage": "preclinical",
-      "count": 2,
+      "count": 3,
       "record_ids": [
         "coverage-paper-10-1038-s41591-025-03508-x",
-        "coverage2-10-1038-s41587-025-02838-y"
+        "coverage2-10-1038-s41587-025-02838-y",
+        "cardiovascular-sarna-vegf"
       ],
       "classification": "represented",
       "reason": "按主要疾病领域、主要模态与本条证据阶段计数；记录数量不是疗效或该领域全部研究数量。"
@@ -10354,12 +10374,13 @@
       "area": "cardiovascular",
       "modality": "msc",
       "stage": "clinical",
-      "count": 4,
+      "count": 5,
       "record_ids": [
         "systemic-chart1",
         "systemic-plx-pad",
         "systemic-stempeucel-cli",
-        "systemic-dreamhf"
+        "systemic-dreamhf",
+        "cgt-07987369"
       ],
       "classification": "represented",
       "reason": "按主要疾病领域、主要模态与本条证据阶段计数；记录数量不是疗效或该领域全部研究数量。"
@@ -10440,13 +10461,15 @@
       "area": "cardiovascular",
       "modality": "other-cell",
       "stage": "clinical",
-      "count": 5,
+      "count": 7,
       "record_ids": [
         "systemic-bami",
         "systemic-caduceus",
         "systemic-allstar",
         "systemic-concert-hf",
-        "systemic-cardiamp"
+        "systemic-cardiamp",
+        "cgt-07994363",
+        "cgt-08011666"
       ],
       "classification": "represented",
       "reason": "按主要疾病领域、主要模态与本条证据阶段计数；记录数量不是疗效或该领域全部研究数量。"
@@ -11878,7 +11901,7 @@
       "area": "immune",
       "modality": "car-t",
       "stage": "clinical",
-      "count": 29,
+      "count": 30,
       "record_ids": [
         "immune-nct07301164",
         "immune-nct06799247",
@@ -11908,7 +11931,8 @@
         "immune-nct06428188",
         "immune-nct06920433",
         "coverage-nct07439796",
-        "coverage2-nct06917742"
+        "coverage2-nct06917742",
+        "cgt-ukt-cart19-ms"
       ],
       "classification": "represented",
       "reason": "按主要疾病领域、主要模态与本条证据阶段计数；记录数量不是疗效或该领域全部研究数量。"
@@ -12083,10 +12107,12 @@
       "area": "immune",
       "modality": "in-vivo-gene",
       "stage": "preclinical",
-      "count": 0,
-      "record_ids": [],
-      "classification": "empty_in_curated_not_evidence_of_absence",
-      "reason": "每条资料仅按主要领域和主要模态计数；不能把交叉归类、未批准、未被选入与不存在混为一谈。"
+      "count": 1,
+      "record_ids": [
+        "immune-dopg-lnp-ms"
+      ],
+      "classification": "represented",
+      "reason": "按主要疾病领域、主要模态与本条证据阶段计数；记录数量不是疗效或该领域全部研究数量。"
     },
     {
       "area": "immune",
@@ -12161,9 +12187,10 @@
       "area": "immune",
       "modality": "nk",
       "stage": "clinical",
-      "count": 1,
+      "count": 2,
       "record_ids": [
-        "immune-nct06434363"
+        "immune-nct06434363",
+        "cgt-08016502"
       ],
       "classification": "represented",
       "reason": "按主要疾病领域、主要模态与本条证据阶段计数；记录数量不是疗效或该领域全部研究数量。"
@@ -12467,14 +12494,15 @@
       "area": "metabolic",
       "modality": "gene-editing",
       "stage": "clinical",
-      "count": 6,
+      "count": 7,
       "record_ids": [
         "systemic-cps1",
         "systemic-beam-302",
         "systemic-hmi-103",
         "systemic-sb-318",
         "systemic-sb-913",
-        "coverage-nct07748403"
+        "coverage-nct07748403",
+        "cgt-07993401"
       ],
       "classification": "represented",
       "reason": "按主要疾病领域、主要模态与本条证据阶段计数；记录数量不是疗效或该领域全部研究数量。"
@@ -12564,7 +12592,7 @@
       "area": "metabolic",
       "modality": "in-vivo-gene",
       "stage": "clinical",
-      "count": 9,
+      "count": 10,
       "record_ids": [
         "systemic-bmn307",
         "systemic-dtx301",
@@ -12574,7 +12602,8 @@
         "systemic-rgx-111",
         "systemic-rgx-121",
         "systemic-sar444836",
-        "systemic-st-920"
+        "systemic-st-920",
+        "metabolic-mrna-3927"
       ],
       "classification": "represented",
       "reason": "按主要疾病领域、主要模态与本条证据阶段计数；记录数量不是疗效或该领域全部研究数量。"
@@ -12980,10 +13009,12 @@
       "area": "musculoskeletal",
       "modality": "in-vivo-gene",
       "stage": "preclinical",
-      "count": 0,
-      "record_ids": [],
-      "classification": "empty_in_curated_not_evidence_of_absence",
-      "reason": "每条资料仅按主要领域和主要模态计数；不能把交叉归类、未批准、未被选入与不存在混为一谈。"
+      "count": 1,
+      "record_ids": [
+        "musculo-darc1-capsid"
+      ],
+      "classification": "represented",
+      "reason": "按主要疾病领域、主要模态与本条证据阶段计数；记录数量不是疗效或该领域全部研究数量。"
     },
     {
       "area": "musculoskeletal",
@@ -13276,7 +13307,7 @@
       "area": "neurology",
       "modality": "cell-replacement",
       "stage": "clinical",
-      "count": 12,
+      "count": 13,
       "record_ids": [
         "neuro-clin-bemdaneprocel-0",
         "neuro-clin-nrtx-1001-1",
@@ -13289,7 +13320,8 @@
         "neuro-clin-isc-hpnsc-0",
         "neuro-clin-transeuro-0",
         "neuro-clin-schwann-cells-spinal-cord-0",
-        "coverage-paper-10-1038-s41591-026-04525-0"
+        "coverage-paper-10-1038-s41591-026-04525-0",
+        "cgt-07981090"
       ],
       "classification": "represented",
       "reason": "按主要疾病领域、主要模态与本条证据阶段计数；记录数量不是疗效或该领域全部研究数量。"
@@ -13436,7 +13468,7 @@
       "area": "neurology",
       "modality": "in-vivo-gene",
       "stage": "clinical",
-      "count": 28,
+      "count": 29,
       "record_ids": [
         "neuro-clin-amt-130-0",
         "neuro-clin-ngn-401-0",
@@ -13465,7 +13497,8 @@
         "neuro-clin-sgt-001-0",
         "neuro-clin-tsha-101-0",
         "neuro-clin-vy-aadc01-0",
-        "coverage2-nct06900049"
+        "coverage2-nct06900049",
+        "cgt-07965763"
       ],
       "classification": "represented",
       "reason": "按主要疾病领域、主要模态与本条证据阶段计数；记录数量不是疗效或该领域全部研究数量。"
@@ -13498,12 +13531,13 @@
       "area": "neurology",
       "modality": "msc",
       "stage": "clinical",
-      "count": 4,
+      "count": 5,
       "record_ids": [
         "neuro-clin-nurown-0",
         "neuro-clin-lomecel-b-2",
         "neuro-clin-neurostem-2",
-        "neuro-clin-sb623-0"
+        "neuro-clin-sb623-0",
+        "cgt-07986160"
       ],
       "classification": "represented",
       "reason": "按主要疾病领域、主要模态与本条证据阶段计数；记录数量不是疗效或该领域全部研究数量。"
@@ -13586,11 +13620,13 @@
       "area": "neurology",
       "modality": "other-cell",
       "stage": "clinical",
-      "count": 3,
+      "count": 5,
       "record_ids": [
         "neuro-clin-cap-1002-4",
         "neuro-clin-cl2020-0",
-        "neuro-clin-multistem-stroke-1"
+        "neuro-clin-multistem-stroke-1",
+        "cgt-07989228",
+        "cgt-07976423"
       ],
       "classification": "represented",
       "reason": "按主要疾病领域、主要模态与本条证据阶段计数；记录数量不是疗效或该领域全部研究数量。"
@@ -13675,10 +13711,12 @@
       "area": "neurology",
       "modality": "tissue-engineering",
       "stage": "clinical",
-      "count": 0,
-      "record_ids": [],
-      "classification": "empty_in_curated_not_evidence_of_absence",
-      "reason": "每条资料仅按主要领域和主要模态计数；不能把交叉归类、未批准、未被选入与不存在混为一谈。"
+      "count": 1,
+      "record_ids": [
+        "cgt-07990112"
+      ],
+      "classification": "represented",
+      "reason": "按主要疾病领域、主要模态与本条证据阶段计数；记录数量不是疗效或该领域全部研究数量。"
     },
     {
       "area": "neurology",
@@ -13722,7 +13760,7 @@
       "area": "oncology",
       "modality": "car-t",
       "stage": "preclinical",
-      "count": 8,
+      "count": 9,
       "record_ids": [
         "oncology-model-02",
         "oncology-model-10",
@@ -13731,7 +13769,8 @@
         "oncology-model-06",
         "oncology-model-09",
         "oncology-model-05",
-        "oncology-model-07"
+        "oncology-model-07",
+        "oncology-apn-mrna-cart"
       ],
       "classification": "represented",
       "reason": "按主要疾病领域、主要模态与本条证据阶段计数；记录数量不是疗效或该领域全部研究数量。"
@@ -13740,7 +13779,7 @@
       "area": "oncology",
       "modality": "car-t",
       "stage": "clinical",
-      "count": 37,
+      "count": 43,
       "record_ids": [
         "oncology-nct04420754",
         "oncology-nct04309981",
@@ -13778,7 +13817,13 @@
         "oncology-nct04020575",
         "coverage-nct06500273",
         "coverage-nct06528301",
-        "coverage-paper-10-1056-nejmoa2408771"
+        "coverage-paper-10-1056-nejmoa2408771",
+        "cgt-jy231-dlbcl",
+        "cgt-mt027-mt026-hgg",
+        "cgt-thiscart19a-all",
+        "cgt-trovo-cel-asct",
+        "cgt-imc002-gi",
+        "cgt-08013980"
       ],
       "classification": "represented",
       "reason": "按主要疾病领域、主要模态与本条证据阶段计数；记录数量不是疗效或该领域全部研究数量。"
@@ -13787,7 +13832,7 @@
       "area": "oncology",
       "modality": "car-t",
       "stage": "approved",
-      "count": 14,
+      "count": 15,
       "record_ids": [
         "oncology-carvykti",
         "oncology-kymriah",
@@ -13802,7 +13847,8 @@
         "oncology-relma",
         "oncology-leni",
         "oncology-inati",
-        "oncology-zevor"
+        "oncology-zevor",
+        "cgt-zenddmya"
       ],
       "classification": "represented",
       "reason": "按主要疾病领域、主要模态与本条证据阶段计数；记录数量不是疗效或该领域全部研究数量。"
@@ -13847,11 +13893,12 @@
       "area": "oncology",
       "modality": "dendritic",
       "stage": "clinical",
-      "count": 3,
+      "count": 4,
       "record_ids": [
         "oncology-nct00678119",
         "oncology-nct06172634",
-        "oncology-nct00045968"
+        "oncology-nct00045968",
+        "cgt-07988799"
       ],
       "classification": "represented",
       "reason": "按主要疾病领域、主要模态与本条证据阶段计数；记录数量不是疗效或该领域全部研究数量。"
@@ -13961,10 +14008,11 @@
       "area": "oncology",
       "modality": "in-vivo-gene",
       "stage": "clinical",
-      "count": 2,
+      "count": 3,
       "record_ids": [
         "coverage2-nct06539338",
-        "coverage2-nct06695026"
+        "coverage2-nct06695026",
+        "oncology-intismeran"
       ],
       "classification": "represented",
       "reason": "按主要疾病领域、主要模态与本条证据阶段计数；记录数量不是疗效或该领域全部研究数量。"
@@ -14023,10 +14071,11 @@
       "area": "oncology",
       "modality": "nk",
       "stage": "clinical",
-      "count": 2,
+      "count": 3,
       "record_ids": [
         "oncology-nct05020678",
-        "oncology-nct05020015"
+        "oncology-nct05020015",
+        "cgt-08008559"
       ],
       "classification": "represented",
       "reason": "按主要疾病领域、主要模态与本条证据阶段计数；记录数量不是疗效或该领域全部研究数量。"
@@ -14134,7 +14183,7 @@
       "area": "oncology",
       "modality": "tcr-t",
       "stage": "clinical",
-      "count": 7,
+      "count": 8,
       "record_ids": [
         "oncology-pancreas-kras",
         "oncology-nct03132792",
@@ -14142,7 +14191,8 @@
         "oncology-nct03686124",
         "oncology-nct01621724",
         "coverage-nct03967223",
-        "coverage2-nct06218914"
+        "coverage2-nct06218914",
+        "cgt-08015670"
       ],
       "classification": "represented",
       "reason": "按主要疾病领域、主要模态与本条证据阶段计数；记录数量不是疗效或该领域全部研究数量。"
@@ -14171,12 +14221,14 @@
       "area": "oncology",
       "modality": "til",
       "stage": "clinical",
-      "count": 4,
+      "count": 6,
       "record_ids": [
         "oncology-cervical-til",
         "oncology-lung-til",
         "oncology-breast-til",
-        "coverage-nct06237881"
+        "coverage-nct06237881",
+        "cgt-07977372",
+        "cgt-08005478"
       ],
       "classification": "represented",
       "reason": "按主要疾病领域、主要模态与本条证据阶段计数；记录数量不是疗效或该领域全部研究数量。"
@@ -14433,7 +14485,7 @@
       "area": "ophthalmology",
       "modality": "in-vivo-gene",
       "stage": "clinical",
-      "count": 17,
+      "count": 20,
       "record_ids": [
         "neuro-clin-4d-150-0",
         "neuro-clin-rgx-314-8",
@@ -14451,7 +14503,10 @@
         "neuro-clin-spvn06-0",
         "neuro-clin-biib111-1",
         "coverage-nct06467344",
-        "coverage-nct06623279"
+        "coverage-nct06623279",
+        "cgt-atsn101-lca",
+        "cgt-reflect-lhon",
+        "cgt-08011874"
       ],
       "classification": "represented",
       "reason": "按主要疾病领域、主要模态与本条证据阶段计数；记录数量不是疗效或该领域全部研究数量。"
@@ -14778,10 +14833,12 @@
       "area": "other",
       "modality": "gene-editing",
       "stage": "preclinical",
-      "count": 0,
-      "record_ids": [],
-      "classification": "empty_in_curated_not_evidence_of_absence",
-      "reason": "每条资料仅按主要领域和主要模态计数；不能把交叉归类、未批准、未被选入与不存在混为一谈。"
+      "count": 1,
+      "record_ids": [
+        "gene-editing-mp-be"
+      ],
+      "classification": "represented",
+      "reason": "按主要疾病领域、主要模态与本条证据阶段计数；记录数量不是疗效或该领域全部研究数量。"
     },
     {
       "area": "other",
@@ -15279,11 +15336,12 @@
       "area": "otology",
       "modality": "in-vivo-gene",
       "stage": "clinical",
-      "count": 3,
+      "count": 4,
       "record_ids": [
         "neuro-clin-otof-fudan",
         "neuro-clin-ak-otof-0",
-        "neuro-clin-sens-501-0"
+        "neuro-clin-sens-501-0",
+        "cgt-wm04-otof"
       ],
       "classification": "represented",
       "reason": "按主要疾病领域、主要模态与本条证据阶段计数；记录数量不是疗效或该领域全部研究数量。"
@@ -15719,10 +15777,11 @@
       "area": "renal",
       "modality": "msc",
       "stage": "clinical",
-      "count": 2,
+      "count": 3,
       "record_ids": [
         "systemic-renaissancekidney",
-        "systemic-nephstrom"
+        "systemic-nephstrom",
+        "cgt-admsc-dkd"
       ],
       "classification": "represented",
       "reason": "按主要疾病领域、主要模态与本条证据阶段计数；记录数量不是疗效或该领域全部研究数量。"
@@ -16348,9 +16407,8 @@
     "catalog": {
       "covered_alias": 103,
       "covered_family": 9,
-      "resolved_regional_event": 30,
-      "resolved_added_record": 5,
-      "verified_missing_regional_event": 18,
+      "resolved_regional_event": 48,
+      "resolved_added_record": 6,
       "insufficient_cross_region_product_identity": 14
     },
     "biomedExamples": {
@@ -16364,7 +16422,7 @@
       "boundary_scope_candidate": 12,
       "cross_node_duplicate_candidate": 1
     },
-    "representedStructureCells": 116
+    "representedStructureCells": 120
   },
-  "crosswalkSha256": "43717815fcb237cf557f0efe36c81f0d93884899abf65eb7acdd54f793f69f5a"
+  "crosswalkSha256": "95cd2c8ff2ef1e368eb8a4c07c1c5297c47a0a593a11a97d5b6545c7ee696efb"
 }

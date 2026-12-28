@@ -1,9 +1,14 @@
 # AI × Bio Atlas
 
-Public website: https://alexbiotech.github.io/ai-bio-atlas/
+[Research library](https://alexbiotech.github.io/ai-bio-atlas/)
 
-A Chinese-language research atlas containing 509 selected research and resource records across protein science, genomics, single-cell biology, therapeutic discovery and biological imaging. Each record links to primary literature or official project materials and includes inputs, outputs, advantages and limitations. Snapshot: 2026-12-28; additions and revisions: 2026-12-28.
+The 2026-12-28 edition contains 550 studies and resources across protein science, genomics, single-cell and spatial biology, imaging, drug discovery, clinical AI and research tools. It retains stable record IDs and previous publication versions. The 55 records dated 2026-12-28 under `coverageAddedAt` include the 14 items already published earlier that day. That date records inclusion in the library. Publication dates are separate and can refer to online-first publication.
 
-Static HTML/CSS/JavaScript; no build or backend required. GitHub Pages serves this directory from the main branch. Assets and data use relative URLs, so the app works under this subpath. `bibliography.bib` contains the full citation export. Favorites and notes are local to each visitor's browser; they are not synced between domains or devices.
+- [Recent additions](https://alexbiotech.github.io/ai-bio-atlas/?scope=new) can be combined with category, year, affiliation, geography and evidence filters. Search accepts titles, terms, DOI and PMID.
+- [Study links](https://alexbiotech.github.io/ai-bio-atlas/#study=clinical-pcavision) and [shared comparisons](https://alexbiotech.github.io/ai-bio-atlas/#compare=clinical-pcavision,clinical-spikenet2) work without an account. Following a comparison link preserves the visitor's own selection. Favorites and notes stay in the browser.
+- Export the filtered list as JSON, CSV or BibTeX. The full `bibliography.bib` uses the same keys as `data.json`.
+- `explanations.js` holds the source-specific method explanations and editorial questions. The figures in `mechanism-visuals.js` illustrate concepts. They contain no study measurements.
 
-This selected corpus is not an exhaustive global bibliography, systematic review or replication audit. Most explanations are based on verified metadata and abstracts or public primary sources. Methodological evaluation reminders are explicitly labeled. Brainstorm outputs are heuristic discussion prompts, not established scientific conclusions. No raw source abstracts or account credentials are included.
+The library is selective. The 41 additional papers and one updated publication in this revision were checked against their Europe PMC bibliographic records and abstracts. For a further 408 existing journal entries we matched DOI and title to update the PMID and citation count. Each count has its own source and snapshot date. Missing citations are distinct from measured zeros. Author affiliations can be partial. This work does not include an independent clinical review or reproduction of the reported experiments.
+
+GitHub Pages serves static HTML, CSS, and JavaScript from this directory. There is no backend. From the repository root run `python3 _build/check_atlases.py --refresh` after editing the assets, then run `python3 _build/check_atlases.py` to verify both libraries, related records, bibliography keys, diagrams, registry counts and the CGT manifest.

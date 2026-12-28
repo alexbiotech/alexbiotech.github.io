@@ -1,9 +1,9 @@
 {
-  "snapshotDate": "2026-12-03",
+  "snapshotDate": "2026-12-28",
   "baselineRecords": 352,
-  "currentRecords": 495,
-  "addedRecords": 143,
-  "existingPublicationUpgrades": 2,
+  "currentRecords": 550,
+  "addedRecords": 198,
+  "existingPublicationUpgrades": 3,
   "countingNote": "单位是研究与资源；包含论文、数据、发布、观点和评测。同一研究的型号与发表版本不自动另计。",
   "scope": "按明确来源清单查漏，核对原始论文、模型卡及发表状态；不是全球穷尽性检索。",
   "reviewNote": "来源核对与医学模型复核不同。补录数量不表示复核完成；实际回执范围见 /research-audit/。",
@@ -200,6 +200,144 @@
         "conference": 10
       },
       "note": "原始来源比对；综述和目录仅用于发现线索。"
+    },
+    {
+      "name": "虚拟细胞与计算研究工具 · 2026 年 12 月",
+      "added": 14,
+      "recordIds": [
+        "protein-rfdpoly",
+        "protein-na-mpnn",
+        "protein-rfdiffusion3",
+        "gen-rhoagent",
+        "gen-compass",
+        "tools-compass-mcp",
+        "gen-evo2-icl",
+        "gen-bolero",
+        "sc-devo",
+        "protein-antigen",
+        "protein-germinal-multi",
+        "drug-agent-lnp",
+        "tools-heuristic-learning",
+        "tools-life-zip"
+      ],
+      "evidence": {
+        "journal": 5,
+        "preprint": 6,
+        "resource": 3
+      },
+      "note": "保留 2026-12-28 已发布的研究、预印本与资源。"
+    },
+    {
+      "name": "基因组与调控 · 2026 年 12 月",
+      "added": 6,
+      "recordIds": [
+        "gen-context-length",
+        "gen-gfmbench",
+        "gen-scdeepvariant",
+        "gen-grn-evidence",
+        "gen-rna-primitives",
+        "gen-pandora"
+      ],
+      "evidence": {
+        "journal": 6
+      },
+      "note": "依据 Europe PMC 收录的来源题录与摘要，年份按首次发表日期。"
+    },
+    {
+      "name": "单细胞与空间组学 · 2026 年 12 月",
+      "added": 6,
+      "recordIds": [
+        "sc-study-provenance",
+        "sc-schlc",
+        "sc-heimdall",
+        "sc-fusemap",
+        "sc-tinydense",
+        "sc-paired-inference"
+      ],
+      "evidence": {
+        "journal": 6
+      },
+      "note": "依据 Europe PMC 收录的来源题录与摘要，年份按首次发表日期。"
+    },
+    {
+      "name": "蛋白质与结构 · 2026 年 12 月",
+      "added": 7,
+      "recordIds": [
+        "protein-proteinchat",
+        "protein-homology-splits",
+        "protein-riepair",
+        "protein-dynaallo",
+        "protein-dm-nmr",
+        "protein-fantasia-chestnut",
+        "protein-cyp2d6-clearance"
+      ],
+      "evidence": {
+        "journal": 7
+      },
+      "note": "依据 Europe PMC 收录的来源题录与摘要，年份按首次发表日期。"
+    },
+    {
+      "name": "生物成像 · 2026 年 12 月",
+      "added": 6,
+      "recordIds": [
+        "imaging-cytology-transfer",
+        "imaging-wsi-recurrence",
+        "imaging-cryoet-slabs",
+        "imaging-globeready",
+        "imaging-brain-anomaly",
+        "imaging-cin-signatures"
+      ],
+      "evidence": {
+        "journal": 5,
+        "conference": 1
+      },
+      "note": "依据 Europe PMC 收录的来源题录与摘要，年份按首次发表日期。"
+    },
+    {
+      "name": "药物发现 · 2026 年 12 月",
+      "added": 6,
+      "recordIds": [
+        "drug-mcff-ddie",
+        "drug-specmol",
+        "drug-ada-prediction",
+        "drug-drugchat",
+        "drug-organoid-transfer",
+        "drug-mosq-labels"
+      ],
+      "evidence": {
+        "journal": 6
+      },
+      "note": "依据 Europe PMC 收录的来源题录与摘要，年份按首次发表日期。"
+    },
+    {
+      "name": "医学模型与临床研究 · 2026 年 12 月",
+      "added": 5,
+      "recordIds": [
+        "clinical-ecg-scaling",
+        "clinical-report-extraction",
+        "clinical-pcavision",
+        "clinical-spikenet2",
+        "clinical-moa-idh1"
+      ],
+      "evidence": {
+        "journal": 5
+      },
+      "note": "依据 Europe PMC 收录的来源题录与摘要，年份按首次发表日期。"
+    },
+    {
+      "name": "科研代理与实验系统 · 2026 年 12 月",
+      "added": 5,
+      "recordIds": [
+        "tools-variantscape",
+        "tools-scivisagentbench",
+        "tools-el-agente-grafico",
+        "tools-medical-agent-evidence",
+        "tools-ophthalmic-code"
+      ],
+      "evidence": {
+        "journal": 5
+      },
+      "note": "依据 Europe PMC 收录的来源题录与摘要，年份按首次发表日期。"
     }
   ],
   "decisions": [
@@ -1903,6 +2041,664 @@
       "sourceURLs": [
         "https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/04788.pdf"
       ]
+    },
+    {
+      "id": "protein-rfdpoly",
+      "title": "De novo design of RNA and nucleoprotein complexes.",
+      "category": "protein",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41592-026-03340-2",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-026-03340-2&format=json&resultType=core&pageSize=3"
+      ]
+    },
+    {
+      "id": "protein-na-mpnn",
+      "title": "Nucleic acid sequence design and protein-DNA specificity prediction with NA-MPNN.",
+      "category": "protein",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41592-026-03313-5",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-026-03313-5&format=json&resultType=core&pageSize=3"
+      ]
+    },
+    {
+      "id": "protein-rfdiffusion3",
+      "title": "Atomic functional site scaffolding in biopolymers with RFdiffusion3.",
+      "category": "protein",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1126/science.aeh2982",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1126%2Fscience.aeh2982&format=json&resultType=core&pageSize=3"
+      ]
+    },
+    {
+      "id": "gen-rhoagent",
+      "title": "Programmable functional RNA design with a virtual scientist.",
+      "category": "genomics",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41587-026-03362-3",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41587-026-03362-3&format=json&resultType=core&pageSize=3"
+      ]
+    },
+    {
+      "id": "gen-compass",
+      "title": "Systematic mapping of the prokaryotic noncoding sequence space with a genomic language model",
+      "category": "genomics",
+      "evidence": "preprint",
+      "recordKind": "resource",
+      "decision": "added",
+      "sourceURLs": [
+        "https://compass.arcinstitute.org/about",
+        "https://doi.org/10.64898/2026.10.21.760802"
+      ]
+    },
+    {
+      "id": "tools-compass-mcp",
+      "title": "COMPASS Model Context Protocol server",
+      "category": "research-tools",
+      "evidence": "resource",
+      "recordKind": "software",
+      "decision": "added",
+      "sourceURLs": [
+        "https://compass.arcinstitute.org/agents",
+        "https://compass.arcinstitute.org/about"
+      ]
+    },
+    {
+      "id": "gen-evo2-icl",
+      "title": "Few-shot regulatory sequence design with a genomic language model",
+      "category": "genomics",
+      "evidence": "preprint",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.64898/2026.10.28.762639",
+        "https://arcinstitute.org/news/evo-2-in-context-learning"
+      ]
+    },
+    {
+      "id": "gen-bolero",
+      "title": "Predicting state-specific regulation across cellular contexts and species with Bolero",
+      "category": "genomics",
+      "evidence": "preprint",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.64898/2026.10.19.760026",
+        "https://arcinstitute.org/news/bolero"
+      ]
+    },
+    {
+      "id": "sc-devo",
+      "title": "Devo: A spatiotemporal world model of cell state across development and disease",
+      "category": "singlecell",
+      "evidence": "preprint",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.64898/2026.12.13.773672",
+        "https://arcinstitute.org/news/devo"
+      ]
+    },
+    {
+      "id": "protein-antigen",
+      "title": "Forecasting viral evolution from phylogenetic trees",
+      "category": "protein",
+      "evidence": "preprint",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.64898/2026.08.27.741102",
+        "https://arcinstitute.org/news/antigen-germinal-multi"
+      ]
+    },
+    {
+      "id": "protein-germinal-multi",
+      "title": "Antibody design across observed and forecasted antigenic evolution",
+      "category": "protein",
+      "evidence": "preprint",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.64898/2026.11.10.765734",
+        "https://arcinstitute.org/news/antigen-germinal-multi"
+      ]
+    },
+    {
+      "id": "drug-agent-lnp",
+      "title": "Accelerated discovery of thermostable mRNA-lipid nanoparticle vaccines using data-efficient AI.",
+      "category": "drug",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41587-026-03331-w",
+        "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41587-026-03331-w&format=json&resultType=core&pageSize=3"
+      ]
+    },
+    {
+      "id": "tools-heuristic-learning",
+      "title": "Beating Neural Nets with Code",
+      "category": "research-tools",
+      "evidence": "resource",
+      "recordKind": "perspective",
+      "decision": "added",
+      "sourceURLs": [
+        "https://trinkle23897.github.io/beating-neural-nets/"
+      ]
+    },
+    {
+      "id": "tools-life-zip",
+      "title": "life.zip: compact NumPy programs for DNA, RNA, protein, cell and tissue tasks",
+      "category": "research-tools",
+      "evidence": "resource",
+      "recordKind": "resource",
+      "decision": "added",
+      "sourceURLs": [
+        "https://github.com/Open-SSI/life.zip"
+      ]
+    },
+    {
+      "id": "gen-context-length",
+      "title": "Pretraining context length yields task- and architecture-dependent effects in genomic foundation models",
+      "category": "genomics",
+      "evidence": "journal",
+      "recordKind": "benchmark",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1101/gr.281731.125",
+        "https://pubmed.ncbi.nlm.nih.gov/43172875/"
+      ]
+    },
+    {
+      "id": "gen-gfmbench",
+      "title": "GFMBench-API: A Standardized Interface for Benchmarking Genomic Foundation Models",
+      "category": "genomics",
+      "evidence": "journal",
+      "recordKind": "software",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1093/bioinformatics/btag919",
+        "https://pubmed.ncbi.nlm.nih.gov/43150555/"
+      ]
+    },
+    {
+      "id": "gen-scdeepvariant",
+      "title": "scDeepVariant: a population-informed deep learning framework for germline variant calling in single-cell RNA sequencing data",
+      "category": "genomics",
+      "evidence": "journal",
+      "recordKind": "model",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1093/nargab/lqag134",
+        "https://pubmed.ncbi.nlm.nih.gov/43156938/"
+      ]
+    },
+    {
+      "id": "gen-grn-evidence",
+      "title": "External biological validation of foundation-model gene regulatory networks: perturbation bridging, ChIP-Seq binding support, and essential-gene agreement",
+      "category": "genomics",
+      "evidence": "journal",
+      "recordKind": "benchmark",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1186/s12859-026-06764-x",
+        "https://pubmed.ncbi.nlm.nih.gov/43193895/"
+      ]
+    },
+    {
+      "id": "gen-rna-primitives",
+      "title": "Learning RNA Structural Primitives for 3D Modeling amid Structure Scarcity",
+      "category": "genomics",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1021/acs.jcim.6c03213",
+        "https://pubmed.ncbi.nlm.nih.gov/43183047/"
+      ]
+    },
+    {
+      "id": "gen-pandora",
+      "title": "Bulk Transcriptomic Foundation Modeling for Predictive Transfer and Gene-Level Interpretation",
+      "category": "genomics",
+      "evidence": "journal",
+      "recordKind": "model",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1002/advs.79354",
+        "https://pubmed.ncbi.nlm.nih.gov/43218852/"
+      ]
+    },
+    {
+      "id": "sc-study-provenance",
+      "title": "Study Provenance and Evaluation Sensitivity in Single-Cell Foundation Model Benchmarks",
+      "category": "singlecell",
+      "evidence": "journal",
+      "recordKind": "benchmark",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1002/advs.79375",
+        "https://pubmed.ncbi.nlm.nih.gov/43218833/"
+      ]
+    },
+    {
+      "id": "sc-schlc",
+      "title": "scHLC: Exploring the compressibility of single-cell foundation models with heterogeneous low-rank compression",
+      "category": "singlecell",
+      "evidence": "journal",
+      "recordKind": "model",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1371/journal.pcbi.1015027",
+        "https://pubmed.ncbi.nlm.nih.gov/43222430/"
+      ]
+    },
+    {
+      "id": "sc-heimdall",
+      "title": "Heimdall: Disentangling tokenizer design in single-cell foundation models",
+      "category": "singlecell",
+      "evidence": "journal",
+      "recordKind": "benchmark",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1016/j.xgen.2026.101458",
+        "https://pubmed.ncbi.nlm.nih.gov/43172223/"
+      ]
+    },
+    {
+      "id": "sc-fusemap",
+      "title": "An agentic AI spatial molecular foundation model of the brain",
+      "category": "singlecell",
+      "evidence": "journal",
+      "recordKind": "model",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41592-026-03322-4",
+        "https://pubmed.ncbi.nlm.nih.gov/43224071/"
+      ]
+    },
+    {
+      "id": "sc-tinydense",
+      "title": "Sample-level modeling of single-cell data at scale with tinydenseR",
+      "category": "singlecell",
+      "evidence": "journal",
+      "recordKind": "software",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1016/j.crmeth.2026.101678",
+        "https://pubmed.ncbi.nlm.nih.gov/43186672/"
+      ]
+    },
+    {
+      "id": "sc-paired-inference",
+      "title": "Biological replication and differential-expression discovery in longitudinal cancer single-cell studies: An evaluation of naive cell-level inference",
+      "category": "singlecell",
+      "evidence": "journal",
+      "recordKind": "benchmark",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1371/journal.pone.0364282",
+        "https://pubmed.ncbi.nlm.nih.gov/43165522/"
+      ]
+    },
+    {
+      "id": "protein-proteinchat",
+      "title": "Multimodal large language model enables protein function prediction",
+      "category": "protein",
+      "evidence": "journal",
+      "recordKind": "model",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41594-026-01943-z",
+        "https://pubmed.ncbi.nlm.nih.gov/43206546/"
+      ]
+    },
+    {
+      "id": "protein-homology-splits",
+      "title": "Homology leakage inflates performance on a protein functional-class benchmark",
+      "category": "protein",
+      "evidence": "journal",
+      "recordKind": "benchmark",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1142/s0219720026500174",
+        "https://pubmed.ncbi.nlm.nih.gov/43154603/"
+      ]
+    },
+    {
+      "id": "protein-riepair",
+      "title": "RiePair-PPI: Riemannian pair modeling for multi-label protein-protein interaction type prediction",
+      "category": "protein",
+      "evidence": "journal",
+      "recordKind": "model",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1016/j.compbiolchem.2026.109678",
+        "https://pubmed.ncbi.nlm.nih.gov/43243029/"
+      ]
+    },
+    {
+      "id": "protein-dynaallo",
+      "title": "DynaAllo: Allosteric Site Prediction Using Protein Language Model and Dynamics-Enhanced Graph Learning",
+      "category": "protein",
+      "evidence": "journal",
+      "recordKind": "model",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1021/acs.jcim.6c02299",
+        "https://pubmed.ncbi.nlm.nih.gov/43242101/"
+      ]
+    },
+    {
+      "id": "protein-dm-nmr",
+      "title": "DM-NMR: A Universal Model for Non-Uniform Sampling Reconstruction of NMR Protein Spectra",
+      "category": "protein",
+      "evidence": "journal",
+      "recordKind": "model",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1021/acs.analchem.6c06330",
+        "https://pubmed.ncbi.nlm.nih.gov/43196503/"
+      ]
+    },
+    {
+      "id": "protein-fantasia-chestnut",
+      "title": "Integrating protein language models and homology-based methods for functional annotation in non-model forest trees: a case study in Castanea sativa Mill",
+      "category": "protein",
+      "evidence": "journal",
+      "recordKind": "benchmark",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.3389/fbinf.2026.1993406",
+        "https://pubmed.ncbi.nlm.nih.gov/43214438/"
+      ]
+    },
+    {
+      "id": "protein-cyp2d6-clearance",
+      "title": "Predicting CYP2D6 variant-drug metabolic activity through experimental profiling and contrastive protein language modeling",
+      "category": "protein",
+      "evidence": "journal",
+      "recordKind": "model",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1186/s13321-026-01347-7",
+        "https://pubmed.ncbi.nlm.nih.gov/43150370/"
+      ]
+    },
+    {
+      "id": "imaging-cytology-transfer",
+      "title": "A Comprehensive Benchmark of Foundation Models Fine-Tuning for Cytological Image Classification",
+      "category": "imaging",
+      "evidence": "journal",
+      "recordKind": "benchmark",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1109/tbme.2026.3766486",
+        "https://pubmed.ncbi.nlm.nih.gov/43227412/"
+      ]
+    },
+    {
+      "id": "imaging-wsi-recurrence",
+      "title": "Comparative Evaluation of Whole Slide Aggregation Strategies for Recurrence Prediction Across Two Squamous Carcinoma Cohorts",
+      "category": "imaging",
+      "evidence": "journal",
+      "recordKind": "benchmark",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1016/j.labinv.2026.106191",
+        "https://pubmed.ncbi.nlm.nih.gov/43211730/"
+      ]
+    },
+    {
+      "id": "imaging-cryoet-slabs",
+      "title": "Unsupervised Multi-Scale Segmentation of 3D Subcellular World with Stable Diffusion Foundation Model",
+      "category": "imaging",
+      "evidence": "conference",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1109/cvpr54509.2026.02122",
+        "https://pubmed.ncbi.nlm.nih.gov/43225864/"
+      ]
+    },
+    {
+      "id": "imaging-globeready",
+      "title": "Discovering rare retinal disease images across public and private datasets using foundation model-driven content-based image retrieval",
+      "category": "imaging",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1136/bjo-2026-330846",
+        "https://pubmed.ncbi.nlm.nih.gov/43212083/"
+      ]
+    },
+    {
+      "id": "imaging-brain-anomaly",
+      "title": "Deep unsupervised anomaly detection in structural brain MRI: large-scale benchmarking and bias analysis",
+      "category": "imaging",
+      "evidence": "journal",
+      "recordKind": "benchmark",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1038/s41746-026-03516-2",
+        "https://pubmed.ncbi.nlm.nih.gov/43180389/"
+      ]
+    },
+    {
+      "id": "drug-mcff-ddie",
+      "title": "MCFF-DDIE: a multi-channel feature fusion model for predicting drug-drug interaction events",
+      "category": "drug",
+      "evidence": "journal",
+      "recordKind": "model",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1080/10255842.2026.2778702",
+        "https://pubmed.ncbi.nlm.nih.gov/43217736/"
+      ]
+    },
+    {
+      "id": "drug-specmol",
+      "title": "SpecMol: Spectroscopy-Grounded Molecular Modeling and Evaluation via Large Language Models",
+      "category": "drug",
+      "evidence": "journal",
+      "recordKind": "model",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1021/acs.jcim.6c02724",
+        "https://pubmed.ncbi.nlm.nih.gov/43239987/"
+      ]
+    },
+    {
+      "id": "drug-ada-prediction",
+      "title": "Predictive modeling of clinical immunogenicity in the early stages of drug development",
+      "category": "drug",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1080/19420862.2026.2769699",
+        "https://pubmed.ncbi.nlm.nih.gov/43162156/"
+      ]
+    },
+    {
+      "id": "drug-drugchat",
+      "title": "A multi-modal large language model for free-form and open-ended prediction of properties of candidate drug molecules",
+      "category": "drug",
+      "evidence": "journal",
+      "recordKind": "model",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1016/j.crmeth.2026.101698",
+        "https://pubmed.ncbi.nlm.nih.gov/43223195/"
+      ]
+    },
+    {
+      "id": "drug-organoid-transfer",
+      "title": "Cross-cancer drug sensitivity prediction in patient-derived organoids via multi-modal deep learning",
+      "category": "drug",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1016/j.isci.2026.118477",
+        "https://pubmed.ncbi.nlm.nih.gov/43219712/"
+      ]
+    },
+    {
+      "id": "drug-mosq-labels",
+      "title": "Auditing Pretraining Label Exposure and Simple Baselines in Cell-Line-Blind Drug Response Prediction",
+      "category": "drug",
+      "evidence": "journal",
+      "recordKind": "benchmark",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1093/bioinformatics/btag934",
+        "https://pubmed.ncbi.nlm.nih.gov/43182983/"
+      ]
+    },
+    {
+      "id": "imaging-cin-signatures",
+      "title": "AI-based prediction of chromosomal instability signatures from routine histopathology across multiple cancer types",
+      "category": "imaging",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1016/j.prp.2026.156778",
+        "https://pubmed.ncbi.nlm.nih.gov/43166220/"
+      ]
+    },
+    {
+      "id": "clinical-ecg-scaling",
+      "title": "Scaling ECG foundation models and identifying a threshold for effective representation learning",
+      "category": "clinical",
+      "evidence": "journal",
+      "recordKind": "benchmark",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1093/jamia/ocag213",
+        "https://pubmed.ncbi.nlm.nih.gov/43198590/"
+      ]
+    },
+    {
+      "id": "clinical-report-extraction",
+      "title": "Large Language Model-Based Information Extraction From Medical Documents: Benchmark Study",
+      "category": "clinical",
+      "evidence": "journal",
+      "recordKind": "benchmark",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.2196/92896",
+        "https://pubmed.ncbi.nlm.nih.gov/43192079/"
+      ]
+    },
+    {
+      "id": "clinical-pcavision",
+      "title": "Artificial intelligence-assisted multiparametric ultrasound versus MRI to detect prostate cancer (PCAVISION): a prospective, multicentre, paired, non-inferiority, diagnostic study in the Netherlands",
+      "category": "clinical",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1016/j.landig.2026.101076",
+        "https://pubmed.ncbi.nlm.nih.gov/43161175/"
+      ]
+    },
+    {
+      "id": "clinical-spikenet2",
+      "title": "Multicenter validation of a deep learning-based algorithm for spike detection against clinical electroencephalographic reports",
+      "category": "clinical",
+      "evidence": "journal",
+      "recordKind": "research",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1002/epi.70667",
+        "https://pubmed.ncbi.nlm.nih.gov/43239149/"
+      ]
+    },
+    {
+      "id": "clinical-moa-idh1",
+      "title": "Multimodal Oncology Agent for IDH1 Mutation Prediction in Diffuse Glioma",
+      "category": "clinical",
+      "evidence": "journal",
+      "recordKind": "model",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1109/tbme.2026.3764093",
+        "https://pubmed.ncbi.nlm.nih.gov/43192024/"
+      ]
+    },
+    {
+      "id": "tools-variantscape",
+      "title": "Variantscape: retrospective study of large language model-based extraction of variant-treatment-cancer associations from published oncology abstracts",
+      "category": "research-tools",
+      "evidence": "journal",
+      "recordKind": "resource",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1136/bmjopen-2026-119245",
+        "https://pubmed.ncbi.nlm.nih.gov/43243292/"
+      ]
+    },
+    {
+      "id": "tools-scivisagentbench",
+      "title": "SciVisAgentBench: A Benchmark for Evaluating Scientific Data Analysis and Visualization Agents",
+      "category": "research-tools",
+      "evidence": "journal",
+      "recordKind": "benchmark",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1109/tvcg.2026.3767835",
+        "https://pubmed.ncbi.nlm.nih.gov/43241589/"
+      ]
+    },
+    {
+      "id": "tools-el-agente-grafico",
+      "title": "El Agente Gráfico: a semantic execution runtime for scientific agents",
+      "category": "research-tools",
+      "evidence": "journal",
+      "recordKind": "software",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1039/d6sc06851k",
+        "https://pubmed.ncbi.nlm.nih.gov/43208714/"
+      ]
+    },
+    {
+      "id": "tools-medical-agent-evidence",
+      "title": "Medical AI Agents: Evidence Gaps, Methodological Standards, and a Roadmap to Prospective Validation",
+      "category": "research-tools",
+      "evidence": "journal",
+      "recordKind": "perspective",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.2196/112250",
+        "https://pubmed.ncbi.nlm.nih.gov/43226748/"
+      ]
+    },
+    {
+      "id": "tools-ophthalmic-code",
+      "title": "Large language models and AI agents for automated development of ophthalmic deep learning models",
+      "category": "research-tools",
+      "evidence": "journal",
+      "recordKind": "benchmark",
+      "decision": "added",
+      "sourceURLs": [
+        "https://doi.org/10.1016/j.ophtha.2026.12.010",
+        "https://pubmed.ncbi.nlm.nih.gov/43186736/"
+      ]
     }
   ],
   "publicationUpgrades": [
@@ -1930,6 +2726,20 @@
         "https://datasets-benchmarks-proceedings.neurips.cc/paper_files/paper/2021/file/2b44928ae11fb9384c4cf38708677c48-Paper-round2.pdf"
       ],
       "note": "旧版本计数只留历史，不迁移到正式版。"
+    },
+    {
+      "id": "imaging-cellposesam",
+      "previousDOI": "10.1101/2025.04.28.651001",
+      "currentDOI": "10.1038/s41592-026-03283-8",
+      "oldCitationCount": 196,
+      "currentCitationCount": 0,
+      "sourceURLs": [
+        "https://doi.org/10.1101/2025.04.28.651001",
+        "https://doi.org/10.1038/s41592-026-03283-8",
+        "https://pubmed.ncbi.nlm.nih.gov/43228861/",
+        "https://github.com/MouseLand/cellpose"
+      ],
+      "note": "原条目为三位作者 2025 年的 Cellpose-SAM 预印本。此处按同一系列收录 2026 年 Cellpose4 期刊研究，新增 DINO v3 主干的评估。两篇的设置与结果须按各自版本引用。"
     }
   ]
 }

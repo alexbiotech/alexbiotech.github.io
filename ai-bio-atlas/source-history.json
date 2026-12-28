@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-28",
   "scope": "来源定位与新增资料记录；各条保留原始出处及修订范围，不代表全部文献已全文复核",
   "records": [
     {
@@ -6561,6 +6561,1032 @@
       "notes": [
         "只补官方同期新闻明确的开发单位；不将2026人物资料或出版门户的当前任职反推为2024作者单位，也不声称穷尽论文所有参与机构。",
         "RNAErnie 的当前 CityUHK 人员关联不能代替2024论文原作者单位；该项仍保留待核，未据此补CityU。"
+      ]
+    },
+    {
+      "id": "protein-rfdpoly",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-026-03340-2&format=json&resultType=core&pageSize=3",
+      "reason": "保留已发布版本的原始来源和证据范围。",
+      "checkedAt": "2026-12-28",
+      "sourceCommit": "eff1ea6e9c41cf825eb20a0c58ba3939e1642b21"
+    },
+    {
+      "id": "protein-na-mpnn",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41592-026-03313-5&format=json&resultType=core&pageSize=3",
+      "reason": "保留已发布版本的原始来源和证据范围。",
+      "checkedAt": "2026-12-28",
+      "sourceCommit": "eff1ea6e9c41cf825eb20a0c58ba3939e1642b21"
+    },
+    {
+      "id": "protein-rfdiffusion3",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1126%2Fscience.aeh2982&format=json&resultType=core&pageSize=3",
+      "reason": "保留已发布版本的原始来源和证据范围。",
+      "checkedAt": "2026-12-28",
+      "sourceCommit": "eff1ea6e9c41cf825eb20a0c58ba3939e1642b21"
+    },
+    {
+      "id": "gen-rhoagent",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41587-026-03362-3&format=json&resultType=core&pageSize=3",
+      "reason": "保留已发布版本的原始来源和证据范围。",
+      "checkedAt": "2026-12-28",
+      "sourceCommit": "eff1ea6e9c41cf825eb20a0c58ba3939e1642b21"
+    },
+    {
+      "id": "gen-compass",
+      "currentSourceURL": "https://doi.org/10.64898/2026.10.21.760802",
+      "reason": "保留已发布版本的原始来源和证据范围。",
+      "checkedAt": "2026-12-28",
+      "sourceCommit": "eff1ea6e9c41cf825eb20a0c58ba3939e1642b21"
+    },
+    {
+      "id": "tools-compass-mcp",
+      "currentSourceURL": "https://compass.arcinstitute.org/about",
+      "reason": "保留已发布版本的原始来源和证据范围。",
+      "checkedAt": "2026-12-28",
+      "sourceCommit": "eff1ea6e9c41cf825eb20a0c58ba3939e1642b21"
+    },
+    {
+      "id": "gen-evo2-icl",
+      "currentSourceURL": "https://arcinstitute.org/news/evo-2-in-context-learning",
+      "reason": "保留已发布版本的原始来源和证据范围。",
+      "checkedAt": "2026-12-28",
+      "sourceCommit": "eff1ea6e9c41cf825eb20a0c58ba3939e1642b21"
+    },
+    {
+      "id": "gen-bolero",
+      "currentSourceURL": "https://arcinstitute.org/news/bolero",
+      "reason": "保留已发布版本的原始来源和证据范围。",
+      "checkedAt": "2026-12-28",
+      "sourceCommit": "eff1ea6e9c41cf825eb20a0c58ba3939e1642b21"
+    },
+    {
+      "id": "sc-devo",
+      "currentSourceURL": "https://arcinstitute.org/news/devo",
+      "reason": "保留已发布版本的原始来源和证据范围。",
+      "checkedAt": "2026-12-28",
+      "sourceCommit": "eff1ea6e9c41cf825eb20a0c58ba3939e1642b21"
+    },
+    {
+      "id": "protein-antigen",
+      "currentSourceURL": "https://arcinstitute.org/news/antigen-germinal-multi",
+      "reason": "保留已发布版本的原始来源和证据范围。",
+      "checkedAt": "2026-12-28",
+      "sourceCommit": "eff1ea6e9c41cf825eb20a0c58ba3939e1642b21"
+    },
+    {
+      "id": "protein-germinal-multi",
+      "currentSourceURL": "https://arcinstitute.org/news/antigen-germinal-multi",
+      "reason": "保留已发布版本的原始来源和证据范围。",
+      "checkedAt": "2026-12-28",
+      "sourceCommit": "eff1ea6e9c41cf825eb20a0c58ba3939e1642b21"
+    },
+    {
+      "id": "drug-agent-lnp",
+      "currentSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1038%2Fs41587-026-03331-w&format=json&resultType=core&pageSize=3",
+      "reason": "保留已发布版本的原始来源和证据范围。",
+      "checkedAt": "2026-12-28",
+      "sourceCommit": "eff1ea6e9c41cf825eb20a0c58ba3939e1642b21"
+    },
+    {
+      "id": "tools-heuristic-learning",
+      "currentSourceURL": "https://trinkle23897.github.io/beating-neural-nets/",
+      "reason": "保留已发布版本的原始来源和证据范围。",
+      "checkedAt": "2026-12-28",
+      "sourceCommit": "eff1ea6e9c41cf825eb20a0c58ba3939e1642b21"
+    },
+    {
+      "id": "tools-life-zip",
+      "currentSourceURL": "https://github.com/Open-SSI/life.zip",
+      "reason": "保留已发布版本的原始来源和证据范围。",
+      "checkedAt": "2026-12-28",
+      "sourceCommit": "eff1ea6e9c41cf825eb20a0c58ba3939e1642b21"
+    },
+    {
+      "id": "gen-context-length",
+      "previousSourceURL": "",
+      "currentSourceURL": "https://pubmed.ncbi.nlm.nih.gov/43172875/",
+      "reason": "按 PMID 和 DOI 核对标题、作者单位及原始摘要，补充方法和评估边界。",
+      "sourceSnapshotHashes": [
+        "367802e5710863a1613700d0adcbfc454a31ef437d0279b2c916d4b08ed857cf"
+      ],
+      "metadataSource": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43172875+AND+SRC%3AMED&format=json&resultType=core&pageSize=1",
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "gen-gfmbench",
+      "previousSourceURL": "",
+      "currentSourceURL": "https://pubmed.ncbi.nlm.nih.gov/43150555/",
+      "reason": "按 PMID 和 DOI 核对标题、作者单位及原始摘要，补充方法和评估边界。",
+      "sourceSnapshotHashes": [
+        "73d525521e6f9e242afca335ef21fbcca75a31c1be6ed37987741ef5c3c9ef99"
+      ],
+      "metadataSource": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43150555+AND+SRC%3AMED&format=json&resultType=core&pageSize=1",
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "gen-scdeepvariant",
+      "previousSourceURL": "",
+      "currentSourceURL": "https://pubmed.ncbi.nlm.nih.gov/43156938/",
+      "reason": "按 PMID 和 DOI 核对标题、作者单位及原始摘要，补充方法和评估边界。",
+      "sourceSnapshotHashes": [
+        "92885fd75e1a0260e7e27bddbbc3dd2e8d7e7c50d7987de0edf3149b2ff9cf15"
+      ],
+      "metadataSource": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43156938+AND+SRC%3AMED&format=json&resultType=core&pageSize=1",
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "gen-grn-evidence",
+      "previousSourceURL": "",
+      "currentSourceURL": "https://pubmed.ncbi.nlm.nih.gov/43193895/",
+      "reason": "按 PMID 和 DOI 核对标题、作者单位及原始摘要，补充方法和评估边界。",
+      "sourceSnapshotHashes": [
+        "6d2030c02cf20b7416269059eb6e73abb73ddf38fbbed288e8967e92edba8632"
+      ],
+      "metadataSource": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43193895+AND+SRC%3AMED&format=json&resultType=core&pageSize=1",
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "gen-rna-primitives",
+      "previousSourceURL": "",
+      "currentSourceURL": "https://pubmed.ncbi.nlm.nih.gov/43183047/",
+      "reason": "按 PMID 和 DOI 核对标题、作者单位及原始摘要，补充方法和评估边界。",
+      "sourceSnapshotHashes": [
+        "ac8510b56043eab958487f9000f0b72316beebd4d897e485724e0d1c0f2d8bab"
+      ],
+      "metadataSource": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43183047+AND+SRC%3AMED&format=json&resultType=core&pageSize=1",
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "gen-pandora",
+      "previousSourceURL": "",
+      "currentSourceURL": "https://pubmed.ncbi.nlm.nih.gov/43218852/",
+      "reason": "按 PMID 和 DOI 核对标题、作者单位及原始摘要，补充方法和评估边界。",
+      "sourceSnapshotHashes": [
+        "3aab51293e4f86510dc90749f5ccc1ab06c4102aaa5c86257318274f51b1045b"
+      ],
+      "metadataSource": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43218852+AND+SRC%3AMED&format=json&resultType=core&pageSize=1",
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "sc-study-provenance",
+      "previousSourceURL": "",
+      "currentSourceURL": "https://pubmed.ncbi.nlm.nih.gov/43218833/",
+      "reason": "按 PMID 和 DOI 核对标题、作者单位及原始摘要，补充方法和评估边界。",
+      "sourceSnapshotHashes": [
+        "d32d93ebeee1b95408aebf0023ae5d5d306a5a748b9b6b563c96dcb63de28038"
+      ],
+      "metadataSource": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43218833+AND+SRC%3AMED&format=json&resultType=core&pageSize=1",
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "sc-schlc",
+      "previousSourceURL": "",
+      "currentSourceURL": "https://pubmed.ncbi.nlm.nih.gov/43222430/",
+      "reason": "按 PMID 和 DOI 核对标题、作者单位及原始摘要，补充方法和评估边界。",
+      "sourceSnapshotHashes": [
+        "5c77f4cb4662e2a51270de3fb6c7519fdb8f19bf596d5ac3261dae06466409c0"
+      ],
+      "metadataSource": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43222430+AND+SRC%3AMED&format=json&resultType=core&pageSize=1",
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "sc-heimdall",
+      "previousSourceURL": "",
+      "currentSourceURL": "https://pubmed.ncbi.nlm.nih.gov/43172223/",
+      "reason": "按 PMID 和 DOI 核对标题、作者单位及原始摘要，补充方法和评估边界。",
+      "sourceSnapshotHashes": [
+        "2d2cc178129ea609463f6593c4cb7ed6f9cdc243cb36033be4cf2d2ff465b434"
+      ],
+      "metadataSource": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43172223+AND+SRC%3AMED&format=json&resultType=core&pageSize=1",
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "sc-fusemap",
+      "previousSourceURL": "",
+      "currentSourceURL": "https://pubmed.ncbi.nlm.nih.gov/43224071/",
+      "reason": "按 PMID 和 DOI 核对标题、作者单位及原始摘要，补充方法和评估边界。",
+      "sourceSnapshotHashes": [
+        "6f31c5b3c7fd4eca156c0e8111f22f075b88e693a91c54bf21c9b01338921e83"
+      ],
+      "metadataSource": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43224071+AND+SRC%3AMED&format=json&resultType=core&pageSize=1",
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "sc-tinydense",
+      "previousSourceURL": "",
+      "currentSourceURL": "https://pubmed.ncbi.nlm.nih.gov/43186672/",
+      "reason": "按 PMID 和 DOI 核对标题、作者单位及原始摘要，补充方法和评估边界。",
+      "sourceSnapshotHashes": [
+        "5b7241d7043762cbd6df2e00f284c904dcf6ad4a30c70011b2cea2e4088e617e"
+      ],
+      "metadataSource": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43186672+AND+SRC%3AMED&format=json&resultType=core&pageSize=1",
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "sc-paired-inference",
+      "previousSourceURL": "",
+      "currentSourceURL": "https://pubmed.ncbi.nlm.nih.gov/43165522/",
+      "reason": "按 PMID 和 DOI 核对标题、作者单位及原始摘要，补充方法和评估边界。",
+      "sourceSnapshotHashes": [
+        "4486871c8a451273ae421cb20860bf24b3906f3cb497ca9c5c92c17da2b1b12e"
+      ],
+      "metadataSource": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43165522+AND+SRC%3AMED&format=json&resultType=core&pageSize=1",
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "protein-proteinchat",
+      "previousSourceURL": "",
+      "currentSourceURL": "https://pubmed.ncbi.nlm.nih.gov/43206546/",
+      "reason": "按 PMID 和 DOI 核对标题、作者单位及原始摘要，补充方法和评估边界。",
+      "sourceSnapshotHashes": [
+        "8d1d57b2da21c9ef9f37fd8c14c99a976310982e9ddd742616cce4a0a5d842d3"
+      ],
+      "metadataSource": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43206546+AND+SRC%3AMED&format=json&resultType=core&pageSize=1",
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "protein-homology-splits",
+      "previousSourceURL": "",
+      "currentSourceURL": "https://pubmed.ncbi.nlm.nih.gov/43154603/",
+      "reason": "按 PMID 和 DOI 核对标题、作者单位及原始摘要，补充方法和评估边界。",
+      "sourceSnapshotHashes": [
+        "6c0b6e7b2903cb3338a66ebfde52418bfd78d8d1562002bcd406d97e5d2dbb36"
+      ],
+      "metadataSource": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43154603+AND+SRC%3AMED&format=json&resultType=core&pageSize=1",
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "protein-riepair",
+      "previousSourceURL": "",
+      "currentSourceURL": "https://pubmed.ncbi.nlm.nih.gov/43243029/",
+      "reason": "按 PMID 和 DOI 核对标题、作者单位及原始摘要，补充方法和评估边界。",
+      "sourceSnapshotHashes": [
+        "902b84dfe03ad97da43bcb24edfc7b33d8b33218ff2c4c33295517a59fce7d41"
+      ],
+      "metadataSource": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43243029+AND+SRC%3AMED&format=json&resultType=core&pageSize=1",
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "protein-dynaallo",
+      "previousSourceURL": "",
+      "currentSourceURL": "https://pubmed.ncbi.nlm.nih.gov/43242101/",
+      "reason": "按 PMID 和 DOI 核对标题、作者单位及原始摘要，补充方法和评估边界。",
+      "sourceSnapshotHashes": [
+        "295ec18f460705d50256a6441eacd76428f58b201a2d02e7837a72f25bcd2d92"
+      ],
+      "metadataSource": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43242101+AND+SRC%3AMED&format=json&resultType=core&pageSize=1",
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "protein-dm-nmr",
+      "previousSourceURL": "",
+      "currentSourceURL": "https://pubmed.ncbi.nlm.nih.gov/43196503/",
+      "reason": "按 PMID 和 DOI 核对标题、作者单位及原始摘要，补充方法和评估边界。",
+      "sourceSnapshotHashes": [
+        "c81349c2d255c570732cf866d8730fd65dc8d4ab76e959a929f0ae66ef8a7f00"
+      ],
+      "metadataSource": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43196503+AND+SRC%3AMED&format=json&resultType=core&pageSize=1",
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "protein-fantasia-chestnut",
+      "previousSourceURL": "",
+      "currentSourceURL": "https://pubmed.ncbi.nlm.nih.gov/43214438/",
+      "reason": "按 PMID 和 DOI 核对标题、作者单位及原始摘要，补充方法和评估边界。",
+      "sourceSnapshotHashes": [
+        "f24315198b61326789027574168449c2593e0358a8144fc2e885a8cb04691805"
+      ],
+      "metadataSource": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43214438+AND+SRC%3AMED&format=json&resultType=core&pageSize=1",
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "protein-cyp2d6-clearance",
+      "previousSourceURL": "",
+      "currentSourceURL": "https://pubmed.ncbi.nlm.nih.gov/43150370/",
+      "reason": "按 PMID 和 DOI 核对标题、作者单位及原始摘要，补充方法和评估边界。",
+      "sourceSnapshotHashes": [
+        "38fee525dfc1f1127b5162fcb88e6a5374414137a5e82a57eee3111dce54b5cf"
+      ],
+      "metadataSource": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43150370+AND+SRC%3AMED&format=json&resultType=core&pageSize=1",
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "imaging-cytology-transfer",
+      "previousSourceURL": "",
+      "currentSourceURL": "https://pubmed.ncbi.nlm.nih.gov/43227412/",
+      "reason": "按 PMID 和 DOI 核对标题、作者单位及原始摘要，补充方法和评估边界。",
+      "sourceSnapshotHashes": [
+        "bc3cadea0270be7d7384daddbab3f7646cd14ab4247832c90b178382f059d8cf"
+      ],
+      "metadataSource": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43227412+AND+SRC%3AMED&format=json&resultType=core&pageSize=1",
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "imaging-wsi-recurrence",
+      "previousSourceURL": "",
+      "currentSourceURL": "https://pubmed.ncbi.nlm.nih.gov/43211730/",
+      "reason": "按 PMID 和 DOI 核对标题、作者单位及原始摘要，补充方法和评估边界。",
+      "sourceSnapshotHashes": [
+        "8749420ae1705ed2618f63d769e23c5dd14798b074d97f394b7b0638e9f2001a"
+      ],
+      "metadataSource": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43211730+AND+SRC%3AMED&format=json&resultType=core&pageSize=1",
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "imaging-cryoet-slabs",
+      "previousSourceURL": "",
+      "currentSourceURL": "https://pubmed.ncbi.nlm.nih.gov/43225864/",
+      "reason": "按 PMID 和 DOI 核对标题、作者单位及原始摘要，补充方法和评估边界。",
+      "sourceSnapshotHashes": [
+        "090d374414d7c02012c2f934fb69716c82aaa006a4b2ccc93f3f312b11d67ef6"
+      ],
+      "metadataSource": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43225864+AND+SRC%3AMED&format=json&resultType=core&pageSize=1",
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "imaging-globeready",
+      "previousSourceURL": "",
+      "currentSourceURL": "https://pubmed.ncbi.nlm.nih.gov/43212083/",
+      "reason": "按 PMID 和 DOI 核对标题、作者单位及原始摘要，补充方法和评估边界。",
+      "sourceSnapshotHashes": [
+        "7689e798668aabec084648d3ff21f8b13bd48db53573fd1e0c1334fa3addf218"
+      ],
+      "metadataSource": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43212083+AND+SRC%3AMED&format=json&resultType=core&pageSize=1",
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "imaging-cellposesam",
+      "previousSourceURL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1101%2F2025.04.28.651001&format=json&resultType=core&pageSize=3",
+      "currentSourceURL": "https://pubmed.ncbi.nlm.nih.gov/43228861/",
+      "reason": "原条目为三位作者 2025 年的 Cellpose-SAM 预印本。此处按同一系列收录 2026 年 Cellpose4 期刊研究，新增 DINO v3 主干的评估。两篇的设置与结果须按各自版本引用。",
+      "sourceSnapshotHashes": [
+        "1b9de17ef5594b5f35e24c918c9a17a5d6d3d032d769f715203c60af0585f836"
+      ],
+      "metadataSource": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43228861+AND+SRC%3AMED&format=json&resultType=core&pageSize=1",
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "imaging-brain-anomaly",
+      "previousSourceURL": "",
+      "currentSourceURL": "https://pubmed.ncbi.nlm.nih.gov/43180389/",
+      "reason": "按 PMID 和 DOI 核对标题、作者单位及原始摘要，补充方法和评估边界。",
+      "sourceSnapshotHashes": [
+        "bdc7788a1cf94a2dbcafd8c5d2304d837422507cdf2d62a66ee5ddf48f38ca66"
+      ],
+      "metadataSource": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43180389+AND+SRC%3AMED&format=json&resultType=core&pageSize=1",
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "drug-mcff-ddie",
+      "previousSourceURL": "",
+      "currentSourceURL": "https://pubmed.ncbi.nlm.nih.gov/43217736/",
+      "reason": "按 PMID 和 DOI 核对标题、作者单位及原始摘要，补充方法和评估边界。",
+      "sourceSnapshotHashes": [
+        "6e818d79bbd8e34f922efd32ac7ba7ea5a5a8843f5403c5a4ce94364e69434ff"
+      ],
+      "metadataSource": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43217736+AND+SRC%3AMED&format=json&resultType=core&pageSize=1",
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "drug-specmol",
+      "previousSourceURL": "",
+      "currentSourceURL": "https://pubmed.ncbi.nlm.nih.gov/43239987/",
+      "reason": "按 PMID 和 DOI 核对标题、作者单位及原始摘要，补充方法和评估边界。",
+      "sourceSnapshotHashes": [
+        "4fb7e306b3dfead11f172039f91d2ade4f4c03e495b1a589eacd195669b58b7a"
+      ],
+      "metadataSource": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43239987+AND+SRC%3AMED&format=json&resultType=core&pageSize=1",
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "drug-ada-prediction",
+      "previousSourceURL": "",
+      "currentSourceURL": "https://pubmed.ncbi.nlm.nih.gov/43162156/",
+      "reason": "按 PMID 和 DOI 核对标题、作者单位及原始摘要，补充方法和评估边界。",
+      "sourceSnapshotHashes": [
+        "42e05076bbf96d123c8dfcb3131d4d819453084beb087bcf14fe6b2329815a49"
+      ],
+      "metadataSource": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43162156+AND+SRC%3AMED&format=json&resultType=core&pageSize=1",
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "drug-drugchat",
+      "previousSourceURL": "",
+      "currentSourceURL": "https://pubmed.ncbi.nlm.nih.gov/43223195/",
+      "reason": "按 PMID 和 DOI 核对标题、作者单位及原始摘要，补充方法和评估边界。",
+      "sourceSnapshotHashes": [
+        "1ee2e1e569006a157868302ba763dfcdae645d8e9072706c220c4bb7715b94d7"
+      ],
+      "metadataSource": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43223195+AND+SRC%3AMED&format=json&resultType=core&pageSize=1",
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "drug-organoid-transfer",
+      "previousSourceURL": "",
+      "currentSourceURL": "https://pubmed.ncbi.nlm.nih.gov/43219712/",
+      "reason": "按 PMID 和 DOI 核对标题、作者单位及原始摘要，补充方法和评估边界。",
+      "sourceSnapshotHashes": [
+        "58a10d29d5d94fc16db8ff07e071ca9dc332be3344ffe34e50fe9a1af488a8da"
+      ],
+      "metadataSource": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43219712+AND+SRC%3AMED&format=json&resultType=core&pageSize=1",
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "drug-mosq-labels",
+      "previousSourceURL": "",
+      "currentSourceURL": "https://pubmed.ncbi.nlm.nih.gov/43182983/",
+      "reason": "按 PMID 和 DOI 核对标题、作者单位及原始摘要，补充方法和评估边界。",
+      "sourceSnapshotHashes": [
+        "8d906802cd98e3d5da164cca333089143be0746cd1e94319226f473cf6feab7e"
+      ],
+      "metadataSource": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43182983+AND+SRC%3AMED&format=json&resultType=core&pageSize=1",
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "imaging-cin-signatures",
+      "previousSourceURL": "",
+      "currentSourceURL": "https://pubmed.ncbi.nlm.nih.gov/43166220/",
+      "reason": "按 PMID 和 DOI 核对标题、作者单位及原始摘要，补充方法和评估边界。",
+      "sourceSnapshotHashes": [
+        "2079417be3fcae7ead072c0a0589363d329b1304478704ac7b163d5dd3b0695e"
+      ],
+      "metadataSource": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43166220+AND+SRC%3AMED&format=json&resultType=core&pageSize=1",
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "clinical-ecg-scaling",
+      "previousSourceURL": "",
+      "currentSourceURL": "https://pubmed.ncbi.nlm.nih.gov/43198590/",
+      "reason": "按 PMID 和 DOI 核对标题、作者单位及原始摘要，补充方法和评估边界。",
+      "sourceSnapshotHashes": [
+        "4a875d3986985e9e14145039b28b57ff62c15d8d419a8e1493734bf934c8b8af"
+      ],
+      "metadataSource": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43198590+AND+SRC%3AMED&format=json&resultType=core&pageSize=1",
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "clinical-report-extraction",
+      "previousSourceURL": "",
+      "currentSourceURL": "https://pubmed.ncbi.nlm.nih.gov/43192079/",
+      "reason": "按 PMID 和 DOI 核对标题、作者单位及原始摘要，补充方法和评估边界。",
+      "sourceSnapshotHashes": [
+        "e5dfd1b55775e220e6f1abce4091143135cb7f900ca1ef9a36019ecddd4bd3f1"
+      ],
+      "metadataSource": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43192079+AND+SRC%3AMED&format=json&resultType=core&pageSize=1",
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "clinical-pcavision",
+      "previousSourceURL": "",
+      "currentSourceURL": "https://pubmed.ncbi.nlm.nih.gov/43161175/",
+      "reason": "按 PMID 和 DOI 核对标题、作者单位及原始摘要，补充方法和评估边界。",
+      "sourceSnapshotHashes": [
+        "6ac3e55d4544126527218b04de1ffb2e0afac008c1908c16bf9af6e86c952166"
+      ],
+      "metadataSource": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43161175+AND+SRC%3AMED&format=json&resultType=core&pageSize=1",
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "clinical-spikenet2",
+      "previousSourceURL": "",
+      "currentSourceURL": "https://pubmed.ncbi.nlm.nih.gov/43239149/",
+      "reason": "按 PMID 和 DOI 核对标题、作者单位及原始摘要，补充方法和评估边界。",
+      "sourceSnapshotHashes": [
+        "3535ab2b68c3f4c82017b38b21f0457f0efe39c9c559b13843cc1bbb18447c0d"
+      ],
+      "metadataSource": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43239149+AND+SRC%3AMED&format=json&resultType=core&pageSize=1",
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "clinical-moa-idh1",
+      "previousSourceURL": "",
+      "currentSourceURL": "https://pubmed.ncbi.nlm.nih.gov/43192024/",
+      "reason": "按 PMID 和 DOI 核对标题、作者单位及原始摘要，补充方法和评估边界。",
+      "sourceSnapshotHashes": [
+        "dc0b8f3c73288eda4610f56dc08f6f23b5510a176f74e2053e98b770866a797a"
+      ],
+      "metadataSource": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43192024+AND+SRC%3AMED&format=json&resultType=core&pageSize=1",
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "tools-variantscape",
+      "previousSourceURL": "",
+      "currentSourceURL": "https://pubmed.ncbi.nlm.nih.gov/43243292/",
+      "reason": "按 PMID 和 DOI 核对标题、作者单位及原始摘要，补充方法和评估边界。",
+      "sourceSnapshotHashes": [
+        "5258c02071a1bfba1dd4d90de37eebdb68cb694262a789b47eedea0477ef937c"
+      ],
+      "metadataSource": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43243292+AND+SRC%3AMED&format=json&resultType=core&pageSize=1",
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "tools-scivisagentbench",
+      "previousSourceURL": "",
+      "currentSourceURL": "https://pubmed.ncbi.nlm.nih.gov/43241589/",
+      "reason": "按 PMID 和 DOI 核对标题、作者单位及原始摘要，补充方法和评估边界。",
+      "sourceSnapshotHashes": [
+        "2e4ad5bb2a8e4d42b0b3a57e40c9037fb22ffe00a269d2c382ff2a57dcbc3885"
+      ],
+      "metadataSource": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43241589+AND+SRC%3AMED&format=json&resultType=core&pageSize=1",
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "tools-el-agente-grafico",
+      "previousSourceURL": "",
+      "currentSourceURL": "https://pubmed.ncbi.nlm.nih.gov/43208714/",
+      "reason": "按 PMID 和 DOI 核对标题、作者单位及原始摘要，补充方法和评估边界。",
+      "sourceSnapshotHashes": [
+        "851bc910caf595332fd95c7fa9be109a633ab9bc4edd8aa1fc37ae4f46e65051"
+      ],
+      "metadataSource": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43208714+AND+SRC%3AMED&format=json&resultType=core&pageSize=1",
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "tools-medical-agent-evidence",
+      "previousSourceURL": "",
+      "currentSourceURL": "https://pubmed.ncbi.nlm.nih.gov/43226748/",
+      "reason": "按 PMID 和 DOI 核对标题、作者单位及原始摘要，补充方法和评估边界。",
+      "sourceSnapshotHashes": [
+        "10a2cb81c34bab7a1641b0aef9519496b53889ee4225a9ea01f9cb1e519009de"
+      ],
+      "metadataSource": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43226748+AND+SRC%3AMED&format=json&resultType=core&pageSize=1",
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "tools-ophthalmic-code",
+      "previousSourceURL": "",
+      "currentSourceURL": "https://pubmed.ncbi.nlm.nih.gov/43186736/",
+      "reason": "按 PMID 和 DOI 核对标题、作者单位及原始摘要，补充方法和评估边界。",
+      "sourceSnapshotHashes": [
+        "9028543241488637919bd44e4cf9dc571f4985459d734286c13cd225494c1942"
+      ],
+      "metadataSource": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A43186736+AND+SRC%3AMED&format=json&resultType=core&pageSize=1",
+      "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "clinical-raven",
+      "previousSourceURL": "https://www.nature.com/articles/s41746-026-03386-8?code=1&error=cookies_not_supported",
+      "currentSourceURL": "https://www.nature.com/articles/s41746-026-03386-8",
+      "reason": "保留出版方原始文章地址，去除浏览器的临时 Cookie 报错参数。",
+      "checkedAt": "2026-12-28"
+    }
+  ],
+  "citationUpdates": [
+    {
+      "checkedAt": "2026-12-28",
+      "source": "Europe PMC",
+      "scope": "按 DOI 与标题匹配既有期刊记录，逐条核对新增和更新版本的 PMID。未匹配的引用计数沿用原有来源与时间。",
+      "updatedIDs": [
+        "africa-pharmacogenetic-ai",
+        "biological-ml-leakage",
+        "clinical-amie-diagnostic",
+        "clinical-amie-management",
+        "clinical-amie-multimodal",
+        "clinical-ecg-scaling",
+        "clinical-ehr-foundations-review",
+        "clinical-foresight",
+        "clinical-gmai-perspective",
+        "clinical-medgemma",
+        "clinical-medhelm",
+        "clinical-medpalm",
+        "clinical-medpalm2",
+        "clinical-moa-idh1",
+        "clinical-pcavision",
+        "clinical-report-extraction",
+        "clinical-spikenet2",
+        "clinical-survivehr",
+        "drug-0266217e70",
+        "drug-02866556f3",
+        "drug-0472451e24",
+        "drug-04bf5ec399",
+        "drug-0585a6c2a2",
+        "drug-08c07526c1",
+        "drug-10d3e3c6b7",
+        "drug-11b259269e",
+        "drug-14b3b52a47",
+        "drug-1a39e2093a",
+        "drug-1ec53f5d5a",
+        "drug-22dad884ee",
+        "drug-29af3adace",
+        "drug-2b91bbccc0",
+        "drug-2f7300c098",
+        "drug-2fb12252d6",
+        "drug-38531d7be9",
+        "drug-3ac634d3bb",
+        "drug-3f90193296",
+        "drug-446e5fc33b",
+        "drug-4528125b45",
+        "drug-45f4d4f671",
+        "drug-47bc050e99",
+        "drug-4a3726c658",
+        "drug-501b0db826",
+        "drug-5efeaafd27",
+        "drug-6066e98659",
+        "drug-63b31b879b",
+        "drug-6a3162ae05",
+        "drug-6b69e138ce",
+        "drug-6ca20bb596",
+        "drug-6f1408758a",
+        "drug-71249c78dc",
+        "drug-71316c47c4",
+        "drug-74cc4325f8",
+        "drug-761a2d97f0",
+        "drug-855fb23de0",
+        "drug-8731fea3e1",
+        "drug-8ca7243040",
+        "drug-91492f3228",
+        "drug-9f1ec8c03d",
+        "drug-9f5b5c0dc4",
+        "drug-a937faaed6",
+        "drug-aa399037a8",
+        "drug-ab5eb9fa59",
+        "drug-ada-prediction",
+        "drug-ada4454810",
+        "drug-agent-lnp",
+        "drug-b729e65183",
+        "drug-baa88041e5",
+        "drug-be1e8feb9e",
+        "drug-benchmarking-platforms",
+        "drug-c36d38fe84",
+        "drug-cedc21713f",
+        "drug-cf65d7aa15",
+        "drug-d06a7d015f",
+        "drug-d27f95a2df",
+        "drug-d68d4779be",
+        "drug-dca7a36f26",
+        "drug-dfb0818481",
+        "drug-drugchat",
+        "drug-drugclip-science",
+        "drug-drugplayground",
+        "drug-e090e6203e",
+        "drug-e1d5de936f",
+        "drug-ea3e8c81f6",
+        "drug-ed35527a35",
+        "drug-f563a8bd0a",
+        "drug-f7c4522990",
+        "drug-interformer",
+        "drug-mcff-ddie",
+        "drug-mosq-labels",
+        "drug-nexttopdocker",
+        "drug-organoid-transfer",
+        "drug-posebench",
+        "drug-posebusters",
+        "drug-rentosertib-phase2a",
+        "drug-runs-n-poses",
+        "drug-specmol",
+        "drug-surfdock",
+        "drug-txgnn",
+        "drug-unimol-plus",
+        "gen-absplice",
+        "gen-akita",
+        "gen-alphagenome",
+        "gen-aparent",
+        "gen-basenji",
+        "gen-basenji2",
+        "gen-basset",
+        "gen-borzoi",
+        "gen-bpnet",
+        "gen-cadd",
+        "gen-cadd2024",
+        "gen-clair",
+        "gen-clair3",
+        "gen-context-length",
+        "gen-danq",
+        "gen-deepbind",
+        "gen-deepc",
+        "gen-deepchrome",
+        "gen-deepclip",
+        "gen-deepcpg",
+        "gen-deepmod",
+        "gen-deepribo",
+        "gen-deepripe",
+        "gen-deepsea",
+        "gen-deepsignal",
+        "gen-deepsomatic",
+        "gen-deepvariant",
+        "gen-dnabert",
+        "gen-dnaberts",
+        "gen-dv-glnexus",
+        "gen-enformer",
+        "gen-ernie-rna",
+        "gen-eternafold",
+        "gen-evo-1",
+        "gen-evo-2",
+        "gen-expecto",
+        "gen-expression-failure",
+        "gen-expression-review",
+        "gen-factornet",
+        "gen-fraser",
+        "gen-gena-lm",
+        "gen-genome-benchmark",
+        "gen-get",
+        "gen-gfmbench",
+        "gen-gpn-msa",
+        "gen-gpn-star",
+        "gen-grn-evidence",
+        "gen-ideep",
+        "gen-ideeps",
+        "gen-mmsplice",
+        "gen-mpra-dragonn",
+        "gen-mrl",
+        "gen-mxfold2",
+        "gen-nucleotide-transformer",
+        "gen-orca",
+        "gen-outrider",
+        "gen-pandora",
+        "gen-pangolin",
+        "gen-pepper",
+        "gen-plantrna-fm",
+        "gen-primateai",
+        "gen-princeton-methylation",
+        "gen-puffin",
+        "gen-revel",
+        "gen-rhoagent",
+        "gen-rhofold",
+        "gen-rinalmo",
+        "gen-rna-benchmark",
+        "gen-rna-msm",
+        "gen-rna-primitives",
+        "gen-rnabert",
+        "gen-rnafold-learning",
+        "gen-saluki",
+        "gen-scdeepvariant",
+        "gen-seal",
+        "gen-segmentnt",
+        "gen-sei",
+        "gen-spliceai",
+        "gen-splicebert",
+        "gen-splicetransformer",
+        "gen-spot-rna",
+        "gen-ufold",
+        "gen-utr-lm",
+        "gen-xpresso",
+        "imaging-bioimage-chatbot",
+        "imaging-brain-anomaly",
+        "imaging-bsoid",
+        "imaging-caiman",
+        "imaging-campanella",
+        "imaging-care",
+        "imaging-cebra",
+        "imaging-cell-dino",
+        "imaging-cellpainting",
+        "imaging-cellpose",
+        "imaging-cellpose2",
+        "imaging-cellpose3",
+        "imaging-cellposesam",
+        "imaging-cellprofiler",
+        "imaging-cellprofiler3",
+        "imaging-cellprofiler4",
+        "imaging-cellsam",
+        "imaging-cellvit",
+        "imaging-chief",
+        "imaging-cin-signatures",
+        "imaging-clam",
+        "imaging-clinical-pathology-benchmark",
+        "imaging-conch",
+        "imaging-coudray",
+        "imaging-cryodrgn",
+        "imaging-cryoet-slabs",
+        "imaging-cryolo",
+        "imaging-cryosparc",
+        "imaging-csbdeep",
+        "imaging-ctranspath",
+        "imaging-cytology-transfer",
+        "imaging-cytoself",
+        "imaging-deepcell",
+        "imaging-deepcell-kiosk",
+        "imaging-deepemhancer",
+        "imaging-deepethogram",
+        "imaging-deepimagej",
+        "imaging-deeplabcut",
+        "imaging-deepliif",
+        "imaging-deeppicker",
+        "imaging-delta",
+        "imaging-delta2",
+        "imaging-dl4miceverywhere",
+        "imaging-dynamight",
+        "imaging-gigapath",
+        "imaging-globeready",
+        "imaging-gpfm",
+        "imaging-he2rna",
+        "imaging-hist2st",
+        "imaging-hovernet",
+        "imaging-ilastik",
+        "imaging-insilicolabeling",
+        "imaging-intraoperative-fm",
+        "imaging-jump-genetic",
+        "imaging-jump-three-million",
+        "imaging-labelfree",
+        "imaging-leap",
+        "imaging-lfads",
+        "imaging-livecell",
+        "imaging-medsam",
+        "imaging-mesmer",
+        "imaging-microsam",
+        "imaging-modelangelo",
+        "imaging-morphology-ssl-benchmark",
+        "imaging-moseq",
+        "imaging-musk-exact",
+        "imaging-nuclick",
+        "imaging-omnipose",
+        "imaging-pathbench",
+        "imaging-pathchat",
+        "imaging-pathology-robustness",
+        "imaging-pathomicfusion",
+        "imaging-phasestain",
+        "imaging-plip",
+        "imaging-porpoise",
+        "imaging-prism2",
+        "imaging-sish",
+        "imaging-sleap",
+        "imaging-stnet",
+        "imaging-threads",
+        "imaging-titan",
+        "imaging-toad",
+        "imaging-topaz",
+        "imaging-uni",
+        "imaging-vame",
+        "imaging-virchow",
+        "imaging-virtualstaining",
+        "imaging-wsi-recurrence",
+        "interpretable-ml-biology-review",
+        "protein-af-conformations",
+        "protein-af2-alternative-states",
+        "protein-afsample",
+        "protein-alphafold",
+        "protein-alphafold-2",
+        "protein-alphafold-3",
+        "protein-alphafold-complexes",
+        "protein-alphafold-db",
+        "protein-alphafold-db-2024",
+        "protein-alphafold-interactions",
+        "protein-alphamissense",
+        "protein-bioemu",
+        "protein-colabfold",
+        "protein-cyp2d6-clearance",
+        "protein-d-script",
+        "protein-ddmut",
+        "protein-deepaccnet",
+        "protein-deepddg",
+        "protein-deepdist",
+        "protein-deepfri",
+        "protein-deepgo",
+        "protein-deepgoplus",
+        "protein-deepgozero",
+        "protein-deeploc",
+        "protein-deeploc-2-0",
+        "protein-deeprank",
+        "protein-deepsequence",
+        "protein-dm-nmr",
+        "protein-dynaallo",
+        "protein-dynamut2",
+        "protein-esm-1b",
+        "protein-esm3",
+        "protein-esmfold",
+        "protein-eve",
+        "protein-fantasia-chestnut",
+        "protein-foldmason",
+        "protein-foldseek",
+        "protein-gemme",
+        "protein-homology-splits",
+        "protein-instanovop",
+        "protein-iupred2a",
+        "protein-masif",
+        "protein-ml-assisted-evolution2019",
+        "protein-ml-directed-evolution-review2019",
+        "protein-mutpred2",
+        "protein-na-mpnn",
+        "protein-netgo",
+        "protein-netgo-2-0",
+        "protein-netsurfp-2-0",
+        "protein-netsurfp-3-0",
+        "protein-openfold",
+        "protein-phase-grammar-2026",
+        "protein-pipr",
+        "protein-primateai-3d",
+        "protein-proteinbert",
+        "protein-proteinchat",
+        "protein-proteinmpnn",
+        "protein-protrek",
+        "protein-prottrans",
+        "protein-representation-geometry",
+        "protein-rfdiffusion",
+        "protein-rfdiffusion3",
+        "protein-rfdpoly",
+        "protein-riepair",
+        "protein-rosettafold",
+        "protein-rosettafold-all-atom",
+        "protein-scannet",
+        "protein-seqvec",
+        "protein-signalp-6-0",
+        "protein-spot-1d",
+        "protein-tcr-esm",
+        "protein-thermonet",
+        "protein-tmbed",
+        "protein-trrosetta",
+        "protein-unirep",
+        "protein-xtrimopglm",
+        "sc-babel",
+        "sc-banksy",
+        "sc-calibrated-benchmark",
+        "sc-cell2location",
+        "sc-cellama",
+        "sc-cellfm",
+        "sc-celligner",
+        "sc-cellot",
+        "sc-cellrank",
+        "sc-cellrank-2",
+        "sc-celltypist",
+        "sc-cellwhisperer",
+        "sc-cinema-ot",
+        "sc-cpa",
+        "sc-dca",
+        "sc-destvi",
+        "sc-fusemap",
+        "sc-gears",
+        "sc-genecompass",
+        "sc-geneformer",
+        "sc-geneformer2",
+        "sc-genept",
+        "sc-gpsa",
+        "sc-graphst",
+        "sc-harmony",
+        "sc-heimdall",
+        "sc-liger",
+        "sc-linear-benchmark",
+        "sc-magic",
+        "sc-monocle-3",
+        "sc-moscot",
+        "sc-mrvi",
+        "sc-multivi",
+        "sc-nicheformer",
+        "sc-paga",
+        "sc-paired-inference",
+        "sc-palantir",
+        "sc-paste",
+        "sc-paste2",
+        "sc-peakvi",
+        "sc-phate",
+        "sc-rctd",
+        "sc-saver",
+        "sc-saver-x",
+        "sc-scanorama",
+        "sc-scanvi",
+        "sc-scarches",
+        "sc-scdiffusion",
+        "sc-scdisinfact",
+        "sc-scfoundation",
+        "sc-scgen",
+        "sc-scgpt",
+        "sc-schlc",
+        "sc-scibet",
+        "sc-scimilarity",
+        "sc-scipenn",
+        "sc-scmap",
+        "sc-scnym",
+        "sc-scprint",
+        "sc-sctab",
+        "sc-scvelo",
+        "sc-scvi",
+        "sc-scvidr",
+        "sc-sedr",
+        "sc-seurat-integration",
+        "sc-seurat-wnn",
+        "sc-singler",
+        "sc-slingshot",
+        "sc-spaceflow",
+        "sc-spagcn",
+        "sc-spark",
+        "sc-spark-x",
+        "sc-spatialde",
+        "sc-spotlight",
+        "sc-stagate",
+        "sc-staligner",
+        "sc-state",
+        "sc-stereoscope",
+        "sc-stlearn",
+        "sc-study-provenance",
+        "sc-tahoe100m",
+        "sc-tangram",
+        "sc-tgpt",
+        "sc-tinydense",
+        "sc-totalvi",
+        "sc-transcriptformer",
+        "sc-trvae",
+        "sc-txpert",
+        "sc-uce",
+        "sc-velovi",
+        "sc-zero-shot-benchmark",
+        "tools-chemcrow",
+        "tools-coscientist-cmu",
+        "tools-el-agente-grafico",
+        "tools-era",
+        "tools-google-coscientist",
+        "tools-medical-agent-evidence",
+        "tools-openscientist",
+        "tools-ophthalmic-code",
+        "tools-scivisagentbench",
+        "tools-variantscape"
       ]
     }
   ]

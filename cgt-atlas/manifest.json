@@ -1,55 +1,55 @@
 {
   "trials.json": {
-    "bytes": 6658776,
-    "sha256": "182d4ebf5b2cedfbb2e1148ae50c06b43b53d60b298553bbc40cad6db2f5fdcb"
+    "bytes": 7833018,
+    "sha256": "5fb7e177b7bdf77f1822b3be276568f5aa17cdea08c06c7957abfebbea6a72ab"
   },
   "style.css": {
-    "bytes": 50520,
-    "sha256": "2093fe9153483bb12fbfda16e4a5f1acfc4af8ff5523ae5da2ce7a446e994e4a"
+    "bytes": 55523,
+    "sha256": "dcb9f52837a222a2e24be23d77001c58edcab3eb6306d8315c23b71eb7ee9bb3"
   },
   "app.js": {
-    "bytes": 62594,
-    "sha256": "047094394ae18f67d2fc8b4fc6f235bc11cfb525e3b72379f3e08473f49b40e8"
+    "bytes": 68861,
+    "sha256": "6545a902e11472d79976b13c8d3ae57358c2f192d6f2d95121eb1844d9a69183"
   },
   "README.md": {
-    "bytes": 3685,
-    "sha256": "7bfef3365e80a99b877cbf801ed782c9b77ef92f2e05b94969346903598cc33c"
+    "bytes": 5380,
+    "sha256": "c124b87fe10bf416594126b172fdbcbf3d8a92a6f37c0b6cb0d6bfbdc9e7c6a0"
   },
   "coverage.json": {
     "bytes": 1519,
-    "sha256": "32478ff5d0a5b7930b42ed3abbffe56cd92dd9941da7019f5dcc9dd04c79909f"
+    "sha256": "f4ed6f02ae0284dc480f9608062c428476e2ea1ccb0c9a7498d59c6901334643"
   },
   "therapies.json": {
-    "bytes": 1362717,
-    "sha256": "a9694527da4ca1f9721414c03d1874c477e92990658d7fd0d8bbec4d13001fbc"
+    "bytes": 1555612,
+    "sha256": "6545c7baebdfb6a71236950a0efb18c227637e1090fec0a31e5af08d60a4ec5c"
   },
   "approved-catalog.json": {
-    "bytes": 205889,
-    "sha256": "a941ccdfbe65df1e8dc13c0918a10d0c4379b6885b111fe803d1ca551f3228f9"
+    "bytes": 209336,
+    "sha256": "94027c4e5a487a2273c8516d1b5bf0e83d0490c0f7da95344a986a0b581e4c14"
   },
   "regulatory-coverage.json": {
-    "bytes": 479,
-    "sha256": "eb17c5319e5c19d73e7e79cb40e7e5f8927af3824cb2b192e6fda56e4c1f6a12"
+    "bytes": 845,
+    "sha256": "0bfd02d7d8e9562862d085ec9b4bd9aba88df9c05c8dab9775712095009f121b"
   },
   "registry-coverage.json": {
-    "bytes": 330376,
-    "sha256": "1d86b06d87984a762cef990a9a2ff34058ef41bb1d8b29f7a717fef949011f2c"
+    "bytes": 91852,
+    "sha256": "cd9df133df59ec127b103bad2cb1c9f5f2c2bc942a02b37f6ca75848deeb4b8b"
   },
   "trials-supplemental.json": {
-    "bytes": 219151,
-    "sha256": "1ce79fb45b68325196e7f9f9aed6ca9d64a7694562027f96baee5a5e7404af5f"
+    "bytes": 315488,
+    "sha256": "14a735694065779eef96d8af4184523abbb065d62b7421e98d6633b518e0275e"
   },
   "release.json": {
-    "bytes": 401,
-    "sha256": "041c5767c6f5959547cc1b51c70a1cff397ef28d6cda72245fce620f64d43f40"
+    "bytes": 1272,
+    "sha256": "bbef088866db7083bfc2605611f8f2a554d5a2a309b9ccb12334fc688473e7a2"
   },
   "index.html": {
-    "bytes": 13667,
-    "sha256": "90e2a35d3783d7f4a5de0b5d7a451c2307bbf7d5beb74614620bc451eead123b"
+    "bytes": 15426,
+    "sha256": "9512268a301cddc180c253fb8f6089ec7f72a5c661a685cebbf1545dc9dcecb3"
   },
   "sources.json": {
-    "bytes": 243916,
-    "sha256": "45596be658a78bdc6afc75e8ddb7932a506cfb027a3730b36b1a723c48be5746"
+    "bytes": 262031,
+    "sha256": "f82a1ac9a924f06c252322de1b94f183b086cdb2478fd2452fad0631b46ddab9"
   },
   "mechanisms.js": {
     "bytes": 10455,
@@ -64,16 +64,16 @@
     "sha256": "aa76cd4d9f943a096b274b8c8504c5ace4749c5bcf8a2dd43e8ef4a90f9b5c9a"
   },
   "registry-classification.md": {
-    "bytes": 7528,
-    "sha256": "c1fbdf30cceff7dd7af6f40b05e39b9587b7bb5e8f415c231e33f6c2470db2b2"
+    "bytes": 8974,
+    "sha256": "e8f4cccd65aa07f9d3d55271df4d42b6080d03b99331cab389d3a8b13025b534"
   },
   "coverage-audit.json": {
-    "bytes": 644030,
-    "sha256": "fe6a22001c325886a97d080898a81a0f9ccb49b341ac2845f4136edc3809bc53"
+    "bytes": 645252,
+    "sha256": "1bea849b27a622558f000ad4af9b1b2c6930065fe8154cb58fd77795515dd533"
   },
   "coverage.html": {
-    "bytes": 131921,
-    "sha256": "348882e3d09597465abddeb871b80feb8cfc6a38f787b9689caa11e904c168e6"
+    "bytes": 131949,
+    "sha256": "af12ddbd5ff167c7393d24e92ff486f3df8d8bfe19527418d7e6c410b02d64a7"
   },
   "coverage.css": {
     "bytes": 4444,
