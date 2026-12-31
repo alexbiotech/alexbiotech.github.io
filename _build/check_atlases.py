@@ -188,3 +188,9 @@ if __name__ == "__main__":
     check_cgt()
     for directory in (AI, CGT):
         check_assets(directory, options.refresh)
+    import sys
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from build_ecosystem import check as check_ecosystem, refresh_assets as refresh_ecosystem
+    if options.refresh:
+        refresh_ecosystem()
+    check_ecosystem()
