@@ -74,12 +74,10 @@ a:hover { color: var(--accent); }
 a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 .visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .masthead { flex-wrap: wrap; row-gap: 4px; }
-.masthead nav, .signature, footer, footer nav, .inline-nav, .topic-jumps { display: flex; align-items: center; flex-wrap: wrap; }
+.masthead nav, footer, footer nav, .inline-nav, .topic-jumps { display: flex; align-items: center; flex-wrap: wrap; }
 .masthead nav { gap: 0 clamp(16px, 2.1vw, 34px); font-size: 14px; }
 .masthead a, footer a, .back, .topic-jumps a, .inline-nav a { min-height: 44px; display: inline-flex; align-items: center; }
 .masthead nav a[aria-current] { text-decoration: underline; text-decoration-color: var(--accent); }
-.signature { column-gap: 18px; }
-.byline { color: var(--secondary-ink); font-size: 14px; }
 footer {
   margin-top: auto;
   padding-top: clamp(38px, 4vw, 64px);
@@ -283,14 +281,11 @@ h1 .phrase { display: inline-block; max-width: 100%; }
 
 @media (max-width: 1050px) {
   .masthead nav { gap: 0 16px; }
-  .signature { column-gap: 12px; }
-  .byline { font-size: 13px; }
 }
 @media (max-width: 960px) {
   .masthead { position: relative; gap: 2px; }
   .masthead nav { width: 100%; gap: 0 clamp(12px, 3vw, 26px); }
   .masthead .language-switch { position: absolute; right: 0; top: 0; }
-  .signature { margin-right: 68px; }
   .approaches { gap: 22px; }
   .reading-copy h2, .project-item h2 { font-size: 21px; }
   .work-entry h3 { font-size: 17px; }
@@ -303,8 +298,6 @@ h1 .phrase { display: inline-block; max-width: 100%; }
   .masthead nav { gap: 0 clamp(10px, 3vw, 20px); justify-content: space-between; font-size: 14px; }
   .masthead nav:lang(en-US) { font-size: clamp(12.5px, 3.25vw, 14px); gap: 0 8px; }
   .masthead .language-switch { font-size: 14px; }
-  .signature { column-gap: 13px; margin-right: 56px; }
-  .byline { font-size: 12px; }
   .hero, .reading-layout, .project-directory { margin-top: 25px; }
   .hero h1 { font-size: clamp(36px, 10.65vw, 62px); max-width: 17ch; line-height: 1.1; }
   .hero h1:lang(zh-CN) { max-width: 10em; font-size: clamp(33px, 10.1vw, 58px); }
@@ -356,9 +349,6 @@ h1 .phrase { display: inline-block; max-width: 100%; }
   footer nav { gap: 0 18px; }
 }
 @media (max-width: 375px) {
-  .signature { gap: 9px; flex-wrap: nowrap; margin-right: 41px; }
-  .signature .identity { flex-shrink: 0; }
-  .byline { font-size: 12px; text-wrap: balance; line-height: 1.35; }
   .masthead nav:lang(en-US) { font-size: 12px; gap: 0 6px; }
   .masthead nav:lang(zh-CN) { gap: 0 8px; }
   .sample-figure { font-size: 12px; }
