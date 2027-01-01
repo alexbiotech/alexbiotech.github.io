@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#245e75">
-  <meta name="description" content="550 项 AI × Bio 文献与资源。查看方法流程、原始来源、输入输出与局限，比较研究并记录待检验的问题。">
+  <meta name="description" content="550 项 AI × Bio 研究与资源，含方法图解、研究对比和原始文献。">
   <title>AI × Bio 研究资料库 | BIO / ATLAS</title>
-  <link rel="stylesheet" href="style.css?v=faa4a3981bac">
+  <link rel="stylesheet" href="style.css?v=a3aa5f2926a4">
   <link rel="canonical" href="https://alexbiotech.github.io/ai-bio-atlas/">
   <meta property="og:title" content="AI × Bio Atlas｜全球研究地图">
   <meta property="og:description" content="550 项 AI 与生命科学研究和资源，提供原始文献、中文解读与方法对比。">
@@ -32,7 +32,7 @@
 </div></header>
 <main id="main">
 <section id="view-explore" class="view active">
-  <section class="intro"><div><h1>AI × Bio 研究资料库</h1></div><div class="intro-meta">更新于 <time datetime="2026-12-28">2026 年 12 月 28 日</time><button class="text-button" data-tab="methodology">来源</button></div></section>
+  <section class="intro"><div><h1>AI × Bio 研究资料库</h1></div><div class="intro-meta"><time datetime="2026-12-28">2026 年 12 月 28 日</time></div></section>
   <div id="stats" class="stats-strip" aria-live="polite"></div>
   <section class="mechanism" aria-labelledby="mechanismHeading"><div class="section-heading"><div><h2 id="mechanismHeading">方法流程</h2></div><div class="library-shortcuts"><button id="recent" class="button primary">新增研究</button><button id="exploreButton" class="button">查找研究</button></div></div><div class="mechanism-controls"><div id="mechanismTabs" class="mechanism-tabs" role="group" aria-label="选择流程示例领域"></div><label>论文示例<select id="mechanismPaper" name="mechanismPaper"></select></label></div><div id="mechanismFlow"></div></section>
   <section class="library" id="library"><div class="section-heading"><div><h2>查找研究</h2></div><button id="resetFilters" class="text-button">重置筛选</button></div>
@@ -46,12 +46,12 @@
 </section>
 <section id="view-compare" class="view work-view"><h1 class="page-title">研究对比</h1><div id="compareContent"></div></section>
 <section id="view-brainstorm" class="view work-view"><h1 class="page-title">研究问题</h1><div class="brain-layout"><section class="brain-source panel"><h2>选择参考研究 <span id="brainCount"></span></h2><div id="brainSources"></div></section><section class="brain-output panel"><div class="panel-heading"><h2>研究问题画布</h2><button id="exportNotes" class="button small">导出 Markdown</button></div><label class="field-label" for="researchQuestion">你想解决什么问题？</label><textarea id="researchQuestion" name="researchQuestion" autocomplete="off" placeholder="例如：如何判断一个细胞表征模型能否迁移到新的组织？"></textarea><button id="generateIdeas" class="button primary">生成讨论框架 </button><div id="ideaOutput"><div class="blank-canvas"><h3>暂无讨论框架</h3></div></div><label class="field-label" for="personalNotes">本地笔记</label><textarea id="personalNotes" name="personalNotes" autocomplete="off" placeholder="记录假设、反例、数据需求和下一步阅读…"></textarea></section></div></section>
-<section id="view-methodology" class="view work-view"><h1 class="page-title">参考资料</h1><section class="tech-section"><h2>不同技术，解决不同层次的问题</h2><div class="table-scroll"><table class="tech-table"><thead><tr><th>方法家族</th><th>常见输入 / 输出</th><th>适合探索</th><th>关键判断</th></tr></thead><tbody><tr><th>序列语言模型</th><td>序列 → 表征或属性预测</td><td>序列中的统计规律与迁移学习</td><td>同源泄漏、分布外表现、表征是否支持任务</td></tr><tr><th>几何与结构模型</th><td>序列 / 结构上下文 → 三维结构或几何评分</td><td>分子结构与相互作用</td><td>静态结构与动态功能的差距、置信度校准</td></tr><tr><th>单细胞表征模型</th><td>表达矩阵 / 元数据 → 潜在表征或细胞状态</td><td>异质性、整合、状态迁移</td><td>批次效应、稀疏性、跨组织泛化</td></tr><tr><th>图神经网络</th><td>分子 / 生物网络 → 属性或关系预测</td><td>关系结构与分子性质</td><td>数据划分、图构建假设、适用域</td></tr><tr><th>视觉与多模态模型</th><td>图像 / 组学 / 文本 → 分割、表征或预测</td><td>形态与分子状态之间的联系</td><td>设备差异、标注偏差、外部队列验证</td></tr><tr><th>扰动与因果建模</th><td>观测状态 / 扰动标签 → 响应或状态变化预测</td><td>可检验的机制假设</td><td>相关与因果、未见组合、实验验证</td></tr></tbody></table></div></section><section class="glossary"><h2>读懂方法里的关键词</h2><div class="glossary-grid"><article><h3>Transformer</h3><p>通过注意力机制学习序列中不同位置之间的关系，常用于 DNA、蛋白质序列与细胞表征。学到的关联不自动等于机制解释。</p></article><article><h3>VAE · 变分自编码器</h3><p>用概率潜变量表示数据，并学习生成或重建观测。是否显式描述测量噪声取决于观测模型，不能只凭 VAE 标签判断。</p></article><article><h3>GNN · 图神经网络</h3><p>在节点与连接组成的图上交换信息，适合分子或生物网络。图如何构建，会影响模型能学习什么。</p></article><article><h3>生成式扩散</h3><p>学习从带噪候选状态生成结果的过程，可用于结构与图像等任务。它不同于扩散映射或图上的数据平滑；生成结果仍需独立验证。</p></article>
+<section id="view-methodology" class="view work-view"><h1 class="page-title">参考资料</h1><section class="tech-section"><h2 id="method-tasks">方法与任务</h2><div class="table-scroll" tabindex="0" role="region" aria-labelledby="method-tasks"><table class="tech-table"><thead><tr><th>方法家族</th><th>常见输入 / 输出</th><th>适合探索</th><th>关键判断</th></tr></thead><tbody><tr><th>序列语言模型</th><td>序列 → 表征或属性预测</td><td>序列中的统计规律与迁移学习</td><td>同源泄漏、分布外表现、表征是否支持任务</td></tr><tr><th>几何与结构模型</th><td>序列 / 结构上下文 → 三维结构或几何评分</td><td>分子结构与相互作用</td><td>静态结构与动态功能的差距、置信度校准</td></tr><tr><th>单细胞表征模型</th><td>表达矩阵 / 元数据 → 潜在表征或细胞状态</td><td>异质性、整合、状态迁移</td><td>批次效应、稀疏性、跨组织泛化</td></tr><tr><th>图神经网络</th><td>分子 / 生物网络 → 属性或关系预测</td><td>关系结构与分子性质</td><td>数据划分、图构建假设、适用域</td></tr><tr><th>视觉与多模态模型</th><td>图像 / 组学 / 文本 → 分割、表征或预测</td><td>形态与分子状态之间的联系</td><td>设备差异、标注偏差、外部队列验证</td></tr><tr><th>扰动与因果建模</th><td>观测状态 / 扰动标签 → 响应或状态变化预测</td><td>可检验的机制假设</td><td>相关与因果、未见组合、实验验证</td></tr></tbody></table></div></section><section class="glossary"><h2>常用术语</h2><div class="glossary-grid"><article><h3>Transformer</h3><p>通过注意力机制学习序列中不同位置之间的关系，常用于 DNA、蛋白质序列与细胞表征。学到的关联不自动等于机制解释。</p></article><article><h3>VAE · 变分自编码器</h3><p>用概率潜变量表示数据，并学习生成或重建观测。是否显式描述测量噪声取决于观测模型，不能只凭 VAE 标签判断。</p></article><article><h3>GNN · 图神经网络</h3><p>在节点与连接组成的图上交换信息，适合分子或生物网络。图如何构建，会影响模型能学习什么。</p></article><article><h3>生成式扩散</h3><p>学习从带噪候选状态生成结果的过程，可用于结构与图像等任务。它不同于扩散映射或图上的数据平滑；生成结果仍需独立验证。</p></article>
 <article><h3>预训练重叠</h3><p>测试集即使与微调集分开，预训练阶段仍可能见过同一供者或标签。需追踪到研究来源、个体和可用标签。</p><button class="text-button" data-detail="sc-study-provenance">单细胞评测</button></article>
 <article><h3>非劣效界值</h3><p>以检出率越高越好的研究为例，差值置信区间的下限须高于预设的负向界值。两组平均值接近还不足以证明非劣效。</p><button class="text-button" data-detail="clinical-pcavision">配对诊断研究</button></article>
 <article><h3>跨中心验证</h3><p>按医院留出独立数据，可检验设备和人群变动的影响。用某个中心的数据调过阈值后，应把该中心与其他验证中心分开报告。</p><button class="text-button" data-detail="clinical-spikenet2">脑电外部验证</button></article>
 <article><h3>证据图谱</h3><p>图中的边可能表示共现、摘要支持的关系或经过专家评议的证据。判断关联强度前，先查每一条边的定义和出处。</p><button class="text-button" data-detail="tools-variantscape">肿瘤文献提取</button></article>
-</div><div class="download-bib"><div><h3>参考文献</h3><p>在研究列表中可单独导出筛选后的 BibTeX。</p></div><div class="source-downloads"><a class="button" href="bibliography.bib" download>下载完整 BibTeX</a></div></div></section></section>
+</div><div class="download-bib"><div><h3>参考文献</h3></div><div class="source-downloads"><a class="button" href="bibliography.bib" download>下载完整 BibTeX</a></div></div></section></section>
 </main>
 <footer><a class="brand" href="#explore">BIO <em>/</em> ATLAS</a><div class="related-sites"><a href="/zh/ai-bio-atlas/ecosystem/">Bio × AI 生态图谱</a><a href="/cgt-atlas/">细胞与基因治疗资料库</a><a href="/biomedicine-rd-landscape/">生物医药研发全景</a><a href="/zh/projects/">全部研究项目</a></div></footer>
 <div id="compareTray" class="compare-tray" hidden><div><strong><span id="trayCount">0</span> 项研究已选</strong><span>最多选择 4 项</span></div><div><button id="clearCompare" class="text-button">清空</button><button class="button primary" data-tab="compare">开始对比</button></div></div>
@@ -59,5 +59,5 @@
 <div id="toast" class="toast" role="status"></div>
 <script src="explanations.js?v=992a40b1b23c"></script>
 <script src="mechanism-visuals.js?v=ed56222b1a30"></script>
-<script src="app.js?v=0b9dd7f9aacd"></script>
+<script src="app.js?v=d5fa76772e36"></script>
 </body></html>

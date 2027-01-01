@@ -119,7 +119,12 @@ def people_index() -> list[dict]:
             for h in re.findall(r"https://x\.com/([A-Za-z0-9_]+)", body, flags=re.I)
         }
         rows.append({"id": pid.group(1), "name": name.group(1), "handles": handles})
-    assert len(rows) == 179, len(rows)
+    count = re.search(r'id="people-count"[^>]*>(\d+) people<', html)
+    assert count and rows and len(rows) == int(count.group(1)), "Check the People total"
+    ids = {row["id"] for row in rows}
+    assert len(ids) == len(rows), "Duplicate People identifiers"
+    zh = (ROOT / "zh" / "people" / "index.html").read_text(encoding="utf-8")
+    assert ids == set(re.findall(r'<details class="person"[^>]*id="(p\d+)"', zh)), "People pages differ"
     return rows
 
 
@@ -443,7 +448,7 @@ def refresh_assets() -> None:
 def check() -> None:
     data = json.loads((OUT / "data.json").read_text(encoding="utf-8"))
     rebuilt = build()
-    for key in ("counts", "clusterCounts", "focusCounts", "checked"):
+    for key in ("counts", "clusterCounts", "focusCounts", "checked", "overlaps"):
         assert data[key] == rebuilt[key], key
     assert data["attribution"]["url"] == UPSTREAM
     ids = [row["id"] for row in data["organisations"]]

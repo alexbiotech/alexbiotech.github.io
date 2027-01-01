@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#245e75">
-  <meta name="description" content="Searchable snapshot of Pacific Data's Bio x AI Ecosystem map: 564 organisations, people, ties and sources. Checked 31 December 2026.">
+  <meta name="description" content="Pacific Data’s Bio × AI map of 564 organizations, 630 people and their connections.">
   <title>Bio × AI Ecosystem | AI × Bio Atlas</title>
   <link rel="canonical" href="https://alexbiotech.github.io/ai-bio-atlas/ecosystem/">
   <link rel="alternate" hreflang="en-US" href="https://alexbiotech.github.io/ai-bio-atlas/ecosystem/">
@@ -14,8 +14,8 @@
   <meta property="og:description" content="Pacific Data snapshot of companies, labs and people working where biology meets AI.">
   <meta property="og:url" content="https://alexbiotech.github.io/ai-bio-atlas/ecosystem/">
   <meta property="og:type" content="website">
-  <link rel="stylesheet" href="style.css?v=f79ebc658e56">
   <link rel="stylesheet" href="../../assets/research-nav.css?v=1">
+  <link rel="stylesheet" href="style.css?v=abaf7383ea08">
 </head>
 <body data-data="data.json?v=0f01b39baa45">
 <a href="#main" class="skip">Skip to content</a>
@@ -27,28 +27,21 @@
     <a href="/ai-bio-atlas/ecosystem/" aria-current="page">Ecosystem</a>
     <a href="/cgt-atlas/">CGT</a>
     <a href="/biomedicine-rd-landscape/">R&amp;D landscape</a>
+    <a class="lang-switch" href="/zh/ai-bio-atlas/ecosystem/" lang="zh-CN" hreflang="zh-CN">中文</a>
   </nav>
 </div>
-<header class="site-header"><div class="header-inner">
-  <a class="brand" href="./">BIO <em>/</em> ECOSYSTEM</a>
-  <nav aria-label="Primary">
-    <a class="nav" href="/ai-bio-atlas/">Research library</a>
-    <a class="nav active" href="./" aria-current="page">Ecosystem</a>
-  </nav>
-  <a class="lang-switch" href="/zh/ai-bio-atlas/ecosystem/" lang="zh-CN" hreflang="zh-CN">中文</a>
-</div></header>
 <main id="main">
   <section class="intro">
     <div><h1>Bio × AI Ecosystem</h1></div>
-    <div class="intro-meta">Snapshot <time datetime="2026-12-31">31 December 2026</time></div>
+    <div class="intro-meta"><a href="https://pacificdata.ai/bioxai#map" target="_blank" rel="noopener noreferrer">Pacific Data</a> · <time datetime="2026-12-31">December 31, 2026</time></div>
   </section>
-  <p class="attrib">Records from <a href="https://pacificdata.ai/bioxai#map" target="_blank" rel="noopener noreferrer">Pacific Data’s Bio x AI map</a>. Snapshot checked 31 December 2026. <a href="https://pacificdata.ai/bioxai#map" target="_blank" rel="noopener noreferrer">Live map</a>.</p>
   <div id="stats" class="stats-strip" aria-live="polite"></div>
   <div id="clusters" class="cluster-map" role="group" aria-label="Sectors"></div>
   <div id="views" class="view-tabs" role="group" aria-label="Views"></div>
   <div id="focus" class="focus-row" role="group" aria-label="Focus areas"></div>
   <div id="filters" class="toolbar">
-    <div class="search-wrap"><input type="search" id="search" autocomplete="off" placeholder="Search organisations, people, investors or topics" aria-label="Search"></div>
+    <div class="search-wrap"><input type="search" id="search" autocomplete="off" placeholder="Search names or topics" aria-label="Search"></div>
+    <label class="compact-sectors">Sector<select id="sector"></select></label>
     <label>Region<select id="region"></select></label>
     <label>Lab type<select id="lab"></select></label>
     <button type="button" id="reset" class="chip">Reset</button>
@@ -58,16 +51,14 @@
   <div id="pagination" class="pagination"></div>
 </main>
 <footer>
-  <span>Pacific Data snapshot · 2026-12-31</span>
   <div class="related-sites">
-    <a href="https://pacificdata.ai/bioxai#map" target="_blank" rel="noopener noreferrer">Pacific Data live map</a>
     <a href="/ai-bio-atlas/">AI × Bio Atlas</a>
     <a href="/people/">People I follow</a>
     <a href="/projects/">All projects</a>
   </div>
 </footer>
-<dialog id="dialog"><div id="detail"></div></dialog>
+<dialog id="dialog" aria-labelledby="detail-title"><div id="detail"></div></dialog>
 <noscript><p class="empty">Search and filters require JavaScript. The snapshot data is in <a href="data.json?v=0f01b39baa45">data.json</a>.</p></noscript>
-<script src="app.js?v=7a9634906ba2"></script>
+<script src="app.js?v=6c0793649b9a"></script>
 </body>
 </html>

@@ -391,7 +391,7 @@ def render(report):
     template = (TEMPLATES / 'index.html').read_text()
     pending = '' if report['publicationReady'] else '<aside class="draft-note"><strong>待汇总草稿，尚未发布。</strong><p>当前缺少可发布的完整覆盖记录，不代表研究内容已经完成复核。</p></aside>'
     values = {
-        'ROBOTS': 'index,follow' if report['publicationReady'] else 'noindex,nofollow',
+        'ROBOTS': 'noindex,follow' if report['publicationReady'] else 'noindex,nofollow',
         'AS_OF': E(report['asOf']), 'REVISION': E(report['revision'] or '版本待汇总'),
         'SUMMARY': E(report['summary'] or '这里记录资料实际被复核到什么程度、编辑据此改了什么，以及哪些问题仍未解决。'),
         'DRAFT': pending, 'COVERAGE': render_coverage(report['coverage']),

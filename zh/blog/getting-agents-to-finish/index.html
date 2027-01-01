@@ -5,12 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
   <meta name="theme-color" content="#fafafa">
-  <title>我怎么让 agents 把事做完 · 宁辉</title>
-  <meta name="description" content="先定清目标和验收标准，让执行不断档，再让独立审查直接盯着成品验收。">
+  <title>我怎么让 AI 把事做完 · 宁辉</title>
+  <meta name="description" content="把原始资料和成品交给另一个智能体，看它能不能独立找出遗漏。">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Hui Ning">
-  <meta property="og:title" content="我怎么让 agents 把事做完 · 宁辉">
-  <meta property="og:description" content="先定清目标和验收标准，让执行不断档，再让独立审查直接盯着成品验收。">
+  <meta property="og:title" content="我怎么让 AI 把事做完 · 宁辉">
+  <meta property="og:description" content="把原始资料和成品交给另一个智能体，看它能不能独立找出遗漏。">
   <meta property="og:url" content="https://alexbiotech.github.io/zh/blog/getting-agents-to-finish/">
   <meta property="og:image" content="https://alexbiotech.github.io/assets/cover-agent-review.jpg">
   <meta property="og:image:width" content="1440">
@@ -25,10 +25,10 @@
   <link rel="alternate" type="application/rss+xml" title="宁辉 · 文章" href="https://alexbiotech.github.io/zh/feed.xml">
   <link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="../../../assets/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../../../assets/site.css?v=19">
-
-  <script src="../../../assets/interactions.js?v=2" defer></script>
-
+  <link rel="stylesheet" href="../../../assets/site.css?v=20">
+  <script src="../../../assets/interactions.js?v=3" defer></script>
+  <meta property="article:published_time" content="2026-11-06">
+  <meta property="article:modified_time" content="2027-01-02">
 </head>
 <body>
   <a class="skip-link" href="#main">跳到正文</a>
@@ -38,10 +38,19 @@
       <nav aria-label="栏目与语言"><a href="../../principles/">悟道</a><a href="/zh/projects/" class="domain-nav">项目</a><a href="../../ai/" class="domain-nav">AI</a><a href="../../biotechnology/" class="domain-nav">生物科技</a><a href="../" class="domain-nav" aria-current="page">文章</a><a href="../../people/" class="domain-nav">人物</a><a href="../../about/" class="domain-nav">关于</a><a class="language-switch" href="../../../blog/getting-agents-to-finish/" lang="en-US" hreflang="en-US" aria-label="Switch to English">English</a></nav>
     </header>
     <main id="main" tabindex="-1" class="reading reading-article">
-        <a href="../" class="back"><span class="link-mark">全部文章</span></a>
-          <article class="essay"><header class="essay-header"><div class="essay-meta"><a href="../../ai/" class="essay-topic">AI</a><time datetime="2026-11-06">2026年11月6日</time></div><h1>我怎么让 agents 把事做完</h1></header>
-          <figure class="research-figure essay-cover"><div class="art-paper"><img src="../../../assets/cover-agent-review.jpg" srcset="../../../assets/cover-agent-review-small.jpg 720w, ../../../assets/cover-agent-review.jpg 1440w" sizes="(max-width: 1244px) 90vw, 1120px" width="1440" height="576" alt="目标笔记、分工制作与检查的两台电脑，以及经检验可通行的小桥。" decoding="async"></div></figure><div class="essay-body"><div class="essay-prose"><p>我理想的用法很直接：一批 agents 当工人，另一批当监工。工人负责查资料、动手做、反复改；监工拿着同一套标准去验最后的成品。我要的是拿来就能用、也能动手验的东西。方案讲得头头是道没用，剩下的活得干完才算数。</p><p>所以开头那一步，我会尽量把问题、目标、限制条件和验收标准说透：最后要交出什么？哪些事实可以引？做到什么程度算过关？这些定下来，后面才不会跑偏。如果一开始想法还散，先聊聊没问题，但聊着聊着得落到一个具体的成品上。</p></div><section data-spotlight><h2>让监工直接看成品</h2><p>交接验收的时候，我会把原始资料和成品一块儿塞给审查 agent。如果它只看执行者写的那份工作总结，十有八九会踩进同一个盲区。</p><p>Boris Cherny 聊过怎么给 agent 接上验证反馈，道理相通：想让它把活越改越好，就得让它看到当前结果哪里不对，不然它不知道下一刀该往哪儿改。<a class="source-link" href="https://x.com/bcherny/status/2064426115255730578">原文</a></p></section><div class="essay-prose"><p>跑长任务还得考虑交接：换个会话接手，能不能一眼看清目标是什么、之前的决定是为什么、还有哪些坑没填？Anthropic 关于上下文工程的文章里给过不少实在办法，比如维护结构化笔记。<a class="source-link" href="https://www.anthropic.com/research/effective-context-engineering-for-ai-agents">原文</a></p><p>Addy Osmani 提到，让 agent 持续干活，既要有明确的收尾条件，也不能让干活的自己当裁判。这跟我想要的路子对得上。不过就算所有检查都亮了绿灯，最后的成品我还是要亲自过一眼。<a class="source-link" href="https://addyosmani.com/blog/practical-loop-engineering/">原文</a></p></div><div class="essay-prose"><p>我也会换另一个模型来专门挑刺，找反例、找遗漏。前提还是一样：得让它直接接触原始依据。光读前一个 agent 写的摘要，漏掉的东西还是会原封不动传下去。碰上意见打架，别靠猜，回到原始来源、数据或者实际跑出来的结果上看，谁贴近现实听谁的。</p></div></div>
-          <section class="related-notes span-all"><h2>延伸阅读</h2><div class="related-grid"><section data-spotlight><h3><a href="../context-for-my-future-self/" class="statement-link">给明天的自己留一份上下文</a></h3></section><section data-spotlight><h3><a href="../goals-tools-and-feedback/" class="statement-link">从想明白到做出来</a></h3></section><section data-spotlight><h3><a href="../ai4bio-evidence-after-prediction/" class="statement-link">AI4Bio：预测之外，还得看什么证据</a></h3></section></div></section></article>
+      <article class="essay short-essay">
+        <header class="essay-header"><div class="essay-meta"><a href="../">文章</a><span aria-hidden="true">/</span><a href="../../ai/" class="essay-topic">AI</a><time datetime="2026-11-06">2026年11月6日</time></div><h1>我怎么让 AI 把事做完</h1></header>
+        <div class="story">
+          <p>我把一批样本记录交给 AI，想知道哪些能做配对比较。假如它说找到了两组，我还想看它没选中的记录。少看一行，就可能错过一组，也可能把两个人当成一个人。</p>
+          <figure class="research-figure essay-cover"><div class="art-paper"><img src="/assets/cover-agent-review.jpg" srcset="/assets/cover-agent-review-small.jpg 720w, /assets/cover-agent-review.jpg 1440w" sizes="(max-width: 900px) 90vw, 760px" width="1440" height="576" alt="目标笔记、分工制作与检查的两台电脑，以及经检验可通行的小桥。" decoding="async"></div></figure>
+          <p>所以我想要的成品是<a href="../matching-samples/">这张配对表</a>。点开一格就能回到原始记录，缺的那一格也看得见。</p>
+          <h2>谁来检查成品</h2>
+          <p>我的办法是把原始记录和表格交给另一个智能体，让它独立数一遍。要是只给它看第一份总结，漏掉的样本很可能就永远消失了。</p>
+          <p><a href="https://x.com/bcherny/status/2064426115255730578">Boris Cherny 讲过验证反馈</a>。我最在意的是，发现错了以后，干活的智能体能不能看到具体错在了哪一行。</p>
+          <p>长任务还要考虑换人。<a href="https://www.anthropic.com/research/effective-context-engineering-for-ai-agents">Anthropic 的上下文工程文章</a>谈到用笔记保留进度，<a href="https://addyosmani.com/blog/practical-loop-engineering/">Addy Osmani</a>写过怎样让智能体持续工作。换一个会话，凭原始资料、已有决定和剩下的疑问，能不能接着做下去？</p>
+        </div>
+        <section class="essay-next"><h2>相关文章</h2><ul role="list"><li><a href="/zh/blog/matching-samples/">14 条样本记录，能配成几组？</a></li><li><a href="/zh/blog/context-for-my-future-self/">给明天的自己留一份上下文</a></li><li><a href="/zh/blog/goals-tools-and-feedback/">从想明白到做出来</a></li><li><a href="/zh/blog/ai4bio-evidence-after-prediction/">AI 的预测改变了哪个研究决定？</a></li></ul></section>
+      </article>
     </main>
     <footer>
       <a href="mailto:nh21@tsinghua.org.cn">nh21@tsinghua.org.cn</a>

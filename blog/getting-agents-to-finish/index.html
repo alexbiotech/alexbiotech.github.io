@@ -5,12 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
   <meta name="theme-color" content="#fafafa">
-  <title>Getting agents to finish · Hui Ning</title>
-  <meta name="description" content="Spell out what done looks like, keep the work moving, and have an independent reviewer inspect the output itself.">
+  <title>Getting AI agents to finish the job · Hui Ning</title>
+  <meta name="description" content="I give a second agent the original records and the finished work to see what it catches.">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Hui Ning">
-  <meta property="og:title" content="Getting agents to finish · Hui Ning">
-  <meta property="og:description" content="Spell out what done looks like, keep the work moving, and have an independent reviewer inspect the output itself.">
+  <meta property="og:title" content="Getting AI agents to finish the job · Hui Ning">
+  <meta property="og:description" content="I give a second agent the original records and the finished work to see what it catches.">
   <meta property="og:url" content="https://alexbiotech.github.io/blog/getting-agents-to-finish/">
   <meta property="og:image" content="https://alexbiotech.github.io/assets/cover-agent-review.jpg">
   <meta property="og:image:width" content="1440">
@@ -25,10 +25,10 @@
   <link rel="alternate" type="application/rss+xml" title="Hui Ning · Writing" href="https://alexbiotech.github.io/feed.xml">
   <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="../../assets/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../../assets/site.css?v=19">
-
-  <script src="../../assets/interactions.js?v=2" defer></script>
-
+  <link rel="stylesheet" href="../../assets/site.css?v=20">
+  <script src="../../assets/interactions.js?v=3" defer></script>
+  <meta property="article:published_time" content="2026-11-06">
+  <meta property="article:modified_time" content="2027-01-02">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -38,10 +38,19 @@
       <nav aria-label="Pages and language"><a href="../../principles/">Principles</a><a href="/projects/" class="domain-nav">Projects</a><a href="../../ai/" class="domain-nav">AI</a><a href="../../biotechnology/" class="domain-nav">Biotech</a><a href="../" class="domain-nav" aria-current="page">Writing</a><a href="../../people/" class="domain-nav">People</a><a href="../../about/" class="domain-nav">About</a><a class="language-switch" href="../../zh/blog/getting-agents-to-finish/" lang="zh-CN" hreflang="zh-CN" aria-label="切换到中文">中文</a></nav>
     </header>
     <main id="main" tabindex="-1" class="reading reading-article">
-        <a href="../" class="back"><span class="link-mark">All writing</span></a>
-          <article class="essay"><header class="essay-header"><div class="essay-meta"><a href="../../ai/" class="essay-topic">AI</a><time datetime="2026-11-06">November 6, 2026</time></div><h1>Getting agents to finish</h1></header>
-          <figure class="research-figure essay-cover"><div class="art-paper"><img src="../../assets/cover-agent-review.jpg" srcset="../../assets/cover-agent-review-small.jpg 720w, ../../assets/cover-agent-review.jpg 1440w" sizes="(max-width: 1244px) 90vw, 1120px" width="1440" height="576" alt="Two workstations build and inspect a bridge model before a hand tests the corrected bridge." decoding="async"></div></figure><div class="essay-body"><div class="essay-prose"><p>The setup I want has two sides: one set of agents builds, and another checks the work. The builders gather material, put a version together, and iterate; the reviewers hold the output itself up against the same goal. At the end I want something I can run and inspect. Talking through the plan is only useful if it leads to finishing the job.</p><p>So at the start, I try to nail down the question, the goal, the constraints, and what counts as done. What exactly is the deliverable, which facts are fair game, and when do we stop? Those calls steer everything that follows. If the goal is still fuzzy, that’s fine; we can talk it through, as long as the conversation narrows down to something concrete to build.</p></div><section data-spotlight><h2>Make the reviewer look at the output itself</h2><p>When I hand work to a reviewing agent, I give it the source material and the finished artifact itself, not only the first agent’s write-up. If a reviewer only reads a summary, it’s bound to miss the exact same things the builder missed.</p><p>Boris Cherny’s note on giving agents verification feedback gets at the same thing: if an agent is going to keep improving a task on its own, it needs concrete signal from the current output so it knows what to fix next. <a class="source-link" href="https://x.com/bcherny/status/2064426115255730578">Original</a></p></section><div class="essay-prose"><p>Long tasks also need a clean handoff so whoever takes over next can see the goal, why key choices were made, and what’s still unresolved. Anthropic’s piece on context engineering lays out practical ways to do this, like keeping structured notes. <a class="source-link" href="https://www.anthropic.com/research/effective-context-engineering-for-ai-agents">Original</a></p><p>Addy Osmani argues for clear stopping criteria and an independent check of the final work, which lines up closely with what I want from long-running agents. Still, even when every automated check turns green, I want to look at the output myself. <a class="source-link" href="https://addyosmani.com/blog/practical-loop-engineering/">Original</a></p></div><div class="essay-prose"><p>I also like bringing in a different model to poke holes and look for counterexamples and blind spots. The same rule applies: the second reviewer has to see the underlying evidence, not only the builder’s summary, or the same gaps slip through. When they disagree, the answer isn’t to guess; it’s to go back to the sources, the data, or what happens when you run it.</p></div></div>
-          <section class="related-notes span-all"><h2>Related notes</h2><div class="related-grid"><section data-spotlight><h3><a href="../context-for-my-future-self/" class="statement-link">Leaving context for my future self</a></h3></section><section data-spotlight><h3><a href="../goals-tools-and-feedback/" class="statement-link">From understanding to action</a></h3></section><section data-spotlight><h3><a href="../ai4bio-evidence-after-prediction/" class="statement-link">AI4Bio: What happens after the prediction?</a></h3></section></div></section></article>
+      <article class="essay short-essay">
+        <header class="essay-header"><div class="essay-meta"><a href="../">Writing</a><span aria-hidden="true">/</span><a href="../../ai/" class="essay-topic">AI</a><time datetime="2026-11-06">November 6, 2026</time></div><h1>Getting AI agents to finish the job</h1></header>
+        <div class="story">
+          <p>I give an AI agent a set of sample records and ask which ones support a paired comparison. If it comes back with two sets, I want to see the records it left out. One missing row can cost a whole comparison. One careless match can turn two people into one.</p>
+          <figure class="research-figure essay-cover"><div class="art-paper"><img src="/assets/cover-agent-review.jpg" srcset="/assets/cover-agent-review-small.jpg 720w, /assets/cover-agent-review.jpg 1440w" sizes="(max-width: 900px) 90vw, 760px" width="1440" height="576" alt="Two workstations build and inspect a bridge model before a hand tests the corrected bridge." decoding="async"></div></figure>
+          <p>What I want back is a <a href="../matching-samples/">table like this one</a>. I can open the record behind each entry. A missing sample is just as easy to see.</p>
+          <h2>Who checks the work?</h2>
+          <p>I give another agent the source records and the table, then ask it to count independently. If it only sees the first agent’s summary, a sample that went missing may stay missing.</p>
+          <p><a href="https://x.com/bcherny/status/2064426115255730578">Boris Cherny writes about giving agents feedback</a>. For me, a useful check tells the agent exactly which row went wrong.</p>
+          <p>A long task also needs to survive a handoff. <a href="https://www.anthropic.com/research/effective-context-engineering-for-ai-agents">Anthropic describes how notes can preserve context</a>, and <a href="https://addyosmani.com/blog/practical-loop-engineering/">Addy Osmani writes about keeping agents working toward a goal</a>. I like a simple test. Can someone open a fresh session with the sources, the decisions and the open questions, and pick up the work?</p>
+        </div>
+        <section class="essay-next"><h2>Related writing</h2><ul role="list"><li><a href="/blog/matching-samples/">How many complete sets can 14 samples make?</a></li><li><a href="/blog/context-for-my-future-self/">Leaving context for my future self</a></li><li><a href="/blog/goals-tools-and-feedback/">From understanding to action</a></li><li><a href="/blog/ai4bio-evidence-after-prediction/">Which research decision did the prediction change?</a></li></ul></section>
+      </article>
     </main>
     <footer>
       <a href="mailto:nh21@tsinghua.org.cn">nh21@tsinghua.org.cn</a>

@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#245e75">
-  <meta name="description" content="Pacific Data 的 Bio x AI 生态图谱可检索快照：564 家机构、人物、关联与来源。核对日期 2026 年 12 月 31 日。">
+  <meta name="description" content="Pacific Data 的 Bio × AI 生态图谱，含 564 家机构、630 位人物及其关联。">
   <title>Bio × AI 生态图谱 | AI × Bio 研究资料库</title>
   <link rel="canonical" href="https://alexbiotech.github.io/zh/ai-bio-atlas/ecosystem/">
   <link rel="alternate" hreflang="en-US" href="https://alexbiotech.github.io/ai-bio-atlas/ecosystem/">
@@ -14,8 +14,8 @@
   <meta property="og:description" content="Pacific Data 的生物与 AI 交叉领域机构、实验室与人物快照。">
   <meta property="og:url" content="https://alexbiotech.github.io/zh/ai-bio-atlas/ecosystem/">
   <meta property="og:type" content="website">
-  <link rel="stylesheet" href="../../../ai-bio-atlas/ecosystem/style.css?v=f79ebc658e56">
   <link rel="stylesheet" href="../../../assets/research-nav.css?v=1">
+  <link rel="stylesheet" href="../../../ai-bio-atlas/ecosystem/style.css?v=abaf7383ea08">
 </head>
 <body data-data="../../../ai-bio-atlas/ecosystem/data.json?v=0f01b39baa45">
 <a href="#main" class="skip">跳至主要内容</a>
@@ -27,30 +27,23 @@
     <a href="/zh/ai-bio-atlas/ecosystem/" aria-current="page">生态图谱</a>
     <a href="/cgt-atlas/">CGT</a>
     <a href="/biomedicine-rd-landscape/">研发全景</a>
+    <a class="lang-switch" href="/ai-bio-atlas/ecosystem/" lang="en-US" hreflang="en-US">English</a>
   </nav>
 </div>
-<header class="site-header"><div class="header-inner">
-  <a class="brand" href="./">BIO <em>/</em> ECOSYSTEM</a>
-  <nav aria-label="主要导航">
-    <a class="nav" href="/ai-bio-atlas/">研究资料</a>
-    <a class="nav active" href="./" aria-current="page">生态图谱</a>
-  </nav>
-  <a class="lang-switch" href="/ai-bio-atlas/ecosystem/" lang="en-US" hreflang="en-US">English</a>
-</div></header>
 <main id="main">
   <section class="intro">
     <div><h1>Bio × AI 生态图谱</h1></div>
-    <div class="intro-meta">快照 <time datetime="2026-12-31">2026 年 12 月 31 日</time></div>
+    <div class="intro-meta"><a href="https://pacificdata.ai/bioxai#map" target="_blank" rel="noopener noreferrer">Pacific Data</a> · <time datetime="2026-12-31">2026 年 12 月 31 日</time></div>
   </section>
-  <p class="attrib">记录来自 <a href="https://pacificdata.ai/bioxai#map" target="_blank" rel="noopener noreferrer">Pacific Data 的 Bio x AI 地图</a>。快照核对日期 2026 年 12 月 31 日。<a href="https://pacificdata.ai/bioxai#map" target="_blank" rel="noopener noreferrer">原始地图</a>。</p>
   <div id="stats" class="stats-strip" aria-live="polite"></div>
   <div id="clusters" class="cluster-map" role="group" aria-label="领域"></div>
   <div id="views" class="view-tabs" role="group" aria-label="视图"></div>
   <div id="focus" class="focus-row" role="group" aria-label="关注方向"></div>
   <div id="filters" class="toolbar">
     <div class="search-wrap"><input type="search" id="search" autocomplete="off" placeholder="搜索机构、人物、投资方或主题" aria-label="搜索"></div>
+    <label class="compact-sectors">领域<select id="sector"></select></label>
     <label>地区<select id="region"></select></label>
-    <label>实验类型<select id="lab"></select></label>
+    <label>实验室类型<select id="lab"></select></label>
     <button type="button" id="reset" class="chip">重置</button>
   </div>
   <div class="results-toolbar"><span id="count" aria-live="polite"></span></div>
@@ -58,16 +51,14 @@
   <div id="pagination" class="pagination"></div>
 </main>
 <footer>
-  <span>Pacific Data 快照 · 2026-12-31</span>
   <div class="related-sites">
-    <a href="https://pacificdata.ai/bioxai#map" target="_blank" rel="noopener noreferrer">Pacific Data 原始地图</a>
     <a href="/ai-bio-atlas/">AI × Bio 研究资料库</a>
     <a href="/zh/people/">关注人物</a>
     <a href="/zh/projects/">全部项目</a>
   </div>
 </footer>
-<dialog id="dialog"><div id="detail"></div></dialog>
+<dialog id="dialog" aria-labelledby="detail-title"><div id="detail"></div></dialog>
 <noscript><p class="empty">搜索与筛选需要 JavaScript。快照数据见 <a href="../../../ai-bio-atlas/ecosystem/data.json?v=0f01b39baa45">data.json</a>。</p></noscript>
-<script src="../../../ai-bio-atlas/ecosystem/app.js?v=7a9634906ba2"></script>
+<script src="../../../ai-bio-atlas/ecosystem/app.js?v=6c0793649b9a"></script>
 </body>
 </html>

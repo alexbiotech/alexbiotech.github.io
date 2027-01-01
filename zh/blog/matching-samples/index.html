@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#fafafa">
+  <title>14 条样本记录，能配成几组？ · 宁辉</title>
+  <meta name="description" content="肿瘤、引流淋巴结和外周血，哪些样本能做治疗前后的配对比较？">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Hui Ning">
+  <meta property="og:title" content="14 条样本记录，能配成几组？ · 宁辉">
+  <meta property="og:description" content="肿瘤、引流淋巴结和外周血，哪些样本能做治疗前后的配对比较？">
+  <meta property="og:url" content="https://alexbiotech.github.io/zh/blog/matching-samples/">
+  <meta property="og:image" content="https://alexbiotech.github.io/assets/research-workbench.jpg">
+  <meta property="og:image:width" content="1440">
+  <meta property="og:image:height" content="576">
+  <meta property="og:image:alt" content="工作台上的细胞草图和数据图。">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:locale:alternate" content="en_US">
+  <link rel="canonical" href="https://alexbiotech.github.io/zh/blog/matching-samples/">
+  <link rel="alternate" hreflang="en-US" href="https://alexbiotech.github.io/blog/matching-samples/">
+  <link rel="alternate" hreflang="zh-CN" href="https://alexbiotech.github.io/zh/blog/matching-samples/">
+  <link rel="alternate" hreflang="x-default" href="https://alexbiotech.github.io/blog/matching-samples/">
+  <link rel="alternate" type="application/rss+xml" title="宁辉 · 文章" href="https://alexbiotech.github.io/zh/feed.xml">
+  <link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="../../../assets/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../../assets/site.css?v=20">
+  <script src="../../../assets/interactions.js?v=3" defer></script>
+  <script src="/assets/sample-pairs.js?v=1" defer></script>
+  <meta property="article:published_time" content="2027-01-02">
+  <meta property="article:modified_time" content="2027-01-02">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <div class="site-shell">
+    <header class="masthead">
+      <a href="../../" class="identity">宁辉</a>
+      <nav aria-label="栏目与语言"><a href="../../principles/">悟道</a><a href="/zh/projects/" class="domain-nav">项目</a><a href="../../ai/" class="domain-nav">AI</a><a href="../../biotechnology/" class="domain-nav">生物科技</a><a href="../" class="domain-nav" aria-current="page">文章</a><a href="../../people/" class="domain-nav">人物</a><a href="../../about/" class="domain-nav">关于</a><a class="language-switch" href="../../../blog/matching-samples/" lang="en-US" hreflang="en-US" aria-label="Switch to English">English</a></nav>
+    </header>
+    <main id="main" tabindex="-1" class="reading reading-article">
+      <article class="essay short-essay">
+        <header class="essay-header"><div class="essay-meta"><a href="../">文章</a><span aria-hidden="true">/</span><a href="../../ai/" class="essay-topic">AI</a><time datetime="2027-01-02">2027 年 1 月 2 日</time></div><h1>14 条样本记录，<span class="phrase">能配成几组？</span></h1></header>
+        <div class="story">
+          <p>我想比较治疗前后的肿瘤、引流淋巴结和外周血。打开 <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE263995">GSE263995</a>，一共 14 条样本记录。能做几组完整的比较，取决于我要比什么。</p>
+          <figure class="sample-figure" id="samples">
+  <figcaption>三阴性乳腺癌 <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE263995&amp;targ=gsm&amp;form=text&amp;view=brief">GSE263995</a></figcaption>
+  <div class="sample-control" hidden>
+    <fieldset><legend class="visually-hidden">比较范围</legend>
+      <label><input type="radio" name="scope" value="1"><span>仅肿瘤</span></label>
+      <label><input type="radio" name="scope" value="3" checked><span>三处都齐</span></label>
+    </fieldset>
+    <output aria-live="polite"></output>
+  </div>
+  <table aria-label="治疗前后的样本记录">
+    <thead><tr><th scope="col">标签</th><th scope="col">肿瘤</th><th scope="col">引流淋巴结</th><th scope="col">外周血</th></tr></thead>
+    <tbody><tr><th scope="row">P02</th><td><div><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM8391107" title="P02 · 肿瘤 · 治疗前 · GSM8391107" aria-label="P02 · 肿瘤 · 治疗前 · GSM8391107">前</a><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM8391110" title="P02 · 肿瘤 · 治疗后 · GSM8391110" aria-label="P02 · 肿瘤 · 治疗后 · GSM8391110">后</a></div></td><td><div><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM8391108" title="P02 · 引流淋巴结 · 治疗前 · GSM8391108" aria-label="P02 · 引流淋巴结 · 治疗前 · GSM8391108">前</a><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM8391111" title="P02 · 引流淋巴结 · 治疗后 · GSM8391111" aria-label="P02 · 引流淋巴结 · 治疗后 · GSM8391111">后</a></div></td><td><div><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM8391109" title="P02 · 外周血 · 治疗前 · GSM8391109" aria-label="P02 · 外周血 · 治疗前 · GSM8391109">前</a><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM8391112" title="P02 · 外周血 · 治疗后 · GSM8391112" aria-label="P02 · 外周血 · 治疗后 · GSM8391112">后</a></div></td></tr><tr><th scope="row">P03</th><td><div><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM8391113" title="P03 · 肿瘤 · 治疗前 · GSM8391113" aria-label="P03 · 肿瘤 · 治疗前 · GSM8391113">前</a><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM8391116" title="P03 · 肿瘤 · 治疗后 · GSM8391116" aria-label="P03 · 肿瘤 · 治疗后 · GSM8391116">后</a></div></td><td><div><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM8391114" title="P03 · 引流淋巴结 · 治疗前 · GSM8391114" aria-label="P03 · 引流淋巴结 · 治疗前 · GSM8391114">前</a><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM8391117" title="P03 · 引流淋巴结 · 治疗后 · GSM8391117" aria-label="P03 · 引流淋巴结 · 治疗后 · GSM8391117">后</a></div></td><td><div><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM8391115" title="P03 · 外周血 · 治疗前 · GSM8391115" aria-label="P03 · 外周血 · 治疗前 · GSM8391115">前</a><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM8391118" title="P03 · 外周血 · 治疗后 · GSM8391118" aria-label="P03 · 外周血 · 治疗后 · GSM8391118">后</a></div></td></tr><tr><th scope="row">P0102</th><td><div><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM8208510" title="P0102 · 肿瘤 · 治疗前 · GSM8208510" aria-label="P0102 · 肿瘤 · 治疗前 · GSM8208510">前</a><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM8208511" title="P0102 · 肿瘤 · 治疗后 · GSM8208511" aria-label="P0102 · 肿瘤 · 治疗后 · GSM8208511">后</a></div></td><td><span aria-hidden="true">—</span><span class="visually-hidden">无记录</span></td><td><span aria-hidden="true">—</span><span class="visually-hidden">无记录</span></td></tr></tbody>
+  </table>
+</figure>
+          <p>只看肿瘤，三个标签下都有治疗前后的记录。再加上淋巴结和外周血，就只剩 P02 和 P03。两组各 6 条，加上 P0102 的 2 条，正好是 14 条。</p>
+          <p>我让 AI 整理这种表时，最想留住的就是 P0102 这样的原始标签。它看起来像能拆开，光凭名字却不能把它并进 P02。表里数得清的是配对记录，独立患者人数还得查样本与患者的对应关系。</p>
+        </div>
+        <section class="essay-next"><h2>相关文章</h2><ul role="list"><li><a href="/zh/blog/getting-agents-to-finish/">我怎么让 AI 把事做完</a></li><li><a href="/zh/blog/ai4bio-evidence-after-prediction/">AI 的预测改变了哪个研究决定？</a></li><li><a href="/zh/blog/why-rna/">能直接给抗体，为什么还要用 RNA？</a></li></ul></section>
+      </article>
+    </main>
+    <footer>
+      <a href="mailto:nh21@tsinghua.org.cn">nh21@tsinghua.org.cn</a>
+      <nav aria-label="公开主页">
+        <a href="../../about/">关于</a>
+        <a href="https://scholar.google.com/citations?user=Jzg5EIkAAAAJ" lang="en">Google Scholar</a>
+        <a href="https://orcid.org/0000-0002-6909-4282" lang="en">ORCID</a>
+        <a href="https://x.com/Alex_BioMed" lang="en">X @Alex_BioMed</a>
+        <a href="https://x.com/AI4BioTech" lang="en">X @AI4BioTech</a>
+        <a href="https://xhslink.cn/o/5ass9Ix9ue5" rel="noopener noreferrer" title="小红书号：446535242">小红书</a>
+        <a href="../../feed.xml" lang="en">RSS</a>
+      </nav>
+    </footer>
+  </div>
+  <div class="pointer-halo" aria-hidden="true"></div>
+</body>
+</html>

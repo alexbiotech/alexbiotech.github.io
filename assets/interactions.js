@@ -1,4 +1,29 @@
 (() => {
+  const language = document.querySelector('.language-switch');
+  const featured = document.querySelector('main.home, main.reading-bio');
+
+  function followSection() {
+    const id = location.hash.slice(1);
+    const target = document.getElementById(id);
+    // Older links could point to any of the seven projects from the home or research page.
+    if (!target && featured && /^project-(bioxai-ecosystem|pioneers|landscape|methods)$/.test(id)) {
+      const root = document.documentElement.lang.startsWith('zh') ? '/zh/' : '/';
+      location.replace(root + 'projects/#' + id);
+      return;
+    }
+    const group = target?.closest('details.booklist, details.context-sources');
+    if (group && !group.open) {
+      group.open = true;
+      target.scrollIntoView({ block: 'start' });
+    }
+    language.hash = target ? id : '';
+  }
+
+  if (language && !document.querySelector('.people-page')) {
+    followSection();
+    window.addEventListener('hashchange', followSection);
+  }
+
   const halo = document.querySelector('.pointer-halo');
   if (!halo) return;
 
